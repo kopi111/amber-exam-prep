@@ -1,0 +1,655 @@
+Traditional programming
+
+Input
+
+↓
+
+Fixed Rules
+
+↓
+
+Output
+
+Machine Learning
+
+Data
+
+↓
+
+ML Model
+
+↓
+
+Prediction
+
+Real-time AI system
+
+Real-world Input
+
+↓
+
+AI/ML Model
+
+↓
+
+Generate Possible Actions
+
+↓
+
+SEARCH
+
+↓
+
+Evaluate Possible Choices
+
+↓
+
+Choose Best Action
+
+↓
+
+Real-world Action
+
+↓
+
+New Input
+
+↓
+
+Repeat
+
+This is the key connection.
+
+2. A very simple real-time AI example: Google Maps
+
+Suppose:
+
+“I want to travel from College → Chennai Airport.”
+
+The AI system has:
+
+  -----------------------------------------------------------------------
+  AI Search Concept                Google Maps Example
+  -------------------------------- --------------------------------------
+  Initial State                    Your current location
+
+  Goal State                       Airport
+
+  State                            Current road/location
+
+  Action                           Take a particular road
+
+  State Space                      Available roads/routes
+
+  Edge                             Road connection
+
+  Cost                             Distance/time/toll
+
+  Search                           Explore possible routes
+
+  Solution                         Selected route
+  -----------------------------------------------------------------------
+
+Where does ML come in?
+
+Suppose there are three routes:
+
+College
+
+|
+
++------ Route A → 20 min
+
+|
+
++------ Route B → 35 min
+
+|
+
++------ Route C → 25 min
+
+A traditional search algorithm can search the routes.
+
+But a real-world AI system may use ML to predict:
+
+Traffic prediction
+
+↓
+
+Route A → predicted 20 min
+
+Route B → predicted 35 min
+
+Route C → predicted 25 min
+
+↓
+
+Search / optimization
+
+↓
+
+Choose Route A
+
+So:
+
+ML predicts.
+Search decides/explores.
+
+That distinction is extremely useful for students.
+
+3. BFS → Real-time AI connection
+
+Real-time example: Robot
+
+Imagine a robot searching for an object in a building.
+
+Robot
+
+A
+
+/ \
+
+B C
+
+/ \ / \
+
+D E F G
+
+BFS:
+
+A
+
+↓
+
+B C
+
+↓
+
+D E F G
+
+If the target is F, BFS finds it after exploring the nearby locations.
+
+Where ML can help?
+
+A camera can use a CNN/object-detection model:
+
+Robot Camera
+
+↓
+
+ML Object Detection
+
+↓
+
+"Target detected in Room F"
+
+↓
+
+Search / Navigation
+
+↓
+
+Move toward Room F
+
+So the ML model provides perception, while search provides
+navigation/problem solving.
+
+4. DFS → Real-time AI connection
+
+Consider a warehouse robot:
+
+Warehouse
+
+|
+
++-- A
+
+|
+
++-- B
+
+|
+
++-- C
+
+|
+
+DEAD END
+
+↑
+
+BACKTRACK
+
+|
+
++-- D
+
+DFS says:
+
+“Let me explore this route deeply. If it fails, come back and try
+another.”
+
+Real-world AI applications
+
+This idea appears in:
+
+-   puzzle solving
+
+-   game search
+
+-   maze solving
+
+-   website crawling
+
+-   hierarchical exploration
+
+5. Graph Search → This is where students see real AI
+
+This is probably the most important connection.
+
+For example, a social network:
+
+A
+
+/ \
+
+B---C
+
+\ /
+
+D
+
+A = User
+
+B, C, D = Other users
+
+Edges = relationships
+
+The AI can search:
+
+User A
+
+↓
+
+Find connected users
+
+↓
+
+Explore relationships
+
+↓
+
+Find target user
+
+The visited set prevents repeatedly exploring the same users. Your notes
+explain this using cycles such as A → B → C → A.
+
+6. Search + ML in recommendation systems
+
+Suppose YouTube/Netflix wants to recommend a movie.
+
+There may be millions of possibilities.
+
+ML can estimate:
+
+User likes Action
+
+User likes Sci-Fi
+
+User watched Movie A
+
+User watched Movie B
+
+ML model:
+
+Candidate Movie 1 → 0.91
+
+Candidate Movie 2 → 0.82
+
+Candidate Movie 3 → 0.74
+
+Candidate Movie 4 → 0.61
+
+Then the system can search/rank candidate choices.
+
+User Data
+
+↓
+
+ML Model
+
+↓
+
+Generate Candidate Items
+
+↓
+
+Search / Ranking
+
+↓
+
+Best Recommendations
+
+↓
+
+User
+
+↓
+
+New Behaviour
+
+↓
+
+ML Model updated
+
+This demonstrates that search and ML can work together.
+
+7. AI Game Playing — very easy connection
+
+“When a computer plays chess, does it already know exactly what the
+opponent will do?”
+
+No.
+
+It explores possibilities.
+
+Current Chess Position
+
+↓
+
+Possible Moves
+
+/ | \
+
+M1 M2 M3
+
+↓ ↓ ↓
+
+Opponent Opponent Opponent
+
+response response response
+
+↓ ↓ ↓
+
+Further possibilities
+
+↓
+
+Evaluate moves
+
+↓
+
+Select action
+
+This is search.
+
+An evaluation model can estimate how good a position is.
+
+Therefore:
+
+Search → explores possibilities
+
+ML/evaluation model → estimates which possibilities are promising
+
+Your notes already introduce this idea through the game move tree:
+current position → possible moves → opponent responses → additional
+levels.
+
+8. Autonomous car — BEST real-time example
+
+This is the example I would recommend spending the most time on.
+
+Imagine an autonomous car approaching an intersection.
+
+Step 1 — Sensors
+
+Camera
+
+LiDAR
+
+Radar
+
+GPS
+
+↓
+
+Environmental Data
+
+Step 2 — ML perception
+
+ML Model
+
+↓
+
+Car detected
+
+Pedestrian detected
+
+Traffic light detected
+
+Road detected
+
+Step 3 — Generate possible actions
+
+Current State
+
+↓
+
+┌───┼────┐
+
+↓ ↓ ↓
+
+Stop Turn Move
+
+Step 4 — Search
+
+The system evaluates possible future states:
+
+Action 1 → Stop
+
+Action 2 → Turn
+
+Action 3 → Continue
+
+Step 5 — Select action
+
+Safety + Distance + Traffic + Time
+
+↓
+
+Best Action
+
+↓
+
+STOP
+
+So students can see:
+
+ML understands what is happening. Search helps decide what to do next.
+
+9. Very important distinction: AI Search ≠ ML
+
+AI Search vs Machine Learning
+
+  -----------------------------------------------------------------------
+  AI Search                        Machine Learning
+  -------------------------------- --------------------------------------
+  Explores possible solutions      Learns patterns from data
+
+  Uses states and actions          Uses features/data
+
+  Searches a state space           Learns a model
+
+  BFS, DFS, UCS, A*                Linear Regression, Decision Tree, SVM,
+                                   Neural Network
+
+  Usually uses explicitly defined  Learns relationships from examples
+  problem structure                
+
+  Answers “Which path/action       Answers “What is likely to
+  should I explore?”               happen/classification?”
+  -----------------------------------------------------------------------
+
+But in modern AI, they are frequently combined.
+
+10. The most important formula for students
+
+REAL-TIME AI
+
+=
+
+PERCEPTION
+
++
+
+MACHINE LEARNING
+
++
+
+SEARCH / PLANNING
+
++
+
+DECISION
+
++
+
+ACTION
+
+For example:
+
+Self-Driving Car
+
+Camera
+
+↓
+
+ML / Computer Vision
+
+↓
+
+Understand Environment
+
+↓
+
+Generate Possible Actions
+
+↓
+
+Search / Planning
+
+↓
+
+Choose Safe Action
+
+↓
+
+Steering / Braking
+
+↓
+
+New Sensor Data
+
+↓
+
+Repeat
+
+This is the connection they are looking for.
+
+11. Connect your entire Unit 3 to modern AI
+
+PROBLEM SOLVING
+
+↓
+
+STATE + ACTION + GOAL
+
+↓
+
+STATE SPACE
+
+↓
+
+SEARCH
+
+┌─────┼────────┐
+
+↓ ↓ ↓
+
+BFS DFS Graph Search
+
+↓
+
+Better Search
+
+↓
+
+Heuristic Search
+
+↓
+
+A*
+
+↓
+
+Planning / Decision Making
+
+↓
+
+Modern AI Systems
+
+↓
+
+ML + Search + Optimization
+
+↓
+
+Real-Time Intelligent Systems
+
+12. How AI Search Connects with Real-Time AI and Machine Learning
+
+“Students, you may be wondering why we are learning BFS, DFS, Tree
+Search and Graph Search when modern AI uses Machine Learning and Deep
+Learning. The answer is that search is the decision-making foundation of
+AI problem solving.
+
+Machine Learning mainly learns patterns from data and makes predictions.
+Search explores possible states, actions or solutions to reach a goal.
+In a real-time AI system, these two can work together.
+
+For example, consider an autonomous car. The camera collects information
+about the road. A Machine Learning model identifies cars, pedestrians,
+traffic signals and other objects. The system then has to decide what to
+do next. It may have several possible actions such as stop, slow down,
+turn left or continue. Search and planning techniques can explore these
+possible actions and select an appropriate action based on the current
+goal and constraints.
+
+Similarly, in a navigation system, the current location is the initial
+state, the destination is the goal state, roads form the state space,
+and travelling through a road is an action. Search algorithms explore
+possible routes. Machine Learning can additionally predict traffic,
+travel time or congestion. The predicted information can then help the
+system select a better route.
+
+Therefore, remember this simple idea:
+
+Machine Learning helps the AI understand or predict.
+Search helps the AI explore possibilities.
+Planning helps the AI decide what to do.
+The AI system then performs the action and receives new information.
+
+This creates a continuous real-time AI cycle:
+
+Sense → Predict → Generate Actions → Search/Plan → Decide → Act → Sense
+Again.
+
+So, BFS and DFS are not isolated programming topics. They introduce the
+fundamental idea of systematic exploration that forms the foundation for
+more advanced AI search, planning, navigation, game playing, robotics
+and intelligent decision-making systems.”**
+
+One sentence to make students remember it:
+
+“ML tells the AI what is likely to happen; Search helps the AI explore
+what it can do.”

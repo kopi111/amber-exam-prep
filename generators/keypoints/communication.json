@@ -1,0 +1,949 @@
+{
+  "subjectId": "communication",
+  "topics": [
+    {
+      "topicId": "foundations",
+      "points": [
+        {
+          "kind": "definition",
+          "term": "Professional communication",
+          "text": "The purposeful exchange of information in a workplace or academic context, shaped by a clear purpose, an intended audience, and a standard of clarity, accuracy, and respect.",
+          "code": "",
+          "source": "Foundations of Professional Communication"
+        },
+        {
+          "kind": "definition",
+          "term": "Sender",
+          "text": "The person who starts the communication and is responsible for choosing what to say and how to say it.",
+          "code": "",
+          "source": "Foundations of Professional Communication"
+        },
+        {
+          "kind": "definition",
+          "term": "Message",
+          "text": "The actual content: what is said outright and what is implied.",
+          "code": "",
+          "source": "Foundations of Professional Communication"
+        },
+        {
+          "kind": "definition",
+          "term": "Channel",
+          "text": "The medium used to carry the message, such as email, a spoken meeting, a chat message, a formal report, or a presentation.",
+          "code": "",
+          "source": "Foundations of Professional Communication"
+        },
+        {
+          "kind": "definition",
+          "term": "Receiver",
+          "text": "The person who interprets the message, bringing their own background, assumptions, and level of attention.",
+          "code": "",
+          "source": "Foundations of Professional Communication"
+        },
+        {
+          "kind": "definition",
+          "term": "Feedback",
+          "text": "The receiver's response, verbal or non-verbal, which tells the sender whether the message landed as intended.",
+          "code": "",
+          "source": "Foundations of Professional Communication"
+        },
+        {
+          "kind": "definition",
+          "term": "Noise",
+          "text": "Anything that distorts the message between sender and receiver. It can disrupt any step of the process.",
+          "code": "",
+          "source": "Foundations of Professional Communication"
+        },
+        {
+          "kind": "key fact",
+          "term": "The communication process",
+          "text": "Sender -> Message -> Channel -> Receiver -> Feedback, with noise able to disrupt any step. The same model applies to a one-line chat message and a formal report.",
+          "code": "",
+          "source": "Foundations of Professional Communication"
+        },
+        {
+          "kind": "key fact",
+          "term": "Physical noise",
+          "text": "Disruption from the environment, such as a loud room during a presentation or a poor video call connection.",
+          "code": "",
+          "source": "Foundations of Professional Communication"
+        },
+        {
+          "kind": "key fact",
+          "term": "Semantic noise",
+          "text": "Jargon or ambiguous wording that the receiver reads differently from what was meant. Course example: \"Model's underperforming, might need to retrain\" could be read as optional or urgent.",
+          "code": "",
+          "source": "Foundations of Professional Communication"
+        },
+        {
+          "kind": "key fact",
+          "term": "Psychological noise",
+          "text": "The receiver is stressed, distracted, or already holds an assumption that colours how they interpret the message.",
+          "code": "",
+          "source": "Foundations of Professional Communication"
+        },
+        {
+          "kind": "key fact",
+          "term": "Cultural noise",
+          "text": "Different norms about directness, formality, or hierarchy between sender and receiver.",
+          "code": "",
+          "source": "Foundations of Professional Communication"
+        },
+        {
+          "kind": "key fact",
+          "term": "Channel noise",
+          "text": "Choosing a channel poorly suited to the message, for example delivering a nuanced, sensitive point in a one-line chat message.",
+          "code": "",
+          "source": "Foundations of Professional Communication"
+        },
+        {
+          "kind": "key fact",
+          "term": "The 7 Cs",
+          "text": "Clear, Concise, Concrete, Correct, Coherent, Complete, Courteous. Use them as a quick edit checklist before sending any professional message.",
+          "code": "",
+          "source": "Foundations of Professional Communication"
+        },
+        {
+          "kind": "key fact",
+          "term": "Clear, Concise, Concrete",
+          "text": "Clear = one obvious meaning. Concise = no padding (\"in order to\" becomes \"to\"). Concrete = specific facts and figures (\"200ms to 1.2s\", not \"it got slower\").",
+          "code": "",
+          "source": "Foundations of Professional Communication"
+        },
+        {
+          "kind": "key fact",
+          "term": "Correct, Coherent, Complete, Courteous",
+          "text": "Correct = accurate facts, grammar, terms. Coherent = ideas in a logical order. Complete = nothing left to guess. Courteous = respectful even with bad news (\"I don't think this will scale, here's why\").",
+          "code": "",
+          "source": "Foundations of Professional Communication"
+        },
+        {
+          "kind": "key fact",
+          "term": "Modes of professional communication",
+          "text": "Written, verbal (spoken), presentational, non-verbal, visual, and digital/asynchronous. One project usually needs several modes, not just the one you are best at.",
+          "code": "",
+          "source": "Foundations of Professional Communication"
+        },
+        {
+          "kind": "key fact",
+          "term": "Non-verbal basics",
+          "text": "Tone of voice, body language, facial expression, and silence/pacing all change how a message lands, whatever the words are.",
+          "code": "",
+          "source": "Foundations of Professional Communication"
+        },
+        {
+          "kind": "key fact",
+          "term": "Channel selection guide",
+          "text": "Quick question -> chat. Decision needing a record -> email or shared document. Sensitive topic -> call or face-to-face. Formal deliverable -> structured document or report. Urgent blocking issue -> direct message or call.",
+          "code": "",
+          "source": "Foundations of Professional Communication"
+        },
+        {
+          "kind": "key fact",
+          "term": "Workplace etiquette",
+          "text": "Respond within the expected timeframe (or say you can't), match the formality of the person and situation, proofread anything going outside your team, and acknowledge messages briefly (\"got it, will look today\").",
+          "code": "",
+          "source": "Foundations of Professional Communication"
+        },
+        {
+          "kind": "key fact",
+          "term": "Barriers to communication",
+          "text": "Jargon overload, assumed context, poor listening, cultural and generational differences, channel mismatch, and overconfidence in clarity.",
+          "code": "",
+          "source": "Foundations of Professional Communication"
+        },
+        {
+          "kind": "key fact",
+          "term": "Fix for most barriers",
+          "text": "Build in a feedback check: ask \"does that make sense?\" or \"what's your understanding of the next step?\" instead of assuming the message landed.",
+          "code": "",
+          "source": "Foundations of Professional Communication"
+        },
+        {
+          "kind": "key fact",
+          "term": "Ethics of communication",
+          "text": "Honesty (include uncertainty), transparency (disclose problems before being asked), confidentiality (what to share, with whom, by which channel), and respect (keep the other person's dignity).",
+          "code": "",
+          "source": "Foundations of Professional Communication"
+        },
+        {
+          "kind": "key fact",
+          "term": "Professional mindset habits",
+          "text": "Self-awareness, adaptability, feedback-seeking, and continuous improvement.",
+          "code": "",
+          "source": "Foundations of Professional Communication"
+        },
+        {
+          "kind": "key fact",
+          "term": "Why it is harder for AI engineers",
+          "text": "AI ideas (probability, model confidence, training data) lack everyday equivalents, audiences are very varied, the ethical stakes are real, and remote global teams multiply noise.",
+          "code": "",
+          "source": "Foundations of Professional Communication"
+        },
+        {
+          "kind": "key fact",
+          "term": "Professional email structure",
+          "text": "A clear subject line, a greeting, the purpose in the first lines, the key details or request, any deadline, and a polite sign-off. Keep the tone formal, polite, and proofread.",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "compare",
+          "term": "Casual vs professional communication",
+          "text": "Casual is often unplanned and social, assumes shared context, and forgives errors. Professional always has a goal (inform, persuade, instruct, document), accounts for what the audience knows, and is held to clarity, accuracy, and professionalism.",
+          "code": "",
+          "source": "Foundations of Professional Communication"
+        },
+        {
+          "kind": "compare",
+          "term": "Same fact, two registers",
+          "text": "\"ugh it's broken again lol\" is casual. \"The login endpoint returns a 500 error under concurrent load above 50 requests/second\" is professional. Choosing the right register is the first skill.",
+          "code": "",
+          "source": "Foundations of Professional Communication"
+        },
+        {
+          "kind": "compare",
+          "term": "Semantic vs psychological noise",
+          "text": "Semantic noise comes from the words (jargon, ambiguity). Psychological noise comes from the receiver's state of mind (stress, distraction, prior assumptions).",
+          "code": "",
+          "source": "Foundations of Professional Communication"
+        },
+        {
+          "kind": "compare",
+          "term": "Channel noise vs physical noise",
+          "text": "Physical noise is the environment (loud room, bad connection). Channel noise is a poor choice of medium for the message.",
+          "code": "",
+          "source": "Foundations of Professional Communication"
+        },
+        {
+          "kind": "watch out",
+          "term": "Saying it clearly is not enough",
+          "text": "\"Overconfidence in clarity\" is itself a barrier: a message is not understood just because you said it clearly. Check for feedback.",
+          "code": "",
+          "source": "Foundations of Professional Communication"
+        },
+        {
+          "kind": "watch out",
+          "term": "Poor listening",
+          "text": "Preparing your reply while the other person is still talking is listed as a barrier to communication.",
+          "code": "",
+          "source": "Foundations of Professional Communication"
+        },
+        {
+          "kind": "watch out",
+          "term": "Sensitive news by chat",
+          "text": "Sending sensitive or emotional news by a one-line text message is channel mismatch; use a call or face-to-face conversation.",
+          "code": "",
+          "source": "Foundations of Professional Communication"
+        },
+        {
+          "kind": "watch out",
+          "term": "Burying a weakness is unethical",
+          "text": "If a model is weaker for one demographic group, ethics require disclosing it clearly to stakeholders, not hiding it in a footnote.",
+          "code": "",
+          "source": "Foundations of Professional Communication"
+        }
+      ]
+    },
+    {
+      "topicId": "reports",
+      "points": [
+        {
+          "kind": "definition",
+          "term": "Engineering report",
+          "text": "A written document that explains a technical problem, what was done to investigate or solve it, what was found, and what should happen next.",
+          "code": "",
+          "source": "Engineering Reports in AI - Explained"
+        },
+        {
+          "kind": "definition",
+          "term": "Technical writing",
+          "text": "Explaining a process, product, or system clearly enough that a reader can understand or use it without asking the writer follow-up questions.",
+          "code": "",
+          "source": "Engineering Reports in AI (report pack)"
+        },
+        {
+          "kind": "definition",
+          "term": "Model card",
+          "text": "A condensed, standardised report on a model's purpose, training data, and limitations, often one page.",
+          "code": "",
+          "source": "Engineering Reports in AI - Explained"
+        },
+        {
+          "kind": "definition",
+          "term": "Abstract",
+          "text": "A short summary at the start of an academic or research paper giving its aim, method, main results, and conclusion, so readers can decide whether to read on.",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "key fact",
+          "term": "Code vs report",
+          "text": "Code tells a computer what to do. A report tells a person what happened, why it matters, and what to decide.",
+          "code": "",
+          "source": "Engineering Reports in AI - Explained"
+        },
+        {
+          "kind": "key fact",
+          "term": "Why reports matter",
+          "text": "They create a record, support decisions, protect you (what you knew and when), transfer knowledge, and are often the only part of your work non-engineers see.",
+          "code": "",
+          "source": "Engineering Reports in AI - Explained"
+        },
+        {
+          "kind": "key fact",
+          "term": "AI report template order",
+          "text": "Executive Summary, Introduction, System Overview, Data Description, Methodology, Results, Bias/Fairness/Ethics, Discussion, Limitations, Conclusions, Recommendations, References, Appendices.",
+          "code": "",
+          "source": "Engineering Reports in AI (report pack)"
+        },
+        {
+          "kind": "key fact",
+          "term": "Executive summary",
+          "text": "The most-read part, often the only part a senior manager reads. It must stand alone: problem, what was done, what was found, recommendation. Write it last, though it appears first.",
+          "code": "",
+          "source": "Engineering Reports in AI (report pack)"
+        },
+        {
+          "kind": "key fact",
+          "term": "Introduction: purpose, scope, background",
+          "text": "Purpose = the question the report answers and the decision it supports. Scope = what it covers and deliberately does not. Background = context the reader needs first.",
+          "code": "",
+          "source": "Engineering Reports in AI (report pack)"
+        },
+        {
+          "kind": "key fact",
+          "term": "System overview",
+          "text": "A plain-language picture of what the system does, who it interacts with, and where a human stays involved. Avoid deep technical detail; non-technical readers often read only this.",
+          "code": "",
+          "source": "Engineering Reports in AI (report pack)"
+        },
+        {
+          "kind": "key fact",
+          "term": "Data description",
+          "text": "AI-specific section: data sources, features used, and data preparation (cleaning, anonymising, privacy steps). Readers check here for the root cause of later problems.",
+          "code": "",
+          "source": "Engineering Reports in AI (report pack)"
+        },
+        {
+          "kind": "key fact",
+          "term": "Methodology",
+          "text": "Makes a report verifiable: model choice and why, train/validation/test split, how settings were chosen, and evaluation metrics. Vague methodology is the most common weakness in early-career reports.",
+          "code": "",
+          "source": "Engineering Reports in AI (report pack)"
+        },
+        {
+          "kind": "key fact",
+          "term": "Results",
+          "text": "Report the findings with actual numbers, tables, or charts, compared to a baseline. Results are reported, not interpreted.",
+          "code": "",
+          "source": "Engineering Reports in AI (report pack)"
+        },
+        {
+          "kind": "key fact",
+          "term": "Bias, fairness, ethics section",
+          "text": "Separates a modern AI report from a traditional one: a model can be accurate yet produce inequitable outcomes, so subgroup results and fairness metrics must be addressed in writing.",
+          "code": "",
+          "source": "Engineering Reports in AI (report pack)"
+        },
+        {
+          "kind": "key fact",
+          "term": "Discussion",
+          "text": "Interprets the results and fairness findings in plain language, answering \"so what?\", and compares them with expectations, prior versions, or benchmarks.",
+          "code": "",
+          "source": "Engineering Reports in AI (report pack)"
+        },
+        {
+          "kind": "key fact",
+          "term": "Limitations",
+          "text": "Every report has them. Stating them clearly makes the report trustworthy; a report with no stated limitations should make a reader more suspicious.",
+          "code": "",
+          "source": "Engineering Reports in AI (report pack)"
+        },
+        {
+          "kind": "key fact",
+          "term": "Conclusions",
+          "text": "Directly answer the exact question posed in the Purpose (2.1), without hedging; if it was a yes/no question, give a clear answer.",
+          "code": "",
+          "source": "Engineering Reports in AI (report pack)"
+        },
+        {
+          "kind": "key fact",
+          "term": "Recommendations",
+          "text": "Turn the report into a decision tool. Each must be specific, with an owner and a target date.",
+          "code": "",
+          "source": "Engineering Reports in AI (report pack)"
+        },
+        {
+          "kind": "key fact",
+          "term": "References",
+          "text": "Make claims (especially legal, regulatory, standards) traceable to a real source. In regulated industries, auditors often check this first.",
+          "code": "",
+          "source": "Engineering Reports in AI (report pack)"
+        },
+        {
+          "kind": "key fact",
+          "term": "Appendices",
+          "text": "Hold supporting detail (raw data, code, logs, glossary). Nothing in an appendix should be required to understand the conclusions; if it is, move it to the main body.",
+          "code": "",
+          "source": "Engineering Reports in AI (report pack)"
+        },
+        {
+          "kind": "key fact",
+          "term": "Types of engineering report",
+          "text": "Feasibility (should we build it?), Progress/Status, Test/Evaluation, Incident (what went wrong?), Design, Inspection/Audit, Research.",
+          "code": "",
+          "source": "Engineering Reports in AI - Explained"
+        },
+        {
+          "kind": "key fact",
+          "term": "Technical writing do's",
+          "text": "Know your audience, use plain direct language, numbered steps for sequences, define acronyms on first use, use consistent terms, add visuals where helpful, and test instructions on someone else.",
+          "code": "",
+          "source": "Engineering Reports in AI (report pack)"
+        },
+        {
+          "kind": "key fact",
+          "term": "Technical writing don'ts",
+          "text": "Avoid passive voice when active is clearer, burying key info, skipping \"obvious\" steps, several instructions in one sentence, vague words (\"soon\", \"a lot\"), stale documents, and writing to impress.",
+          "code": "",
+          "source": "Engineering Reports in AI (report pack)"
+        },
+        {
+          "kind": "key fact",
+          "term": "Figures and tables",
+          "text": "Show results with real numbers, tables, or charts. A screenshot, diagram, or table can show a layout or relationship faster than a paragraph.",
+          "code": "",
+          "source": "Engineering Reports in AI (report pack)"
+        },
+        {
+          "kind": "key fact",
+          "term": "Technical writing process",
+          "text": "Plan, Research, Draft, Review and test, Revise, Publish and maintain. It is a loop: product changes send you back to Research.",
+          "code": "",
+          "source": "Engineering Reports in AI (report pack)"
+        },
+        {
+          "kind": "compare",
+          "term": "Executive summary vs abstract",
+          "text": "An executive summary is for decision-makers and includes the recommendation; it stands alone. An abstract (academic papers) summarises aim, method, and results for researchers, usually without action items.",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "compare",
+          "term": "Executive summary vs introduction",
+          "text": "The executive summary is the whole report in brief, including findings and recommendation. The introduction only sets up purpose, scope, and background.",
+          "code": "",
+          "source": "Engineering Reports in AI (report pack)"
+        },
+        {
+          "kind": "compare",
+          "term": "Results vs discussion",
+          "text": "Results state what was found, with numbers. Discussion interprets what the numbers mean. Mixing the two is the second most common weakness, after vague methodology.",
+          "code": "",
+          "source": "Engineering Reports in AI (report pack)"
+        },
+        {
+          "kind": "compare",
+          "term": "Conclusions vs recommendations",
+          "text": "Conclusions answer the report's question (e.g. ready or not ready). Recommendations say what action to take, who owns it, and by when.",
+          "code": "",
+          "source": "Engineering Reports in AI (report pack)"
+        },
+        {
+          "kind": "compare",
+          "term": "Weak vs improved instruction",
+          "text": "Weak: \"In the event that the aforementioned error should occur, it is recommended that the user should proceed to restart the application.\" Improved: \"If this error appears, restart the application.\"",
+          "code": "",
+          "source": "Engineering Reports in AI (report pack)"
+        },
+        {
+          "kind": "watch out",
+          "term": "Write the executive summary last",
+          "text": "It appears first but is written last, once the results and recommendations are known.",
+          "code": "",
+          "source": "Engineering Reports in AI (report pack)"
+        },
+        {
+          "kind": "watch out",
+          "term": "Vague recommendations",
+          "text": "\"We should look into this more\" is weak; it forces the reader to do the thinking. Name the action, owner, and target date.",
+          "code": "",
+          "source": "Engineering Reports in AI (report pack)"
+        },
+        {
+          "kind": "watch out",
+          "term": "Inconsistent terminology",
+          "text": "Calling something a \"user account\" in one place and a \"profile\" in another makes readers think they are different things.",
+          "code": "",
+          "source": "Engineering Reports in AI (report pack)"
+        },
+        {
+          "kind": "watch out",
+          "term": "Outdated documentation",
+          "text": "A stale manual is often worse than none, because it actively misleads readers and damages trust.",
+          "code": "",
+          "source": "Engineering Reports in AI (report pack)"
+        },
+        {
+          "kind": "watch out",
+          "term": "Accurate is not the same as fair",
+          "text": "In the sample report, accuracy was similar for urban and rural applicants, but approval rates differed (72% vs 58%). Check fairness separately from accuracy.",
+          "code": "",
+          "source": "Engineering Reports in AI (report pack)"
+        }
+      ]
+    },
+    {
+      "topicId": "presentations",
+      "points": [
+        {
+          "kind": "definition",
+          "term": "Presentation",
+          "text": "A structured form of oral communication: a planned spoken delivery, usually supported by visuals, aimed at informing, persuading, or updating a specific audience.",
+          "code": "",
+          "source": "Oral Communication and Presentation Skills"
+        },
+        {
+          "kind": "definition",
+          "term": "Core message",
+          "text": "The single most important idea you want to survive in the listener's memory, even if they forget everything else.",
+          "code": "",
+          "source": "Oral Communication and Presentation Skills"
+        },
+        {
+          "kind": "definition",
+          "term": "Hook",
+          "text": "The opening that grabs attention and states why the topic matters, within the first 30 seconds.",
+          "code": "",
+          "source": "Oral Communication and Presentation Skills"
+        },
+        {
+          "kind": "definition",
+          "term": "Call to action",
+          "text": "The close: what you want the audience to think or do next, e.g. \"I'm asking for approval to run a 90-day pilot.\"",
+          "code": "",
+          "source": "Oral Communication and Presentation Skills"
+        },
+        {
+          "kind": "key fact",
+          "term": "Step 1: audience and purpose",
+          "text": "Before any slide, decide who is listening and what they should think, feel, or do. Complete: \"By the end of this talk, [audience] should understand/believe/decide ___.\"",
+          "code": "",
+          "source": "Oral Communication and Presentation Skills"
+        },
+        {
+          "kind": "key fact",
+          "term": "Step 2: one core message",
+          "text": "A talk with five equally weighted points has no message. Write the core message before the slides, or you get a list of facts.",
+          "code": "",
+          "source": "Oral Communication and Presentation Skills"
+        },
+        {
+          "kind": "key fact",
+          "term": "Step 3: talk structure",
+          "text": "Opening (hook) -> Context -> Core content -> Implications -> Close (call to action).",
+          "code": "",
+          "source": "Oral Communication and Presentation Skills"
+        },
+        {
+          "kind": "key fact",
+          "term": "Context and implications",
+          "text": "Context = the minimum background the audience needs, no more. Implications = what the findings mean for this audience specifically.",
+          "code": "",
+          "source": "Oral Communication and Presentation Skills"
+        },
+        {
+          "kind": "key fact",
+          "term": "Write the close first",
+          "text": "Write your closing line before your opening line; knowing where you are headed makes the earlier sections easier to build.",
+          "code": "",
+          "source": "Oral Communication and Presentation Skills"
+        },
+        {
+          "kind": "key fact",
+          "term": "Step 4: the 3 Levels technique",
+          "text": "Explain at the right level: technical peer, curious non-expert, or one-line outcome. Test: would a smart 12-year-old follow this sentence?",
+          "code": "",
+          "source": "Oral Communication and Presentation Skills"
+        },
+        {
+          "kind": "key fact",
+          "term": "3 Levels: neural network example",
+          "text": "Peer: multi-layer architecture trained by backpropagation. Non-expert: learns patterns from examples, adjusting when wrong. One line: \"It learns from examples instead of being told exact rules.\"",
+          "code": "",
+          "source": "Oral Communication and Presentation Skills"
+        },
+        {
+          "kind": "key fact",
+          "term": "Step 5: visuals support, not compete",
+          "text": "Avoid the \"wall of text\" slide read aloud; the audience either reads or listens, rarely both. A chart, one key number, or a simple diagram does more.",
+          "code": "",
+          "source": "Oral Communication and Presentation Skills"
+        },
+        {
+          "kind": "key fact",
+          "term": "The blank-screen test",
+          "text": "For each slide ask: if I removed all the text and talked over a blank screen, would this slide still add anything? If not, simplify it.",
+          "code": "",
+          "source": "Oral Communication and Presentation Skills"
+        },
+        {
+          "kind": "key fact",
+          "term": "Show the metrics that matter",
+          "text": "Instead of listing precision, recall, F1, and accuracy as bullets, chart the one or two metrics that matter to this audience and say the rest aloud.",
+          "code": "",
+          "source": "Oral Communication and Presentation Skills"
+        },
+        {
+          "kind": "key fact",
+          "term": "The 9 steps",
+          "text": "Know audience and purpose, define core message, structure the talk, translate technical content, design visuals, rehearse out loud, deliver with presence, handle questions, follow up.",
+          "code": "",
+          "source": "Oral Communication and Presentation Skills"
+        },
+        {
+          "kind": "key fact",
+          "term": "Step 9: follow up",
+          "text": "Send a brief written follow-up within 24 hours confirming what was decided, open questions, and next steps; it turns a spoken talk into a record.",
+          "code": "",
+          "source": "Oral Communication and Presentation Skills"
+        },
+        {
+          "kind": "key fact",
+          "term": "Pitch: 7 minutes, strictly kept",
+          "text": "Each group presents its submitted PowerPoint live on Zoom, in their own words, in 7 minutes. A 2 to 4 minute question session follows.",
+          "code": "",
+          "source": "Pitch Presentation Guidelines"
+        },
+        {
+          "kind": "key fact",
+          "term": "Pitch running order",
+          "text": "0:00-1:00 what SmartBudget JA is, benefits and limits; 1:00-2:15 teacher; 2:15-3:30 student; 3:30-4:45 everyday user; 4:45-6:00 software developer; 6:00-7:00 responsible AI verdict and close.",
+          "code": "",
+          "source": "Pitch Presentation Guidelines"
+        },
+        {
+          "kind": "key fact",
+          "term": "About 75 seconds per audience",
+          "text": "Each audience gets about 75 seconds: pick the one or two points that matter most to that person, in the tone that suits them.",
+          "code": "",
+          "source": "Pitch Presentation Guidelines"
+        },
+        {
+          "kind": "key fact",
+          "term": "Who speaks",
+          "text": "At least four members present, one per audience.",
+          "code": "",
+          "source": "Pitch Presentation Guidelines"
+        },
+        {
+          "kind": "key fact",
+          "term": "Pitch Q&A",
+          "text": "After 7:00 the trainer questions the members who did not present, for 2 to 4 minutes, about any slide. Every member must be able to explain the whole presentation.",
+          "code": "",
+          "source": "Pitch Presentation Guidelines"
+        },
+        {
+          "kind": "key fact",
+          "term": "Extra slides",
+          "text": "Do not delete extra slides; move them after the closing slide as backup slides. The full deck is still marked.",
+          "code": "",
+          "source": "Pitch Presentation Guidelines"
+        },
+        {
+          "kind": "key fact",
+          "term": "What is marked but not presented",
+          "text": "The workbook and rough draft are not presented; they are used for marking.",
+          "code": "",
+          "source": "Pitch Presentation Guidelines"
+        },
+        {
+          "kind": "key fact",
+          "term": "Pitch rules",
+          "text": "Do not read your slides (short notes are fine), rehearse with a timer at least twice, no AI-generated content, and tell the truth: show real benefits and real limits for every audience.",
+          "code": "",
+          "source": "Pitch Presentation Guidelines"
+        },
+        {
+          "kind": "key fact",
+          "term": "Zoom readiness",
+          "text": "Be logged in with the deck open and ready to share before your group is called, on an audio-capable device (use your phone for audio if no headset).",
+          "code": "",
+          "source": "Pitch Presentation Guidelines"
+        },
+        {
+          "kind": "key fact",
+          "term": "Pitch penalties",
+          "text": "No suitable audio is not accepted as an excuse; members who cannot be heard lose points, and absent presenters automatically get 0.",
+          "code": "",
+          "source": "Pitch Presentation Guidelines"
+        },
+        {
+          "kind": "compare",
+          "term": "Same facts, different audiences",
+          "text": "To a data scientist: precision, recall, architecture. To a CEO: cost savings, risk, return on investment. The facts are the same; the purpose differs.",
+          "code": "",
+          "source": "Oral Communication and Presentation Skills"
+        },
+        {
+          "kind": "compare",
+          "term": "Presentation vs oral communication",
+          "text": "Oral communication is any real-time spoken exchange. A presentation is a planned, structured spoken delivery, usually with visuals, for a specific audience.",
+          "code": "",
+          "source": "Oral Communication and Presentation Skills"
+        },
+        {
+          "kind": "watch out",
+          "term": "One talk for every audience",
+          "text": "Presenting the same content the same way to every audience is the single most common mistake AI professionals make.",
+          "code": "",
+          "source": "Oral Communication and Presentation Skills"
+        },
+        {
+          "kind": "watch out",
+          "term": "Slides before message",
+          "text": "Writing slides first leaves you with a list of facts instead of a message.",
+          "code": "",
+          "source": "Oral Communication and Presentation Skills"
+        },
+        {
+          "kind": "watch out",
+          "term": "Cramming metrics",
+          "text": "Putting every metric on one slide instead of choosing the two that matter is a common mistake.",
+          "code": "",
+          "source": "Oral Communication and Presentation Skills"
+        },
+        {
+          "kind": "watch out",
+          "term": "Reading slides aloud",
+          "text": "Reading slides word for word competes with your own voice; speak to the audience instead. This is also a pitch rule.",
+          "code": "",
+          "source": "Oral Communication and Presentation Skills"
+        }
+      ]
+    },
+    {
+      "topicId": "oral",
+      "points": [
+        {
+          "kind": "definition",
+          "term": "Oral communication",
+          "text": "The spoken exchange of information in real time, where tone, pacing, body language, and the ability to respond live all carry meaning that text cannot.",
+          "code": "",
+          "source": "Oral Communication and Presentation Skills"
+        },
+        {
+          "kind": "definition",
+          "term": "Non-verbal communication",
+          "text": "Body language, tone of voice, eye contact, and facial expression: how a message lands apart from the words used.",
+          "code": "",
+          "source": "Foundations of Professional Communication"
+        },
+        {
+          "kind": "definition",
+          "term": "Active listening",
+          "text": "Giving the speaker full attention, not interrupting, and checking understanding by paraphrasing or asking questions before replying.",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "key fact",
+          "term": "Why oral is harder than written",
+          "text": "Written work gives you time to edit; oral does not. You are judged live on whether you truly understand what you built.",
+          "code": "",
+          "source": "Oral Communication and Presentation Skills"
+        },
+        {
+          "kind": "key fact",
+          "term": "Decisions happen in the room",
+          "text": "A budget can be approved or a project killed based on how convincingly you spoke, not just on what the report said.",
+          "code": "",
+          "source": "Oral Communication and Presentation Skills"
+        },
+        {
+          "kind": "key fact",
+          "term": "Live questions expose gaps",
+          "text": "A written report can gloss over a weak point; a live audience will ask about it.",
+          "code": "",
+          "source": "Oral Communication and Presentation Skills"
+        },
+        {
+          "kind": "key fact",
+          "term": "Trust is built in real time",
+          "text": "An engineer who calmly explains limitations without panic or over-promising earns more credibility than one who only sounds confident reading a script.",
+          "code": "",
+          "source": "Oral Communication and Presentation Skills"
+        },
+        {
+          "kind": "key fact",
+          "term": "Step 6: rehearse out loud",
+          "text": "Practise standing, out loud, ideally in front of a person or a recording. Reading slides silently tests reading, not speaking.",
+          "code": "",
+          "source": "Oral Communication and Presentation Skills"
+        },
+        {
+          "kind": "key fact",
+          "term": "Rehearsal minimum",
+          "text": "Rehearse at least once fully out loud, and once in front of someone who can say honestly which part confused them.",
+          "code": "",
+          "source": "Oral Communication and Presentation Skills"
+        },
+        {
+          "kind": "key fact",
+          "term": "Time the technical section",
+          "text": "Technical explanations most often run over. If that section runs long, simplify it rather than speeding through it.",
+          "code": "",
+          "source": "Oral Communication and Presentation Skills"
+        },
+        {
+          "kind": "key fact",
+          "term": "Pace",
+          "text": "Nervous speakers speed up. Deliberately slow down, especially at your most important sentence.",
+          "code": "",
+          "source": "Oral Communication and Presentation Skills"
+        },
+        {
+          "kind": "key fact",
+          "term": "Pauses",
+          "text": "A short pause after a key point gives it weight and lets the audience absorb it. Silence is a tool, not a failure.",
+          "code": "",
+          "source": "Oral Communication and Presentation Skills"
+        },
+        {
+          "kind": "key fact",
+          "term": "Eye contact",
+          "text": "Look at individual people, not the slide or the back wall; that makes it communication rather than recitation.",
+          "code": "",
+          "source": "Oral Communication and Presentation Skills"
+        },
+        {
+          "kind": "key fact",
+          "term": "Voice",
+          "text": "Vary your tone; a flat, uniform delivery makes even exciting results sound routine.",
+          "code": "",
+          "source": "Oral Communication and Presentation Skills"
+        },
+        {
+          "kind": "key fact",
+          "term": "Body language",
+          "text": "Stand still enough to look composed, but not so rigid you look uncomfortable. Crossed arms, no eye contact, or rigid posture undercut a good explanation.",
+          "code": "",
+          "source": "Oral Communication and Presentation Skills"
+        },
+        {
+          "kind": "key fact",
+          "term": "Tone changes meaning",
+          "text": "\"That's an interesting approach\" can sound curious or dismissive depending purely on tone.",
+          "code": "",
+          "source": "Foundations of Professional Communication"
+        },
+        {
+          "kind": "key fact",
+          "term": "Facial expression and pacing",
+          "text": "Visible frustration or boredom communicates something whether you intend it or not. A thoughtful pause before a hard question reads better than a rushed answer.",
+          "code": "",
+          "source": "Foundations of Professional Communication"
+        },
+        {
+          "kind": "key fact",
+          "term": "Fix one habit at a time",
+          "text": "Pick one delivery habit (pace, pauses, or eye contact) per presentation; trying to fix everything at once usually fixes nothing.",
+          "code": "",
+          "source": "Oral Communication and Presentation Skills"
+        },
+        {
+          "kind": "key fact",
+          "term": "Disclosing limitations aloud",
+          "text": "Slow down and state it plainly (\"the model underperforms for this group, and here's what we're doing\"); it is more credible than mumbling past it.",
+          "code": "",
+          "source": "Oral Communication and Presentation Skills"
+        },
+        {
+          "kind": "key fact",
+          "term": "Step 8: questions are the point",
+          "text": "Questions are not an interruption; in technical reviews they are often the point. Prepare for the unscripted part as seriously as the scripted part.",
+          "code": "",
+          "source": "Oral Communication and Presentation Skills"
+        },
+        {
+          "kind": "key fact",
+          "term": "Prepare three tough questions",
+          "text": "Before presenting, write down the three toughest questions you could be asked and prepare a genuine answer to each.",
+          "code": "",
+          "source": "Oral Communication and Presentation Skills"
+        },
+        {
+          "kind": "key fact",
+          "term": "Honest \"I don't know\"",
+          "text": "\"I don't know, but here's how I'd find out\" damages credibility far less than bluffing or over-defending.",
+          "code": "",
+          "source": "Oral Communication and Presentation Skills"
+        },
+        {
+          "kind": "key fact",
+          "term": "Calm explanation of failure",
+          "text": "Explaining a model failure to a client with calm, measured tone and body language shows competence and accountability; a flustered delivery undermines confidence even if the content is correct.",
+          "code": "",
+          "source": "Foundations of Professional Communication"
+        },
+        {
+          "kind": "key fact",
+          "term": "Managing nerves",
+          "text": "Prepare well, rehearse out loud, breathe slowly, slow your pace, and focus on the message and the audience rather than yourself.",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "compare",
+          "term": "Weak vs strong answer on bias",
+          "text": "Weak: \"It's just following the data, so it's objective.\" Strong: \"We tested subgroup performance and found [result]; here's what we're still monitoring.\"",
+          "code": "",
+          "source": "Oral Communication and Presentation Skills"
+        },
+        {
+          "kind": "compare",
+          "term": "Hearing vs listening",
+          "text": "Hearing is passively receiving sound; listening means actively attending to, understanding, and responding to the meaning.",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "watch out",
+          "term": "Limitation questions are not attacks",
+          "text": "Treating questions about limitations as attacks, rather than expected parts of the conversation, is a common mistake.",
+          "code": "",
+          "source": "Oral Communication and Presentation Skills"
+        },
+        {
+          "kind": "watch out",
+          "term": "\"It's all in my head\"",
+          "text": "Skipping rehearsal because the content feels known is a common mistake; ideas often come out tangled the first time you say them.",
+          "code": "",
+          "source": "Oral Communication and Presentation Skills"
+        },
+        {
+          "kind": "watch out",
+          "term": "Rushing the why",
+          "text": "Rushing why a result matters because the how was more interesting to build is a common mistake.",
+          "code": "",
+          "source": "Oral Communication and Presentation Skills"
+        },
+        {
+          "kind": "watch out",
+          "term": "Assumed vocabulary",
+          "text": "Assuming the audience shares your technical vocabulary is a common mistake; deep fluency hides which words are jargon.",
+          "code": "",
+          "source": "Oral Communication and Presentation Skills"
+        },
+        {
+          "kind": "watch out",
+          "term": "Poor listening is a barrier",
+          "text": "Preparing your reply while the other person is still talking is poor listening.",
+          "code": "",
+          "source": "Foundations of Professional Communication"
+        }
+      ]
+    }
+  ]
+}

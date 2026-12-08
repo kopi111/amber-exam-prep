@@ -1,0 +1,111 @@
+Upcoming Topics For Assessment Next Week
+
+                        AI features
+                    Summarise
+                    Explain
+AMBER NATIONAL AI LAB | ACADEMIC NOTICE
+Upcoming Examinations
+Topics for Revision & Examination Preparation
+Examination Scope • Three Subjects
+Dear Students,
+As you prepare for next week's examinations, please focus your revision on the topics outlined below for Discrete Mathematics, Introduction to Artificial Intelligence, and Python Programming.
+The Discrete Mathematics and Introduction to Artificial Intelligence topics have been provided by Prof. Chithra Balusaraman. The Python Programming examination covers Units 1–6 of the prescribed module and associated assessment instruments.
+SUBJECT 01
+Discrete Mathematics
+Topics provided by Prof. Chithra Balusaraman
+Students should revise the following topics:
+ 01  Relations and Functions
+ 02  Permutations and Combinations
+SUBJECT 02
+Introduction to Artificial Intelligence
+Topics provided by Prof. Chithra Balusaraman
+Students should revise the following topics:
+ 01  AI Search Techniques
+ 02  Knowledge Representation
+ 03  AI Applications
+SUBJECT 03
+Python Programming
+Assessment Scope: Units 1–6 (Inclusive)
+Examination Coverage
+Students are required to revise all topics, learning materials, practical exercises and competencies covered in Units 1–6 (inclusive) of the Python Programming module and associated assessment instruments.
+The following suggested revision areas should be reviewed alongside the prescribed assessment instruments.
+REVISION AREA 01
+ Introduction to Programming 
+Algorithms and problem-solving
+Flowcharts and pseudocode
+Python programming environment
+Basic Python program structure
+Input and output operations
+REVISION AREA 02
+ Variables and Data Types 
+Variables and constants
+Integers and floating-point numbers
+Strings and Boolean data types
+Type conversion
+Arithmetic operators
+Comparison operators
+Logical operators and expressions
+REVISION AREA 03
+ Decision Structures 
+Conditional statements
+if statements
+if-else statements
+if-elif-else statements
+Nested conditions
+Logical operators in decision-making
+Program control and decision logic
+REVISION AREA 04
+ Iteration Structures 
+For loops
+While loops
+The range() function
+Nested loops
+Loop control
+Using loops to solve programming problems
+REVISION AREA 05
+ Functions and Modular Programming 
+Defining and calling functions
+Parameters and arguments
+Return values
+Variable scope
+Built-in and user-defined functions
+Modular program design
+REVISION AREA 06
+ Python Data Structures 
+Lists
+Tuples
+Dictionaries
+Sets
+Accessing and manipulating data
+Iterating through data structures
+Selecting appropriate data structures
+Theory and Practical Preparation
+Students are encouraged to develop both theoretical understanding and practical programming skills.
+Understand fundamental programming concepts.
+Read and interpret Python source code.
+Trace programs and predict their output.
+Identify and correct programming errors.
+Write Python programs to solve given problems.
+Apply appropriate programming structures.
+Review previous practical exercises and assessment instruments.
+Examination Preparation
+To prepare effectively for your upcoming examinations, you are encouraged to:
+Review your lecture notes, presentations and learning materials.
+Complete the practice quizzes and case studies available on Moodle.
+Review previous assessment instruments and practical exercises.
+Focus on understanding concepts rather than memorizing answers.
+Practise writing, tracing and debugging Python programs.
+Apply theoretical concepts to real-world problem-solving scenarios.
+Collaborate with your peers to clarify difficult concepts and exchange constructive feedback.
+Seek clarification from your instructors where necessary.
+Individual Preparation & Collaborative Learning
+Students are encouraged to work within their study groups to discuss concepts, share approaches, review solutions and provide constructive feedback to one another.
+However, each student is responsible for their own learning and examination preparation. Ensure that you can independently explain concepts, solve problems and complete programming tasks without relying on other members of your group.
+Prepare. Practise. Perform.
+Success is built through consistent preparation, active learning and deliberate practice.
+Wishing you every success in your upcoming examinations!
+AMBER NATIONAL AI LAB
+Academic Excellence • Innovation • Continuous Learning
+EXAMINATION PREPARATION
+Last modified: Tuesday, 1 December 2026, 7:45 AM
+            Close drawer

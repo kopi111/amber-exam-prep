@@ -1,0 +1,4989 @@
+UNIT: KNOWLEDGE REPRESENTATION AND REASONING IN ARTIFICIAL INTELLIGENCE
+
+Complete Revised Student Notes with Python + AI/ML Correlation
+
+1. Learning Objectives
+
+After completing this unit, students should be able to:
+
+1.  Explain the meaning of Knowledge Representation in AI.
+
+2.  Differentiate data, information, and knowledge.
+
+3.  Represent entities, concepts, attributes, relationships, facts, and
+    rules.
+
+4.  Explain logic-based representation.
+
+5.  Understand propositional and predicate logic.
+
+6.  Use logical operators in Python.
+
+7.  Explain rule-based AI systems.
+
+8.  Construct a simple rule-based system using Python.
+
+9.  Explain the role of a knowledge base.
+
+10. Understand forward and backward chaining.
+
+11. Explain deductive, inductive, and abductive reasoning.
+
+12. Relate symbolic AI concepts to Machine Learning.
+
+13. Understand how logic is used in preprocessing, feature engineering,
+    classification, and decision trees.
+
+14. Understand how rule-based AI and ML can be combined in hybrid AI
+    systems.
+
+Knowledge Representation is one way of giving an AI system structured
+knowledge. Machine Learning is another major approach in which the
+system learns patterns from data. Modern AI can combine both.
+
+[]
+
+[]
+
+[]
+
+ARTIFICIAL INTELLIGENCE
+
+│
+
+┌─────────────────┴─────────────────┐
+
+↓ ↓
+
+SYMBOLIC AI DATA-DRIVEN AI
+
+│ │
+
+↓ ↓
+
+Knowledge Representation Machine Learning
+
+│ │
+
+┌───────┼────────┐ ┌───────┼────────┐
+
+↓ ↓ ↓ ↓ ↓ ↓
+
+Logic Rules KB Supervised Unsupervised RL
+
+│ │ │
+
+└───────┼────────┘ ↓
+
+↓ Deep Learning
+
+Inference
+
+↓
+
+Reasoning
+
+│
+
+└──────────────┬────────────────────┐
+
+↓ ↓
+
+Decision Making Prediction
+
+│ │
+
+└────────┬───────────┘
+
+↓
+
+HYBRID AI
+
+1. Introduction to Knowledge Representation
+
+1.1 What is Knowledge Representation?
+
+Artificial Intelligence is concerned with building systems that can
+understand information, solve problems, make decisions, and perform
+intelligent actions. To perform these tasks, an AI system must have some
+form of knowledge about the world.
+
+A human being naturally stores knowledge through experience. For
+example, if we see dark clouds, we may think that rain is likely. If we
+see a red traffic signal, we know that vehicles should stop.
+
+An AI system cannot automatically use such knowledge unless it is
+represented in a form that the computer can process.
+
+Knowledge Representation (KR) is the process of representing information
+about objects, events, concepts, properties, relationships, and rules in
+a structured form that an AI system can use for reasoning.
+
+Simple definition
+
+Knowledge Representation is the process of storing knowledge in a form
+that enables an AI system to understand, reason, and make decisions.
+
+Human thinking vs AI representation
+
+Suppose a teacher knows:
+
+Ravi is a student.
+Ravi studies AI.
+AI students learn Machine Learning.
+
+A human understands the connection immediately.
+
+An AI system can represent it as:
+
+Student(Ravi)
+
+Studies(Ravi, AI)
+
+Studies(x, AI)
+
+↓
+
+LearnsML(x)
+
+Therefore:
+
+Student(Ravi)
+
+Studies(Ravi, AI)
+
+↓
+
+LearnsML(Ravi)
+
+Five examples
+
+  -----------------------------------------------------------------------
+  Example          Knowledge represented
+  ---------------- ------------------------------------------------------
+  Education        Student → studies → Course
+
+  Hospital         Patient → has → Symptom
+
+  Banking          Customer → performs → Transaction
+
+  Agriculture      Field → has → SoilMoisture
+
+  Traffic          Vehicle → approaches → TrafficSignal
+  -----------------------------------------------------------------------
+
+AI connection
+
+KR is useful in:
+
+-   Expert systems
+
+-   Medical decision-support systems
+
+-   Knowledge graphs
+
+-   Intelligent agents
+
+-   Robotics
+
+-   Planning
+
+-   NLP
+
+-   Question answering
+
+-    Recommendation systems
+
+-    Hybrid AI
+
+1.2 Why is Knowledge Representation Needed?
+
+Suppose an AI system is given the following information:
+
+-   Ravi is a student.
+
+-   Ravi studies Artificial Intelligence.
+
+-   AI students learn Machine Learning.
+
+-   Students who learn Machine Learning can build predictive models.
+
+A human can easily connect these statements.
+
+The AI system needs a structured representation:
+
+Student(Ravi)
+
+Studies(Ravi, AI)
+
+AI Student(x)
+
+↓
+
+LearnsML(x)
+
+↓
+
+CanBuildPredictiveModels(x)
+
+From this representation, the system can derive:
+
+Ravi can build predictive models.
+
+Therefore, knowledge representation allows an AI system to move from
+known information to new conclusions.
+
+1.3 Basic Knowledge Representation Process
+
+[]
+
+[]
+
+[]
+
+The general process is:
+
+Real World
+
+↓
+
+Data / Observations
+
+↓
+
+Knowledge Representation
+
+↓
+
+Knowledge Base
+
+↓
+
+Inference
+
+↓
+
+Reasoning
+
+↓
+
+Decision / Action
+
+Explanation
+
+Real World:
+The AI system receives information from the environment.
+
+Data / Observations:
+Information may come from users, sensors, documents, databases, cameras,
+or other systems.
+
+Knowledge Representation:
+The information is converted into a structured representation.
+
+Knowledge Base:
+Facts, rules, concepts, and relationships are stored.
+
+Inference:
+The system derives new information.
+
+Reasoning:
+The system uses the derived information to solve a problem or make a
+decision.
+
+Action:
+The AI system produces a recommendation, prediction, response, or
+physical action.
+
+1.4 Relationship Between Knowledge Representation and AI
+
+Knowledge representation is one of the foundations of symbolic AI.
+
+It is particularly important in:
+
+-   Expert systems
+
+-   Medical diagnosis
+
+-   Robotics
+
+-   Planning
+
+-   Natural language processing
+
+-   Intelligent agents
+
+-   Decision-support systems
+
+-   Knowledge graphs
+
+-   Automated reasoning
+
+-   Question-answering systems
+
+Example
+
+A medical AI system may contain:
+
+FACT:
+
+Patient has fever.
+
+FACT:
+
+Patient has cough.
+
+RULE:
+
+IF fever AND cough
+
+THEN consider respiratory infection.
+
+The system can use the representation to support reasoning.
+
+Important: Such a simple rule is only an illustrative example, not a
+complete medical diagnostic system.
+
+1.5 Five Examples of Knowledge Representation
+
+Example 1 — Education
+
+Student(Ravi)
+
+Studies(Ravi, AI)
+
+AI can use this information to recommend AI-related learning materials.
+
+Example 2 — Smart Home
+
+Temperature(Room1) = 35°C
+
+The system can represent the current state of the room.
+
+Example 3 — Agriculture
+
+SoilMoisture(Field1) = Low
+
+AI can use the knowledge to determine whether irrigation is required.
+
+Example 4 — Traffic
+
+TrafficLevel(RoadA) = High
+
+An intelligent navigation system can reason about alternative routes.
+
+Example 5 — Banking
+
+TransactionAmount(Customer1) = High
+
+TransactionLocation(Customer1) = Unusual
+
+A security system can use these facts as part of a fraud-risk
+assessment.
+
+1.6 Advantages of Knowledge Representation
+
+-   Makes knowledge understandable to a computer.
+
+-   Supports automated reasoning.
+
+-   Allows knowledge to be reused.
+
+-   Helps AI systems make decisions.
+
+-   Makes relationships between concepts explicit.
+
+-   Supports explanation of conclusions.
+
+-   Allows new knowledge to be added.
+
+1.7 Limitations
+
+-   Real-world knowledge can be extremely complex.
+
+-   Knowledge may be incomplete.
+
+-   Some knowledge is uncertain.
+
+-   Rules may contain exceptions.
+
+-   Maintaining a large knowledge base can be difficult.
+
+-   Human knowledge can be difficult to represent precisely.
+
+1.8 Important Exam Point
+
+Knowledge Representation = Representation + Storage + Reasoning
+
+An AI system becomes more useful when it can not only store information
+but also use that information to derive conclusions.
+
+[]
+
+[]
+
+[]
+
+Knowledge Representation Process
+
+Real World
+
+↓
+
+Observation / Data
+
+↓
+
+Information
+
+↓
+
+Knowledge Representation
+
+↓
+
+Knowledge Base
+
+↓
+
+Inference
+
+↓
+
+Reasoning
+
+↓
+
+Decision / Action
+
+Example
+
+Consider a smart agricultural system.
+
+Sensor
+
+↓
+
+Soil moisture = 20%
+
+↓
+
+Information
+
+↓
+
+Soil moisture is LOW
+
+↓
+
+Knowledge Base
+
+↓
+
+IF moisture is low
+
+THEN irrigation is required
+
+↓
+
+Inference
+
+↓
+
+Irrigation Required
+
+↓
+
+Action
+
+↓
+
+Turn ON irrigation
+
+This single example connects almost the entire unit.
+
+2. Data, Information and Knowledge
+
+These three terms are closely related but are not the same.
+
+2.1 Data
+
+Data is a collection of raw facts, values, symbols, measurements, or
+observations.
+
+Examples:
+
+85
+
+38°C
+
+Ravi
+
+75%
+
+12 mm
+
+By themselves, these values may not tell us much.
+
+For example:
+
+38°C
+
+is just a value unless we know that it represents body temperature.
+
+2.2 Information
+
+Data becomes information when meaning and context are added.
+
+Example:
+
+Ravi scored 85 marks in Artificial Intelligence.
+
+Now:
+
+-   Ravi = student
+
+-   85 = score
+
+-   Artificial Intelligence = subject
+
+The raw value has acquired meaning.
+
+2.3 Knowledge
+
+Knowledge goes one step further.
+
+It includes:
+
+-   Facts
+
+-   Relationships
+
+-   Rules
+
+-   Experience
+
+-   Concepts
+
+-   Patterns
+
+Example:
+
+Students scoring above 80 marks are eligible for a merit scholarship.
+
+Ravi scored 85 marks in Artificial Intelligence.
+
+Now the AI can reason:
+
+Ravi scored 85.
+
+↓
+
+85 > 80
+
+↓
+
+Ravi is eligible for merit scholarship.
+
+2.4 Data → Information → Knowledge
+
+[]
+
+[]
+
+[]
+
+DATA
+
+Raw values
+
+↓
+
+INFORMATION
+
+Meaning + Context
+
+↓
+
+KNOWLEDGE
+
+Facts + Relationships + Rules
+
+↓
+
+REASONING
+
+New Conclusions
+
+↓
+
+DECISION
+
+DATA
+
+↓
+
+INFORMATION
+
+↓
+
+KNOWLEDGE
+
+↓
+
+REASONING
+
+↓
+
+DECISION
+
+Example 1 – Temperature
+
+35
+
+↓
+
+Temperature = 35°C
+
+↓
+
+Temperature is high
+
+↓
+
+IF temperature > 30
+
+THEN cooling required
+
+↓
+
+Turn ON cooling
+
+Example 2 – Agriculture
+
+20%
+
+↓
+
+Soil moisture = 20%
+
+↓
+
+Soil is dry
+
+↓
+
+IF moisture < 30%
+
+THEN irrigation required
+
+↓
+
+Turn ON irrigation
+
+Example 3 – Education
+
+85
+
+↓
+
+Ravi scored 85 marks
+
+↓
+
+Ravi has high marks
+
+↓
+
+IF marks >= 80
+
+THEN merit eligible
+
+↓
+
+Recommend scholarship
+
+Example 4 – Cybersecurity
+
+20
+
+↓
+
+20 failed login attempts
+
+↓
+
+Unusual login activity
+
+↓
+
+IF failed attempts > threshold
+
+THEN flag account
+
+↓
+
+Security alert
+
+Example 5 – Smart home
+
+Dark
+
++
+
+Person present
+
+↓
+
+Room requires lighting
+
+↓
+
+IF dark AND person present
+
+THEN turn ON light
+
+↓
+
+Light ON
+
+Python
+
+temperature = 35
+
+# Data
+
+print("Temperature:", temperature)
+
+# Knowledge + Rule
+
+if temperature > 30:
+
+print("Information: Room is hot")
+
+print("Decision: Turn ON cooling")
+
+else:
+
+print("Room temperature is normal")
+
+AI connection
+
+This demonstrates how raw sensor information can be converted into an
+intelligent action
+
+2.5 Five Examples
+
+Example 1
+
+Data: 90
+
+Information: Ravi scored 90 marks.
+
+Knowledge: Students scoring above 80 may qualify for distinction.
+
+Example 2
+
+Data: 35°C
+
+Information: Room temperature is 35°C.
+
+Knowledge: If room temperature exceeds 30°C, cooling may be required.
+
+Example 3
+
+Data: 15%
+
+Information: Soil moisture is 15%.
+
+Knowledge: Soil moisture below a certain threshold may require
+irrigation.
+
+Example 4
+
+Data: 20 failed logins
+
+Information: User account had 20 failed login attempts.
+
+Knowledge: A high number of failed attempts within a short period may
+indicate suspicious activity.
+
+Example 5
+
+Data: 85% attendance
+
+Information: Student attendance is 85%.
+
+Knowledge: Students above the required attendance threshold are eligible
+to attend the examination.
+
+AI Connection
+
+AI systems frequently transform:
+
+Raw Data → Meaningful Information → Knowledge → Decision
+
+This is particularly important in intelligent decision-support systems.
+
+[]
+
+[]
+
+5.1 Data
+
+Data is raw information.
+
+Examples:
+
+35
+
+20
+
+85
+
+Ravi
+
+75%
+
+Information
+
+Information is data with context.
+
+Example:
+
+Temperature = 35°C
+
+Now we know what 35 represents.
+
+Knowledge
+
+Knowledge contains facts, relationships, rules, and experience.
+
+Example:
+
+Temperature = 35°C
+
+Rule:
+
+IF temperature > 30°C
+
+THEN room is hot.
+
+The AI can derive:
+
+Room = Hot
+
+Python Connection
+
+temperature = 35
+
+if temperature > 30:
+
+print("Room is hot")
+
+Important
+
+This is a rule-based representation, not Machine Learning.
+
+The programmer has manually specified the rule.
+
+3. OBJECTS, ENTITIES AND CONCEPTS
+
+3. Objects and Entities
+
+3.1 Definition
+
+An entity is an identifiable object, person, place, event, or concept
+about which information can be stored.
+
+Examples:
+
+-   Ravi
+
+-   Chennai
+
+-   AI Laboratory
+
+-   Student
+
+-   Car
+
+-   Hospital
+
+-   Patient
+
+In knowledge representation, entities are usually treated as distinct
+objects.
+
+Five AI examples
+
+Education
+
+Student
+
+Teacher
+
+Course
+
+Department
+
+Medical
+
+Patient
+
+Doctor
+
+Disease
+
+Medicine
+
+Banking
+
+Customer
+
+Account
+
+Transaction
+
+Bank
+
+Traffic
+
+Vehicle
+
+Road
+
+Signal
+
+Pedestrian
+
+Agriculture
+
+Field
+
+Crop
+
+Sensor
+
+IrrigationSystem
+
+Python
+
+student = "Ravi"
+
+course = "Artificial Intelligence"
+
+teacher = "Meena"
+
+print(student)
+
+print(course)
+
+print(teacher)
+
+AI connection
+
+Before reasoning, an AI system needs to know what objects exist.
+
+For example, an autonomous vehicle needs to distinguish:
+
+Car
+
+Pedestrian
+
+Road
+
+Traffic Light
+
+Obstacle
+
+3.2 Example
+
+Consider:
+
+Ravi studies Artificial Intelligence.
+
+There are two important entities:
+
+Ravi
+
+AI
+
+and a relationship:
+
+Ravi → studies → AI
+
+[]
+
+[]
+
+[]
+
+Vertebra means one of the individual bones that make up the backbone
+(spinal column).
+
+3.3 Types of Entities
+
+Physical entities
+
+Objects that exist physically.
+
+Examples:
+
+-   Car
+
+-   Mobile phone
+
+-   Robot
+
+-   Person
+
+Abstract entities
+
+Ideas or concepts.
+
+Examples:
+
+-   Intelligence
+
+-   Knowledge
+
+-   Security
+
+-   Education
+
+Locations
+
+Examples:
+
+-   Chennai
+
+-   College
+
+-   Laboratory
+
+Events
+
+Examples:
+
+-   Examination
+
+-   Accident
+
+-   Transaction
+
+-   Registration
+
+3.4 Five AI Examples
+
+Example 1 — College AI
+
+Entities:
+
+Student
+
+Teacher
+
+Course
+
+Department
+
+Example 2 — Hospital AI
+
+Entities:
+
+Patient
+
+Doctor
+
+Disease
+
+Medicine
+
+Example 3 — Traffic AI
+
+Entities:
+
+Vehicle
+
+Road
+
+TrafficSignal
+
+Pedestrian
+
+Example 4 — Banking AI
+
+Entities:
+
+Customer
+
+Account
+
+Transaction
+
+Bank
+
+Example 5 — Smart Agriculture
+
+Entities:
+
+Field
+
+Crop
+
+Sensor
+
+IrrigationSystem
+
+AI Relationship
+
+An AI system must identify what objects exist before it can reason about
+them.
+
+For example, a traffic AI needs to distinguish between:
+
+vehicle, pedestrian, traffic light, road, and obstacle.
+
+An entity is an identifiable object or concept about which the AI stores
+information.
+
+Examples:
+
+-   Student
+
+-   Teacher
+
+-   Car
+
+-   Patient
+
+-   Hospital
+
+-   Course
+
+-   Transaction
+
+-   Sensor
+
+[]
+
+[]
+
+[]
+
+Example
+
+Student: Ravi
+
+Course: Artificial Intelligence
+
+Teacher: Meena
+
+Python representation:
+
+student = "Ravi"
+
+course = "Artificial Intelligence"
+
+teacher = "Meena"
+
+print(student, "studies", course)
+
+4. Concepts and Categories
+
+Meaning
+
+A concept represents a general class or category of objects.
+
+For example:
+
+Animal
+
+Vehicle
+
+Student
+
+Disease
+
+Fruit
+
+An individual object belongs to a category.
+
+Example:
+
+Animal
+
+├── Mammal
+
+│ ├── Dog
+
+│ └── Cat
+
+│
+
+└── Bird
+
+└── Parrot
+
+If:
+
+Dog → Mammal
+
+Mammal → Animal
+
+then AI can infer:
+
+Dog → Animal
+
+This is called inheritance.
+
+Tommy → Dog → Animal
+
+Hierarchical Representation
+
+Knowledge can be arranged from general to specific.
+
+[]
+
+[]
+
+Example:
+
+Animal
+
+/ \
+
+Mammal Bird
+
+/ \ |
+
+Dog Cat Parrot
+
+If the AI knows:
+
+Dog is a mammal.
+
+and:
+
+Mammal is an animal.
+
+it can infer:
+
+Dog is an animal.
+
+Five examples
+
+1.  Animal → Mammal → Dog
+
+2.  Vehicle → Car → Electric Car
+
+3.  Person → Student → Postgraduate Student
+
+4.  Food → Fruit → Apple
+
+5.  Device → Computer → Laptop
+
+Python
+
+# Create a dictionary that represents category relationships
+
+categories = {
+
+# Dog belongs to the category Mammal
+
+"Dog": "Mammal",
+
+# Mammal belongs to the category Animal
+
+"Mammal": "Animal"
+
+}
+
+# First, categories["Dog"] gives "Mammal"
+
+# Then, categories["Mammal"] gives "Animal"
+
+# Therefore, Dog is indirectly identified as an Animal
+
+animal = categories[categories["Dog"]]
+
+# Display the final category of Dog
+
+print("Dog belongs to:", animal)
+
+Output
+
+Dog belongs to: Animal
+
+Dog
+
+↓
+
+Mammal
+
+↓
+
+Animal
+
+So the program asks:
+
+Dog belongs to what? → Mammal
+Mammal belongs to what? → Animal
+Therefore, Dog belongs to Animal.
+
+categories["Dog"] → "Mammal"
+
+Step 2: Use "Mammal" to look up the next value
+
+Now the expression becomes:
+
+categories["Mammal"]
+
+This gives:
+
+"Animal"
+
+Therefore
+
+animal = categories[categories["Dog"]]
+
+is equivalent to:
+
+animal = categories["Mammal"]
+
+and finally:
+
+animal = "Animal"
+
+This is a simple example of AI knowledge representation and reasoning:
+the system uses an existing relationship to derive another relationship.
+
+AI applications
+
+Concept hierarchies are used in:
+
+-   Ontologies
+
+-   Knowledge graphs
+
+-   Semantic search
+
+-   NLP
+
+-   Recommendation systems
+
+Inheritance
+
+Inheritance means that a lower-level concept can receive properties from
+a higher-level concept.
+
+Example:
+
+Animal
+
+↓
+
+has biological properties
+
+Dog
+
+↓
+
+inherits properties of Animal
+
+This reduces the need to repeat information.
+
+Five Examples
+
+1.  Animal → Dog → Labrador
+
+2.  Vehicle → Car → Electric Car
+
+3.  Person → Student → Postgraduate Student
+
+4.  Food → Fruit → Apple
+
+5.  Device → Computer → Laptop
+
+AI Connection
+
+Concept hierarchies are important in:
+
+-   Ontologies
+
+-   Knowledge graphs
+
+-   Semantic search
+
+-   Expert systems
+
+-   Natural language understanding
+
+They help AI understand that different objects belong to broader
+categories.
+
+A concept represents a general category.
+
+Examples:
+
+Animal
+
+Vehicle
+
+Student
+
+Disease
+
+Fruit
+
+A hierarchy can be created:
+
+Vehicle
+
+/ \
+
+Car Bike
+
+|
+
+Electric Car
+
+[]
+
+5. Properties and Attributes
+
+5.1 Definition
+
+A property or attribute describes an entity.
+
+Example:
+
+Ravi is 20 years old.
+
+Entity = Ravi
+
+Attribute = Age
+
+Value = 20
+
+Another:
+
+The car is red.
+
+Entity = Car
+
+Attribute = Colour
+
+Value = Red
+
+Entity → Attribute → Value
+
+Ravi
+
+├── Age = 20
+
+├── Department = AI
+
+└── Year = II
+
+Five examples
+
+Student
+
+Age = 20
+
+Department = AI
+
+Marks = 85
+
+Car
+
+Colour = Red
+
+Speed = 50
+
+Fuel = 70%
+
+Patient
+
+Age = 45
+
+Temperature = 38°C
+
+Crop
+
+Type = Rice
+
+Moisture = Low
+
+Bank account
+
+Balance = ₹50,000
+
+Risk = Medium
+
+Status = Active
+
+Python
+
+student = {
+
+"name": "Ravi",
+
+"age": 20,
+
+"department": "AI",
+
+"marks": 85
+
+}
+
+print("Student:", student["name"])
+
+print("Department:", student["department"])
+
+print("Marks:", student["marks"])
+
+AI connection
+
+Attributes are especially important in ML because they can become
+features.
+
+For example:
+
+Age = 20
+
+Income = 50000
+
+Attendance = 85
+
+Marks = 75
+
+can become ML features:
+
+X = [20, 50000, 85, 75]
+
+[]
+
+[]
+
+Entity-Attribute-Value Model
+
+A useful representation is:
+
+Entity → Attribute → Value
+
+Example:
+
+Ravi → Age → 20
+
+Ravi → Department → AI
+
+Ravi → Year → II
+
+Why Attributes Matter
+
+Attributes allow AI systems to describe the state of objects.
+
+For example, an autonomous vehicle may represent:
+
+Vehicle1
+
+Speed = 40 km/h
+
+Direction = North
+
+Fuel = 60%
+
+The AI can use these properties for decision-making.
+
+Five Examples
+
+Student
+
+Name = Ravi
+
+Age = 20
+
+Department = AI
+
+Car
+
+Colour = Red
+
+Speed = 50 km/h
+
+Fuel = 70%
+
+Patient
+
+Age = 45
+
+Temperature = 38°C
+
+BloodPressure = ...
+
+Crop
+
+Type = Rice
+
+Moisture = Low
+
+GrowthStage = Flowering
+
+Account
+
+Balance = ₹50,000
+
+Status = Active
+
+RiskLevel = Medium
+
+A property describes an entity.
+
+Ravi
+
+├── Age = 20
+
+├── Department = AI
+
+└── Year = II
+
+[]
+
+[]
+
+Python:
+
+student = {
+
+"name": "Ravi",
+
+"age": 20,
+
+"department": "AI",
+
+"year": 2
+
+}
+
+print(student["department"])
+
+Output:
+
+AI
+
+AI Connection
+
+Attributes are important for:
+
+-   Classification
+
+-   Prediction
+
+-   Feature engineering
+
+-   Knowledge graphs
+
+-   Decision systems
+
+6. Relationships
+
+Definition
+
+A relationship specifies how two or more entities are connected.
+
+Example:
+
+Ravi studies AI.
+
+Ravi → Studies → AI
+
+The relationship is Studies.
+
+Example:
+
+Ravi ──studies──> AI
+
+Here:
+
+-   Ravi = entity
+
+-   AI = entity
+
+-   studies = relationship
+
+Five relationship types
+
+Dog ──is-a──> Animal
+
+Car ──has-a──> Engine
+
+Wheel ──part-of──> Car
+
+Chennai ──located-in──> Tamil Nadu
+
+Ravi ──works-for──> Company
+
+Python
+
+relationships = [
+
+("Ravi", "studies", "AI"),
+
+("Meena", "teaches", "AI"),
+
+("AI", "belongs_to", "Computer Science"),
+
+("Car", "has", "Engine"),
+
+("Chennai", "located_in", "Tamil Nadu")
+
+]
+
+for relation in relationships:
+
+print(relation[0], relation[1], relation[2])
+
+AI connection
+
+This is the basic idea behind knowledge graphs.
+
+For example:
+
+Ravi
+
+↓ studies
+
+Artificial Intelligence
+
+↓ belongs_to
+
+Computer Science
+
+↓ offered_by
+
+College
+
+An AI question-answering system can traverse these relationships.
+
+Types of Relationships
+
+Is-a
+
+Dog → is-a → Animal
+
+Has-a
+
+Car → has-a → Engine
+
+Part-of
+
+Wheel → part-of → Car
+
+Located-in
+
+Chennai → located-in → Tamil Nadu
+
+Works-for
+
+Ravi → works-for → Company
+
+Semantic Network
+
+[]
+
+[]
+
+[]
+
+Example:
+
+Animal
+
+↑
+
+is-a
+
+|
+
+Dog
+
+|
+
+owns
+
+↓
+
+Tommy
+
+A semantic network represents knowledge as nodes and relationships.
+
+Five Examples
+
+1.  Ravi studies AI.
+
+2.  Teacher teaches a course.
+
+3.  Chennai is located in Tamil Nadu.
+
+4.  Car has an engine.
+
+5.  Patient visits hospital.
+
+AI Connection
+
+Relationships are central to:
+
+-   Knowledge graphs
+
+-   Recommendation systems
+
+-   Search engines
+
+-   Social networks
+
+-   Question answering
+
+-   Natural language processing
+
+Relationships describe how entities are connected.
+
+Example:
+
+Ravi ──studies──> AI
+
+Meena ──teaches──> AI
+
+AI ──belongs_to──> Computer Science
+
+[]
+
+[]
+
+[]
+
+Python:
+
+relationships = [
+
+("Ravi", "studies", "AI"),
+
+("Meena", "teaches", "AI"),
+
+("AI", "belongs_to", "Computer Science")
+
+]
+
+for r in relationships:
+
+print(r)
+
+This is a simple introduction to the idea behind knowledge graphs.
+
+7. Facts
+
+Definition
+
+A fact is a statement that is considered true within the knowledge
+domain.
+
+Examples:
+
+Student(Ravi)
+
+Bird(Tweety)
+
+LocatedIn(Chennai, TamilNadu)
+
+Facts represent what the AI system currently knows.
+
+Studies(Ravi, AI)
+
+LocatedIn(Chennai, TamilNadu)
+
+Five AI examples
+
+Student(Ravi)
+
+HighTraffic(RoadA)
+
+Temperature(Room1,35)
+
+HasDisease(Patient1,Flu)
+
+SoilMoisture(Field1,Low)
+
+Python
+
+facts = {
+
+"Ravi_is_student": True,
+
+"Ravi_studies_AI": True,
+
+"Room_temperature_high": True
+
+}
+
+print(facts)
+
+Important idea
+
+Facts are the starting point of reasoning.
+
+FACT
+
+↓
+
+RULE
+
+↓
+
+NEW FACT
+
+Fact Representation
+
+Natural language:
+
+Ravi is a student.
+
+Logical representation:
+
+Student(Ravi)
+
+Natural language:
+
+Ravi studies AI.
+
+Logical representation:
+
+Studies(Ravi, AI)
+
+Static and Dynamic Facts
+
+Static fact
+
+Usually does not change frequently.
+
+Example:
+
+Chennai is in Tamil Nadu.
+
+Dynamic fact
+
+Can change with time.
+
+Example:
+
+Traffic on Road A is heavy.
+
+At another time, the traffic may be low.
+
+Five Examples
+
+-   Student(Ravi)
+
+-   Teacher(Meena)
+
+-   Bird(Tweety)
+
+-   HighTraffic(RoadA)
+
+-   Temperature(Room1,35)
+
+AI Connection
+
+Facts provide the initial state from which an inference engine can begin
+reasoning.
+
+A fact is information considered true within the knowledge domain.
+
+Examples:
+
+Student(Ravi)
+
+Teacher(Meena)
+
+Studies(Ravi, AI)
+
+Bird(Tweety)
+
+In Python:
+
+facts = {
+
+"Ravi_is_student": True,
+
+"Ravi_studies_AI": True
+
+}
+
+print(facts)
+
+8. Rules
+
+8.1 Definition
+
+A rule describes how one or more conditions lead to a conclusion or
+action.
+
+The most common form is:
+
+IF condition THEN conclusion
+
+Example:
+
+IF temperature > 30°C
+
+THEN turn on cooling.
+
+[]
+
+[]
+
+[]
+
+8.2 Components of a Rule
+
+Condition
+
+The condition is the IF portion.
+
+Conclusion
+
+The conclusion is the THEN portion.
+
+Example:
+
+IF
+
+soil moisture is low
+
+THEN
+
+activate irrigation
+
+8.3 Multiple Conditions
+
+Rules can contain multiple conditions.
+
+Example:
+
+IF
+
+temperature is high
+
+AND
+
+humidity is low
+
+THEN
+
+activate cooling.
+
+Both conditions must be satisfied.
+
+8.4 Five AI Examples
+
+Medical
+
+IF fever AND cough
+
+THEN recommend medical evaluation.
+
+Agriculture
+
+IF soil moisture is low
+
+THEN activate irrigation.
+
+Cybersecurity
+
+IF failed logins are unusually high
+
+THEN flag account.
+
+Banking
+
+IF transaction risk is high
+
+THEN request additional verification.
+
+Smart Home
+
+IF room is dark AND person is present
+
+THEN turn on light.
+
+Rules are one of the most important concepts because they directly
+connect Knowledge Representation with programming.
+
+Basic Structure
+
+IF condition
+
+THEN conclusion
+
+Example:
+
+IF temperature > 30
+
+THEN cooling_required
+
+Python:
+
+temperature = 35
+
+if temperature > 30:
+
+print("Cooling is required")
+
+Student Connection
+
+Python if statements are not themselves a complete AI system, but they
+provide a simple programming representation of the same IF-THEN logic
+used in rule-based AI.
+
+9. Logical Operators
+
+  -----------------------------------------------------------------------
+  Logic                                        Python
+  -------------------------------------------- --------------------------
+  AND                                          and
+
+  OR                                           or
+
+  NOT                                          not
+
+  Equal                                        ==
+
+  Greater than                                 >
+
+  Less than                                    <
+
+  Greater/equal                                >=
+
+  Less/equal                                   <=
+  -----------------------------------------------------------------------
+
+[]
+
+[]
+
+[]
+
+Example
+
+attendance = 85
+
+marks = 70
+
+if attendance >= 75 and marks >= 50:
+
+print("Eligible")
+
+else:
+
+print("Not Eligible")
+
+Logic:
+
+IF attendance ≥ 75
+
+AND marks ≥ 50
+
+THEN Eligible
+
+Example 1 – AND
+
+fever = True
+
+cough = True
+
+if fever and cough:
+
+print("Medical evaluation may be needed")
+
+Example 2 – OR
+
+rain = False
+
+high_humidity = True
+
+if rain or high_humidity:
+
+print("Weather condition detected")
+
+Example 3 – NOT
+
+door_open = False
+
+if not door_open:
+
+print("Door is closed")
+
+Example 4 – Education
+
+attendance = 85
+
+marks = 70
+
+if attendance >= 75 and marks >= 50:
+
+print("Eligible")
+
+Example 5 – Smart home
+
+dark = True
+
+person_present = True
+
+if dark and person_present:
+
+print("Turn ON light")
+
+10. Constraints
+
+10. 1 Definition
+
+A constraint specifies a condition or restriction that must be
+satisfied.
+
+Example:
+
+A classroom can accommodate a maximum of 60 students.
+
+This becomes:
+
+StudentsInClass ≤ 60
+
+10.2 Constraints in AI
+
+Constraints are particularly important in:
+
+-   Scheduling
+
+-   Planning
+
+-   Timetabling
+
+-   Resource allocation
+
+-   Route planning
+
+-   Robotics
+
+[]
+
+[]
+
+10.3 Five Examples
+
+College Timetable
+
+A teacher cannot teach two classes at the same time.
+
+Examination
+
+Two examinations for the same student should not overlap.
+
+Vehicle Routing
+
+A vehicle cannot travel through a blocked road.
+
+Classroom Allocation
+
+Number of students cannot exceed room capacity.
+
+Employee Scheduling
+
+An employee cannot be assigned to two shifts occurring simultaneously.
+
+A constraint specifies a condition that must be satisfied.
+
+Example:
+
+Classroom capacity ≤ 60
+
+Other examples:
+
+-   Two examinations cannot occur at the same time.
+
+-   A teacher cannot teach two classes simultaneously.
+
+-   A vehicle cannot use a blocked road.
+
+-   A room cannot contain more students than its capacity.
+
+[]
+
+[]
+
+Python
+
+students = 55
+
+capacity = 60
+
+if students <= capacity:
+
+print("Classroom allocation is valid")
+
+else:
+
+print("Capacity exceeded")
+
+AI Connection
+
+Constraints are important in:
+
+-   Scheduling
+
+-   Planning
+
+-   Robotics
+
+-   Route optimization
+
+-   Timetabling
+
+11. Events and Situations
+
+11.1 Events
+
+An event represents something that happens.
+
+Examples:
+
+-   Customer makes payment.
+
+-   Student registers for course.
+
+-   Car reaches a junction.
+
+-   Sensor detects smoke.
+
+11.2 Situations
+
+A situation represents the current state of the environment.
+
+Example:
+
+Door = Closed
+
+Temperature = 32°C
+
+Light = OFF
+
+An event can change a situation:
+
+Person enters room
+
+↓
+
+Light = ON
+
+[]
+
+1. What is a "state"?
+
+A state represents the current behavior or situation of the monster.
+
+The oval shapes are the states:
+
+-   🔴 Idle – monster is doing nothing / walking around
+
+-   Attack – monster sees the enemy and attacks
+
+-   Search – monster has lost sight of the enemy and searches
+
+-   Dodge – monster tries to avoid enemy fire
+
+-   Melee – monster is in close-range combat
+
+-   Die – monster has been killed
+
+2. What do the arrows mean?
+
+The arrows show state transitions.
+
+A transition means:
+
+When a particular event occurs, the monster changes from one state to
+another.
+
+For example:
+
+Idle
+
+│
+
+│ See enemy
+
+↓
+
+Attack
+
+This means:
+
+When the monster is Idle and sees an enemy, it changes to the Attack
+state.
+
+3. What do the boxes mean?
+
+The rectangular boxes show the input event or condition that causes the
+transition.
+
+For example:
+
+Attack ── Enemy Fires ──→ Dodge
+
+Meaning:
+
+If the monster is attacking and the enemy fires, the monster moves to
+the Dodge state.
+
+Let's follow the complete example
+
+The monster starts here:
+
+START
+
+↓
+
+IDLE
+
+│
+
+See enemy
+
+↓
+
+ATTACK
+
+If the monster sees an enemy:
+
+Idle → Attack
+
+If the enemy is at close range:
+
+Attack → Melee
+
+If the enemy fires:
+
+Attack → Dodge
+
+If the monster loses sight of the enemy:
+
+Attack → Search
+
+If the monster is shot:
+
+Attack → Die
+
+If the monster is searching and sees the enemy again:
+
+Search → Attack
+
+If the search times out:
+
+Search → Idle
+
+If the monster is in melee combat and gets shot:
+
+Melee → Die
+
+. The important idea for AI students
+
+This diagram is basically showing how an AI agent decides what to do
+based on the current situation.
+
+The basic pattern is:
+
+CURRENT STATE
+
+↓
+
+INPUT EVENT
+
+↓
+
+NEW STATE
+
+For example:
+
+Current State = Attack
+
++
+
+Input Event = Enemy Fires
+
+↓
+
+New State = Dodge
+
+6. How this connects to AI and ML
+
+This is particularly useful for explaining AI behavior in games and
+intelligent agents.
+
+For example, a game AI can use:
+
+IF enemy is seen
+
+→ ATTACK
+
+IF enemy fires
+
+→ DODGE
+
+IF enemy is lost
+
+→ SEARCH
+
+IF enemy is close
+
+→ MELEE
+
+IF health = 0
+
+→ DIE
+
+So, State Transition is a simple form of rule-based decision making.
+
+One-line definition for students
+
+A State Transition Diagram represents how an AI agent moves from one
+state to another when a specific event or condition occurs.
+
+[]
+
+[]
+
+Step-by-step interpretation
+
+1. Start → Loading
+
+The system starts and enters the Loading state.
+
+Start
+
+↓
+
+Loading
+
+2. Loading → Normal — Transition 1
+
+If loading is successful, the system moves to the Normal state.
+
+Loading ── Transition 1 ──→ Normal
+
+For example:
+Data loaded successfully → system becomes ready.
+
+3. Loading → Error — Transition 3
+
+If something goes wrong during loading, the system moves to the Error
+state.
+
+Loading ── Transition 3 ──→ Error
+
+For example:
+File missing / invalid data / connection failure → Error
+
+4. Error → Loading — Transition 2
+
+After an error, the system can return to Loading, perhaps after
+retrying.
+
+Error ── Transition 2 ──→ Loading
+
+For example:
+
+Error detected
+
+↓
+
+Retry
+
+↓
+
+Loading again
+
+Complete idea
+
+Transition 1
+
+┌────────────────────────→ Normal
+
+│
+
+Start → Loading
+
+│
+
+│ Transition 3
+
+↓
+
+Error
+
+│
+
+│ Transition 2
+
+└────────────────────────→ Loading
+
+How this connects to AI
+
+This is useful in AI and ML systems because an AI application can also
+have different states.
+
+For example, consider an AI prediction system:
+
+Start
+
+↓
+
+Load Model
+
+↓
+
+Model Ready ─────→ Make Prediction
+
+↓ ↓
+
+Error ←──────────── Invalid Input
+
+│
+
+└──── Retry ───→ Load Model
+
+So, the important concept for students is:
+
+A state tells us what the system is currently doing, while a transition
+tells us how and why the system moves to another state.
+
+This diagram is therefore a simple example of State-Based Knowledge
+Representation / State Transition Modeling in AI.
+
+[]
+
+12. Characteristics of a Good Knowledge Representation
+
+A good KR system should have the following properties.
+
+12.1 Representational Adequacy
+
+It should represent the required knowledge.
+
+For example, a hospital AI must represent:
+
+-   Patients
+
+-   Symptoms
+
+-   Diseases
+
+-   Medicines
+
+-   Relationships
+
+12.2 Inferential Adequacy
+
+It should support reasoning.
+
+Example:
+
+Student(Ravi)
+
++
+
+Student(x) → HasID(x)
+
+should allow:
+
+HasID(Ravi)
+
+12.3 Inferential Efficiency
+
+The system should reach conclusions without unnecessary computation.
+
+12.4 Acquisitional Efficiency
+
+New knowledge should be easy to add.
+
+For example:
+
+NEW RULE:
+
+IF soil moisture < threshold
+
+THEN irrigation required.
+
+12. Five Complete Worked Examples
+
+Worked Example 1 — Student Knowledge
+
+Facts
+
+Student(Ravi)
+
+Studies(Ravi, AI)
+
+Rule
+
+Studies(x, AI) → LearnsML(x)
+
+Inference
+
+LearnsML(Ravi)
+
+AI use
+
+Educational AI can use this information to recommend Machine Learning
+resources for AI students.
+
+Worked Example 2 — Smart Home
+
+Fact
+
+Temperature(Room1) = 35°C
+
+Rule
+
+IF Temperature > 30°C
+
+THEN TurnOnCooling
+
+Conclusion
+
+Cooling should be activated.
+
+Worked Example 3 — Agriculture
+
+Fact
+
+SoilMoisture(Field1) = Low
+
+Rule
+
+LowMoisture(x) → IrrigationRequired(x)
+
+Conclusion
+
+Irrigation is required for Field 1.
+
+Worked Example 4 — Traffic
+
+Fact
+
+HeavyTraffic(RoadA)
+
+Rule
+
+HeavyTraffic(x) → FindAlternativeRoute(x)
+
+Conclusion
+
+Find an alternative route.
+
+Worked Example 5 — Cybersecurity
+
+Facts
+
+FailedLogins(UserA) = High
+
+ShortTimePeriod(UserA) = True
+
+Rule
+
+HighFailedLogins(x) AND ShortTimePeriod(x) → SuspiciousActivity(x)
+
+Conclusion
+
+User A should be flagged for security review.
+
+13 Logic-Based Representation
+
+Logic provides a formal way of representing knowledge.
+
+Two important forms are:
+
+1.  Propositional Logic
+
+2.  Predicate / First-Order Logic
+
+[]
+
+13.1 Propositional Logic
+
+A proposition is a statement that can be either:
+
+TRUE
+
+or
+
+FALSE
+
+Example:
+
+“The room is hot.”
+
+Let:
+
+P = Room is hot
+
+Then:
+
+P = True
+
+Logical Operators
+
+AND
+
+P ∧ Q
+
+Python:
+
+P = True
+
+Q = True
+
+print(P and Q)
+
+Output:
+
+True
+
+OR
+
+P = True
+
+Q = False
+
+print(P or Q)
+
+Output:
+
+True
+
+NOT
+
+P = True
+
+print(not P)
+
+Output:
+
+False
+
+13.2 Propositional Logic AI Example
+
+Suppose:
+
+P = Temperature is high
+
+Q = Humidity is low
+
+Rule:
+
+P AND Q → Cooling required
+
+Python:
+
+temperature_high = True
+
+humidity_low = True
+
+if temperature_high and humidity_low:
+
+print("Cooling required")
+
+This is a simple computational form of logical reasoning.
+
+14. Predicate / First-Order Logic
+
+Propositional logic treats a statement as one complete unit.
+
+Predicate logic gives more detail.
+
+Example:
+
+Student(Ravi)
+
+Here:
+
+-   Student = predicate
+
+-   Ravi = constant
+
+Another:
+
+Studies(Ravi, AI)
+
+Here:
+
+-   Studies = predicate
+
+-   Ravi = first argument
+
+-   AI = second argument
+
+Five examples
+
+Student(Ravi)
+
+Teacher(Meena)
+
+Studies(Ravi, AI)
+
+LivesIn(Ravi, Chennai)
+
+Owns(Ravi, Laptop)
+
+[]
+
+[]
+
+15. Variables
+
+A variable represents an unknown or general object.
+
+Example:
+
+Student(x)
+
+means:
+
+x is a student.
+
+A rule can be written:
+
+Student(x) → HasID(x)
+
+Meaning:
+
+If x is a student, x has an ID.
+
+Python idea
+
+students = ["Ravi", "Meena", "Arun"]
+
+for student in students:
+
+print(student, "has an ID")
+
+This is not a formal logic engine, but it helps students understand the
+idea.
+
+16. Universal Quantifier
+
+The universal quantifier means for all.
+
+Symbol:
+
+∀
+
+Example:
+
+∀x Student(x) → HasID(x)
+
+Meaning:
+
+All students have an ID.
+
+Python-style thinking:
+
+for student in students:
+
+student["has_id"] = True
+
+This is not formal first-order logic implementation, but it helps
+students understand the idea.
+
+Five examples
+
+Universal
+
+∀x Bird(x) → Animal(x)
+
+∀x Student(x) → HasID(x)
+
+∀x Car(x) → Vehicle(x)
+
+∀x Dog(x) → Animal(x)
+
+∀x Employee(x) → HasEmployeeID(x)
+
+17. Existential Quantifier
+
+The existential quantifier means there exists at least one.
+
+Symbol:
+
+∃
+
+Example:
+
+∃x Student(x)
+
+Meaning:
+
+There exists at least one student.
+
+Python:
+
+students = ["Ravi", "Meena"]
+
+if len(students) > 0:
+
+print("At least one student exists")
+
+Existential
+
+∃x Student(x)
+
+∃x Bird(x)
+
+∃x Doctor(x)
+
+∃x ElectricCar(x)
+
+∃x Customer(x)
+
+18. Rule-Based Systems
+
+A Rule-Based System uses a collection of IF-THEN rules to make decisions
+or derive conclusions.
+
+[]
+
+[]
+
+[]
+
+Main Components
+
+RULE-BASED SYSTEM
+
+│
+
+┌────────────────┼────────────────┐
+
+↓ ↓ ↓
+
+Knowledge Base Working Memory Inference Engine
+
+│ │ │
+
+Facts + Rules Current Facts Applies Rules
+
+│ │ │
+
+└────────────────┼────────────────┘
+
+↓
+
+FIVE COMPLETE RULE-BASED EXAMPLES
+
+Example 1 – Smart Home
+
+IF room is dark
+
+AND person is present
+
+THEN turn ON light
+
+dark = True
+
+person_present = True
+
+if dark and person_present:
+
+print("Turn ON light")
+
+Example 2 – Agriculture
+
+IF soil moisture < 30
+
+THEN irrigation required
+
+soil_moisture = 20
+
+if soil_moisture < 30:
+
+print("Irrigation required")
+
+Example 3 – Education
+
+IF attendance >= 75
+
+AND marks >= 50
+
+THEN eligible
+
+attendance = 85
+
+marks = 72
+
+if attendance >= 75 and marks >= 50:
+
+print("Eligible")
+
+else:
+
+print("Not eligible")
+
+Example 4 – Cybersecurity
+
+IF failed logins are high
+
+AND attempts occur in a short time
+
+THEN suspicious activity
+
+failed_logins = 20
+
+short_time = True
+
+if failed_logins > 10 and short_time:
+
+print("Suspicious activity detected")
+
+Example 5 – Banking
+
+IF transaction amount is high
+
+AND transaction location is unusual
+
+THEN request verification
+
+amount = 150000
+
+unusual_location = True
+
+if amount > 100000 and unusual_location:
+
+print("Additional verification required"
+
+19. Knowledge Base
+
+A Knowledge Base (KB) stores information used by the AI system.
+
+It may contain:
+
+Knowledge Base
+
+│
+
+├── Facts
+
+├── Rules
+
+├── Concepts
+
+├── Relationships
+
+└── Constraints
+
+Facts
+
++
+
+Rules
+
++
+
+Relationships
+
++
+
+Concepts
+
++
+
+Constraints
+
+Example:
+
+FACT:
+
+Ravi is a student.
+
+FACT:
+
+Ravi studies AI.
+
+RULE:
+
+IF someone studies AI
+
+THEN they learn Machine Learning.
+
+Python Knowledge Base
+
+knowledge_base = {
+
+"student": True,
+
+"studies_ai": True
+
+}
+
+if knowledge_base["student"]:
+
+print("Ravi is a student")
+
+if knowledge_base["studies_ai"]:
+
+print("Ravi studies AI")
+
+We can add a rule:
+
+if knowledge_base["studies_ai"]:
+
+knowledge_base["learns_ml"] = True
+
+print(knowledge_base)
+
+The new fact:
+
+learns_ml = True
+
+has been inferred from existing knowledge.
+
+Complete example
+
+Facts:
+
+Student(Ravi)
+
+Rules:
+
+Student(x) → HasID(x)
+
+HasID(x) → CanAccessPortal(x)
+
+Reasoning:
+
+Student(Ravi)
+
+↓
+
+HasID(Ravi)
+
+↓
+
+CanAccessPortal(Ravi)
+
+Python
+
+facts = {
+
+"student": True
+
+}
+
+if facts["student"]:
+
+facts["has_id"] = True
+
+if facts.get("has_id"):
+
+facts["portal_access"] = True
+
+print(facts)
+
+Five forward-chaining examples
+
+1.  Student → ID → Portal access
+
+2.  Moisture low → Irrigation → Water supplied
+
+3.  Temperature high → Cooling → Fan ON
+
+4.  Failed logins high → Suspicious → Security alert
+
+5.  Traffic high → Alternative route → Route recommendation
+
+20. Inference
+
+Inference means deriving new knowledge from existing knowledge.
+
+Example:
+
+Fact:
+
+Ravi is a student.
+
+Rule:
+
+Students have ID cards.
+
+Inference:
+
+Ravi has an ID card.
+
+[]
+
+[]
+
+[]
+
+5
+
+20.1 Modus Ponens
+
+Modus Ponens is a basic logical reasoning rule used in Artificial
+Intelligence and Knowledge Representation.
+
+It means:
+
+If a condition is true, and that condition has occurred, then we can
+conclude the result.
+
+Simple Structure
+
+Rule:
+
+If P, then Q.
+
+Fact:
+
+P is true.
+
+Conclusion:
+
+Therefore, Q is true.
+
+In symbolic form:
+
+P→Q
+
+P
+
+Therefore,
+
+Q
+
+Simple Real-Life Example
+
+Rule:
+If it rains, then the ground becomes wet.
+
+Fact:
+It is raining.
+
+Conclusion:
+Therefore, the ground is wet.
+
+So:
+
+If Rain → Wet Ground
+
+Rain is true
+
+----------------
+
+Therefore, Wet Ground
+
+🤖 Example in AI
+
+Suppose an AI system has this knowledge:
+
+Rule:
+
+If a person has fever → Person may be sick
+
+Fact:
+
+Ravi has fever
+
+Conclusion:
+
+Ravi may be sick
+
+The AI uses Modus Ponens to derive the conclusion from the rule and the
+known fact.
+
+🐍 Simple Python Example
+
+fever = True
+
+if fever:
+
+sick = True
+
+print("Person may be sick:", sick)
+
+Output:
+
+Person may be sick: True
+
+Here:
+
+-   P = Person has fever
+
+-   P → Q = If a person has fever, the person may be sick
+
+-   Q = Person may be sick
+
+Easy way to remember
+
+Modus Ponens = “The condition happened → conclude the result.”
+
+IF P → Q
+
+P is TRUE
+
+↓
+
+Q is TRUE
+
+This is commonly used in rule-based AI, expert systems, knowledge
+representation, and automated reasoning.
+
+A simple logical inference pattern is:
+
+P → Q
+
+P
+
+Therefore Q
+
+Example:
+
+IF student
+
+THEN has ID.
+
+Ravi is a student.
+
+Therefore:
+
+Ravi has ID.
+
+Python-style implementation:
+
+student = True
+
+if student:
+
+has_id = True
+
+print(has_id)
+
+20.2 Forward Chaining
+
+Forward chaining starts with known facts and moves toward conclusions.
+
+[]
+
+[]
+
+[]
+
+Known Facts
+
+↓
+
+Check Rules
+
+↓
+
+Apply Matching Rule
+
+↓
+
+New Fact
+
+↓
+
+Check More Rules
+
+↓
+
+Final Conclusion
+
+Example
+
+Fact:
+
+Ravi is a student.
+
+Rule 1:
+
+Student → HasID
+
+Rule 2:
+
+HasID → CanAccessPortal
+
+Reasoning:
+
+Student(Ravi)
+
+↓
+
+HasID(Ravi)
+
+↓
+
+CanAccessPortal(Ravi)
+
+Python
+
+facts = {
+
+"student": True
+
+}
+
+if facts["student"]:
+
+facts["has_id"] = True
+
+if facts.get("has_id"):
+
+facts["portal_access"] = True
+
+print(facts)
+
+20.3 Backward Chaining
+
+Backward chaining starts from a goal.
+
+[]
+
+[]
+
+[]
+
+Backward chaining starts with a goal and works backward to determine
+what facts are needed.
+
+Suppose the goal is:
+
+CanAccessPortal(Ravi)?
+
+Ask:
+
+What rule can prove this?
+
+Rule:
+
+HasID(x) → CanAccessPortal(x)
+
+Now ask:
+
+How can HasID(Ravi) be proved?
+
+Rule:
+
+Student(x) → HasID(x)
+
+Now ask:
+
+Is Ravi a student?
+
+Fact:
+
+Student(Ravi)
+
+Therefore:
+
+GOAL
+
+CanAccessPortal(Ravi)
+
+↑
+
+HasID(Ravi)
+
+↑
+
+Student(Ravi)
+
+Difference
+
+  -----------------------------------------------------------------------
+  Forward                          Backward
+  -------------------------------- --------------------------------------
+  Starts with facts                Starts with goal
+
+  Data-driven                      Goal-driven
+
+  Facts → conclusion               Goal → required facts
+
+  Useful for monitoring            Useful for diagnosis/query
+  -----------------------------------------------------------------------
+
+Goal:
+
+CanAccessPortal(Ravi)?
+
+System asks:
+
+What rule can prove this?
+
+Rule:
+
+HasID → CanAccessPortal
+
+Then asks:
+
+How can we prove HasID?
+
+Rule:
+
+Student → HasID
+
+Then asks:
+
+Is Ravi a student?
+
+If yes:
+
+Goal proved.
+
+Difference
+
+FORWARD:
+
+Facts → Rules → Goal
+
+BACKWARD:
+
+Goal → Rules → Required Facts
+
+Python Mini Expert System
+
+temperature = 38
+
+cough = True
+
+fatigue = True
+
+fever = temperature >= 38
+
+if fever:
+
+print("Fact: Fever detected")
+
+if fever and cough:
+
+print("Rule: Fever + cough detected")
+
+if fever and cough and fatigue:
+
+print("Conclusion: Further medical evaluation may be needed")
+
+This is a demonstration of rule-based reasoning, not a clinical
+diagnostic model.
+
+Five Applications of Rule-Based AI
+
+Medical Decision Support
+
+IF symptoms satisfy certain conditions
+
+THEN suggest an appropriate next step.
+
+Banking
+
+IF transaction risk is high
+
+THEN request verification.
+
+Agriculture
+
+IF soil moisture is low
+
+THEN activate irrigation.
+
+Cybersecurity
+
+IF suspicious login pattern detected
+
+THEN flag activity.
+
+Smart Home
+
+IF room is dark
+
+AND person is present
+
+THEN turn ON light.
+
+21. Reasoning in AI
+
+Reasoning is the process by which an AI system uses available knowledge
+to reach a conclusion or choose an action.
+
+Observe
+
+↓
+
+Represent
+
+↓
+
+Store Knowledge
+
+↓
+
+Inference
+
+↓
+
+Reason
+
+↓
+
+Decision
+
+↓
+
+Action[]
+
+[]
+
+[]
+
+Observe
+
+↓
+
+Represent
+
+↓
+
+Store Knowledge
+
+↓
+
+Apply Inference
+
+↓
+
+Reason
+
+↓
+
+Decide
+
+↓
+
+Act
+
+21.1 Types of Reasoning
+
+Deductive Reasoning
+
+Moves from a general rule to a specific conclusion.
+
+Deduction moves:
+
+GENERAL RULE
+
+↓
+
+SPECIFIC FACT
+
+↓
+
+CONCLUSION
+
+EG:
+
+All students have IDs.
+
+Ravi is a student.
+
+Therefore Ravi has an ID.
+
+Five examples
+
+1.  All students have IDs → Ravi is student → Ravi has ID.
+
+2.  All birds are animals → Sparrow is bird → Sparrow is animal.
+
+3.  All registered users have accounts → Ravi registered → Ravi has
+    account.
+
+4.  All electric cars use batteries → Car X is electric → Car X uses
+    battery.
+
+5.  All high-risk transactions require verification → Transaction X is
+    high-risk → verification required.
+
+Python
+
+student = True
+
+if student:
+
+has_id = True
+
+print("Has ID:", has_id)
+
+Inductive Reasoning
+
+Moves from examples to a general pattern.
+
+EXAMPLES
+
+↓
+
+OBSERVED PATTERN
+
+↓
+
+GENERAL CONCLUSION
+
+Example:
+
+Student 1 studied regularly → passed
+
+Student 2 studied regularly → passed
+
+Student 3 studied regularly → passed
+
+Possible conclusion:
+
+Regular study may be associated with passing.
+
+This is closely related to Machine Learning, where models learn patterns
+from examples.
+
+Inductive conclusions are generally probabilistic, not guaranteed.
+
+Five examples
+
+1.  Many students with high attendance pass → high attendance may
+    support success.
+
+2.  Many transactions with unusual locations are risky → unusual
+    location may be a risk feature.
+
+3.  Many dry fields require irrigation → low moisture may indicate
+    irrigation need.
+
+4.  Many emails containing certain patterns are spam → those patterns
+    may help spam classification.
+
+5.  Historical temperature patterns predict cooling demand → temperature
+    may be a useful predictive feature.
+
+AI/ML connection
+
+This is the strongest connection between reasoning and Machine Learning.
+
+Training Examples
+
+↓
+
+ML Algorithm
+
+↓
+
+Learned Pattern
+
+↓
+
+Prediction
+
+[]
+
+[]
+
+[]
+
+Abductive Reasoning
+
+Abductive reasoning tries to identify the most plausible explanation.
+
+Example:
+
+Observation:
+
+The road is wet.
+
+Possible explanation:
+
+It may have rained.
+
+But wet roads can have other causes, so the conclusion is not certain.
+
+This type of reasoning is useful in:
+
+-   Diagnosis
+
+-   Fault detection
+
+-   Troubleshooting
+
+-   Investigation
+
+Five examples
+
+1.  Road wet → possible rain.
+
+2.  Computer does not start → possible battery/power problem.
+
+3.  Website unavailable → possible server/network problem.
+
+4.  Patient has symptoms → possible underlying condition.
+
+5.  Machine produces abnormal noise → possible mechanical fault.
+
+THE THREE TYPES OF REASONING — VERY IMPORTANT
+
+  -----------------------------------------------------------------------
+  Reasoning   Direction                       Example
+  ----------- ------------------------------- ---------------------------
+  Deductive   General → Specific              Rule → conclusion
+
+  Inductive   Examples → General pattern      Data → learned pattern
+
+  Abductive   Observation → Best explanation  Symptom → possible cause
+  -----------------------------------------------------------------------
+
+Easy memory trick
+
+DEDUCTION
+
+Rule → Result
+
+INDUCTION
+
+Examples → Pattern
+
+ABDUCTION
+
+Observation → Explanation
+
+AI applications
+
+Abductive reasoning is useful in:
+
+-   Diagnosis
+
+-   Fault detection
+
+-   Troubleshooting
+
+-   Cybersecurity investigation
+
+-   Equipment monitoring
+
+22. Knowledge Representation vs Machine Learning
+
+This distinction should be explicitly taught.
+
+[]
+
+[]
+
+[]
+
+  ---------------------------------------------------------------------------
+  Feature            Rule-Based / Symbolic AI     Machine Learning
+  ------------------ ---------------------------- ---------------------------
+  Knowledge source   Human/expert                 Data
+
+  Rules              Explicit                     Learned
+
+  Main approach      Logic                        Statistical/computational
+
+  Training data      May not require large        Usually important
+                     datasets                     
+
+  Explanation        Often easier                 Depends on model
+
+  Example            Expert system                Classification model
+
+  Decision Tree      Can express rules            Learns rules from data
+  ---------------------------------------------------------------------------
+
+Python Rule-Based AI vs ML
+
+Rule-Based
+
+temperature = 35
+
+if temperature > 30:
+
+prediction = "Hot"
+
+else:
+
+prediction = "Normal"
+
+print(prediction)
+
+The human gives the rule.
+
+Machine Learning
+
+from sklearn.tree import DecisionTreeClassifier
+
+X = [[22], [25], [28], [32], [35], [38]]
+
+y = ["Normal", "Normal", "Normal", "Hot", "Hot", "Hot"]
+
+model = DecisionTreeClassifier(random_state=42)
+
+model.fit(X, y)
+
+print(model.predict([[34]])[0])
+
+The model learns from examples.
+
+Student takeaway
+
+Rule-Based AI:
+
+Human → Rule → Decision
+
+Machine Learning:
+
+Data → Learning Algorithm → Learned Model → Prediction
+
+Logic and Data Preprocessing
+
+Logic is also used in ML pipelines.
+
+Example:
+
+age = 25
+
+income = 50000
+
+if age >= 18 and income > 30000:
+
+print("Record selected for further processing")
+
+This can be used for:
+
+-   Data filtering
+
+-   Data validation
+
+-   Removing invalid records
+
+-   Selecting subsets
+
+-   Creating conditions
+
+Logic and Feature Engineering
+
+Suppose:
+
+Income = ₹50,000
+
+We can create:
+
+HighIncome = True
+
+Python:
+
+income = 50000
+
+high_income = income > 40000
+
+print(high_income)
+
+Output:
+
+True
+
+The logical condition has created a new feature.
+
+Logic and Decision Trees
+
+This is one of the best connections between this unit and ML.
+
+A Decision Tree may learn:
+
+Attendance >= 75?
+
+/ \
+
+Yes No
+
+↓ ↓
+
+Marks >= 50? Fail
+
+/ \
+
+Yes No
+
+↓ ↓
+
+Pass Fail
+
+This can be read as:
+
+IF attendance >= 75 AND marks >= 50
+
+THEN Pass
+
+ELSE Fail
+
+[]
+
+[]
+
+[]
+
+4
+
+Important point
+
+A Decision Tree is a Machine Learning model, but the learned decision
+paths can often be expressed as IF-THEN rules.
+
+This is an excellent bridge between Logic and Machine Learning.
+
+23. Logic and Classification
+
+Consider email classification.
+
+Rule-based approach
+
+links = 8
+
+unknown_sender = True
+
+if links > 5 and unknown_sender:
+
+print("Possible Spam")
+
+The human defines the rule.
+
+Machine Learning approach
+
+Thousands of labelled emails
+
+↓
+
+ML Algorithm
+
+↓
+
+Learn patterns
+
+↓
+
+New Email
+
+↓
+
+Spam / Not Spam
+
+Thus:
+
+Rule-Based Classification
+
+↓
+
+Human-defined logic
+
+ML Classification
+
+↓
+
+Data-learned patterns
+
+24. Hybrid AI: Logic + Machine Learning
+
+Modern intelligent systems can combine both approaches.
+
+[]
+
+[]
+
+Example: Fraud Detection.
+
+Step 1 — ML
+
+The model predicts:
+
+Fraud Probability = 0.91
+
+Step 2 — Logic
+
+IF fraud probability > 0.90
+
+AND transaction amount is high
+
+THEN require additional verification.
+
+Step 3 — Action
+
+Additional verification required
+
+Overall:
+
+Transaction
+
+↓
+
+ML Model
+
+↓
+
+Risk Score
+
+↓
+
+Knowledge Base / Rules
+
+↓
+
+Inference
+
+↓
+
+Decision
+
+This is called a hybrid or neuro-symbolic style of AI, depending on the
+exact architecture.
+
+COMPLETE AI EXAMPLE — STUDENT PERFORMANCE
+
+Student = Ravi
+
+Attendance = 85%
+
+Marks = 72
+
+Rule:
+
+IF attendance >= 75
+
+AND marks >= 50
+
+THEN eligible
+
+Python:
+
+attendance = 85
+
+marks = 72
+
+if attendance >= 75 and marks >= 50:
+
+print("Ravi is eligible for examination")
+
+else:
+
+print("Ravi is not eligible")
+
+ML version
+
+Historical data:
+
+Attendance
+
+Internal marks
+
+Assignment marks
+
+Study hours
+
+Previous marks
+
+Result
+
+Then:
+
+Student Data
+
+↓
+
+ML Model
+
+↓
+
+Pass/Fail Prediction
+
+So students can clearly see:
+
+Rule-based AI uses human-defined conditions. ML learns patterns from
+data.
+
+26. COMPLETE AI EXAMPLE — CYBERSECURITY
+
+Input:
+
+Failed logins = 20
+
+Time = 2 minutes
+
+Knowledge:
+
+High failed login count
+
++
+
+Short time
+
+=
+
+Suspicious activity
+
+Rule:
+
+IF failed_logins > 10
+
+AND time < 5 minutes
+
+THEN suspicious
+
+Python:
+
+failed_logins = 20
+
+time_minutes = 2
+
+if failed_logins > 10 and time_minutes < 5:
+
+print("Suspicious activity detected")
+
+print("Generate security alert")
+
+ML extension
+
+Login Data
+
+↓
+
+Feature Extraction
+
+↓
+
+ML Intrusion Model
+
+↓
+
+Risk Score
+
+↓
+
+Rules
+
+↓
+
+Security Decision
+
+42. Complete Worked Example: Smart Agriculture
+
+This example can be used to teach almost the entire unit.
+
+Step 1 — Data
+
+Sensors provide:
+
+Temperature = 35°C
+
+Soil Moisture = 20%
+
+Step 2 — Information
+
+Temperature is high.
+
+Soil moisture is low.
+
+Step 3 — Knowledge
+
+High temperature + low soil moisture
+
+may indicate irrigation requirement.
+
+Step 4 — Rule
+
+IF temperature > 30
+
+AND soil moisture < 30
+
+THEN irrigation required.
+
+Step 5 — Python
+
+temperature = 35
+
+soil_moisture = 20
+
+if temperature > 30 and soil_moisture < 30:
+
+print("Irrigation required")
+
+else:
+
+print("No irrigation required")
+
+Step 6 — Inference
+
+Temperature > 30 → TRUE
+
+Soil moisture < 30 → TRUE
+
+TRUE AND TRUE → TRUE
+
+Therefore:
+
+Irrigation Required
+
+Step 7 — Action
+
+Turn ON irrigation system.
+
+Step 8 — ML Extension
+
+Instead of manually defining the rule, an ML model could learn
+irrigation requirements from:
+
+Temperature
+
+Humidity
+
+Soil Moisture
+
+Rainfall
+
+Crop Type
+
+Growth Stage
+
+Historical Irrigation
+
+Then:
+
+Sensor Data
+
+↓
+
+ML Model
+
+↓
+
+Irrigation Prediction
+
+↓
+
+Rule/Safety Layer
+
+↓
+
+Final Decision
+
+This is the exact type of example that helps students understand why
+both AI logic and Machine Learning are taught.
+
+43. Complete Worked Example: Student Performance
+
+Knowledge
+
+Student = Ravi
+
+Attendance = 85%
+
+Internal Marks = 72
+
+Rule-Based Decision
+
+attendance = 85
+
+marks = 72
+
+if attendance >= 75 and marks >= 50:
+
+print("Eligible for examination")
+
+else:
+
+print("Not eligible")
+
+ML Extension
+
+Suppose historical student data contains:
+
+Attendance
+
+Internal Marks
+
+Assignment Marks
+
+Previous Semester Marks
+
+Study Hours
+
+Result
+
+An ML model can learn:
+
+Student Data
+
+↓
+
+ML Model
+
+↓
+
+Pass/Fail Prediction
+
+Thus:
+
+Logic gives explicit conditions, while ML learns patterns from
+historical examples.
+
+44. Complete Relationship Among All Concepts
+
+This is the most important diagram for the entire unit.
+
+[]
+
+[]
+
+5
+
+REAL WORLD
+
+↓
+
+Data / Observation
+
+↓
+
+Data + Meaning + Context
+
+↓
+
+KNOWLEDGE
+
+↓
+
+KNOWLEDGE REPRESENTATION
+
+↓
+
+┌───────────────┼────────────────┐
+
+↓ ↓ ↓
+
+Entities Properties Relationships
+
+↓ ↓ ↓
+
+Concepts Facts Rules
+
+└───────────────┼────────────────┘
+
+↓
+
+KNOWLEDGE BASE
+
+↓
+
+LOGIC
+
+↓
+
+INFERENCE
+
+┌───────┴───────┐
+
+↓ ↓
+
+Forward Chaining Backward Chaining
+
+└───────┬───────┘
+
+↓
+
+REASONING
+
+┌─────────────┼──────────────┐
+
+↓ ↓ ↓
+
+Deductive Inductive Abductive
+
+│ │ │
+
+└─────────────┼──────────────┘
+
+↓
+
+DECISION / ACTION
+
+↓
+
+INTELLIGENT AI
+
+Now connect ML:
+
+ARTIFICIAL INTELLIGENCE
+
+│
+
+┌────────────────────┴────────────────────┐
+
+↓ ↓
+
+SYMBOLIC AI MACHINE LEARNING
+
+│ │
+
+Knowledge Representation Data
+
+│ ↓
+
+Logic + Rules + KB Features
+
+│ ↓
+
+Inference ML Algorithm
+
+│ ↓
+
+Reasoning Learned Model
+
+│ ↓
+
+Decisions Prediction
+
+└──────────────────┬──────────────────────┘
+
+↓
+
+HYBRID AI
+
+↓
+
+Intelligent Applications
+
+45. Five Complete Real-World AI Connections
+
+Example 1 — Medical AI
+
+Patient Data
+
+↓
+
+Symptoms / Measurements
+
+↓
+
+Knowledge Representation
+
+↓
+
+Rules + ML Model
+
+↓
+
+Inference / Prediction
+
+↓
+
+Decision Support
+
+Logic: explicit medical rules.
+
+ML: learns patterns from historical data.
+
+Example 2 — Autonomous Vehicle
+
+Camera/Sensor Data
+
+↓
+
+Object Detection
+
+↓
+
+ML Model
+
+↓
+
+Vehicle / Pedestrian / Obstacle
+
+↓
+
+Rules + Constraints
+
+↓
+
+Decision
+
+↓
+
+Brake / Turn / Continue
+
+Here ML identifies objects, while rules and constraints can support safe
+decision-making.
+
+Example 3 — Banking Fraud Detection
+
+Transaction
+
+↓
+
+Features
+
+↓
+
+ML Fraud Model
+
+↓
+
+Risk Score
+
+↓
+
+Business Rules
+
+↓
+
+Decision
+
+Example 4 — Smart Agriculture
+
+Sensors
+
+↓
+
+Temperature / Moisture / Humidity
+
+↓
+
+ML Prediction
+
+↓
+
+Knowledge + Rules
+
+↓
+
+Irrigation Decision
+
+Example 5 — Educational AI
+
+Student Data
+
+↓
+
+Attendance + Marks + Activity
+
+↓
+
+ML Prediction
+
+↓
+
+At-Risk Student
+
+↓
+
+Rules
+
+↓
+
+Recommend Support
+
+46. Quick Python Summary for Students
+
+  -----------------------------------------------------------------------
+  AI Concept                Simple Python Representation
+  ------------------------- ---------------------------------------------
+  Fact                      Variable / dictionary
+
+  Attribute                 Dictionary key-value
+
+  Relationship              Tuple / graph structure
+
+  Rule                      if statement
+
+  AND                       and
+
+  OR                        or
+
+  NOT                       not
+
+  Constraint                Conditional check
+
+  Knowledge Base            Dictionary/list/database
+
+  Forward chaining          Apply rules to known facts
+
+  Backward chaining         Start from goal and check conditions
+
+  Classification            if or ML classifier
+
+  Feature engineering       Derived conditions/features
+
+  Decision Tree             Learned sequence of conditions
+
+  ML                        Learn patterns from data
+  -----------------------------------------------------------------------
+
+47. What Students Should Remember
+
+1. Knowledge Representation
+
+How can we represent what an AI system knows?
+
+2. Logic
+
+How can knowledge be expressed formally?
+
+3. Rules
+
+What should happen when certain conditions are satisfied?
+
+4. Knowledge Base
+
+Where are facts and rules stored?
+
+5. Inference
+
+How can new facts be derived from existing knowledge?
+
+6. Reasoning
+
+How does the AI use knowledge to reach conclusions?
+
+7. Machine Learning
+
+How can the system learn patterns from data instead of relying only on
+manually written rules?
+
+8. Hybrid AI
+
+How can learned patterns and explicit knowledge work together?
+
+48. One-Minute Explanation for the Classroom
+
+You can tell your students:
+
+“Suppose we want to build a smart irrigation system. First, sensors
+provide data. We convert that data into meaningful information.
+Knowledge Representation allows us to represent concepts such as
+temperature, soil moisture, crop, and irrigation. We store facts and
+rules in a Knowledge Base. Logic tells us how conditions are connected.
+The inference engine applies those rules and performs reasoning. In
+Python, a simple IF-THEN rule can demonstrate this process. In Machine
+Learning, instead of manually writing every rule, we can provide
+historical agricultural data and allow an ML model to learn patterns.
+Finally, a modern AI system can combine the ML prediction with logical
+rules and safety constraints to make a better decision. Therefore,
+Knowledge Representation is not a separate topic with no connection to
+ML—it provides the foundation for understanding how intelligent systems
+represent knowledge, reason, and make decisions.”
+
+49. Final Revision Diagram
+
+[]
+
+[]
+
+[]
+
+KNOWLEDGE REPRESENTATION
+
+↓
+
+┌──────────────┼──────────────┐
+
+↓ ↓ ↓
+
+Entities Attributes Relationships
+
+↓ ↓ ↓
+
+Concepts Facts Rules
+
+└──────────────┼──────────────┘
+
+↓
+
+KNOWLEDGE BASE
+
+↓
+
+LOGIC
+
+↓
+
+INFERENCE
+
+/ \
+
+↓ ↓
+
+Forward Backward
+
+Chaining Chaining
+
+\ /
+
+↓ ↓
+
+REASONING
+
+↓
+
+┌────────────┼────────────┐
+
+↓ ↓ ↓
+
+Deductive Inductive Abductive
+
+↓ ↓ ↓
+
+└────────────┼────────────┘
+
+↓
+
+AI DECISION
+
+↓
+
+┌───────────┴───────────┐
+
+↓ ↓
+
+RULE-BASED AI MACHINE LEARNING
+
+↓ ↓
+
+Human-defined rules Learned patterns
+
+└───────────┬───────────┘
+
+↓
+
+HYBRID AI
+
+↓
+
+INTELLIGENT SYSTEMS
+
+Final Student Message
+
+The central idea of this unit is simple: AI needs knowledge to make
+intelligent decisions. Knowledge Representation provides a structured
+way to store that knowledge. Logic provides a formal way to express it.
+Rules describe decisions. A Knowledge Base stores facts and rules.
+Inference derives new information. Reasoning uses that information to
+reach conclusions. Python allows us to implement simple versions of
+these ideas. Machine Learning goes a step further by learning patterns
+from data, and modern AI systems can combine learned models with
+knowledge and rules.

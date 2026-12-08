@@ -1,0 +1,1463 @@
+{
+  "subjectId": "python",
+  "topics": [
+    {
+      "topicId": "u1",
+      "points": [
+        {
+          "kind": "definition",
+          "term": "Programming",
+          "text": "Programming is the process of writing instructions that tell a computer what to do. The instructions are written in a programming language such as Python, C, Java or JavaScript.",
+          "code": "",
+          "source": "Unit 1 - Basic Python Program Structure"
+        },
+        {
+          "kind": "definition",
+          "term": "Program",
+          "text": "A program is a set of instructions. A programming language provides the rules for expressing those instructions.",
+          "code": "",
+          "source": "Unit 1 - Introduction to Programming"
+        },
+        {
+          "kind": "definition",
+          "term": "Python",
+          "text": "Python is a high-level, general-purpose programming language. It is popular because its syntax is relatively easy to read and write.",
+          "code": "",
+          "source": "Unit 1 - Introduction to Programming"
+        },
+        {
+          "kind": "definition",
+          "term": "High-level language",
+          "text": "A language designed to be practical for humans, where one statement does a useful job without writing binary instructions by hand. Python is high-level; binary and machine code are not.",
+          "code": "",
+          "source": "Unit 1 - Introduction to Programming"
+        },
+        {
+          "kind": "definition",
+          "term": "Algorithm",
+          "text": "An algorithm is a planned sequence of steps, in logical order, for solving a problem. It stays understandable even if the programming language changes.",
+          "code": "",
+          "source": "Unit 1 - Introduction to Programming"
+        },
+        {
+          "kind": "definition",
+          "term": "Flowchart",
+          "text": "A flowchart is a visual view of an algorithm. Arrows show the direction in which the solution proceeds.",
+          "code": "",
+          "source": "Unit 1 - Introduction to Programming"
+        },
+        {
+          "kind": "definition",
+          "term": "Pseudocode",
+          "text": "Pseudocode sits between ordinary language and program code. It must be clear to another person but does not have to obey Python syntax.",
+          "code": "",
+          "source": "Unit 1 - Introduction to Programming"
+        },
+        {
+          "kind": "definition",
+          "term": "IPO model",
+          "text": "Input is the information given to the program, Processing is the work the program does, and Output is the result it produces. For a shop bill: prices in, add them, total out.",
+          "code": "",
+          "source": "Unit 1 - Basic Python Program Structure"
+        },
+        {
+          "kind": "definition",
+          "term": "print()",
+          "text": "print() is a built-in function that displays information on the screen: text, numbers, variables and the results of calculations.",
+          "code": "",
+          "source": "Unit 1 - Basic Python Program Structure"
+        },
+        {
+          "kind": "definition",
+          "term": "input()",
+          "text": "input() makes the program wait for the user to type, then returns what was typed as text (a string). The value is usually stored in a variable.",
+          "code": "",
+          "source": "Unit 1 - Introduction to Programming"
+        },
+        {
+          "kind": "definition",
+          "term": "Comment",
+          "text": "A comment is a note for people reading the code. It starts with # and Python ignores it when running the program.",
+          "code": "",
+          "source": "Unit 1 - Basic Python Program Structure"
+        },
+        {
+          "kind": "definition",
+          "term": "Indentation",
+          "text": "Indentation means spaces at the start of a line. Python uses it to mark which statements belong to a block, such as the body of an if.",
+          "code": "",
+          "source": "Unit 1 - Basic Python Program Structure"
+        },
+        {
+          "kind": "definition",
+          "term": "Sequence",
+          "text": "Python executes statements one after another, from top to bottom. This is called the sequence of execution.",
+          "code": "",
+          "source": "Unit 1 - Basic Python Program Structure"
+        },
+        {
+          "kind": "key fact",
+          "term": "Where Python is used",
+          "text": "Web development, data analysis, artificial intelligence, machine learning, automation, scientific applications, game development, education and database applications.",
+          "code": "",
+          "source": "Unit 1 - Basic Python Program Structure"
+        },
+        {
+          "kind": "key fact",
+          "term": "Think before you code",
+          "text": "Ask three questions first: What information do I need (input)? What must I do with it (processing)? What result should I show (output)?",
+          "code": "",
+          "source": "Unit 1 - Basic Python Program Structure"
+        },
+        {
+          "kind": "key fact",
+          "term": "Characteristics of an algorithm",
+          "text": "A good algorithm has clear, unambiguous steps in a definite order, takes input, produces output, and must finish after a limited (finite) number of steps.",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "key fact",
+          "term": "Flowchart symbols",
+          "text": "Oval = start/stop, parallelogram = input/output, rectangle = process (calculation), diamond = decision, arrow = flow direction.",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "key fact",
+          "term": "Pseudocode keywords",
+          "text": "Course pseudocode uses START, INPUT, OUTPUT and END, and a left arrow to store a value, e.g. sum <- first + second.",
+          "code": "",
+          "source": "Unit 1 - Introduction to Programming"
+        },
+        {
+          "kind": "key fact",
+          "term": "Levels of language",
+          "text": "Machine code (binary) is what the CPU runs; assembly uses short mnemonics; high-level languages like Python are closest to human language and need a translator.",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "key fact",
+          "term": "Python environment",
+          "text": "The interactive shell (>>> prompt) runs one statement at a time and shows results immediately. Script mode runs a saved .py file from top to bottom. The Python interpreter translates and runs the code.",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "code",
+          "term": "print() with commas",
+          "text": "Values separated by commas are printed with one space between them. Prints: Name: Andre 19",
+          "code": "name = \"Andre\"\nage = 19\nprint(\"Name:\", name, age)",
+          "source": "Unit 1 - Basic Python Program Structure"
+        },
+        {
+          "kind": "code",
+          "term": "Text versus calculation",
+          "text": "Quoted text is printed exactly; an unquoted expression is calculated first. Prints 10 + 5 then 15.",
+          "code": "print(\"10 + 5\")\nprint(10 + 5)",
+          "source": "Unit 1 - Introduction to Programming"
+        },
+        {
+          "kind": "code",
+          "term": "input() gives a string",
+          "text": "input() returns text, so convert it before doing maths. Here \"19\" stands in for what input() returns. Prints <class 'str'> then 20.",
+          "code": "age = \"19\"\nprint(type(age))\nprint(int(age) + 1)",
+          "source": "Unit 1 - Introduction to Programming"
+        },
+        {
+          "kind": "code",
+          "term": "f-string to 2 decimals",
+          "text": "Put f before the quote and variables in { }. :.2f shows two decimal places. Prints Average: 82.67",
+          "code": "average = (78 + 88 + 82) / 3\nprint(f\"Average: {average:.2f}\")",
+          "source": "Unit 1 - Introduction to Programming"
+        },
+        {
+          "kind": "code",
+          "term": "Newline \\n",
+          "text": "\\n inside a string starts a new line. Prints STUDENT REPORT on one line and Name: Aaliyah Brown on the next.",
+          "code": "print(\"STUDENT REPORT\\nName: Aaliyah Brown\")",
+          "source": "Unit 3 - Decision Structures and Python Programming"
+        },
+        {
+          "kind": "code",
+          "term": "sep and end in print()",
+          "text": "sep changes what goes between values; end changes what is printed at the end (default is a new line). Prints 12-05-2026 then A B on one line.",
+          "code": "print(12, \"05\", 2026, sep=\"-\")\nprint(\"A\", end=\" \")\nprint(\"B\")",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "compare",
+          "term": "Algorithm vs flowchart vs pseudocode",
+          "text": "An algorithm is the plan (the steps). A flowchart draws the plan with symbols and arrows. Pseudocode writes the plan in structured English that is not real code.",
+          "code": "",
+          "source": "Unit 1 - Introduction to Programming"
+        },
+        {
+          "kind": "compare",
+          "term": "Input vs output",
+          "text": "Input is information given to the program (input()). Output is information or results shown by the program (print()).",
+          "code": "",
+          "source": "Unit 1 - Input and Output Operations"
+        },
+        {
+          "kind": "compare",
+          "term": "Three kinds of error",
+          "text": "Syntax error: breaks Python's rules, e.g. print(\"Hello\" with a missing bracket. Runtime error (exception): happens while running, e.g. int(\"abc\"). Logic error: runs but gives a wrong answer.",
+          "code": "",
+          "source": "Unit 1 - Introduction to Programming"
+        },
+        {
+          "kind": "watch out",
+          "term": "Average needs brackets",
+          "text": "Division happens before addition, so m1 + m2 + m3 / 3 is wrong. Use (m1 + m2 + m3) / 3. Prints 180.0 then 80.0.",
+          "code": "m1, m2, m3 = 70, 80, 90\nprint(m1 + m2 + m3 / 3)\nprint((m1 + m2 + m3) / 3)",
+          "source": "Unit 1 - Introduction to Programming"
+        },
+        {
+          "kind": "watch out",
+          "term": "Missing quotation marks",
+          "text": "print(Hello) fails with a NameError because Python thinks Hello is a variable name. Text must be in quotes: print(\"Hello\").",
+          "code": "",
+          "source": "Unit 1 - Basic Python Program Structure"
+        },
+        {
+          "kind": "watch out",
+          "term": "Python is case-sensitive",
+          "text": "Print(\"Hello\") with a capital P is the wrong function name and causes a NameError. The function is print in lowercase.",
+          "code": "",
+          "source": "Unit 1 - Introduction to Programming"
+        },
+        {
+          "kind": "watch out",
+          "term": "Arithmetic on text",
+          "text": "Adding a number to unconverted input text (\"5\" + 5) causes a TypeError. Convert numeric input with int() or float() first.",
+          "code": "",
+          "source": "Unit 1 - Introduction to Programming"
+        },
+        {
+          "kind": "watch out",
+          "term": "Comment symbol is #",
+          "text": "Python comments start with #. The symbols //, /* */ and / are comments in other languages, not in Python.",
+          "code": "",
+          "source": "Unit 1 - Input and Output Operations"
+        },
+        {
+          "kind": "watch out",
+          "term": "Forgetting the f",
+          "text": "Without the f, braces are printed literally: print(\"{name}\") shows {name}. Also, the newline is \\n (backslash), not /n.",
+          "code": "",
+          "source": "Unit 3 - Decision Structures and Python Programming"
+        }
+      ]
+    },
+    {
+      "topicId": "u2",
+      "points": [
+        {
+          "kind": "definition",
+          "term": "Variable",
+          "text": "A variable is a name that refers to a value, like a labelled container or cubbyhole. The program uses the name to get the value later.",
+          "code": "",
+          "source": "Unit 3 - Decision Structures and Python Programming"
+        },
+        {
+          "kind": "definition",
+          "term": "Assignment (=)",
+          "text": "= assigns the value on the right to the variable name on the left. It does not mean the two sides are permanently equal.",
+          "code": "",
+          "source": "Unit 3 - Decision Structures and Python Programming"
+        },
+        {
+          "kind": "definition",
+          "term": "Literal",
+          "text": "A value written directly in code: \"Aaliyah Brown\" is a string literal, 58 an integer literal, 49.0 a float literal and True a Boolean literal.",
+          "code": "",
+          "source": "Unit 3 - Decision Structures and Python Programming"
+        },
+        {
+          "kind": "definition",
+          "term": "Data type",
+          "text": "Every value has a data type that tells Python what kind of value it is and which operations make sense. The four basic types are str, int, float and bool.",
+          "code": "",
+          "source": "Unit 3 - Decision Structures and Python Programming"
+        },
+        {
+          "kind": "definition",
+          "term": "int",
+          "text": "An integer is a whole number with no decimal point, positive or negative, e.g. 18, 2026, -5.",
+          "code": "",
+          "source": "Unit 2 - Variables and Numeric Data Types"
+        },
+        {
+          "kind": "definition",
+          "term": "float",
+          "text": "A float is a number containing a decimal point, e.g. 1.75, 250.50, -75.25. Used for prices, measurements and averages.",
+          "code": "",
+          "source": "Unit 2 - Variables and Numeric Data Types"
+        },
+        {
+          "kind": "definition",
+          "term": "String (str)",
+          "text": "A string is a sequence of characters (letters, digits, spaces, symbols) inside single or double quotes. \"12345\" is a string because it is in quotes.",
+          "code": "",
+          "source": "Unit 2 - Strings and Indexing"
+        },
+        {
+          "kind": "definition",
+          "term": "Boolean (bool)",
+          "text": "A bool has only two values, True or False, written with capital letters and no quotes. Comparisons produce Booleans.",
+          "code": "",
+          "source": "Unit 3 - Decision Structures and Python Programming"
+        },
+        {
+          "kind": "definition",
+          "term": "Index",
+          "text": "Each character in a string has a position called an index. Indexing starts at 0; negative indexes count from the end, with -1 the last character.",
+          "code": "",
+          "source": "Unit 2 - Strings and Indexing"
+        },
+        {
+          "kind": "definition",
+          "term": "Constant",
+          "text": "A value that should not change while the program runs. Python has no constant keyword, so by convention the name is written in capitals, e.g. TAX_RATE = 0.15.",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "definition",
+          "term": "Type conversion (casting)",
+          "text": "Changing a value from one type to another with int(), float(), str() or bool().",
+          "code": "",
+          "source": "Unit 2 - Variables and Data Types (continued)"
+        },
+        {
+          "kind": "key fact",
+          "term": "Variable naming rules",
+          "text": "Names may use letters, digits and underscores, cannot start with a digit, cannot contain spaces or hyphens, cannot be keywords (if, else, for), and are case-sensitive (grade and Grade differ).",
+          "code": "",
+          "source": "Unit 3 - Decision Structures and Python Programming"
+        },
+        {
+          "kind": "key fact",
+          "term": "snake_case",
+          "text": "Python style writes variable names in lowercase words joined by underscores, e.g. average_grade. Use meaningful names rather than x or g.",
+          "code": "",
+          "source": "Unit 3 - Decision Structures and Python Programming"
+        },
+        {
+          "kind": "key fact",
+          "term": "Reassignment",
+          "text": "A variable can be given a new value (even of a different type) while the program runs; the newest value replaces the old one. Prints 58 then Forty-Two.",
+          "code": "val = 58\nprint(val)\nval = \"Forty-Two\"\nprint(val)",
+          "source": "Unit 3 - Decision Structures and Python Programming"
+        },
+        {
+          "kind": "key fact",
+          "term": "Multiple assignment and swap",
+          "text": "Several variables can be assigned in one line, and a, b = b, a swaps two values. Prints 20 10.",
+          "code": "a, b = 10, 20\na, b = b, a\nprint(a, b)",
+          "source": "Unit 1 - Introduction to Programming"
+        },
+        {
+          "kind": "formula",
+          "term": "Arithmetic operators",
+          "text": "+ add, - subtract, * multiply, / divide (always a float), // floor division (whole part), % modulus (remainder), ** power.",
+          "code": "",
+          "source": "Unit 2 - Variables and Data Types (continued)"
+        },
+        {
+          "kind": "formula",
+          "term": "Operator precedence",
+          "text": "Brackets first, then **, then * / // % (left to right), then + - , then comparisons, then not, and, or. ** groups right to left. Prints 14, 20, 512.",
+          "code": "print(2 + 3 * 4)\nprint((2 + 3) * 4)\nprint(2 ** 3 ** 2)",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "code",
+          "term": "/ vs // vs % vs **",
+          "text": "Prints 2.5, 2, 2, 32. / gives a float even when it divides exactly (10 / 5 is 2.0).",
+          "code": "print(10 / 4)\nprint(10 // 4)\nprint(17 % 5)\nprint(2 ** 5)",
+          "source": "Unit 2 - Variables and Data Types (continued)"
+        },
+        {
+          "kind": "code",
+          "term": "Minutes to hours",
+          "text": "// gives the whole hours and % the minutes left over. Prints Hours: 2 then Remaining minutes: 15.",
+          "code": "minutes = 135\nprint(\"Hours:\", minutes // 60)\nprint(\"Remaining minutes:\", minutes % 60)",
+          "source": "Unit 1 - Introduction to Programming"
+        },
+        {
+          "kind": "code",
+          "term": "type()",
+          "text": "type() shows a value's data type. Prints <class 'str'>, <class 'int'>, <class 'float'>, <class 'bool'>.",
+          "code": "print(type(\"Aaliyah\"))\nprint(type(58))\nprint(type(49.0))\nprint(type(True))",
+          "source": "Unit 3 - Decision Structures and Python Programming"
+        },
+        {
+          "kind": "code",
+          "term": "Conversions",
+          "text": "int(\"123\") + 7 prints 130; str() lets a number join text; float(5) prints 5.0; int(9.99) prints 9 (decimal dropped, not rounded).",
+          "code": "print(int(\"123\") + 7)\nprint(\"Age is \" + str(25))\nprint(float(5))\nprint(int(9.99))",
+          "source": "Unit 2 - Variables and Data Types (continued)"
+        },
+        {
+          "kind": "code",
+          "term": "String indexing",
+          "text": "Prints J, m, a. Index 2 is the third letter because counting starts at 0.",
+          "code": "word = \"Jamaica\"\nprint(word[0])\nprint(word[2])\nprint(word[-1])",
+          "source": "Unit 2 - Strings and Indexing"
+        },
+        {
+          "kind": "code",
+          "term": "String slicing",
+          "text": "[start:stop] includes start but excludes stop. Prints Prog, ing, gnimmargorP.",
+          "code": "phrase = \"Programming\"\nprint(phrase[0:4])\nprint(phrase[-3:])\nprint(phrase[::-1])",
+          "source": "Unit 2 - Variables and Data Types (continued)"
+        },
+        {
+          "kind": "code",
+          "term": "len, repetition, membership",
+          "text": "len counts every character including spaces. Prints 12, Go! Go! Go! (with a trailing space), True.",
+          "code": "print(len(\"Good morning\"))\nprint(\"Go! \" * 3)\nprint(\"a\" in \"Shanice\")",
+          "source": "Unit 2 - Strings and Indexing"
+        },
+        {
+          "kind": "code",
+          "term": "String methods",
+          "text": "Prints HELLO WORLD, keywords, clean me, ['apple', 'banana', 'cherry'], A-B-C.",
+          "code": "print(\"hello world\".upper())\nprint(\"KEYWORDS\".lower())\nprint(\" clean me \".strip())\nprint(\"apple,banana,cherry\".split(\",\"))\nprint(\"-\".join([\"A\", \"B\", \"C\"]))",
+          "source": "Unit 2 - Variables and Data Types (continued)"
+        },
+        {
+          "kind": "code",
+          "term": "Truthy and falsy",
+          "text": "Empty string and 0 count as False; non-empty text counts as True. Prints False, True, False.",
+          "code": "print(bool(\"\"))\nprint(bool(\"Text\"))\nprint(bool(0))",
+          "source": "Unit 2 - Variables and Data Types (continued)"
+        },
+        {
+          "kind": "compare",
+          "term": "int vs float",
+          "text": "int is a whole number (20); float has a decimal point (20.5). Dividing with / always gives a float, so 240 / 3 is 80.0.",
+          "code": "",
+          "source": "Unit 2 - Variables and Numeric Data Types"
+        },
+        {
+          "kind": "compare",
+          "term": "\"5\" vs 5",
+          "text": "\"5\" is text, 5 is a number. \"5\" + \"5\" joins to 55, but 5 + 5 adds to 10.",
+          "code": "print(\"5\" + \"5\")\nprint(5 + 5)",
+          "source": "Unit 2 - Strings and Indexing"
+        },
+        {
+          "kind": "compare",
+          "term": "= vs ==",
+          "text": "= stores a value in a variable; == compares two values and gives True or False.",
+          "code": "",
+          "source": "Unit 3 - Decision Structures and Python Programming"
+        },
+        {
+          "kind": "watch out",
+          "term": "int(\"3.7\") fails",
+          "text": "int() cannot read text that has a decimal point; it raises ValueError. Convert to float first. Prints the ValueError message, then 3.",
+          "code": "try:\n    int(\"3.7\")\nexcept ValueError as error:\n    print(\"ValueError:\", error)\nprint(int(float(\"3.7\")))",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "watch out",
+          "term": "int() truncates, round() rounds",
+          "text": "int() chops off the decimal part (toward zero), it does not round. round() rounds; halves go to the even number. Prints 9, -2, 10, 2.",
+          "code": "print(int(9.99))\nprint(int(-2.7))\nprint(round(9.99))\nprint(round(2.5))",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "watch out",
+          "term": "Strings are immutable",
+          "text": "You cannot change one character with name[0] = \"K\"; it raises TypeError. Assign a whole new string instead.",
+          "code": "",
+          "source": "Unit 2 - Strings and Indexing"
+        },
+        {
+          "kind": "watch out",
+          "term": "Text + number",
+          "text": "\"Age is \" + 25 raises TypeError. Use str(25), a comma in print(), or an f-string.",
+          "code": "",
+          "source": "Unit 2 - Variables and Data Types (continued)"
+        },
+        {
+          "kind": "watch out",
+          "term": "Negatives with // and %",
+          "text": "Floor division rounds down, not toward zero. Prints -4 then 1.",
+          "code": "print(-7 // 2)\nprint(-7 % 2)",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "watch out",
+          "term": "Float precision",
+          "text": "Floats are stored in binary, so some decimals are not exact. Prints 0.30000000000000004.",
+          "code": "print(0.1 + 0.2)",
+          "source": "General knowledge (not in captured notes)"
+        }
+      ]
+    },
+    {
+      "topicId": "u3",
+      "points": [
+        {
+          "kind": "definition",
+          "term": "Decision structure",
+          "text": "A decision structure lets a program choose what action to perform based on a condition that is True or False.",
+          "code": "",
+          "source": "Unit 3 - Decision Structures (book)"
+        },
+        {
+          "kind": "definition",
+          "term": "Boolean expression",
+          "text": "An expression that produces one of two values: True or False, e.g. age >= 18.",
+          "code": "",
+          "source": "Unit 3 - Decision Structures (book)"
+        },
+        {
+          "kind": "definition",
+          "term": "Condition",
+          "text": "An expression evaluated as True or False that controls which code runs.",
+          "code": "",
+          "source": "Unit 3 - Decision Structures (book)"
+        },
+        {
+          "kind": "definition",
+          "term": "Selection",
+          "text": "The program-control structure used to choose between alternatives. In Python: if, elif, else.",
+          "code": "",
+          "source": "Unit 3 - Decision Structures (book)"
+        },
+        {
+          "kind": "definition",
+          "term": "Program control",
+          "text": "Controls the order instructions run. Three forms: sequence (in order), selection (if/elif/else), iteration (for, while).",
+          "code": "",
+          "source": "Unit 3 - Decision Structures (book)"
+        },
+        {
+          "kind": "definition",
+          "term": "Nested condition",
+          "text": "An if statement placed inside another if statement, used when the second decision only matters after the first is True.",
+          "code": "",
+          "source": "Unit 3 - Decision Structures (book)"
+        },
+        {
+          "kind": "definition",
+          "term": "Logical operator",
+          "text": "An operator that combines or reverses Boolean conditions: and, or, not.",
+          "code": "",
+          "source": "Unit 3 - Decision Structures (book)"
+        },
+        {
+          "kind": "definition",
+          "term": "Truth table",
+          "text": "A table showing every possible combination of Boolean values and the result.",
+          "code": "",
+          "source": "Unit 3 - Decision Structures (book)"
+        },
+        {
+          "kind": "definition",
+          "term": "Proposition",
+          "text": "In Discrete Mathematics, a statement that is either True or False. A Python comparison such as p = age >= 18 can be treated as a proposition.",
+          "code": "",
+          "source": "Unit 3 - Decision Structures (book)"
+        },
+        {
+          "kind": "key fact",
+          "term": "if syntax",
+          "text": "The if line ends with a colon and the body is indented. If the condition is False the body is skipped. An if does not need an else.",
+          "code": "number = 5\nif number > 0:\n    print(\"The number is positive.\")",
+          "source": "Unit 3 - Decision Structures (book)"
+        },
+        {
+          "kind": "key fact",
+          "term": "if...else",
+          "text": "Two-way decision: the if block runs when True, the else block when False. Prints You are a child.",
+          "code": "age = 16\nif age >= 18:\n    print(\"You are an Adult.\")\nelse:\n    print(\"You are a child.\")",
+          "source": "Unit 3 - Decision Structures (book)"
+        },
+        {
+          "kind": "key fact",
+          "term": "if...elif...else",
+          "text": "Python checks from the top and runs only the first block whose condition is True, then skips the rest. With 75, 75 >= 80 is False, 75 >= 70 is True. Prints Grade B.",
+          "code": "mark = 75\nif mark >= 80:\n    print(\"Grade A\")\nelif mark >= 70:\n    print(\"Grade B\")\nelif mark >= 60:\n    print(\"Grade C\")\nelif mark >= 50:\n    print(\"Grade D\")\nelse:\n    print(\"Grade F\")",
+          "source": "Unit 3 - Decision Structures (book)"
+        },
+        {
+          "kind": "key fact",
+          "term": "Order of conditions matters",
+          "text": "Check the highest threshold or most serious rule first. Here 85 is caught by the broader mark >= 50 first, so it prints Pass, not Distinction.",
+          "code": "mark = 85\nif mark >= 50:\n    print(\"Pass\")\nelif mark >= 75:\n    print(\"Distinction\")",
+          "source": "Unit 3 - Decision Structures and Python Programming"
+        },
+        {
+          "kind": "key fact",
+          "term": "Nested if example",
+          "text": "The distinction check only runs if the mark is at least 50. 82 gives Distinction, 65 gives Pass, 42 gives Fail. This code prints Pass.",
+          "code": "mark = 65\nif mark >= 50:\n    if mark >= 75:\n        print(\"Distinction\")\n    else:\n        print(\"Pass\")\nelse:\n    print(\"Fail\")",
+          "source": "Unit 3 - Decision Structures (book)"
+        },
+        {
+          "kind": "key fact",
+          "term": "and (conjunction, p ∧ q)",
+          "text": "True only when both sides are True. T and T = T; every other row is F.",
+          "code": "",
+          "source": "Unit 3 - Decision Structures (book)"
+        },
+        {
+          "kind": "key fact",
+          "term": "or (disjunction, p ∨ q)",
+          "text": "True when at least one side is True. It is False only when both sides are False.",
+          "code": "",
+          "source": "Unit 3 - Decision Structures (book)"
+        },
+        {
+          "kind": "key fact",
+          "term": "not (negation, ¬p)",
+          "text": "not reverses a Boolean: not True is False, not False is True.",
+          "code": "",
+          "source": "Unit 3 - Decision Structures (book)"
+        },
+        {
+          "kind": "key fact",
+          "term": "Maths to Python",
+          "text": "p ∧ q becomes p and q; p ∨ q becomes p or q; ¬p becomes not p; T and F become True and False.",
+          "code": "",
+          "source": "Unit 3 - Decision Structures (book)"
+        },
+        {
+          "kind": "key fact",
+          "term": "Combining operators",
+          "text": "(p ∧ q) ∨ r is written (p and q) or r. Use brackets to make the intended logic clear. Prints True because r is True.",
+          "code": "p = True\nq = False\nr = True\nprint((p and q) or r)",
+          "source": "Unit 3 - Decision Structures (book)"
+        },
+        {
+          "kind": "key fact",
+          "term": "Storing a condition",
+          "text": "A comparison can be saved in a variable; the variable then holds True or False, not the numbers. Prints True.",
+          "code": "attendance = 58\nattendance_risk = attendance < 75\nprint(attendance_risk)",
+          "source": "Unit 3 - Decision Structures and Python Programming"
+        },
+        {
+          "kind": "key fact",
+          "term": "Boundaries: >= vs >",
+          "text": "grade >= 60 includes 60 itself; grade > 60 does not. Read the question for words like 'at least' (>=) and 'below' (<).",
+          "code": "",
+          "source": "Unit 3 - Decision Structures and Python Programming"
+        },
+        {
+          "kind": "key fact",
+          "term": "Yes/no answer to Boolean",
+          "text": "Use .lower() so YES, Yes and yes all match, then compare with ==. Prints True.",
+          "code": "answer = \"YES\".lower()\nhas_license = answer == \"yes\"\nprint(has_license)",
+          "source": "Unit 3 - Decision Structures (book)"
+        },
+        {
+          "kind": "key fact",
+          "term": "Smart Classroom Alert rules",
+          "text": "CRITICAL if attendance < 60 or grade < 50; else WARNING if attendance < 75 or grade < 60; else SAFE (attendance >= 75 and grade >= 60). Check CRITICAL first.",
+          "code": "",
+          "source": "Unit 3 - Decision Structures and Python Programming"
+        },
+        {
+          "kind": "code",
+          "term": "Alert system in Python",
+          "text": "Sasha (73%, 58) is not CRITICAL but is below 75 and 60, so it prints WARNING. By the rules: Aaliyah CRITICAL, Marcus SAFE, Kimberly WARNING, Devon SAFE, Sasha WARNING.",
+          "code": "attendance = 73\ngrade = 58\nif attendance < 60 or grade < 50:\n    print(\"CRITICAL\")\nelif attendance < 75 or grade < 60:\n    print(\"WARNING\")\nelse:\n    print(\"SAFE\")",
+          "source": "Unit 3 - Decision Structures and Python Programming"
+        },
+        {
+          "kind": "code",
+          "term": "Precedence of not, and, or",
+          "text": "not is applied first, then and, then or. True or False and False means True or (False and False). Prints True, then False for not False and False.",
+          "code": "print(True or False and False)\nprint(not False and False)",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "compare",
+          "term": "if vs if...else vs if...elif...else",
+          "text": "if: one-way (run or skip). if...else: two-way (exactly one of two blocks). if...elif...else: many alternatives, only one block runs.",
+          "code": "",
+          "source": "Unit 3 - Decision Structures (book)"
+        },
+        {
+          "kind": "compare",
+          "term": "Nested if vs logical operator",
+          "text": "Nested if: an if inside an if, more indentation, good for dependent decisions. Logical operator: conditions combined with and/or, more compact. They can express the same decision.",
+          "code": "",
+          "source": "Unit 3 - Decision Structures (book)"
+        },
+        {
+          "kind": "compare",
+          "term": "Separate ifs vs elif chain",
+          "text": "Separate if statements are each tested, so more than one can run. An elif is tested only if every earlier condition was False. This prints both lines.",
+          "code": "mark = 85\nif mark >= 50:\n    print(\"Pass\")\nif mark >= 80:\n    print(\"Grade A\")",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "compare",
+          "term": "Truth table vs program",
+          "text": "A truth table lists all possible outcomes; a Python program evaluates one actual combination of values at a time.",
+          "code": "",
+          "source": "Unit 3 - Decision Structures (book)"
+        },
+        {
+          "kind": "watch out",
+          "term": "= is not ==",
+          "text": "if x = 5: is a SyntaxError. Use == to compare in a condition.",
+          "code": "",
+          "source": "Unit 3 - Decision Structures and Python Programming"
+        },
+        {
+          "kind": "watch out",
+          "term": "Colon and indentation",
+          "text": "Forgetting the colon after if/elif/else gives a SyntaxError; a body that is not indented gives an IndentationError.",
+          "code": "",
+          "source": "Unit 3 - Decision Structures (book)"
+        },
+        {
+          "kind": "watch out",
+          "term": "else takes no condition",
+          "text": "else: never has a condition, and elif/else must come straight after an if block. Writing else mark < 50: is an error.",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "watch out",
+          "term": "or with a bare string",
+          "text": "answer == \"yes\" or \"y\" is always truthy because \"y\" on its own counts as True. Write answer == \"yes\" or answer == \"y\". Prints y, then False.",
+          "code": "answer = \"no\"\nprint(answer == \"yes\" or \"y\")\nprint(answer == \"yes\" or answer == \"y\")",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "watch out",
+          "term": "Comparing text to a number",
+          "text": "input() gives a string, so \"18\" >= 18 raises TypeError. Convert first: int(input(...)) >= 18.",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "watch out",
+          "term": "True and False are capitalised",
+          "text": "true and false (lowercase) are not Booleans in Python and cause a NameError.",
+          "code": "",
+          "source": "Unit 3 - Decision Structures and Python Programming"
+        }
+      ]
+    },
+    {
+      "topicId": "u4",
+      "points": [
+        {
+          "kind": "definition",
+          "term": "Iteration",
+          "text": "Iteration (a loop) means repeating a block of code. Python has two loops: for and while.",
+          "code": "",
+          "source": "Unit 3 - Decision Structures (book)"
+        },
+        {
+          "kind": "definition",
+          "term": "for loop",
+          "text": "Repeats once for each item in a sequence such as a range, string or list. The loop variable takes each item in turn.",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "definition",
+          "term": "while loop",
+          "text": "Repeats as long as its condition is True. Used when you do not know in advance how many repetitions are needed.",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "definition",
+          "term": "range()",
+          "text": "range(start, stop, step) produces whole numbers from start up to but NOT including stop. start defaults to 0, step to 1.",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "definition",
+          "term": "Loop body",
+          "text": "The indented statements under the for or while line; they run on every repetition (iteration).",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "definition",
+          "term": "Counter",
+          "text": "A variable, usually starting at 0, that goes up by 1 each time something happens, e.g. count += 1.",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "definition",
+          "term": "Accumulator",
+          "text": "A variable, usually starting at 0, that has each value added to it in the loop, e.g. total += price.",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "definition",
+          "term": "Sentinel value",
+          "text": "A special input, such as 0 or -1, that tells a loop to stop reading data. The sentinel itself is not processed.",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "definition",
+          "term": "Infinite loop",
+          "text": "A loop whose condition never becomes False, so it never ends. Usually caused by forgetting to update the loop variable.",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "definition",
+          "term": "break and continue",
+          "text": "break ends the loop immediately. continue skips the rest of the current repetition and goes to the next one.",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "definition",
+          "term": "Nested loop",
+          "text": "A loop inside another loop. The inner loop runs completely for every single repetition of the outer loop.",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "key fact",
+          "term": "range(1, 6)",
+          "text": "Stop is excluded. Prints [1, 2, 3, 4, 5].",
+          "code": "print(list(range(1, 6)))",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "key fact",
+          "term": "range with one argument and a step",
+          "text": "range(3) starts at 0; a third argument is the step; a negative step counts down. Prints [0, 1, 2], [0, 3, 6, 9], [5, 4, 3, 2, 1].",
+          "code": "print(list(range(3)))\nprint(list(range(0, 10, 3)))\nprint(list(range(5, 0, -1)))",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "formula",
+          "term": "How many times range loops",
+          "text": "range(start, stop) with step 1 loops stop - start times. range(2, 10, 2) gives 2, 4, 6, 8, so it loops 4 times. Prints 8 then 4.",
+          "code": "print(len(range(2, 10)))\nprint(len(range(2, 10, 2)))",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "formula",
+          "term": "Augmented assignment",
+          "text": "count += 1 means count = count + 1. Also -=, *=, /=. Prints 6.",
+          "code": "count = 5\ncount += 1\nprint(count)",
+          "source": "Unit 2 - Variables and Data Types (continued)"
+        },
+        {
+          "kind": "code",
+          "term": "for over a range",
+          "text": "Prints 1, 2, 3 on separate lines.",
+          "code": "for number in range(1, 4):\n    print(number)",
+          "source": "Unit 3 - Decision Structures (book)"
+        },
+        {
+          "kind": "code",
+          "term": "for over a string",
+          "text": "A for loop visits each character. Prints P then y.",
+          "code": "for letter in \"Py\":\n    print(letter)",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "code",
+          "term": "while with a counter",
+          "text": "The counter must change inside the loop or it never ends. Prints 1, 2, 3.",
+          "code": "count = 1\nwhile count <= 3:\n    print(count)\n    count += 1",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "code",
+          "term": "Accumulator: sum 1 to 5",
+          "text": "total starts at 0 and each number is added. Prints 15.",
+          "code": "total = 0\nfor number in range(1, 6):\n    total += number\nprint(total)",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "code",
+          "term": "Factorial starts at 1",
+          "text": "For a product the accumulator starts at 1, not 0 (0 would make every answer 0). 5! prints 120.",
+          "code": "product = 1\nfor number in range(1, 6):\n    product *= number\nprint(product)",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "code",
+          "term": "Counting pattern",
+          "text": "Count the even numbers from 1 to 10 using % 2 == 0. Prints 5.",
+          "code": "count = 0\nfor number in range(1, 11):\n    if number % 2 == 0:\n        count += 1\nprint(count)",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "code",
+          "term": "break",
+          "text": "The loop stops completely when number is 4. Prints 1, 2, 3.",
+          "code": "for number in range(1, 10):\n    if number == 4:\n        break\n    print(number)",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "code",
+          "term": "continue",
+          "text": "Only the repetition for 3 is skipped. Prints 1, 2, 4, 5.",
+          "code": "for number in range(1, 6):\n    if number == 3:\n        continue\n    print(number)",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "code",
+          "term": "Nested loops",
+          "text": "Inner loop runs fully for each outer value: 2 x 2 = 4 lines. Prints 1 1, 1 2, 2 1, 2 2.",
+          "code": "for row in range(1, 3):\n    for col in range(1, 3):\n        print(row, col)",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "code",
+          "term": "Finding the largest",
+          "text": "Start with the first item, then replace it whenever a bigger one is found. Prints 91.",
+          "code": "marks = [58, 91, 67, 88]\nhighest = marks[0]\nfor mark in marks:\n    if mark > highest:\n        highest = mark\nprint(highest)",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "code",
+          "term": "Sentinel loop pattern",
+          "text": "Process values until the sentinel 0 appears; the 0 itself is not added. A list stands in for user input here. Prints 30.",
+          "code": "entries = [10, 20, 0, 99]\ntotal = 0\nfor value in entries:\n    if value == 0:\n        break\n    total += value\nprint(total)",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "compare",
+          "term": "for vs while",
+          "text": "for: definite loop, number of repetitions known (a range or a list). while: indefinite loop, repeats until a condition becomes False (e.g. ask until the PIN is correct).",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "compare",
+          "term": "break vs continue",
+          "text": "break leaves the whole loop. continue only skips to the next repetition; the loop keeps going.",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "compare",
+          "term": "range(5) vs range(1, 5)",
+          "text": "range(5) gives 0, 1, 2, 3, 4 (five numbers). range(1, 5) gives 1, 2, 3, 4 (four numbers).",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "watch out",
+          "term": "Stop value is excluded",
+          "text": "range(1, 10) ends at 9. To include 10 write range(1, 11). This is the most common off-by-one trap.",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "watch out",
+          "term": "while that never runs",
+          "text": "If the condition is False at the start, the body runs zero times. Prints Done only.",
+          "code": "count = 10\nwhile count < 5:\n    print(count)\n    count += 1\nprint(\"Done\")",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "watch out",
+          "term": "Indentation decides what repeats",
+          "text": "A print indented inside the loop runs every time; one not indented runs once after the loop. Prints 1, 3, 6, then Final 6.",
+          "code": "total = 0\nfor number in range(1, 4):\n    total += number\n    print(total)\nprint(\"Final\", total)",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "watch out",
+          "term": "Reset the accumulator outside",
+          "text": "Putting total = 0 inside the loop resets it every repetition, so only the last value survives. Start it before the loop.",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "watch out",
+          "term": "range needs integers",
+          "text": "range(1.5) or range(\"5\") raises TypeError. Convert with int() first.",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        }
+      ]
+    },
+    {
+      "topicId": "u5",
+      "points": [
+        {
+          "kind": "definition",
+          "term": "Function",
+          "text": "A named block of code that performs one task and can be reused by calling its name.",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "definition",
+          "term": "def",
+          "text": "def starts a function definition: def, the name, brackets with any parameters, and a colon; the body is indented.",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "definition",
+          "term": "Parameter",
+          "text": "A variable name listed in the brackets of the function definition. It receives a value when the function is called.",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "definition",
+          "term": "Argument",
+          "text": "The actual value passed into a function when it is called, e.g. 5 in square(5).",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "definition",
+          "term": "return",
+          "text": "return sends a value back to the caller and ends the function immediately.",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "definition",
+          "term": "None",
+          "text": "The special value a function gives back when it has no return statement (or a bare return).",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "definition",
+          "term": "Scope",
+          "text": "The part of the program where a variable can be used. A local variable exists only inside its function; a global variable is created outside all functions.",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "definition",
+          "term": "Built-in function",
+          "text": "A function that comes with Python and needs no import: print, input, len, type, int, float, str, abs, round, max, min, sum, range.",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "definition",
+          "term": "User-defined function",
+          "text": "A function you write yourself with def.",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "definition",
+          "term": "Module",
+          "text": "A .py file of ready-made functions and values, such as math or random. It is loaded with import.",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "definition",
+          "term": "Modular programming",
+          "text": "Splitting a program into small functions or modules that each do one job. Benefits: reuse, easier reading, testing and fixing.",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "key fact",
+          "term": "Defining does not run",
+          "text": "The body only runs when the function is called with its name and brackets. Prints Hello, Andre.",
+          "code": "def greet(name):\n    print(\"Hello,\", name)\n\ngreet(\"Andre\")",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "key fact",
+          "term": "Define before calling",
+          "text": "Python runs top to bottom, so calling a function on a line above its def raises NameError.",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "key fact",
+          "term": "Returning a value",
+          "text": "The returned value can be stored, printed or used in an expression. Prints 25 then 30.",
+          "code": "def square(number):\n    return number * number\n\nresult = square(5)\nprint(result)\nprint(square(5) + 5)",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "key fact",
+          "term": "Returning two values",
+          "text": "return a, b sends back a tuple that can be unpacked. Prints 3 1.",
+          "code": "def divide(a, b):\n    return a // b, a % b\n\nquotient, remainder = divide(7, 2)\nprint(quotient, remainder)",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "key fact",
+          "term": "Default parameter",
+          "text": "A parameter can have a default that is used when the argument is left out. Prints 250 then 750.",
+          "code": "def total_cost(price, quantity=1):\n    return price * quantity\n\nprint(total_cost(250))\nprint(total_cost(250, 3))",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "key fact",
+          "term": "Positional and keyword arguments",
+          "text": "Positional arguments match parameters by order; keyword arguments match by name, so order no longer matters. Prints 8-2 then 2-8.",
+          "code": "def show(first, second):\n    print(f\"{first}-{second}\")\n\nshow(8, 2)\nshow(second=8, first=2)",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "key fact",
+          "term": "Local scope",
+          "text": "A variable made inside a function disappears when the function ends; using it outside raises NameError.",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "key fact",
+          "term": "global keyword",
+          "text": "Assigning to a name inside a function makes a new local variable unless the function says global name. Prints 1.",
+          "code": "count = 0\n\ndef add_one():\n    global count\n    count += 1\n\nadd_one()\nprint(count)",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "key fact",
+          "term": "random module",
+          "text": "import random; random.randint(1, 6) returns a whole number from 1 to 6, and BOTH ends are included (unlike range).",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "code",
+          "term": "import math",
+          "text": "Use module.function after import. Prints 4.0, 4, 3.",
+          "code": "import math\nprint(math.sqrt(16))\nprint(math.ceil(3.2))\nprint(math.floor(3.8))",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "code",
+          "term": "from ... import",
+          "text": "from math import pi lets you write pi without the math. prefix. Prints 3.14.",
+          "code": "from math import pi\nprint(round(pi, 2))",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "code",
+          "term": "Useful built-ins",
+          "text": "Prints 10.5, 3.14, 9, 2, 18.",
+          "code": "print(abs(-10.5))\nprint(round(3.14159, 2))\nprint(max(4, 9, 2))\nprint(min(4, 9, 2))\nprint(sum([3, 7, 8]))",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "compare",
+          "term": "Parameter vs argument",
+          "text": "Parameter = the name in the def line (def area(length)). Argument = the value given in the call (area(12)).",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "compare",
+          "term": "return vs print",
+          "text": "print only shows a value on screen. return hands the value back so the program can store or use it. A function that only prints gives back None.",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "compare",
+          "term": "Local vs global",
+          "text": "Local: created inside a function, usable only there. Global: created outside all functions, readable anywhere.",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "compare",
+          "term": "Built-in vs user-defined",
+          "text": "Built-in functions (len, print) come with Python. User-defined functions are written by the programmer with def.",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "compare",
+          "term": "import math vs from math import sqrt",
+          "text": "import math needs the prefix: math.sqrt(9). from math import sqrt lets you call sqrt(9) directly.",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "watch out",
+          "term": "Printing is not returning",
+          "text": "This function prints 5 but returns nothing, so result is None. Prints 5 then None.",
+          "code": "def add(a, b):\n    print(a + b)\n\nresult = add(2, 3)\nprint(result)",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "watch out",
+          "term": "Code after return never runs",
+          "text": "return ends the function at once, so any line after it in the same block is skipped. Prints 10 only.",
+          "code": "def double(number):\n    return number * 2\n    print(\"never shown\")\n\nprint(double(5))",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "watch out",
+          "term": "Wrong number of arguments",
+          "text": "Calling a function with too few or too many arguments raises TypeError (unless the missing ones have defaults).",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "watch out",
+          "term": "Forgetting the brackets",
+          "text": "greet without () does not call the function; it just refers to the function object. Always call with greet().",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        }
+      ]
+    },
+    {
+      "topicId": "u6",
+      "points": [
+        {
+          "kind": "definition",
+          "term": "Data structure",
+          "text": "A way of storing many values under one name. Python's four main built-in ones are list, tuple, dictionary and set.",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "definition",
+          "term": "List",
+          "text": "Written in square brackets, e.g. [1, 2, 3]. Ordered, changeable (mutable), allows duplicates and mixed types.",
+          "code": "",
+          "source": "Unit 2 - Variables and Data Types (continued)"
+        },
+        {
+          "kind": "definition",
+          "term": "Tuple",
+          "text": "Written in round brackets, e.g. (4, 5). Ordered but cannot be changed (immutable).",
+          "code": "",
+          "source": "Unit 2 - Variables and Data Types (continued)"
+        },
+        {
+          "kind": "definition",
+          "term": "Dictionary",
+          "text": "Stores key: value pairs in curly braces, e.g. {\"name\": \"Bob\", \"age\": 30}. Values are looked up by key, not by position.",
+          "code": "",
+          "source": "Unit 2 - Variables and Data Types (continued)"
+        },
+        {
+          "kind": "definition",
+          "term": "Set",
+          "text": "Stores unique values in curly braces, e.g. {1, 2, 3}. Duplicates are removed automatically and there is no index.",
+          "code": "",
+          "source": "Unit 2 - Variables and Data Types (continued)"
+        },
+        {
+          "kind": "definition",
+          "term": "Mutable vs immutable",
+          "text": "Mutable objects can be changed after creation (list, dict, set). Immutable ones cannot (tuple, str, int, float).",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "definition",
+          "term": "Slicing",
+          "text": "seq[start:stop:step] takes part of a list, tuple or string; start is included, stop is excluded.",
+          "code": "",
+          "source": "Unit 2 - Variables and Data Types (continued)"
+        },
+        {
+          "kind": "key fact",
+          "term": "List indexing",
+          "text": "Indexes start at 0 and -1 is the last item. Prints Green then Blue.",
+          "code": "items = [\"Red\", \"Green\", \"Blue\"]\nprint(items[1])\nprint(items[-1])",
+          "source": "Unit 2 - Variables and Data Types (continued)"
+        },
+        {
+          "kind": "key fact",
+          "term": "Changing a list item",
+          "text": "Lists are mutable, so you can assign to an index. Prints ['Yellow', 'Green', 'Blue'].",
+          "code": "colors = [\"Red\", \"Green\", \"Blue\"]\ncolors[0] = \"Yellow\"\nprint(colors)",
+          "source": "Unit 2 - Variables and Data Types (continued)"
+        },
+        {
+          "kind": "key fact",
+          "term": "Membership with in",
+          "text": "in works on lists, tuples, sets, strings and dictionary keys. \"admin\" in (\"admin\", \"user\") is True.",
+          "code": "",
+          "source": "Unit 2 - Variables and Data Types (continued)"
+        },
+        {
+          "kind": "code",
+          "term": "List methods",
+          "text": "append adds to the end, insert(i, x) adds at a position, remove(x) deletes the first match, pop(i) removes and returns. Prints [1, 2, 3, 4, 5], [1, 3, 4, 5], [1, 4, 5] 3.",
+          "code": "nums = [1, 3, 4]\nnums.insert(1, 2)\nnums.append(5)\nprint(nums)\nnums.remove(2)\nprint(nums)\npopped = nums.pop(1)\nprint(nums, popped)",
+          "source": "Unit 2 - Variables and Data Types (continued)"
+        },
+        {
+          "kind": "code",
+          "term": "List slicing",
+          "text": "Prints [20, 30], [10, 20, 30], [40, 50].",
+          "code": "nums = [10, 20, 30, 40, 50]\nprint(nums[1:3])\nprint(nums[:3])\nprint(nums[-2:])",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "code",
+          "term": "Sorting and list functions",
+          "text": "sort() orders the list in place; len, sum, max, min work on number lists. Prints [1, 2, 3, 4] then 4 10 4 1.",
+          "code": "vals = [4, 1, 3, 2]\nvals.sort()\nprint(vals)\nprint(len(vals), sum(vals), max(vals), min(vals))",
+          "source": "Unit 2 - Variables and Data Types (continued)"
+        },
+        {
+          "kind": "code",
+          "term": "Tuple essentials",
+          "text": "Prints Alice, 4, 12 45, then <class 'tuple'>. Unpacking puts each item in its own variable.",
+          "code": "info = (\"Alice\", 25, \"Engineer\")\nprint(info[0])\nprint(len((10, 20, 30, 40)))\nx, y = (12, 45)\nprint(x, y)\nprint(type((42,)))",
+          "source": "Unit 2 - Variables and Data Types (continued)"
+        },
+        {
+          "kind": "code",
+          "term": "Tuple methods",
+          "text": "count gives how many times a value appears, index gives its first position. Prints 3 then 1.",
+          "code": "vals = (1, 2, 3, 2, 2)\nprint(vals.count(2))\nprint((\"A\", \"B\", \"C\").index(\"B\"))",
+          "source": "Unit 2 - Variables and Data Types (continued)"
+        },
+        {
+          "kind": "code",
+          "term": "Dictionary access and update",
+          "text": "Look up by key, change an existing key, add a new key. Prints Ford then {'brand': 'Ford', 'year': 2021, 'colour': 'red'}.",
+          "code": "car = {\"brand\": \"Ford\", \"year\": 2020}\nprint(car[\"brand\"])\ncar[\"year\"] = 2021\ncar[\"colour\"] = \"red\"\nprint(car)",
+          "source": "Unit 2 - Variables and Data Types (continued)"
+        },
+        {
+          "kind": "code",
+          "term": "Dictionary safe lookups",
+          "text": "in checks keys; get() returns a default instead of crashing; del removes a pair. Prints True, Not Found, {'item': 'pen'}.",
+          "code": "data = {\"id\": 101}\nprint(\"id\" in data)\nprint(data.get(\"b\", \"Not Found\"))\nbag = {\"item\": \"pen\", \"color\": \"blue\"}\ndel bag[\"color\"]\nprint(bag)",
+          "source": "Unit 2 - Variables and Data Types (continued)"
+        },
+        {
+          "kind": "code",
+          "term": "keys, values, items",
+          "text": "Prints ['x', 'y'], [10, 20], [('x', 10), ('y', 20)].",
+          "code": "info = {\"x\": 10, \"y\": 20}\nprint(list(info.keys()))\nprint(list(info.values()))\nprint(list(info.items()))",
+          "source": "Unit 2 - Variables and Data Types (continued)"
+        },
+        {
+          "kind": "code",
+          "term": "Looping over a dictionary",
+          "text": "A for loop over a dict gives its keys; use .items() for key and value together. Prints x 10 then y 20.",
+          "code": "info = {\"x\": 10, \"y\": 20}\nfor key, value in info.items():\n    print(key, value)",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "code",
+          "term": "Set operations",
+          "text": "Prints {1, 2, 3, 4} (duplicate 3 dropped), {2, 3}, {1, 2, 3, 4}, {1, 2}.",
+          "code": "print({1, 2, 3, 3, 4})\ns1 = {1, 2, 3}\ns2 = {2, 3, 4}\nprint(s1.intersection(s2))\nprint(s1.union(s2))\nprint(s1.difference({3, 4}))",
+          "source": "Unit 2 - Variables and Data Types (continued)"
+        },
+        {
+          "kind": "code",
+          "term": "Removing duplicates",
+          "text": "Converting a list to a set drops repeats; sorted() turns it back into an ordered list. Prints [1, 2, 3].",
+          "code": "dups = [1, 2, 2, 3, 3, 3]\nprint(sorted(set(dups)))",
+          "source": "Unit 2 - Variables and Data Types (continued)"
+        },
+        {
+          "kind": "code",
+          "term": "Nested structures",
+          "text": "Chain the lookups from left to right: list index, then key, then index. Prints admin.",
+          "code": "data = [{\"id\": 1, \"tags\": [\"admin\"]}, {\"id\": 2, \"tags\": [\"user\"]}]\nprint(data[0][\"tags\"][0])",
+          "source": "Unit 2 - Variables and Data Types (continued)"
+        },
+        {
+          "kind": "compare",
+          "term": "List vs tuple vs dict vs set",
+          "text": "List [ ]: ordered, mutable, duplicates OK. Tuple ( ): ordered, immutable. Dict {k: v}: lookup by unique key, mutable. Set { }: unique items, unordered, no index.",
+          "code": "",
+          "source": "Unit 2 - Variables and Data Types (continued)"
+        },
+        {
+          "kind": "compare",
+          "term": "append vs insert",
+          "text": "append(x) always adds at the end. insert(i, x) puts x at position i and shifts the rest right.",
+          "code": "",
+          "source": "Unit 2 - Variables and Data Types (continued)"
+        },
+        {
+          "kind": "compare",
+          "term": "remove vs pop vs del",
+          "text": "remove(x) deletes by value; pop(i) deletes by index and returns the item (last item if no index); del list[i] or del dict[key] deletes without returning.",
+          "code": "",
+          "source": "Unit 2 - Variables and Data Types (continued)"
+        },
+        {
+          "kind": "compare",
+          "term": "sort() vs sorted()",
+          "text": "list.sort() changes the list itself and returns None. sorted(list) returns a new sorted list and leaves the original alone.",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "compare",
+          "term": "dict[key] vs dict.get(key)",
+          "text": "dict[key] raises KeyError if the key is missing; dict.get(key, default) returns the default (or None) instead.",
+          "code": "",
+          "source": "Unit 2 - Variables and Data Types (continued)"
+        },
+        {
+          "kind": "watch out",
+          "term": "Single-item tuple needs a comma",
+          "text": "(42) is just the int 42; (42,) is a tuple. Prints <class 'int'> then <class 'tuple'>.",
+          "code": "print(type((42)))\nprint(type((42,)))",
+          "source": "Unit 2 - Variables and Data Types (continued)"
+        },
+        {
+          "kind": "watch out",
+          "term": "Tuples cannot be changed",
+          "text": "point[0] = 9 on a tuple raises TypeError. Convert to a list if it must change.",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "watch out",
+          "term": "b = a does not copy a list",
+          "text": "Both names point to the same list, so changing one changes the other. Use a.copy() for a real copy. Prints [1, 2, 3, 4].",
+          "code": "a = [1, 2, 3]\nb = a\nb.append(4)\nprint(a)",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "watch out",
+          "term": "sort() returns None",
+          "text": "Writing nums = nums.sort() loses the list, because sort() returns None. Prints None.",
+          "code": "nums = [3, 1, 2]\nnums = nums.sort()\nprint(nums)",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "watch out",
+          "term": "{} is an empty dictionary",
+          "text": "{} makes an empty dict, not a set. Use set() for an empty set. Prints <class 'dict'> then <class 'set'>.",
+          "code": "print(type({}))\nprint(type(set()))",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "watch out",
+          "term": "Index out of range",
+          "text": "A list of 3 items has indexes 0, 1, 2; items[3] raises IndexError. Sets have no index at all (TypeError).",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        }
+      ]
+    }
+  ]
+}

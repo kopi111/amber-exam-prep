@@ -1,0 +1,772 @@
+AI ENGINEERING FOUNDATIONS
+
+
+
+
+The Numbers Behind
+Language Models
+
+Learned Weights, Quantization and Multilingual AI
+
+
+School: Amber National AI Lab
+Lecturer/Presenter: Mr. Solomon Jones
+Course: Associates Degree in Artificial Intelligence
+
+
+AMBER NATIONAL AI LAB                                  01
+LEARNING OUTCOMES
+
+
+
+The questions behind the terminology
+
+Learned numbers         What does training actually change?
+
+
+
+Numerical               How does a model turn numbers into readable text?
+language
+
+
+Quantization            What changes when we use fewer bits?
+
+
+
+Other languages         How does the same machinery handle different writing
+                        systems?
+
+
+
+AMBER NATIONAL AI LAB                                                          02
+MODEL FOUNDATIONS
+
+
+
+An LLM combines values with a calculation structure
+
+
+Learned numerical values                 Architecture
+
+Weights and other parameters store the   The architecture specifies the layers and
+values training adjusted.                operations that use those values.
+
+Most are organised into matrices and     The tokenizer provides the interface
+other tensors.                           between text and token IDs.
+
+
+
+
+AMBER NATIONAL AI LAB                                                           03
+NUMERICAL STRUCTURE
+
+
+
+A matrix is a table of numbers
+
+
+  0.12                  −0.47      0.83                  Vector: a list of numbers
+
+                                                         Matrix: rows and columns
+  0.61                  0.05       −0.22
+                                                         Tensor: the broader numerical
+                                                         array
+  −0.18                 0.74       0.39
+
+
+
+Illustrative values. No cell is labelled “Paris” or “French grammar”.
+
+AMBER NATIONAL AI LAB                                                                04
+TRAINING INTUITION
+
+
+
+A small example of learned parameters
+
+
+Predicted price = w₁ × size + w₂ × bedrooms + b
+
+
+
+   w₁                   How size affects the prediction
+
+   w₂                   How bedroom count affects the prediction
+
+   b                    A baseline adjustment, called the intercept or bias
+
+
+AMBER NATIONAL AI LAB                                                         05
+SYSTEM MAP
+
+
+
+Training adjusts the numbers
+
+  Predict                                                 Use the current parameters to make a
+                                                          prediction.
+
+
+
+  Compare                                                 Measure the difference between prediction and
+                                                          target.
+
+
+
+  Adjust                                                  An optimisation method changes parameters to
+                                                          reduce loss.
+
+
+
+  Repeat                                                  Repeat across training examples to find useful
+                                                          parameter values.
+
+
+“Learned” means training found useful numerical values.
+
+AMBER NATIONAL AI LAB                                                                                      06
+DEFINITION AND EXPLANATION
+
+
+
+Learned weights in an LLM
+
+TECHNICAL DEFINITION                              ANALOGY
+
+
+Weights are trained numerical parameters that     A mixing desk has many
+influence how the network transforms token        controls. Changing their
+                                                  settings changes the resulting
+representations and predicts subsequent tokens.   sound.
+                                                  EXAMPLE
+
+IN PLAIN ENGLISH                                  Qwen uses billions of learned
+                                                  parameters when it processes
+Training adjusts the model’s numerical            your prompt.
+settings so its predictions become more           WHY IT MATTERS
+useful.
+                                                  A parameter is part of a
+                                                  calculation. Its value is not a
+                                                  readable sentence or an
+                                                  isolated fact.
+
+
+AMBER NATIONAL AI LAB                                                           07
+INPUT REPRESENTATION
+
+
+
+Text enters through a tokenizer
+
+“The capital of France is”
+
+
+  The                   capital           of                   France                is
+
+
+
+   101                  220                341                  502                  640
+
+
+Illustrative pieces and IDs. A different tokenizer may split the text differently.
+
+AMBER NATIONAL AI LAB                                                                      08
+EMBEDDING LOOKUP
+
+
+
+A token ID selects an embedding vector
+
+
+  Token ID                Embedding lookup                   Numerical
+  502                                                        vector
+
+
+
+
+  [0.12, −0.47, 0.83, 0.05]
+
+
+The ID identifies the token. The vector gives the model a numerical
+representation to calculate with.
+
+AMBER NATIONAL AI LAB                                                    09
+SYSTEM MAP
+
+
+
+Transformer layers calculate with context
+
+  Input vectors                                                Embeddings provide numerical representations
+                                                               of tokens.
+
+
+
+  Attention and other                                          The network combines information across the
+                                                               available context.
+  operations
+
+
+  Contextual representations                                   Each layer transforms the temporary values
+                                                               using learned weights.
+
+
+
+  Output scores                                                The model scores candidate next tokens in its
+                                                               vocabulary.
+
+
+Weights persist across ordinary requests. Temporary activations change with the input.
+
+AMBER NATIONAL AI LAB                                                                                          10
+OUTPUT SELECTION
+
+
+
+Scores become next-token probabilities
+
+Prompt: “The capital of France is”
+
+
+                80
+                                                                              A generation rule selects
+                                                                              a token.
+
+                                                                              Selection can use the
+                                                                              highest probability or
+                                                                              sampling.
+                                                           15
+
+                                   5
+
+               Paris              Lyon                 Other tokens
+
+
+
+
+Hypothetical probabilities for illustration only. These are not model measurements.
+
+AMBER NATIONAL AI LAB                                                                                  11
+CLASSROOM QUESTION
+
+
+
+A student’s question about token selection
+
+
+so can i tell students that in searching for the capital of
+paris what the system really does is find the token id with
+the highest probability of it matching the input token and
+then returns the response?
+
+
+
+
+AMBER NATIONAL AI LAB                                    12
+EXACT EXPLANATION
+
+
+
+What the model actually predicts
+
+Almost—but I would adjust two parts: say “the capital of France”, and explain that
+the model predicts the next token based on the entire available context, rather
+than finding a token that matches an input token.
+
+
+
+You can tell students:
+
+When you ask ‘What is the capital of France?’, the model converts your
+question into tokens and uses its learned numerical patterns to calculate
+probabilities for possible next tokens. It selects a token, adds it to the
+answer, and repeats this process. The tokenizer then converts those
+token IDs into readable text.
+
+
+
+AMBER NATIONAL AI LAB                                                           13
+EXACT EXPLANATION
+
+
+
+Highest probability and repeated generation
+
+
+The model does not always choose the highest-probability token.
+Depending on its settings, it can sample from several likely
+tokens. Also, an answer such as “The capital of France is Paris”
+requires several token-generation steps.
+
+
+
+
+AMBER NATIONAL AI LAB                                         14
+CLASSROOM QUESTION
+
+
+
+A student’s question about languages
+
+
+But how does it know that the token id that represent
+paris should display the english word paris or something
+else in another language? doesnt that mean there is some
+language translater there somewhere?
+
+
+
+
+AMBER NATIONAL AI LAB                                 15
+EXACT EXPLANATION
+
+
+
+How does a number become the word
+“Paris”?
+The tokenizer has a defined vocabulary that associates token IDs with text pieces.
+Think of it as an index:
+
+
+Illustrative token ID*       Associated text
+
+502                          Paris
+
+803                          パリ — Japanese for Paris
+
+904                          巴黎 — Chinese for Paris
+
+
+*These IDs are invented for illustration. Actual IDs and token boundaries depend on the tokenizer;
+these names may consist of multiple tokens.
+
+
+AMBER NATIONAL AI LAB                                                                         16
+EXACT EXPLANATION
+
+
+
+The tokenizer’s decoder
+
+
+When the model produces an ID associated with Paris, the
+tokenizer’s decoder converts that ID into its corresponding text. It
+does not decide which language to use—it follows the vocabulary
+mapping.
+
+
+
+
+AMBER NATIONAL AI LAB                                            17
+EXACT EXPLANATION
+
+
+
+How the model chooses language tokens
+
+
+The model determines which language’s tokens to generate. During
+training, a multilingual model encounters examples connecting
+questions, concepts and answers across languages. The language
+of the prompt, the instructions and the conversation context
+influence the probabilities.
+
+
+
+
+AMBER NATIONAL AI LAB                                         18
+EXACT EXPLANATION
+
+
+
+For example: prompts and suitable answers
+
+For example:
+
+Prompt                                                A suitable answer
+
+
+“What is the capital of France?”                      “Paris.”
+
+
+“フランスの首都はどこですか？”                                      “パリです。”
+
+
+“What is the capital of France? Answer in Chinese.”   “巴黎。”
+
+
+
+
+AMBER NATIONAL AI LAB                                                     19
+EXACT EXPLANATION
+
+
+
+Does this require a separate translator?
+
+
+There does not need to be a separate language translator inside
+this process. A multilingual model can generate the requested
+language directly using its learned weights. Some applications do
+add a separate translation step, but that is an application design
+choice.
+
+
+
+
+AMBER NATIONAL AI LAB                                                20
+EXACT EXPLANATION
+
+
+
+Decoding and translation
+
+A useful classroom distinction is:
+
+
+“The model predicts which tokens to produce. The
+tokenizer converts those tokens into text. Converting
+token IDs into text is decoding; changing English into
+Japanese is translation.”
+
+
+
+
+AMBER NATIONAL AI LAB                                21
+SYSTEM MAP
+
+
+
+Generation repeats until it stops
+
+  Select a token                                               Choose the next token using the generation
+                                                               rule.
+
+
+
+  Extend the sequence                                          Add the selected token to the available context.
+
+
+
+
+  Calculate again                                              Use the weights to score the next token.
+
+
+
+
+  Decode and display                                           Convert output IDs into text, often streaming as
+                                                               generation continues.
+
+
+Stop when an end token, token limit or another stopping condition applies.
+
+AMBER NATIONAL AI LAB                                                                                         22
+NUMERICAL DISTINCTIONS
+
+
+
+Five different kinds of numerical values
+
+Item                     Role
+
+
+Token ID                 Identifier in a tokenizer vocabulary
+
+
+Embedding vector         Learned numerical representation selected by a token ID
+
+
+Weight                   Parameter used in the model’s calculations
+
+
+Activation               Temporary value calculated for this input
+
+
+Output probability       Likelihood assigned to a candidate next token
+
+
+
+
+AMBER NATIONAL AI LAB                                                              23
+KNOWLEDGE IN WEIGHTS
+
+
+
+How learned patterns support an answer
+
+Distributed patterns               Limits of the analogy
+
+Many weights and calculations      Weights do not form a literal database of
+contribute to producing “Paris”.   sentences.
+
+No single parameter acts as the    Models may memorise some material,
+complete “Paris fact”.             yet still produce plausible errors.
+
+
+
+
+AMBER NATIONAL AI LAB                                                   24
+DEFINITION AND EXPLANATION
+
+
+
+What quantization changes
+
+TECHNICAL DEFINITION                                  ANALOGY
+
+
+Quantization maps numerical values to a               A coarse ruler cannot
+representation with fewer available levels or lower   distinguish every
+                                                      measurement a fine ruler can.
+precision, often reducing weight storage and memory
+use.                                                  EXAMPLE
+
+IN PLAIN ENGLISH                                      A local model may use mostly
+                                                      4-bit weight codes instead of
+The model stores its learned numbers                  16-bit floating-point storage.
+using coarser numerical settings.                     WHY IT MATTERS
+
+                                                      Smaller representations can fit
+                                                      limited hardware. Changed
+                                                      calculations may affect answer
+                                                      quality.
+
+
+AMBER NATIONAL AI LAB                                                             25
+QUANTIZATION
+
+
+
+A numerical illustration of reduced precision
+
+Original value             Nearby coarse value                                Change
+
+
+
+
+0.12743                    0.125                                              −0.00243
+
+
+
+
+0.53861                    0.500                                              −0.03861
+
+
+
+
+0.91420                    0.875                                              −0.03920
+
+
+
+
+Teaching example only. A coarse representation changes the stored numerical values.
+
+AMBER NATIONAL AI LAB                                                                    26
+BITS AND LEVELS
+
+
+
+Four bits provide sixteen possible codes
+
+2⁴ = 16 possible codes
+
+0000                    0001   0010          0011
+                                                                  Code + scaling information
+0100                    0101   0110          0111                 The quantization scheme
+                                                                  determines the
+1000                    1001   1010          1011                 represented value.
+1100                    1101   1110          1111
+
+
+Q4_K_M also uses higher precision for selected tensors and includes encoding overhead.
+
+AMBER NATIONAL AI LAB                                                                       27
+PRACTICAL TRADEOFFS
+
+
+
+Quantization saves space across billions of weights
+
+
+Storage                 Fewer bits per weight can substantially shrink model files.
+
+
+
+Memory                  Smaller weight representations can reduce memory
+                        requirements.
+
+
+Quality                 Coarser values may change predictions and task
+                        performance.
+
+
+Speed                   Results depend on kernels, hardware and memory
+                        movement. Lower-bit does not always run faster.
+
+
+
+AMBER NATIONAL AI LAB                                                                 28
+MULTILINGUAL AI
+
+
+
+Multilingual models use the same numerical process
+
+
+Encoding                A matching tokenizer encodes text from supported writing
+                        systems.
+
+
+Training                Examples from different languages shape the model’s
+                        learned parameters.
+
+
+Calculation             The network processes numerical representations with shared
+                        model weights.
+
+
+Output                  Selected token IDs decode into text in the requested
+                        language.
+
+
+
+AMBER NATIONAL AI LAB                                                              29
+MULTILINGUAL EXAMPLE
+
+
+
+One question in four languages
+
+English                 The capital of France is                        Paris
+
+
+French                  La capitale de la France est                    Paris
+
+
+Japanese                フランスの首都は                                        パリ
+
+
+Chinese                 法国的首都是                                          巴黎
+
+
+
+Different token sequences enter the same kind of numerical machinery.
+AMBER NATIONAL AI LAB                                                           30
+MULTILINGUAL LIMITS
+
+
+
+Language ability depends on training and tokenization
+
+
+Coverage                The tokenizer needs a way to represent the language’s text.
+
+
+
+Experience              Training data and training methods affect what the model
+                        learns.
+
+
+Token budget            Comparable messages can use different token counts across
+                        languages.
+
+
+Evaluation              Test the language and task you actually need. Multilingual
+                        support does not mean equal accuracy.
+
+
+
+AMBER NATIONAL AI LAB                                                                31
+KNOWLEDGE CHECK
+
+
+
+Knowledge check
+
+01            Does each learned weight represent one English word?
+
+
+
+02            What changes when a trained model is quantized?
+
+
+
+03            Does a multilingual LLM have to translate every prompt into
+              English?
+
+
+
+
+AMBER NATIONAL AI LAB                                                       32
+SYSTEM MAP
+
+
+
+The complete numerical journey
+
+  Text and tokenizer                                         Encode the prompt as token IDs.
+
+
+
+
+  Embeddings and transformer                                 Use learned values to calculate contextual
+                                                             representations.
+  layers
+
+
+  Scores and token selection                                 Calculate next-token probabilities and select a
+                                                             token.
+
+
+
+  Repeated generation and                                    Extend the context and turn output IDs into
+                                                             readable language.
+  decoding
+
+Quantization changes how selected numerical values are stored and used.
+
+AMBER NATIONAL AI LAB                                                                                          33
+CLOSING
+
+
+
+A precise explanation for your students
+
+
+An LLM is a numerical system trained on
+language.
+
+Its learned weights help it calculate which tokens are likely to come next.
+
+A tokenizer converts our text into numerical input and turns generated
+token IDs back into readable language.
+
+
+
+Convenience should support understanding, not replace it.
+AMBER NATIONAL AI LAB                                                     34
+REFERENCES
+
+
+
+Authoritative references
+
+Tokens and              Hugging Face Transformers documentation
+generation              Tokenizer, generation strategies and language modelling
+
+
+Numerical layers        PyTorch documentation
+                        Linear layers and embedding tables
+
+
+Quantization            llama.cpp documentation
+                        Tensor encoding schemes and quantization implementation
+
+
+Multilingual models     Qwen3 model documentation and technical report
+
+
+
+
+AMBER NATIONAL AI LAB                                                             35
+

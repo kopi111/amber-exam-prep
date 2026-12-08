@@ -1,0 +1,4108 @@
+{
+ "id": "python",
+ "name": "Python Programming",
+ "examDate": "2026-12-08",
+ "examTime": "9:00 AM – 12:00 PM",
+ "topics": [
+  {
+   "id": "u1",
+   "name": "Unit 1 – Introduction to Programming",
+   "notes": [
+    "Programming is the process of writing clear instructions that tell a computer what to do. Like telling a friend how to make a Jamaican breakfast, every step must be spelled out.",
+    "Python is a high-level, general-purpose language. High-level means its statements are close to human language, and the interpreter translates them for the computer.",
+    "Most simple programs follow the IPO model: Input, Processing, and Output. For a shop bill, the prices are the input, adding them is the processing, and the total is the output.",
+    "Good programmers do not start by typing code. They first ask what information is needed, what must be done with it, and what result should be shown.",
+    "An algorithm is a planned sequence of steps for solving a problem. It must be clear, in a logical order, and it must finish after a limited number of steps.",
+    "A flowchart is a picture of an algorithm. An oval marks start and stop, a parallelogram marks input or output, a rectangle marks a process, and a diamond marks a decision.",
+    "Arrows in a flowchart show the direction in which the solution flows from one step to the next.",
+    "Pseudocode sits between plain English and real code. It must be clear to another person but does not need to follow Python rules, and an arrow pointing left means store a value.",
+    "The print function displays text, numbers, variables and the results of calculations. Values separated by commas are printed with one space between them.",
+    "The input function makes the program wait for the user and always returns what was typed as text, called a string.",
+    "Because input returns text, wrap it in int for whole numbers or float for decimal numbers before doing arithmetic. Adding two input values without conversion joins them, so twelve and eight become one hundred and twenty eight.",
+    "Python runs statements one after another from top to bottom. This is called sequence.",
+    "A comment starts with the hash symbol. Python ignores comments; they explain the code to people.",
+    "Python uses indentation, the spaces at the start of a line, to show which statements belong to a block. A missing indent after a colon causes an IndentationError.",
+    "Python is case-sensitive, so print with a capital P is not the built-in print function. Text without quotation marks is treated as a variable name and causes a NameError.",
+    "An f-string has the letter f before the opening quote and puts variables inside curly braces. Colon point two f inside the braces shows a number to two decimal places.",
+    "The backslash n escape sequence starts a new line inside a string, and an empty print call prints a blank line.",
+    "Python scripts are saved with the dot p y extension. In the interactive shell, shown by three greater-than signs, an expression's value is displayed straight away.",
+    "When debugging, read the error message, find the line it names, check spelling and punctuation, and test with known values whose answers you already know."
+   ],
+   "examples": [
+    {
+     "title": "Your first program and sequence",
+     "code": "print(\"Hello, Jamaica!\")\nprint(\"Welcome to Python Programming\")\nprint(10 + 5)",
+     "output": "Hello, Jamaica!\nWelcome to Python Programming\n15",
+     "explanation": "Python runs the three print lines in order from top to bottom. Text in quotation marks is shown exactly as typed, while ten plus five is calculated first, so fifteen is shown."
+    },
+    {
+     "title": "Input, processing and output: a shop bill",
+     "code": "# Input\nbread = 250\nmilk = 300\njuice = 175\n# Processing\ntotal = bread + milk + juice\n# Output\nprint(\"Total bill = $\", total)",
+     "output": "Total bill = $ 725",
+     "explanation": "This follows the IPO model. The three prices are the input, adding them is the processing, and the print line is the output. In a real program the prices would come from input, for example typing two fifty, three hundred and one seventy five. Lines starting with a hash symbol are comments that Python ignores."
+    },
+    {
+     "title": "From algorithm to code: student average",
+     "code": "mark1 = 85\nmark2 = 78\nmark3 = 82\naverage = (mark1 + mark2 + mark3) / 3\nprint(f\"Average: {average:.2f}\")",
+     "output": "Average: 81.67",
+     "explanation": "The algorithm is: start, read three marks, add them, divide by three, display the average, stop. Each step becomes one or two lines of code. The brackets make Python add before dividing, and colon point two f shows two decimal places, so eighty one point six seven is printed."
+    },
+    {
+     "title": "Why input needs int or float",
+     "code": "a = \"12\"\nb = \"8\"\nprint(a + b)\nprint(int(a) + int(b))",
+     "output": "128\n20",
+     "explanation": "input always returns text, which is what a and b represent here, as if the user typed twelve and eight. Adding two strings joins them, giving one two eight. Converting with int first gives the real sum, twenty."
+    },
+    {
+     "title": "Quotient and remainder",
+     "code": "minutes = 135\nhours = minutes // 60\nremaining = minutes % 60\nprint(\"Hours:\", hours)\nprint(\"Remaining minutes:\", remaining)",
+     "output": "Hours: 2\nRemaining minutes: 15",
+     "explanation": "Double slash is floor division, which gives the whole number of hours, two. The percent sign gives the remainder, fifteen minutes."
+    },
+    {
+     "title": "Largest of three numbers",
+     "code": "a, b, c = 4, 9, 7\nlargest = a\nif b > largest:\n    largest = b\nif c > largest:\n    largest = c\nprint(\"Largest:\", largest)",
+     "output": "Largest: 9",
+     "explanation": "This is the past-paper algorithm in Python. largest starts as the first number, and each other number replaces it only if it is bigger. Nine beats four, seven does not beat nine, so nine is printed."
+    },
+    {
+     "title": "A neat report with f-strings and newlines",
+     "code": "name = \"Andre\"\nmark = 85\nprint(f\"STUDENT REPORT\\nName: {name}\\nMark: {mark}\")",
+     "output": "STUDENT REPORT\nName: Andre\nMark: 85",
+     "explanation": "The f before the quote lets Python replace the names in curly braces with their values. Each backslash n starts a new line, so one print produces three lines."
+    }
+   ]
+  },
+  {
+   "id": "u2",
+   "name": "Unit 2 – Variables, Data Types & Operators",
+   "notes": [
+    "A variable is a name that refers to a value, like a labelled cubbyhole. The single equals sign assigns the value on the right to the name on the left.",
+    "A variable can be reassigned while the program runs, and the newest value replaces the old one from that point on.",
+    "Variable names may contain letters, digits and underscores, but cannot start with a digit, contain spaces, or be a keyword such as if. Names are case-sensitive, so grade and Grade are different.",
+    "Python style uses snake case, lowercase words joined by underscores, such as average underscore grade. Constants such as a tax rate are written in capital letters by convention, because Python has no constant keyword.",
+    "The four basic data types are str for text, int for whole numbers, float for numbers with a decimal point, and bool for True or False. The type function tells you which one a value is.",
+    "A number inside quotation marks is a string, not a number. The word True in quotes is also a string, while True without quotes is a Boolean.",
+    "The int function converts text or a float to a whole number by dropping the decimal part, so nine point nine nine becomes nine. The float function makes a decimal number, and str turns a number into text.",
+    "The arithmetic operators are plus, minus, star for multiply and slash for divide. Division with a single slash always gives a float, so ten divided by five is two point zero.",
+    "Double slash is floor division, which keeps only the whole part, and the percent sign is modulus, which gives the remainder. Twenty nine floor divided by five is five, and the remainder is four.",
+    "Double star means power, so two double star five is thirty two. Multiplication and division happen before addition and subtraction unless brackets say otherwise.",
+    "Shortcut operators update a variable: plus equals adds to it and times equals multiplies it.",
+    "A string is a sequence of characters, and indexing starts at zero. Negative indexes count from the end, so index minus one is the last character.",
+    "The len function counts every character in a string, including spaces. A slice from zero to four gives the characters at positions zero, one, two and three.",
+    "Plus joins strings, called concatenation, and star repeats them. You cannot join a string and a number with plus without converting the number using str.",
+    "Strings are immutable, so you cannot change one character by index. Methods such as upper, lower, strip, replace and split return new strings or lists.",
+    "The comparison operators are double equals, not equals, greater than, less than, greater than or equal, and less than or equal. Each produces True or False.",
+    "A single equals sign stores a value, while a double equals sign compares two values.",
+    "The logical operator and is True only when both sides are True, or is True when at least one side is True, and not reverses a Boolean value.",
+    "Empty strings and the number zero count as False when converted with bool, while any non-empty string, even the text zero, counts as True."
+   ],
+   "examples": [
+    {
+     "title": "The four basic data types",
+     "code": "name = \"Aaliyah Brown\"\nattendance = 58\naverage_grade = 49.0\nat_risk = True\nprint(type(name), type(attendance))\nprint(type(average_grade), type(at_risk))",
+     "output": "<class 'str'> <class 'int'>\n<class 'float'> <class 'bool'>",
+     "explanation": "Text in quotes is a string, a whole number is an int, a number with a decimal point is a float, and True or False is a bool. The type function reports each one."
+    },
+    {
+     "title": "Type conversion",
+     "code": "price = float(\"250.50\")\nqty = int(\"3\")\nprint(price * qty)\nprint(int(9.99))\nprint(\"Age is \" + str(19))",
+     "output": "751.5\n9\nAge is 19",
+     "explanation": "float and int turn text into numbers so arithmetic works, giving seven fifty one point five. int of nine point nine nine cuts off the decimal and gives nine. str turns a number into text so it can be joined to another string."
+    },
+    {
+     "title": "Arithmetic operators",
+     "code": "print(10 / 4)\nprint(10 // 4)\nprint(10 % 4)\nprint(2 ** 5)\nprint(2 + 3 * 4)",
+     "output": "2.5\n2\n2\n32\n14",
+     "explanation": "Single slash is true division, giving two point five. Double slash is floor division, two, and percent is the remainder, also two. Double star is power, thirty two. Multiplication happens before addition, so the last line is fourteen."
+    },
+    {
+     "title": "String indexing and slicing",
+     "code": "word = \"JAMAICA\"\nprint(word[0], word[2], word[-1])\nprint(len(word))\nprint(word[0:3])",
+     "output": "J M A\n7\nJAM",
+     "explanation": "Indexes start at zero, so index zero is J and index two is M. Minus one is the last letter, A. len counts seven characters, and the slice from zero to three gives J A M."
+    },
+    {
+     "title": "Useful string methods",
+     "code": "town = \"  ocho rios  \"\nclean = town.strip()\nprint(clean.upper())\nprint(\"ackee,saltfish\".split(\",\"))",
+     "output": "OCHO RIOS\n['ackee', 'saltfish']",
+     "explanation": "strip removes the spaces at both ends, and upper turns the letters into capitals. split cuts a string at each comma and returns a list."
+    },
+    {
+     "title": "Comparison and logical operators",
+     "code": "attendance = 58\ngrade = 49\nprint(attendance < 60, grade >= 60)\nprint(attendance < 60 or grade < 50)\nprint(not grade < 50)",
+     "output": "True False\nTrue\nFalse",
+     "explanation": "Each comparison gives True or False. or is True when at least one side is True, and not reverses the result. Remember that a single equals sign stores a value and a double equals sign compares."
+    },
+    {
+     "title": "Constants and updating variables",
+     "code": "GCT_RATE = 0.15\nprice = 1000\ntotal = price + price * GCT_RATE\nprint(total)\ncount = 5\ncount += 1\nprint(count)",
+     "output": "1150.0\n6",
+     "explanation": "A name in capitals, like G C T underscore RATE, shows a value that should not change. plus equals adds to the current value of a variable, so count goes from five to six."
+    }
+   ]
+  },
+  {
+   "id": "u3",
+   "name": "Unit 3 – Decision Structures",
+   "notes": [
+    "A decision structure lets a program choose what to do based on a condition that is either True or False. Decisions belong to the selection part of program control.",
+    "The three forms of program control are sequence, which runs statements in order, selection, which chooses with if, elif and else, and iteration, which repeats with for and while.",
+    "An if statement runs its indented block only when the condition is True. The if line must end with a colon, and an else is not required.",
+    "An if else structure chooses between two paths. When the condition is False, the else block runs instead.",
+    "Use if, elif, else when there are more than two possible outcomes. Python checks each condition from the top and runs only the first block whose condition is True.",
+    "Order matters in an elif chain. Check the highest threshold or the most serious rule first, otherwise a broader condition will catch the value too early.",
+    "In the Smart Classroom Alert System, a student is CRITICAL if attendance is below sixty or the grade is below fifty, WARNING if attendance is below seventy five or the grade is below sixty, and SAFE otherwise.",
+    "Two separate if statements are tested independently, so both can run. An elif is only tested when every earlier condition was False.",
+    "A nested if is an if inside another if. Use it when a second decision only makes sense after the first condition is True, such as checking for a distinction only after a pass.",
+    "The same decision can often be written with nested ifs or with the and operator. Combining conditions usually needs less indentation.",
+    "In Discrete Mathematics, p and q is called conjunction and is True only when both are True. In the truth table only one of the four rows is True.",
+    "p or q is called disjunction and is True when at least one is True. It is False only when both p and q are False.",
+    "not p is called negation and simply reverses the value, turning True into False and False into True.",
+    "When mixing operators, use brackets to make the meaning clear, for example p and q in brackets, or r.",
+    "Boundary values matter. Mark greater than or equal to fifty includes fifty, but mark greater than fifty does not.",
+    "Using a single equals sign inside an if condition is a syntax error; comparisons need a double equals sign.",
+    "Text typed with input must be converted with int before comparing it with a number, otherwise Python raises a TypeError.",
+    "Calling lower on a typed answer lets yes, Yes and YES all match the same lowercase test.",
+    "A Boolean variable can be used directly as a condition, so if eligible colon works without writing equals equals True."
+   ],
+   "examples": [
+    {
+     "title": "A simple if statement",
+     "code": "number = 7\nif number > 0:\n    print(\"The number is positive.\")\nprint(\"Check complete.\")",
+     "output": "The number is positive.\nCheck complete.",
+     "explanation": "The condition number greater than zero is True, so the indented line runs. The last line is not indented, so it runs whether the condition is True or False."
+    },
+    {
+     "title": "if else: adult or child",
+     "code": "age = 16\nif age >= 18:\n    print(\"You are an Adult.\")\nelse:\n    print(\"You are a child.\")",
+     "output": "You are a child.",
+     "explanation": "An if else chooses between two paths. Sixteen is not at least eighteen, so the else block runs."
+    },
+    {
+     "title": "if elif else: grade classification",
+     "code": "mark = 75\nif mark >= 80:\n    print(\"Grade A\")\nelif mark >= 70:\n    print(\"Grade B\")\nelif mark >= 60:\n    print(\"Grade C\")\nelse:\n    print(\"Grade F\")",
+     "output": "Grade B",
+     "explanation": "Python checks from the top and runs only the first True block. Seventy five fails the eighty test but passes the seventy test, so Grade B is printed and the rest are skipped."
+    },
+    {
+     "title": "Nested condition: pass and distinction",
+     "code": "mark = 82\nif mark >= 50:\n    if mark >= 75:\n        print(\"Distinction\")\n    else:\n        print(\"Pass\")\nelse:\n    print(\"Fail\")",
+     "output": "Distinction",
+     "explanation": "The inner question about a distinction is only asked after the student has passed. Eighty two passes both tests, so Distinction is printed."
+    },
+    {
+     "title": "The Smart Classroom Alert System",
+     "code": "att, grade = 73, 58\nif att < 60 or grade < 50:\n    status = \"CRITICAL\"\nelif att < 75 or grade < 60:\n    status = \"WARNING\"\nelse:\n    status = \"SAFE\"\nprint(f\"Sasha Williams: {status}\")",
+     "output": "Sasha Williams: WARNING",
+     "explanation": "The most serious rule, CRITICAL, is checked first. Sasha's seventy three and fifty eight are not below sixty and fifty, but seventy three is below seventy five, so she is WARNING."
+    },
+    {
+     "title": "Logical operators: and, or, not",
+     "code": "age = 20\nhas_license = True\nhas_id = False\nprint(age >= 18 and has_license)\nprint(has_id or has_license)\nprint(not has_id)",
+     "output": "True\nTrue\nTrue",
+     "explanation": "and needs both sides True, or needs at least one, and not reverses a value. These match conjunction, disjunction and negation in Discrete Mathematics."
+    },
+    {
+     "title": "Truth table for and",
+     "code": "for p in [True, False]:\n    for q in [True, False]:\n        print(p, q, p and q)",
+     "output": "True True True\nTrue False False\nFalse True False\nFalse False False",
+     "explanation": "The loops print all four combinations of p and q. Only the first row, where both are True, gives True. A Python program evaluates one of these rows at a time with real values."
+    }
+   ]
+  },
+  {
+   "id": "u4",
+   "name": "Unit 4 – Iteration Structures",
+   "notes": [
+    "Iteration means repeating a block of code. Python has two loops: the for loop and the while loop.",
+    "A for loop repeats once for each item in a sequence, such as a list, a string, or a range of numbers.",
+    "The range function with arguments one and six gives one, two, three, four and five. The stop value is never included.",
+    "Range with one argument starts at zero, so range of three gives zero, one and two. A third argument is the step, so range zero to ten in steps of three gives zero, three, six and nine.",
+    "A negative step counts down, so range from five to zero with step minus one gives five, four, three, two, one.",
+    "A while loop repeats as long as its condition is True. It suits situations where you do not know in advance how many repetitions are needed, such as asking for a PIN until it is correct.",
+    "If the condition of a while loop never becomes False, the loop never ends. This infinite loop usually happens when you forget to update the counter inside the loop.",
+    "If a while condition is False at the start, the loop body does not run at all.",
+    "A sentinel value, such as zero, tells a loop to stop reading input. The sentinel itself is not processed.",
+    "An accumulator is a variable, often called total, that starts at zero and has each value added to it inside the loop. A counter starts at zero and goes up by one each time something is found.",
+    "For a product such as a factorial, the accumulator must start at one, not zero.",
+    "The break statement ends the loop immediately. The continue statement skips the rest of the current pass and moves on to the next one.",
+    "In nested loops, the inner loop runs completely for every pass of the outer loop. Three outer passes with four inner passes give twelve runs of the inner body.",
+    "A break inside an inner loop only leaves that inner loop; the outer loop carries on.",
+    "A trace table records the value of each variable after every step or pass, so you can predict the output by hand.",
+    "Common loop patterns include summing a list, counting matches, finding the largest value by comparing each item with the current largest, and printing patterns such as rows of stars.",
+    "Using range of len of a list gives the index of each item, so you can print the position and the value together.",
+    "To print values on one line, pass end equals empty quotes to print so it does not move to a new line.",
+    "After a for loop finishes, the loop variable keeps the last value it was given."
+   ],
+   "examples": [
+    {
+     "title": "A for loop with range",
+     "code": "for number in range(1, 6):\n    print(number, end=\" \")\nprint()\nprint(list(range(0, 10, 3)))",
+     "output": "1 2 3 4 5 \n[0, 3, 6, 9]",
+     "explanation": "range of one to six gives one to five, because the stop value is never included. end equals a space keeps the numbers on one line. With a step of three, range gives zero, three, six and nine."
+    },
+    {
+     "title": "A while loop with a counter",
+     "code": "count = 1\nwhile count <= 3:\n    print(\"Student\", count)\n    count = count + 1\nprint(\"Done\")",
+     "output": "Student 1\nStudent 2\nStudent 3\nDone",
+     "explanation": "The loop repeats while count is at most three. Increasing count inside the loop is essential; without it the condition never becomes False and the loop runs forever."
+    },
+    {
+     "title": "Accumulator: total and average",
+     "code": "prices = [250, 175, 300]\ntotal = 0\nfor price in prices:\n    total = total + price\nprint(\"Total:\", total)\nprint(\"Average:\", total / len(prices))",
+     "output": "Total: 725\nAverage: 241.66666666666666",
+     "explanation": "total starts at zero and each price is added in turn, giving seven twenty five. Dividing by the number of prices gives the average, two hundred forty one point six repeating."
+    },
+    {
+     "title": "break and continue",
+     "code": "for seat in range(1, 8):\n    if seat == 3:\n        continue\n    if seat == 6:\n        break\n    print(seat)",
+     "output": "1\n2\n4\n5",
+     "explanation": "continue skips seat three and moves to the next seat. break stops the whole loop when seat six is reached, so only one, two, four and five are printed."
+    },
+    {
+     "title": "Nested loops: a star pattern",
+     "code": "for row in range(1, 4):\n    line = \"\"\n    for col in range(row):\n        line = line + \"*\"\n    print(line)",
+     "output": "*\n**\n***",
+     "explanation": "For every pass of the outer loop, the inner loop runs completely. Row one adds one star, row two adds two, and row three adds three."
+    },
+    {
+     "title": "Sentinel loop: add prices until zero",
+     "code": "typed = [500, 250, 0]\ntotal = 0\ni = 0\nwhile typed[i] != 0:\n    total = total + typed[i]\n    i = i + 1\nprint(\"Bill:\", total)",
+     "output": "Bill: 750",
+     "explanation": "This copies a cashier typing five hundred, two fifty and then zero to finish. The loop stops at the sentinel value zero, which is not added, so the bill is seven fifty."
+    },
+    {
+     "title": "Trace table: digits of a number",
+     "code": "n = 472\ntotal = 0\nwhile n > 0:\n    total = total + n % 10\n    n = n // 10\n    print(n, total)",
+     "output": "47 2\n4 9\n0 13",
+     "explanation": "Each line of output is one row of a trace table. The last digit is taken with percent ten and removed with double slash ten. n goes forty seven, four, zero while total goes two, nine, thirteen."
+    }
+   ]
+  },
+  {
+   "id": "u5",
+   "name": "Unit 5 – Functions & Modular Programming",
+   "notes": [
+    "A function is a named block of code that performs one task. You define it with the keyword def, the function name, brackets with any parameters, and a colon.",
+    "Defining a function does not run it. The code inside only runs when the function is called by writing its name followed by brackets.",
+    "A function must be defined before the line that calls it, because Python runs from top to bottom. Calling it too early gives a NameError.",
+    "Parameters are the names listed in the function definition. Arguments are the actual values passed in when the function is called.",
+    "Arguments are matched to parameters by position, unless you use keyword arguments such as name equals Andre, which are matched by name.",
+    "A parameter can have a default value, such as quantity equals one, which is used when the caller leaves that argument out. Missing an argument with no default causes a TypeError.",
+    "The return statement sends a value back to the caller and ends the function immediately. A function can return two values separated by a comma, which arrive as a tuple.",
+    "A function with no return statement gives back the special value None. Printing inside a function is not the same as returning a value.",
+    "A returned value can be stored in a variable, printed, or used directly inside a larger expression.",
+    "A variable created inside a function is local. It exists only while the function runs and cannot be used outside it.",
+    "A variable created outside all functions is global. Assigning to the same name inside a function creates a new local variable unless you use the global keyword.",
+    "Changing a parameter inside a function does not change the caller's variable, but changing a list passed in, for example with append, does change the original list.",
+    "Built-in functions come with Python, such as print, input, len, int, float, str, max, min, sum, abs, round and type. User-defined functions are the ones you write with def.",
+    "Modules such as math provide extra functions. After import math, math dot sqrt of sixteen returns four point zero.",
+    "Functions can call other functions, which lets you build a solution from small, well-tested parts.",
+    "Modular design means splitting a program into functions, each with one job, such as getting input, calculating, and printing a report. This makes code easier to read, test, fix and reuse.",
+    "Many programs put the main steps in a function called main and call main on the last line to start the program.",
+    "Give functions clear verb names, such as calculate average or print receipt, so their purpose is obvious."
+   ],
+   "examples": [
+    {
+     "title": "Defining and calling a function",
+     "code": "def greet(name):\n    print(\"Welcome,\", name)\n\ngreet(\"Shanice\")\ngreet(\"Kemar\")",
+     "output": "Welcome, Shanice\nWelcome, Kemar",
+     "explanation": "def creates the function with one parameter, name. Nothing runs until the function is called. Each call passes a different argument, so the function greets two students."
+    },
+    {
+     "title": "Returning a value",
+     "code": "def area(length, width):\n    return length * width\n\ngarden = area(12, 8)\nprint(\"Garden area:\", garden)\nprint(\"Two gardens:\", area(12, 8) * 2)",
+     "output": "Garden area: 96\nTwo gardens: 192",
+     "explanation": "return sends the answer back to the caller, where it can be stored or used in a larger calculation. A function without return gives back None."
+    },
+    {
+     "title": "Default and keyword arguments",
+     "code": "def bill(price, qty=1):\n    return price * qty\n\nprint(bill(250))\nprint(bill(250, 3))\nprint(bill(qty=2, price=400))",
+     "output": "250\n750\n800",
+     "explanation": "qty has a default value of one, used when it is left out. Keyword arguments are matched by name, so their order does not matter."
+    },
+    {
+     "title": "Local and global scope",
+     "code": "rate = 0.15\ndef add_gct(price):\n    tax = price * rate\n    return price + tax\n\nprint(add_gct(1000))",
+     "output": "1150.0",
+     "explanation": "rate is a global variable and can be read inside the function. tax is local: it exists only while add G C T runs and cannot be used outside it."
+    },
+    {
+     "title": "Returning more than one value",
+     "code": "def stats(marks):\n    total = sum(marks)\n    return total, total / len(marks)\n\nt, avg = stats([70, 80, 90])\nprint(t, avg)",
+     "output": "240 80.0",
+     "explanation": "Two values separated by a comma are returned together as a tuple and unpacked into t and avg. sum and len are built-in functions; stats is user-defined."
+    },
+    {
+     "title": "Modular design with main",
+     "code": "def get_marks():\n    return [85, 78, 82]\n\ndef average(marks):\n    return sum(marks) / len(marks)\n\ndef main():\n    print(f\"Average: {average(get_marks()):.1f}\")\n\nmain()",
+     "output": "Average: 81.7",
+     "explanation": "Each function does one job: one supplies the marks, one calculates, and main ties them together. Calling main on the last line starts the program."
+    },
+    {
+     "title": "Using a module",
+     "code": "import math\nprint(math.sqrt(16))\nprint(round(math.pi, 2))\nprint(max(4, 9, 2), len(\"Jamaica\"))",
+     "output": "4.0\n3.14\n9 7",
+     "explanation": "import math gives access to extra functions such as square root and the value of pi. round, max and len are built-in functions that need no import."
+    }
+   ]
+  },
+  {
+   "id": "u6",
+   "name": "Unit 6 – Python Data Structures",
+   "notes": [
+    "Python has four main built-in data structures: lists, tuples, dictionaries and sets. Choosing the right one depends on whether the data must change, keep its order, allow duplicates, or be looked up by a key.",
+    "A list is written in square brackets. It is ordered, can be changed, and allows duplicate values.",
+    "List items are accessed by index starting at zero, and index minus one gives the last item. A slice from one to three gives the items at positions one and two.",
+    "Append adds an item to the end of a list, insert places an item at a given position, remove deletes the first matching value, and pop removes and returns the item at a position.",
+    "Sort arranges a list in ascending order in place. Len, sum, max and min work on lists of numbers.",
+    "Writing b equals a does not copy a list. Both names refer to the same list, so a change through one name shows up through the other.",
+    "A tuple is written in round brackets and is ordered but cannot be changed. Trying to assign to a tuple item causes a TypeError.",
+    "A single-item tuple needs a trailing comma, such as forty two comma in brackets. Forty two in brackets without the comma is just an integer.",
+    "Tuples suit fixed data such as map coordinates. They can be unpacked into separate variables, and they have count and index methods.",
+    "A dictionary stores key and value pairs in curly braces, such as brand colon Toyota. Values are looked up by key, not by position.",
+    "Looking up a missing key with square brackets raises a KeyError. The get method returns a default value instead, such as Not Found.",
+    "Assigning to a key updates its value if the key exists, or adds a new pair if it does not. The del statement removes a pair.",
+    "The in operator on a dictionary checks keys only, not values. The keys, values and items methods give the keys, the values, or the pairs.",
+    "Looping over dictionary items lets you unpack each key and value, for example to print a menu of items and prices.",
+    "A dictionary with the get method is a common way to count things, such as votes, starting each new key at zero.",
+    "A set is written in curly braces and keeps only unique values, so duplicates are removed automatically. Converting a list to a set is a quick way to remove repeats.",
+    "Sets are unordered, so they cannot be indexed. Add inserts an item and remove deletes one.",
+    "Intersection gives the items found in both sets, union combines both sets without duplicates, and difference gives items in the first set but not the second.",
+    "Use a list for an ordered collection that changes, a tuple for fixed values, a dictionary for lookups by a unique key such as a TRN, and a set for unique items such as parishes visited."
+   ],
+   "examples": [
+    {
+     "title": "List basics",
+     "code": "parishes = [\"Kingston\", \"St. Andrew\"]\nparishes.append(\"St. Ann\")\nparishes.insert(0, \"Portland\")\nprint(parishes)\nprint(parishes[1], parishes[-1], len(parishes))",
+     "output": "['Portland', 'Kingston', 'St. Andrew', 'St. Ann']\nKingston St. Ann 4",
+     "explanation": "append adds to the end and insert adds at a position. Index one is the second item, minus one is the last item, and len counts four parishes."
+    },
+    {
+     "title": "Removing and sorting list items",
+     "code": "scores = [45, 91, 60, 72]\nscores.remove(60)\nlast = scores.pop()\nscores.sort()\nprint(scores, last)",
+     "output": "[45, 91] 72",
+     "explanation": "remove deletes a value, pop removes and returns the last item, and sort arranges the rest in ascending order."
+    },
+    {
+     "title": "Tuples for fixed data",
+     "code": "office = (18.0179, -76.8099)\nlat, lon = office\nprint(lat, lon)\nprint(len(office), type(office))",
+     "output": "18.0179 -76.8099\n2 <class 'tuple'>",
+     "explanation": "A tuple keeps values in order but cannot be changed, which suits fixed coordinates. It can be unpacked into separate variables."
+    },
+    {
+     "title": "Dictionary lookups and updates",
+     "code": "prices = {\"patty\": 250, \"coco bread\": 120}\nprices[\"juice\"] = 200\nprices[\"patty\"] = 300\nprint(prices[\"patty\"])\nprint(prices.get(\"bun\", \"Not Found\"))",
+     "output": "300\nNot Found",
+     "explanation": "Assigning to a new key adds a pair and assigning to an existing key updates it. get returns a default instead of raising a KeyError when the key is missing."
+    },
+    {
+     "title": "Looping through a dictionary",
+     "code": "prices = {\"patty\": 250, \"coco bread\": 120, \"juice\": 200}\nfor item, cost in prices.items():\n    print(f\"{item}: ${cost}\")\nprint(\"Items:\", len(prices))",
+     "output": "patty: $250\ncoco bread: $120\njuice: $200\nItems: 3",
+     "explanation": "items gives each key and value pair, which the loop unpacks into item and cost. len counts the number of keys."
+    },
+    {
+     "title": "Sets remove duplicates",
+     "code": "football = {1, 2, 3, 3}\ncricket = {3, 4}\nprint(football)\nprint(football.union(cricket))\nprint(football.intersection(cricket))",
+     "output": "{1, 2, 3}\n{1, 2, 3, 4}\n{3}",
+     "explanation": "The duplicate three is stored only once. union combines both sets, and intersection keeps only the shared value three."
+    },
+    {
+     "title": "Counting votes with a dictionary",
+     "code": "votes = [\"A\", \"B\", \"A\", \"A\"]\ncount = {}\nfor v in votes:\n    count[v] = count.get(v, 0) + 1\nprint(count)",
+     "output": "{'A': 3, 'B': 1}",
+     "explanation": "get returns zero for a new candidate, then one is added for each vote. A dictionary is the right structure here because each candidate is a unique key with a count as its value."
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "py-001",
+   "topic": "u1",
+   "scenario": "Marlon is drawing a flowchart for a canteen app at his college in Mandeville. One step asks whether the customer has enough money before the sale goes through.",
+   "question": "Which flowchart symbol should he use for that step?",
+   "code": "money = 200\nprice = 250\nif money >= price:\n    print(\"Sale complete\")\nelse:\n    print(\"Not enough money\")",
+   "options": [
+    "Rectangle",
+    "Parallelogram",
+    "Oval",
+    "Diamond"
+   ],
+   "answer": 3,
+   "explanation": "A yes-or-no question is a decision, and decisions use the diamond. The rectangle is for a process step such as a calculation.",
+   "walkthrough": [
+    "The first line stores the customer's money, two hundred dollars, and the second stores the price.",
+    "The if line asks a yes or no question: is money greater than or equal to price?",
+    "In a flowchart, that question is drawn as a diamond with a Yes arrow and a No arrow.",
+    "Here two hundred is not at least two hundred and fifty, so the No path runs and Not enough money is printed."
+   ]
+  },
+  {
+   "id": "py-002",
+   "topic": "u1",
+   "scenario": "Tanisha's flowchart for a rectangle-area program must show the step where the user types in the length and the width.",
+   "question": "Which flowchart symbol represents the step where the length and width are typed in?",
+   "code": "length = float(input(\"Enter length: \"))\nwidth = float(input(\"Enter width: \"))\narea = length * width\nprint(\"Area =\", area)",
+   "options": [
+    "Parallelogram",
+    "Oval",
+    "Diamond",
+    "Rectangle"
+   ],
+   "answer": 0,
+   "explanation": "Input and output steps use the parallelogram. The rectangle is reserved for processing such as area equals length times width.",
+   "walkthrough": [
+    "The first two lines use input to read the length and the width typed by the user, here twelve and eight.",
+    "In a flowchart, reading these values is drawn as a parallelogram, the input and output shape.",
+    "The third line multiplies them, which is a process step drawn as a rectangle.",
+    "The print line shows Area equals ninety six point zero, another parallelogram step."
+   ]
+  },
+  {
+   "id": "py-003",
+   "topic": "u1",
+   "scenario": "A lecturer at a Kingston college reviews a student's flowchart and notices the START and STOP labels are drawn in rectangles.",
+   "question": "Which symbol should START and STOP use?",
+   "code": "length = 12\nwidth = 5\narea = length * width\nprint(\"Area:\", area)",
+   "options": [
+    "Parallelogram (input/output)",
+    "Arrow (flow line)",
+    "Oval (terminator)",
+    "Diamond (decision)"
+   ],
+   "answer": 2,
+   "explanation": "Start and stop are terminators, drawn as ovals. Arrows only show the direction of flow between symbols.",
+   "walkthrough": [
+    "This program matches a flowchart that begins at START and finishes at STOP.",
+    "The two assignments and the multiplication are process steps, drawn as rectangles.",
+    "The print line is an output step, drawn as a parallelogram.",
+    "The START and STOP terminators around the whole program are drawn as ovals."
+   ]
+  },
+  {
+   "id": "py-004",
+   "topic": "u1",
+   "scenario": "In a flowchart for a student average program, Kemar must show the step that adds three marks and divides the total by 3.",
+   "question": "Which symbol fits this step?",
+   "code": "m1, m2, m3 = 70, 80, 90\naverage = (m1 + m2 + m3) / 3\nprint(\"Average:\", average)",
+   "options": [
+    "Oval",
+    "Diamond",
+    "Rectangle",
+    "Parallelogram"
+   ],
+   "answer": 2,
+   "explanation": "Calculations are processing steps and use the rectangle. The parallelogram is only for reading input or displaying output.",
+   "walkthrough": [
+    "The first line stores the three marks: seventy, eighty and ninety.",
+    "The second line adds the marks and divides by three. This calculation is the process step, drawn as a rectangle.",
+    "The last line displays Average colon eighty point zero, which is an output step drawn as a parallelogram."
+   ]
+  },
+  {
+   "id": "py-005",
+   "topic": "u1",
+   "scenario": "A Spanish Town grocery wants a program that reads the prices of three items, adds them, and shows the bill. Andre is writing the IPO chart before coding.",
+   "question": "Which item belongs in the Processing row?",
+   "code": "price1 = 250\nprice2 = 175\nprice3 = 300\ntotal = price1 + price2 + price3\nprint(\"Total bill:\", total)",
+   "options": [
+    "Adding the three prices together",
+    "The total bill shown on screen",
+    "The three item prices",
+    "The cashier who types the prices"
+   ],
+   "answer": 0,
+   "explanation": "Processing is the work the program does with the input. The prices are the input and the displayed total is the output.",
+   "walkthrough": [
+    "The three price lines are the input: two fifty, one seventy five and three hundred.",
+    "The total line adds the prices together. That addition is the processing.",
+    "The print line shows Total bill seven hundred and twenty five, which is the output."
+   ]
+  },
+  {
+   "id": "py-006",
+   "topic": "u1",
+   "scenario": "Shanice wrote an algorithm whose last step says 'Go back to step 2' with no condition, so the steps repeat forever and never reach Stop. Her lecturer shows a corrected Python version.",
+   "question": "Which characteristic of a good algorithm does this break?",
+   "code": "count = 0\nwhile count < 3:\n    print(\"Read a mark\")\n    count = count + 1\nprint(\"Stop\")",
+   "options": [
+    "Input: it must accept at least one value",
+    "Finiteness: it must end after a limited number of steps",
+    "Readability: it must use simple words",
+    "Generality: it must work for many problems"
+   ],
+   "answer": 1,
+   "explanation": "An algorithm must terminate after a finite number of steps. Repeating forever with no exit breaks finiteness, even if each step is clear.",
+   "walkthrough": [
+    "This corrected version uses a counter that starts at zero.",
+    "The while line repeats only while count is less than three, and count goes up by one on every pass.",
+    "After three passes the condition becomes False, the loop ends, and Stop is printed.",
+    "Shanice's version had no such exit, so it never finished, which breaks finiteness."
+   ]
+  },
+  {
+   "id": "py-007",
+   "topic": "u1",
+   "scenario": "Javier tests the difference between text and numbers during his first lab at a Montego Bay college.",
+   "question": "What does this program print?",
+   "code": "print(\"10 + 25\")\nprint(10 + 25)",
+   "options": [
+    "10 + 25 | 10 + 25",
+    "35 | 35",
+    "10 + 25 | 35",
+    "35 | 10 + 25"
+   ],
+   "answer": 2,
+   "explanation": "Text in quotation marks is printed exactly as written, while the unquoted expression is calculated first. So the first line shows the text and the second shows 35. In the options, a vertical bar separates lines of output.",
+   "walkthrough": [
+    "The first print has quotation marks around ten plus twenty five, so it is a string and is shown exactly as typed.",
+    "The second print has no quotation marks, so Python first calculates ten plus twenty five, which is thirty five.",
+    "Each print starts a new line, so the output is the text on one line and thirty five on the next."
+   ]
+  },
+  {
+   "id": "py-008",
+   "topic": "u1",
+   "scenario": "A student calculator in Ocho Rios asks for two numbers. The user types 12 and then 8.",
+   "question": "What does the program print?",
+   "code": "a = input(\"First number: \")\nb = input(\"Second number: \")\nprint(a + b)",
+   "options": [
+    "128",
+    "12 8",
+    "20",
+    "20.0"
+   ],
+   "answer": 0,
+   "explanation": "input() returns text, so a + b joins the two strings into 128. Converting with int() or float() would be needed to get 20.",
+   "walkthrough": [
+    "The first input line waits for the user and stores the text one two in a.",
+    "The second input line stores the text eight in b.",
+    "Because both values are strings, the plus sign joins them instead of adding.",
+    "So the program prints one two eight, written as one hundred and twenty eight."
+   ]
+  },
+  {
+   "id": "py-009",
+   "topic": "u1",
+   "scenario": "Rushane's program crashes with a TypeError on the second line when the user enters 19.",
+   "question": "Which change fixes the program?",
+   "code": "age = input(\"Enter your age: \")\nprint(age + 1)",
+   "options": [
+    "age = int(input(\"Enter your age: \"))",
+    "print(age + \"1\")",
+    "age = input(int(\"Enter your age: \"))",
+    "print(int(age) + \"1\")"
+   ],
+   "answer": 0,
+   "explanation": "Wrapping input() in int() converts the typed text to a whole number before adding 1. Putting int() inside input() tries to convert the prompt itself and fails.",
+   "walkthrough": [
+    "The first line reads the age, but input always gives back text, so age holds the string one nine.",
+    "The second line tries to add the number one to that string.",
+    "Python cannot add a string and an integer, so it stops with a TypeError.",
+    "Wrapping the input call in int turns the text into the number nineteen, and then age plus one gives twenty."
+   ]
+  },
+  {
+   "id": "py-010",
+   "topic": "u1",
+   "scenario": "Kadian wants to leave a note in her garden-area program explaining what the formula does, without Python trying to run the note.",
+   "question": "Which line is a valid Python comment to put above this code?",
+   "code": "length = 12\nwidth = 8\narea = length * width\nprint(\"Area =\", area)",
+   "options": [
+    "# Calculate the area of the school garden",
+    "// Calculate the area of the school garden",
+    "<!-- Calculate the area of the school garden -->",
+    "/* Calculate the area of the school garden */"
+   ],
+   "answer": 0,
+   "explanation": "Python comments begin with the hash symbol. The double slash and slash-star forms belong to languages such as Java and C.",
+   "walkthrough": [
+    "These four lines calculate and print the area of a garden that is twelve by eight.",
+    "A comment above them would explain the purpose of the code to a human reader.",
+    "In Python a comment starts with the hash symbol, and Python ignores the rest of that line.",
+    "Double slashes and slash star are comment styles from other languages and would cause an error here."
+   ]
+  },
+  {
+   "id": "py-011",
+   "topic": "u1",
+   "scenario": "Damion displays a student's name using print with a comma between the label and the variable.",
+   "question": "What does this program print?",
+   "code": "name = \"Andre\"\nprint(\"Name:\", name)",
+   "options": [
+    "Name: Andre",
+    "Name:Andre",
+    "Name: name",
+    "\"Name:\" Andre"
+   ],
+   "answer": 0,
+   "explanation": "print() places one space between values separated by commas. The variable name is replaced by its stored value, Andre.",
+   "walkthrough": [
+    "The first line stores the text Andre in the variable name.",
+    "The print line has two values separated by a comma: the label Name colon and the variable.",
+    "print puts one space between the values and replaces name with its value, so it shows Name colon space Andre."
+   ]
+  },
+  {
+   "id": "py-012",
+   "topic": "u1",
+   "scenario": "Tyrese typed Print(\"Hello\") in his first program and Python reported that the name Print is not defined.",
+   "question": "What is the best explanation?",
+   "code": "Print(\"Hello\")",
+   "options": [
+    "Python is case-sensitive, so Print is not the built-in print function",
+    "The line needs a semicolon at the end",
+    "Print only works after an input() statement",
+    "The text Hello needs single quotes instead of double quotes"
+   ],
+   "answer": 0,
+   "explanation": "Python treats Print and print as different names. Only lowercase print is the built-in output function, so the capital P causes a NameError.",
+   "walkthrough": [
+    "The only line calls Print with a capital P.",
+    "Python is case-sensitive, so it looks for something called Print, which does not exist.",
+    "It stops with a NameError. Changing it to lowercase print fixes the program."
+   ]
+  },
+  {
+   "id": "py-013",
+   "topic": "u1",
+   "scenario": "Alicia wrote print(Hello) intending to display the word Hello, but the program stops with an error.",
+   "question": "Which error does Python raise?",
+   "code": "print(Hello)",
+   "options": [
+    "SyntaxError, because print needs a colon",
+    "TypeError, because Hello is a number",
+    "NameError, because Hello without quotes is treated as a variable name",
+    "No error; it prints Hello"
+   ],
+   "answer": 2,
+   "explanation": "Without quotation marks Python looks for a variable called Hello, which does not exist. Text must be enclosed in quotes to be a string.",
+   "walkthrough": [
+    "The line passes Hello to print without quotation marks.",
+    "Without quotes Python treats Hello as the name of a variable.",
+    "No variable called Hello was created, so Python raises a NameError. Writing it in quotes makes it a string."
+   ]
+  },
+  {
+   "id": "py-014",
+   "topic": "u1",
+   "scenario": "A student wrote this and Python refused to run it.",
+   "question": "Which error will Python report?",
+   "code": "age = 19\nif age >= 18:\nprint(\"You are an adult\")",
+   "options": [
+    "ValueError, because 18 is too small",
+    "NameError, because age is not defined",
+    "TypeError, because 19 is a number",
+    "IndentationError, because the print line must be indented under the if"
+   ],
+   "answer": 3,
+   "explanation": "Python uses indentation to mark which statements belong to the if block. A statement after the colon that is not indented triggers an IndentationError.",
+   "walkthrough": [
+    "The first line stores nineteen in age.",
+    "The if line ends with a colon, so Python expects the next line to be indented.",
+    "The print line starts at the left edge, so Python cannot tell it belongs to the if.",
+    "Python refuses to run the program and reports an IndentationError."
+   ]
+  },
+  {
+   "id": "py-015",
+   "topic": "u1",
+   "scenario": "In class pseudocode, the lecturer wrote: sum ← first + second.",
+   "question": "What does the arrow mean in this pseudocode line?",
+   "code": "first = 5\nsecond = 7\nsum_value = first + second\nprint(sum_value)",
+   "options": [
+    "Read sum from the keyboard",
+    "Print sum on the screen",
+    "Check whether sum is greater than first + second",
+    "Store the result of first + second in sum"
+   ],
+   "answer": 3,
+   "explanation": "The left arrow in pseudocode means assignment, like the equals sign in Python. It does not compare or display anything.",
+   "walkthrough": [
+    "This is the Python version of the pseudocode line sum gets first plus second.",
+    "first and second are given the values five and seven.",
+    "The third line adds them and stores twelve in sum value, which is what the left arrow means in pseudocode.",
+    "The print line shows twelve."
+   ]
+  },
+  {
+   "id": "py-016",
+   "topic": "u1",
+   "scenario": "For the past-paper question 'find the largest of three numbers', Brianna's algorithm reads a, b and c and then sets largest to a.",
+   "question": "This partial program prints 4, which is wrong. What is the correct next step?",
+   "code": "a, b, c = 4, 9, 7\nlargest = a\n# next step goes here\nprint(largest)",
+   "options": [
+    "Set largest to c without comparing",
+    "Add a, b and c and divide by 3",
+    "Display largest and stop",
+    "If b is greater than largest, set largest to b"
+   ],
+   "answer": 3,
+   "explanation": "Each remaining number must be compared with the current largest and replace it when bigger. Displaying immediately would always print a, even when b or c is larger.",
+   "walkthrough": [
+    "The first line stores four, nine and seven in a, b and c.",
+    "largest starts as a, which is four.",
+    "Nothing has compared b or c yet, so printing now would show four, which is wrong.",
+    "The next step must ask whether b is greater than largest, and if so store b in largest."
+   ]
+  },
+  {
+   "id": "py-017",
+   "topic": "u1",
+   "scenario": "A weather display in Kingston converts a Celsius reading into Fahrenheit.",
+   "question": "What does this program print?",
+   "code": "celsius = 30\nfahrenheit = (celsius * 9/5) + 32\nprint(fahrenheit)",
+   "options": [
+    "54.0",
+    "86.0",
+    "86.5",
+    "86"
+   ],
+   "answer": 1,
+   "explanation": "30 times 9 divided by 5 is 54.0, a float because of the division, and adding 32 gives 86.0. The decimal point appears because the / operator always produces a float.",
+   "walkthrough": [
+    "celsius is set to thirty.",
+    "Thirty times nine is two hundred and seventy, and dividing by five gives fifty four point zero, a float because of the single slash.",
+    "Adding thirty two gives eighty six point zero, which is printed."
+   ]
+  },
+  {
+   "id": "py-018",
+   "topic": "u1",
+   "scenario": "A bus company in May Pen packs 29 passengers into minibuses that each hold 5 people.",
+   "question": "What does this program print?",
+   "code": "number = 29\nprint(number // 5, number % 5)",
+   "options": [
+    "5 4",
+    "5.8 4",
+    "4 5",
+    "6 4"
+   ],
+   "answer": 0,
+   "explanation": "Floor division // gives the whole number of full buses, 5, and modulus % gives the 4 passengers left over.",
+   "walkthrough": [
+    "number is set to twenty nine.",
+    "Twenty nine double slash five is floor division, which gives the whole number five.",
+    "Twenty nine percent five is the remainder, four.",
+    "print shows both values with a space between them: five four."
+   ]
+  },
+  {
+   "id": "py-019",
+   "topic": "u1",
+   "scenario": "A study timer app converts 135 minutes into hours and minutes.",
+   "question": "What does this program print?",
+   "code": "minutes = 135\nprint(minutes // 60, \"h\", minutes % 60, \"m\")",
+   "options": [
+    "2 h 75 m",
+    "135 h 0 m",
+    "2.25 h 15 m",
+    "2 h 15 m"
+   ],
+   "answer": 3,
+   "explanation": "135 floor-divided by 60 is 2 whole hours and the remainder is 15 minutes. print() separates each value with a space.",
+   "walkthrough": [
+    "minutes is set to one hundred and thirty five.",
+    "One thirty five double slash sixty gives two whole hours.",
+    "One thirty five percent sixty gives the fifteen minutes left over.",
+    "print joins all four values with spaces, so it shows two h fifteen m."
+   ]
+  },
+  {
+   "id": "py-020",
+   "topic": "u1",
+   "scenario": "Andre's report card program must show his average of 245 divided by 3 to two decimal places.",
+   "question": "What does this program print?",
+   "code": "average = 245 / 3\nprint(f\"Average: {average:.2f}\")",
+   "options": [
+    "Average: 81.67",
+    "Average: 81.666666666666",
+    "Average: 82",
+    "Average: 81.66"
+   ],
+   "answer": 0,
+   "explanation": "The format :.2f rounds the value to two decimal places, so 81.666 becomes 81.67. It changes only how the number is displayed.",
+   "walkthrough": [
+    "The first line divides two hundred and forty five by three, giving eighty one point six six six and so on.",
+    "The f-string puts the average inside curly braces with colon point two f.",
+    "That format rounds the display to two decimal places, so the output is Average colon eighty one point six seven."
+   ]
+  },
+  {
+   "id": "py-021",
+   "topic": "u1",
+   "scenario": "Kimberly forgot something in her report line and the output looks wrong.",
+   "question": "What is printed?",
+   "code": "name = \"Aaliyah Brown\"\nprint(\"Student: {name}\")",
+   "options": [
+    "Student: {name}",
+    "Student: name",
+    "Student: Aaliyah Brown",
+    "An error message"
+   ],
+   "answer": 0,
+   "explanation": "Without the letter f before the quote, the braces are ordinary text and are printed exactly as typed. Adding f would insert Aaliyah Brown.",
+   "walkthrough": [
+    "The first line stores Aaliyah Brown in name.",
+    "The print line has curly braces but no letter f before the opening quote.",
+    "Without the f, Python treats the braces as normal characters, so it prints Student colon, then name in curly braces, exactly as typed."
+   ]
+  },
+  {
+   "id": "py-022",
+   "topic": "u1",
+   "scenario": "Devon wants one print statement to show a heading and a name on separate lines.",
+   "question": "What does this program print?",
+   "code": "print(\"STUDENT REPORT\\nName: Devon\")",
+   "options": [
+    "STUDENT REPORT/nName: Devon",
+    "STUDENT REPORT Name: Devon",
+    "STUDENT REPORT\\nName: Devon",
+    "STUDENT REPORT | Name: Devon"
+   ],
+   "answer": 3,
+   "explanation": "The backslash n escape sequence starts a new line inside the string. It is not displayed as characters. In the options, a vertical bar separates lines of output.",
+   "walkthrough": [
+    "There is a single print statement with one string.",
+    "Inside the string, backslash n is the newline escape sequence.",
+    "Python prints STUDENT REPORT, moves to a new line at the backslash n, and then prints Name colon Devon."
+   ]
+  },
+  {
+   "id": "py-023",
+   "topic": "u1",
+   "scenario": "In a Student Information program, the lecturer placed print() with nothing inside the brackets just before the heading line.",
+   "question": "What does that empty print() do?",
+   "code": "print(\"Name: Shanice\")\nprint()\nprint(\"Age: 19\")",
+   "options": [
+    "It prints the word None",
+    "It repeats the previous line",
+    "It prints a blank line",
+    "It causes a SyntaxError"
+   ],
+   "answer": 2,
+   "explanation": "Calling print() with no arguments outputs just a newline, giving a blank line that separates the prompts from the report.",
+   "walkthrough": [
+    "The first print shows Name colon Shanice.",
+    "The second line is print with empty brackets, which outputs nothing but a newline.",
+    "So there is a blank line before Age colon nineteen is printed."
+   ]
+  },
+  {
+   "id": "py-024",
+   "topic": "u1",
+   "scenario": "A first-year student asks why Python is called a high-level language when the computer only understands binary.",
+   "question": "Which statement is correct?",
+   "code": "print(\"Hello, Jamaica!\")",
+   "options": [
+    "Python statements are closer to human language and are translated for the computer",
+    "High-level means Python cannot be used for beginners",
+    "High-level means Python only runs on powerful computers",
+    "Python code is written directly in binary instructions"
+   ],
+   "answer": 0,
+   "explanation": "High-level languages let programmers write readable statements without writing machine instructions by hand. The interpreter handles the translation.",
+   "walkthrough": [
+    "This one readable line is a complete Python program.",
+    "You do not need to write any binary or machine instructions yourself.",
+    "The Python interpreter translates the statement for the computer, which is why Python is called a high-level language."
+   ]
+  },
+  {
+   "id": "py-025",
+   "topic": "u1",
+   "scenario": "Jada traces this program line by line, remembering that Python runs instructions in sequence.",
+   "question": "What does this program print?",
+   "code": "a = 5\na = a + 2\nprint(a)\na = 10",
+   "options": [
+    "17",
+    "5",
+    "10",
+    "7"
+   ],
+   "answer": 3,
+   "explanation": "Statements run from top to bottom. When print runs, a has become 7; the later change to 10 happens after the output.",
+   "walkthrough": [
+    "a starts as five.",
+    "The second line adds two, so a becomes seven.",
+    "The print runs next and shows seven.",
+    "Only after printing is a changed to ten, so that change never appears in the output."
+   ]
+  },
+  {
+   "id": "py-026",
+   "topic": "u1",
+   "scenario": "Rohan's program runs but shows the wrong total, and he wants to find the problem the way the course recommends.",
+   "question": "Which debugging habit should he use first?",
+   "code": "price1 = 250\nprice2 = 175\nprice3 = 300\ntotal = price1 + price2 + price3\nprint(\"Total:\", total)",
+   "options": [
+    "Test with known values and check each calculation against the expected output",
+    "Add more print statements with random text",
+    "Delete the program and start again",
+    "Change all int() calls to float()"
+   ],
+   "answer": 0,
+   "explanation": "The course advises using known values, reading the error or output carefully, and checking the smallest part of the program that may be wrong.",
+   "walkthrough": [
+    "The program uses known test values: two fifty, one seventy five and three hundred.",
+    "Working it out by hand, the correct total should be seven hundred and twenty five.",
+    "The program prints seven twenty five, so the calculation is confirmed. If the numbers did not match, Rohan would know the bug is in the total line."
+   ]
+  },
+  {
+   "id": "py-027",
+   "topic": "u1",
+   "scenario": "At the Python shell, the prompt shows three greater-than signs. Nadia types 2 + 3 and presses Enter.",
+   "question": "What does the interactive shell display?",
+   "code": "print(2 + 3)",
+   "options": [
+    "2 + 3",
+    "Nothing until print() is used",
+    "A SyntaxError",
+    "5"
+   ],
+   "answer": 3,
+   "explanation": "The interactive shell evaluates an expression and shows its value straight away. In a saved script, print() would be needed to see it.",
+   "walkthrough": [
+    "In a saved script, this print statement is needed to show the result of two plus three.",
+    "At the interactive shell, shown by three greater-than signs, you can type just two plus three.",
+    "The shell evaluates the expression and displays five straight away, without print."
+   ]
+  },
+  {
+   "id": "py-028",
+   "topic": "u1",
+   "scenario": "Odane wants to save his rectangle program so he can run it again later as a Python script.",
+   "question": "Which file name is correct for a Python script?",
+   "code": "length = 10\nwidth = 6\narea = length * width\nprint(\"Area:\", area)",
+   "options": [
+    "garden_area.python",
+    "garden_area.txt",
+    "garden area.py",
+    "garden_area.py"
+   ],
+   "answer": 3,
+   "explanation": "Python scripts use the .py extension. A space in the file name causes trouble when running it and .txt is not recognised as a script.",
+   "walkthrough": [
+    "This is the rectangle program Odane wants to keep.",
+    "Saved as a script, it can be run again at any time.",
+    "Python script files end with dot p y, and using an underscore instead of a space keeps the file name easy to run."
+   ]
+  },
+  {
+   "id": "py-029",
+   "topic": "u1",
+   "scenario": "The notes show a total of a float and an integer. Sherece checks what Python really prints.",
+   "question": "What does this program print?",
+   "code": "a = 15.1\nb = 25\nprint(\"Total:\", a + b)",
+   "options": [
+    "Total: 15.125",
+    "Total: 40",
+    "Total: 40.0",
+    "Total: 40.1"
+   ],
+   "answer": 3,
+   "explanation": "Adding a float and an int gives a float, and 15.1 plus 25 is 40.1. The decimal part is not dropped.",
+   "walkthrough": [
+    "a holds fifteen point one, a float, and b holds twenty five, an integer.",
+    "Adding a float and an integer gives a float, so a plus b is forty point one.",
+    "print shows Total colon forty point one. The decimal part is not dropped."
+   ]
+  },
+  {
+   "id": "py-030",
+   "topic": "u1",
+   "scenario": "Kemar's average program prints 180.0 instead of 80.0 for marks 70, 80 and 90.",
+   "question": "Which line fixes the bug?",
+   "code": "m1, m2, m3 = 70, 80, 90\naverage = m1 + m2 + m3 / 3\nprint(average)",
+   "options": [
+    "average = m1 + m2 + m3 // 3",
+    "average = (m1 + m2 + m3) / 3",
+    "average = m1 + m2 + (m3 / 3)",
+    "average = (m1 + m2 + m3) * 3"
+   ],
+   "answer": 1,
+   "explanation": "Division happens before addition, so only m3 was divided by 3. Brackets force the three marks to be added first.",
+   "walkthrough": [
+    "The first line stores seventy, eighty and ninety in m1, m2 and m3.",
+    "In the second line, division happens before addition, so only m3 is divided by three, giving thirty.",
+    "Seventy plus eighty plus thirty is one hundred and eighty, so the program prints one eighty point zero.",
+    "Putting brackets around the three marks makes Python add them first and then divide, giving eighty point zero."
+   ]
+  },
+  {
+   "id": "py-031",
+   "topic": "u2",
+   "scenario": "A college registration system stores a student's height as 19.0 after a measurement.",
+   "question": "What does this program print?",
+   "code": "height = 19.0\nprint(type(height))",
+   "options": [
+    "<class 'str'>",
+    "<class 'decimal'>",
+    "<class 'float'>",
+    "<class 'int'>"
+   ],
+   "answer": 2,
+   "explanation": "Any number written with a decimal point is a float, even when the decimal part is zero.",
+   "walkthrough": [
+    "height is assigned nineteen point zero, which is written with a decimal point.",
+    "type of height asks Python what kind of value it is.",
+    "Any number with a decimal point is a float, so Python prints class float."
+   ]
+  },
+  {
+   "id": "py-032",
+   "topic": "u2",
+   "scenario": "A Portmore shop app reads quantities as text. Andrea compares joining text with adding numbers.",
+   "question": "What does this program print?",
+   "code": "x = \"7\"\ny = \"3\"\nprint(x + y, int(x) + int(y))",
+   "options": [
+    "10 10",
+    "73 10",
+    "73 73",
+    "10 73"
+   ],
+   "answer": 1,
+   "explanation": "With strings, + joins them into 73. After int() converts both to numbers, + adds them to give 10.",
+   "walkthrough": [
+    "x and y are both strings, seven and three, because they are in quotation marks.",
+    "x plus y joins the strings to give seven three.",
+    "int of x plus int of y converts them to numbers first, so seven plus three gives ten.",
+    "print shows both results: seventy three, then ten."
+   ]
+  },
+  {
+   "id": "py-033",
+   "topic": "u2",
+   "scenario": "A gas station display in Linstead converts a price of 9.99 to a whole number for a quick estimate.",
+   "question": "What does this program print?",
+   "code": "price = 9.99\nprint(int(price))",
+   "options": [
+    "9",
+    "9.0",
+    "10",
+    "9.99"
+   ],
+   "answer": 0,
+   "explanation": "int() drops the decimal part rather than rounding, so 9.99 becomes 9.",
+   "walkthrough": [
+    "price holds nine point nine nine.",
+    "int of price converts the float to an integer by cutting off the decimal part.",
+    "It does not round up, so the output is nine."
+   ]
+  },
+  {
+   "id": "py-034",
+   "topic": "u2",
+   "scenario": "Ten patties are being shared among 4 friends after a match in Spanish Town.",
+   "question": "What does this program print?",
+   "code": "total = 10\nparts = 4\nprint(total / parts, total // parts)",
+   "options": [
+    "2 2",
+    "2.5 2.5",
+    "2 2.5",
+    "2.5 2"
+   ],
+   "answer": 3,
+   "explanation": "The / operator gives true division with a float result, 2.5. Floor division // keeps only the whole part, 2.",
+   "walkthrough": [
+    "total is ten and parts is four.",
+    "Ten divided by four with a single slash is true division, giving two point five.",
+    "Ten double slash four is floor division, which keeps only the whole part, two.",
+    "print shows two point five and two."
+   ]
+  },
+  {
+   "id": "py-035",
+   "topic": "u2",
+   "scenario": "Shawn checks whether 17 students can be split evenly into groups of 5 for a lab.",
+   "question": "What does this program print?",
+   "code": "print(17 % 5)",
+   "options": [
+    "3.4",
+    "2",
+    "3",
+    "0"
+   ],
+   "answer": 1,
+   "explanation": "The modulus operator gives the remainder after division. 17 divided by 5 is 3 groups with 2 left over.",
+   "walkthrough": [
+    "Seventeen divided by five is three groups with some left over.",
+    "The percent sign is the modulus operator, which gives that remainder.",
+    "Three times five is fifteen, and seventeen minus fifteen is two, so it prints two."
+   ]
+  },
+  {
+   "id": "py-036",
+   "topic": "u2",
+   "scenario": "A maths revision program in Mandeville raises a base number to a power.",
+   "question": "What does this program print?",
+   "code": "base = 2\nexponent = 5\nprint(base ** exponent)",
+   "options": [
+    "32",
+    "10",
+    "25",
+    "7"
+   ],
+   "answer": 0,
+   "explanation": "The double star operator means exponent, so 2 to the power 5 is 32. 10 would be 2 times 5.",
+   "walkthrough": [
+    "base is two and exponent is five.",
+    "The double star means raise to the power.",
+    "Two times two times two times two times two is thirty two, which is printed."
+   ]
+  },
+  {
+   "id": "py-037",
+   "topic": "u2",
+   "scenario": "Toni-Ann predicts the result of a mixed expression before running it in the lab.",
+   "question": "What does this program print?",
+   "code": "print(2 + 3 * 4)",
+   "options": [
+    "20",
+    "24",
+    "14",
+    "9"
+   ],
+   "answer": 2,
+   "explanation": "Multiplication is done before addition, so 3 times 4 is 12 and adding 2 gives 14. Brackets would be needed to get 20.",
+   "walkthrough": [
+    "The expression mixes plus and times.",
+    "Multiplication is done first, so three times four is twelve.",
+    "Then two plus twelve gives fourteen, which is printed."
+   ]
+  },
+  {
+   "id": "py-038",
+   "topic": "u2",
+   "scenario": "A banner program in Negril builds a pattern by repeating text.",
+   "question": "What does this program print?",
+   "code": "symbol = \"ab\"\nprint(symbol * 3)",
+   "options": [
+    "An error, because text cannot be multiplied",
+    "ababab",
+    "ab ab ab",
+    "ab3"
+   ],
+   "answer": 1,
+   "explanation": "The * operator repeats a string the given number of times, with no spaces added between copies.",
+   "walkthrough": [
+    "symbol holds the string a b.",
+    "The star operator with a string repeats it, here three times.",
+    "No spaces are added, so the output is a b a b a b."
+   ]
+  },
+  {
+   "id": "py-039",
+   "topic": "u2",
+   "scenario": "A geography quiz app works with the word JAMAICA using indexes.",
+   "question": "What does this program print?",
+   "code": "word = \"JAMAICA\"\nprint(word[2], word[-2])",
+   "options": [
+    "M C",
+    "A C",
+    "M I",
+    "A I"
+   ],
+   "answer": 0,
+   "explanation": "Indexing starts at 0, so index 2 is M. Negative indexes count from the end, so minus 2 is the second-last letter, C.",
+   "walkthrough": [
+    "word holds JAMAICA, with indexes zero to six.",
+    "word of two is the third letter, M, because counting starts at zero.",
+    "word of minus two counts from the end: minus one is A, minus two is C.",
+    "print shows M and C separated by a space."
+   ]
+  },
+  {
+   "id": "py-040",
+   "topic": "u2",
+   "scenario": "A text-message counter at a Kingston call centre measures the length of a greeting.",
+   "question": "What does this program print?",
+   "code": "message = \"Good morning\"\nprint(len(message))",
+   "options": [
+    "11",
+    "13",
+    "12",
+    "2"
+   ],
+   "answer": 2,
+   "explanation": "len() counts every character, including the space between the two words. That gives 11 letters plus 1 space.",
+   "walkthrough": [
+    "message holds the words Good morning.",
+    "len counts every character: four letters in Good, one space, and seven letters in morning.",
+    "Four plus one plus seven is twelve, which is printed."
+   ]
+  },
+  {
+   "id": "py-041",
+   "topic": "u2",
+   "scenario": "A parish search tool checks whether a letter appears in a place name.",
+   "question": "What does this program print?",
+   "code": "place = \"jamaica\"\nprint(\"J\" in place, \"m\" in place)",
+   "options": [
+    "False False",
+    "True False",
+    "False True",
+    "True True"
+   ],
+   "answer": 2,
+   "explanation": "Membership with in is case-sensitive. A capital J is not in the lowercase word, but m is.",
+   "walkthrough": [
+    "place holds jamaica in lowercase letters.",
+    "Capital J in place checks for an uppercase J, which is not there, so it gives False.",
+    "Lowercase m in place is found, so it gives True.",
+    "print shows False True."
+   ]
+  },
+  {
+   "id": "py-042",
+   "topic": "u2",
+   "scenario": "Janelle tries to correct a typo in a name by changing its first letter directly.",
+   "question": "What happens when this runs?",
+   "code": "name = \"Janelle\"\nname[0] = \"K\"",
+   "options": [
+    "name becomes Kanelle",
+    "A NameError, because name is not defined",
+    "A TypeError, because strings are immutable",
+    "name becomes K"
+   ],
+   "answer": 2,
+   "explanation": "Strings cannot be changed one character at a time. To change the value, assign a whole new string to the variable.",
+   "walkthrough": [
+    "The first line stores Janelle in name.",
+    "The second line tries to replace the character at index zero with K.",
+    "Strings are immutable, which means they cannot be changed in place, so Python raises a TypeError.",
+    "The fix is to assign a whole new string, such as Kanelle, to name."
+   ]
+  },
+  {
+   "id": "py-043",
+   "topic": "u2",
+   "scenario": "A team is choosing variable names for a student records program.",
+   "question": "Which other name follows the same rules and is a valid Python variable name?",
+   "code": "student_name = \"Aaliyah\"\nattendance_percentage = 58\nprint(student_name, attendance_percentage)",
+   "options": [
+    "if",
+    "2students",
+    "student grade",
+    "average_grade"
+   ],
+   "answer": 3,
+   "explanation": "Names may use letters, digits and underscores but cannot start with a digit, contain spaces, or be a keyword such as if.",
+   "walkthrough": [
+    "Both names in this program follow the rules: lowercase words, joined by underscores, starting with a letter.",
+    "The program stores Aaliyah and fifty eight and prints them.",
+    "A valid name must not start with a digit, contain a space, or be a keyword such as if."
+   ]
+  },
+  {
+   "id": "py-044",
+   "topic": "u2",
+   "scenario": "A tax program in Kingston uses the General Consumption Tax rate of 15 percent, which should never change while the program runs.",
+   "question": "The 0.15 should be stored as a named constant. How should the programmer show that it is a constant?",
+   "code": "price = 1000\ntax = price * 0.15\nprint(price + tax)",
+   "options": [
+    "Use the keyword const before the name",
+    "Write it as gct == 0.15",
+    "Put it in quotation marks, for example gct = \"0.15\"",
+    "Name it in capitals, for example GCT_RATE = 0.15"
+   ],
+   "answer": 3,
+   "explanation": "Python has no const keyword; by convention a name in all capitals tells other programmers the value should not be changed.",
+   "walkthrough": [
+    "This program works out the tax on a price of one thousand dollars.",
+    "The tax rate zero point one five is typed directly into the calculation, so its meaning is hidden.",
+    "It prints one thousand one hundred and fifty point zero.",
+    "Storing the rate in a name written in capitals, such as G C T underscore RATE, shows other programmers it is a constant that should not change."
+   ]
+  },
+  {
+   "id": "py-045",
+   "topic": "u2",
+   "scenario": "Rayon tests how Python treats different values as True or False.",
+   "question": "What does this program print?",
+   "code": "print(bool(\"0\"), bool(0))",
+   "options": [
+    "False False",
+    "True False",
+    "True True",
+    "False True"
+   ],
+   "answer": 1,
+   "explanation": "Any non-empty string, even \"0\", is True. The number zero is False.",
+   "walkthrough": [
+    "bool of the string zero checks whether the string is empty.",
+    "It is not empty, it contains one character, so the result is True.",
+    "bool of the number zero gives False, because zero counts as false.",
+    "print shows True False."
+   ]
+  },
+  {
+   "id": "py-046",
+   "topic": "u2",
+   "scenario": "A profile page joins text and a number to show a student's age.",
+   "question": "Which change fixes the TypeError?",
+   "code": "age = 25\nprint(\"Age is \" + age)",
+   "options": [
+    "print(\"Age is \" + str(age))",
+    "print(\"Age is \" + \"age\")",
+    "print(\"Age is \" - age)",
+    "print(\"Age is \" + int(age))"
+   ],
+   "answer": 0,
+   "explanation": "You cannot join a string and an int with +. str() converts the number to text first; quoting \"age\" would print the word age, not 25.",
+   "walkthrough": [
+    "age holds the integer twenty five.",
+    "The print line tries to join the string Age is with the integer using plus.",
+    "Python cannot join text and a number, so it raises a TypeError.",
+    "str of age turns twenty five into text, and then the join works."
+   ]
+  },
+  {
+   "id": "py-047",
+   "topic": "u2",
+   "scenario": "A course code generator takes the first four letters of the word Programming.",
+   "question": "What does this program print?",
+   "code": "phrase = \"Programming\"\nprint(phrase[0:4])",
+   "options": [
+    "rogr",
+    "Prog",
+    "Pro",
+    "Progr"
+   ],
+   "answer": 1,
+   "explanation": "A slice from 0 to 4 includes indexes 0, 1, 2 and 3 and stops before 4, giving four characters.",
+   "walkthrough": [
+    "phrase holds Programming.",
+    "The slice zero to four starts at index zero and stops just before index four.",
+    "It takes P, r, o and g, so the output is Prog."
+   ]
+  },
+  {
+   "id": "py-048",
+   "topic": "u2",
+   "scenario": "A parish label printer in St. Ann needs town names in capital letters.",
+   "question": "What does this program print?",
+   "code": "town = \"ocho rios\"\nprint(town.upper())",
+   "options": [
+    "OCHO rios",
+    "OCHO RIOS",
+    "ocho rios",
+    "Ocho Rios"
+   ],
+   "answer": 1,
+   "explanation": "The upper() method returns a copy of the string with every letter in capitals.",
+   "walkthrough": [
+    "town holds ocho rios in lowercase.",
+    "The upper method returns a copy with every letter in capitals.",
+    "So it prints OCHO RIOS."
+   ]
+  },
+  {
+   "id": "py-049",
+   "topic": "u2",
+   "scenario": "A market stall receives an order line separated by commas.",
+   "question": "What does this program print?",
+   "code": "order = \"ackee,saltfish,breadfruit\"\nprint(order.split(\",\"))",
+   "options": [
+    "['ackee', 'saltfish', 'breadfruit']",
+    "ackee saltfish breadfruit",
+    "['ackee,saltfish,breadfruit']",
+    "('ackee', 'saltfish', 'breadfruit')"
+   ],
+   "answer": 0,
+   "explanation": "split() breaks a string at each separator and returns a list of the pieces.",
+   "walkthrough": [
+    "order holds three foods separated by commas.",
+    "split with a comma cuts the string at each comma.",
+    "It returns a list of three strings, ackee, saltfish and breadfruit, which is printed with square brackets."
+   ]
+  },
+  {
+   "id": "py-050",
+   "topic": "u2",
+   "scenario": "Okeno evaluates a combined condition in his logic revision.",
+   "question": "What does this program print?",
+   "code": "check = (5 > 2) and (10 < 5)\nprint(check)",
+   "options": [
+    "5",
+    "True",
+    "None",
+    "False"
+   ],
+   "answer": 3,
+   "explanation": "and is True only if both sides are True. 5 > 2 is True but 10 < 5 is False, so the result is False.",
+   "walkthrough": [
+    "Five greater than two is True.",
+    "Ten less than five is False.",
+    "and needs both sides to be True, so True and False gives False, which is stored in check and printed."
+   ]
+  },
+  {
+   "id": "py-051",
+   "topic": "u2",
+   "scenario": "A sensor reading of 7 is tested with two Boolean expressions.",
+   "question": "What does this program print?",
+   "code": "x = 7\nprint(x > 5 or x < 0, not x > 5)",
+   "options": [
+    "False False",
+    "True False",
+    "False True",
+    "True True"
+   ],
+   "answer": 1,
+   "explanation": "x > 5 is True, so the or expression is True. not reverses x > 5, giving False.",
+   "walkthrough": [
+    "x is seven.",
+    "x greater than five is True, so the or expression is True whatever the second part is.",
+    "not x greater than five reverses True to False.",
+    "print shows True False."
+   ]
+  },
+  {
+   "id": "py-052",
+   "topic": "u2",
+   "scenario": "A tuck shop counter updates its sales count several times.",
+   "question": "What does this program print?",
+   "code": "count = 5\ncount = count + 1\ncount = count * 2\nprint(count)",
+   "options": [
+    "6",
+    "12",
+    "11",
+    "10"
+   ],
+   "answer": 1,
+   "explanation": "count becomes 6 after the first update and then 6 times 2 is 12. Each line uses the current value of count.",
+   "walkthrough": [
+    "count starts at five.",
+    "count equals count plus one makes it six.",
+    "count equals count times two makes it twelve, which is printed."
+   ]
+  },
+  {
+   "id": "py-053",
+   "topic": "u2",
+   "scenario": "Two queue numbers need to be exchanged in a clinic booking program.",
+   "question": "What does this program print?",
+   "code": "a = 10\nb = 20\na, b = b, a\nprint(a, b)",
+   "options": [
+    "20 10",
+    "20 20",
+    "10 20",
+    "10 10"
+   ],
+   "answer": 0,
+   "explanation": "Multiple assignment evaluates the right side first, then assigns, so the two values swap without a temporary variable.",
+   "walkthrough": [
+    "a is ten and b is twenty.",
+    "The line a comma b equals b comma a works out the right side first, giving twenty and ten.",
+    "Those values are then stored in a and b, so they swap.",
+    "print shows twenty ten."
+   ]
+  },
+  {
+   "id": "py-054",
+   "topic": "u2",
+   "scenario": "A juice bar converts a typed price into a number and doubles it.",
+   "question": "What does this program print?",
+   "code": "price = float(\"2.50\")\nprint(price * 2)",
+   "options": [
+    "5.00",
+    "5.0",
+    "2.502.50",
+    "5"
+   ],
+   "answer": 1,
+   "explanation": "float() turns the text into the number 2.5, and doubling a float gives the float 5.0. Python does not keep trailing zeros.",
+   "walkthrough": [
+    "float of the text two point five zero gives the number two point five.",
+    "Multiplying by two gives five point zero, still a float.",
+    "Python shows it as five point zero, without extra zeros."
+   ]
+  },
+  {
+   "id": "py-055",
+   "topic": "u2",
+   "scenario": "A science lab reports a value of pi to two decimal places.",
+   "question": "What does this program print?",
+   "code": "pi_val = 3.14159\nprint(f\"Pi: {pi_val:.2f}\")",
+   "options": [
+    "Pi: 3.14",
+    "Pi: 3.1",
+    "Pi: 3.14159",
+    "Pi: 3.15"
+   ],
+   "answer": 0,
+   "explanation": "The :.2f format shows two digits after the decimal point, rounding 3.14159 to 3.14.",
+   "walkthrough": [
+    "pi val holds three point one four one five nine.",
+    "In the f-string, colon point two f shows the value with two decimal places.",
+    "So it prints Pi colon three point one four."
+   ]
+  },
+  {
+   "id": "py-056",
+   "topic": "u2",
+   "scenario": "Shamar's code below has an assignment line and a comparison line.",
+   "question": "Which statement about these two lines is correct?",
+   "code": "grade = 60\nprint(grade == 60)",
+   "options": [
+    "== stores the value, and = compares it",
+    "Both lines compare grade with 60",
+    "= stores 60 in grade, and == checks whether grade equals 60",
+    "Both lines store 60 in grade"
+   ],
+   "answer": 2,
+   "explanation": "A single equals sign is assignment. The double equals sign is the comparison operator and produces True or False.",
+   "walkthrough": [
+    "The first line uses one equals sign, which stores sixty in grade.",
+    "The second line uses a double equals sign, which compares grade with sixty.",
+    "Because grade is sixty, the comparison gives True, and True is printed."
+   ]
+  },
+  {
+   "id": "py-057",
+   "topic": "u2",
+   "scenario": "A form field stores the word True typed by a user, while another stores the Boolean value directly.",
+   "question": "What does this program print?",
+   "code": "a = \"True\"\nb = True\nprint(type(a), type(b))",
+   "options": [
+    "<class 'str'> <class 'str'>",
+    "<class 'str'> <class 'bool'>",
+    "<class 'bool'> <class 'bool'>",
+    "<class 'bool'> <class 'str'>"
+   ],
+   "answer": 1,
+   "explanation": "Anything in quotes is a string, even the word True. The Boolean True has no quotation marks.",
+   "walkthrough": [
+    "a holds the word True inside quotation marks, so it is a string.",
+    "b holds True without quotation marks, so it is a Boolean.",
+    "type shows class str for a and class bool for b."
+   ]
+  },
+  {
+   "id": "py-058",
+   "topic": "u2",
+   "scenario": "A ticket kiosk repeats a digit to build a code.",
+   "question": "What does this program print?",
+   "code": "code = \"5\" * 3\nprint(code)",
+   "options": [
+    "5 5 5",
+    "15",
+    "53",
+    "555"
+   ],
+   "answer": 3,
+   "explanation": "Because \"5\" is a string, * repeats it three times. With the number 5 the result would be 15.",
+   "walkthrough": [
+    "The five is in quotation marks, so it is a string.",
+    "The star operator repeats the string three times.",
+    "code becomes five five five, which is printed."
+   ]
+  },
+  {
+   "id": "py-059",
+   "topic": "u2",
+   "scenario": "A bank statement shows a loss stored as a negative value, and the program needs its size.",
+   "question": "What does this program print?",
+   "code": "loss = -10.5\nprint(abs(loss))",
+   "options": [
+    "-10",
+    "10",
+    "10.5",
+    "-10.5"
+   ],
+   "answer": 2,
+   "explanation": "abs() returns the absolute value, the distance from zero without the sign, and keeps the float type.",
+   "walkthrough": [
+    "loss holds minus ten point five.",
+    "abs gives the absolute value, the distance from zero, which is never negative.",
+    "So it prints ten point five."
+   ]
+  },
+  {
+   "id": "py-060",
+   "topic": "u2",
+   "scenario": "A points tracker uses shortcut assignment operators.",
+   "question": "What does this program print?",
+   "code": "points = 10\npoints += 5\npoints *= 2\nprint(points)",
+   "options": [
+    "25",
+    "30",
+    "15",
+    "20"
+   ],
+   "answer": 1,
+   "explanation": "+= 5 makes points 15, then *= 2 doubles it to 30.",
+   "walkthrough": [
+    "points starts at ten.",
+    "plus equals five adds five, so points becomes fifteen.",
+    "times equals two doubles it, so points becomes thirty, which is printed."
+   ]
+  },
+  {
+   "id": "py-061",
+   "topic": "u3",
+   "scenario": "A college grading tool classifies marks into letter grades. A student scores 75.",
+   "question": "What does this program print?",
+   "code": "mark = 75\nif mark >= 80:\n    print(\"Grade A\")\nelif mark >= 70:\n    print(\"Grade B\")\nelse:\n    print(\"Grade C\")",
+   "options": [
+    "Grade C",
+    "Grade A",
+    "Grade B | Grade C",
+    "Grade B"
+   ],
+   "answer": 3,
+   "explanation": "75 >= 80 is False, 75 >= 70 is True, so Grade B prints and the rest of the chain is skipped. Only one block in an if-elif-else chain runs. In the options, a vertical bar separates lines of output.",
+   "walkthrough": [
+    "mark is seventy five.",
+    "The if asks whether seventy five is at least eighty. It is not, so Grade A is skipped.",
+    "The elif asks whether seventy five is at least seventy. It is, so Grade B is printed.",
+    "Once one block runs, the rest of the chain, including else, is skipped."
+   ]
+  },
+  {
+   "id": "py-062",
+   "topic": "u3",
+   "scenario": "Nicole's grading code gives a student with 85 a D.",
+   "question": "What is the best fix?",
+   "code": "mark = 85\nif mark >= 50:\n    print(\"D\")\nelif mark >= 80:\n    print(\"A\")",
+   "options": [
+    "Add a second if mark >= 50 at the end",
+    "Check the highest threshold first: test mark >= 80 before mark >= 50",
+    "Change elif to else",
+    "Change >= to > in both lines"
+   ],
+   "answer": 1,
+   "explanation": "85 already satisfies mark >= 50, so the chain stops at D. Ordering the conditions from highest to lowest lets each mark reach the right grade.",
+   "walkthrough": [
+    "mark is eighty five.",
+    "The first test asks whether eighty five is at least fifty. It is, so D is printed.",
+    "The elif for A is never checked, because the chain stops at the first True condition.",
+    "Testing mark greater than or equal to eighty first lets high marks reach A before the lower test catches them."
+   ]
+  },
+  {
+   "id": "py-063",
+   "topic": "u3",
+   "scenario": "A course result program uses a nested decision. The student scores 65.",
+   "question": "What does this program print?",
+   "code": "mark = 65\nif mark >= 50:\n    if mark >= 75:\n        print(\"Distinction\")\n    else:\n        print(\"Pass\")\nprint(\"Done\")",
+   "options": [
+    "Distinction | Done",
+    "Done",
+    "Pass | Done",
+    "Pass"
+   ],
+   "answer": 2,
+   "explanation": "65 >= 50 is True, so the inner test runs; 65 >= 75 is False, so the inner else prints Pass. Done is outside both ifs and always prints. In the options, a vertical bar separates lines of output.",
+   "walkthrough": [
+    "mark is sixty five.",
+    "The outer if asks whether sixty five is at least fifty. It is, so Python goes inside.",
+    "The inner if asks whether sixty five is at least seventy five. It is not, so the inner else prints Pass.",
+    "The last line is not indented under any if, so Done always prints."
+   ]
+  },
+  {
+   "id": "py-064",
+   "topic": "u3",
+   "scenario": "The Smart Classroom Alert System checks Kimberly Chen, who has attendance 67 and grade 55.",
+   "question": "What does this program print?",
+   "code": "att, grade = 67, 55\nif att < 60 or grade < 50:\n    print(\"CRITICAL\")\nelif att < 75 or grade < 60:\n    print(\"WARNING\")\nelse:\n    print(\"SAFE\")",
+   "options": [
+    "CRITICAL",
+    "WARNING",
+    "CRITICAL | WARNING",
+    "SAFE"
+   ],
+   "answer": 1,
+   "explanation": "Neither 67 < 60 nor 55 < 50 is True, so she is not CRITICAL. 67 < 75 is True, so the WARNING branch runs. In the options, a vertical bar separates lines of output.",
+   "walkthrough": [
+    "att is sixty seven and grade is fifty five.",
+    "The first test asks whether att is below sixty or grade is below fifty. Both are False, so it is not CRITICAL.",
+    "The elif asks whether att is below seventy five or grade is below sixty. Sixty seven is below seventy five, so it is True.",
+    "WARNING is printed and the else is skipped."
+   ]
+  },
+  {
+   "id": "py-065",
+   "topic": "u3",
+   "scenario": "The same alert system now checks Devon Grant, who has attendance 88 and grade 62.",
+   "question": "What does this program print?",
+   "code": "att, grade = 88, 62\nif att < 60 or grade < 50:\n    print(\"CRITICAL\")\nelif att < 75 or grade < 60:\n    print(\"WARNING\")\nelse:\n    print(\"SAFE\")",
+   "options": [
+    "SAFE",
+    "Nothing is printed",
+    "CRITICAL",
+    "WARNING"
+   ],
+   "answer": 0,
+   "explanation": "88 and 62 fail every risk test: neither is below the CRITICAL or WARNING thresholds. So the else branch prints SAFE.",
+   "walkthrough": [
+    "att is eighty eight and grade is sixty two.",
+    "Neither is below the CRITICAL limits of sixty and fifty.",
+    "Neither is below the WARNING limits of seventy five and sixty.",
+    "Both tests are False, so the else block prints SAFE."
+   ]
+  },
+  {
+   "id": "py-066",
+   "topic": "u3",
+   "scenario": "A student wrote the alert rules with WARNING first. Aaliyah Brown has attendance 58 and grade 49.",
+   "question": "What does the program print for Aaliyah, and why is it wrong?",
+   "code": "att, grade = 58, 49\nif att < 75 or grade < 60:\n    print(\"WARNING\")\nelif att < 60 or grade < 50:\n    print(\"CRITICAL\")",
+   "options": [
+    "Nothing, because elif never runs",
+    "CRITICAL, because her values are the lowest",
+    "WARNING, because the broader rule is checked before CRITICAL",
+    "WARNING | CRITICAL, because both conditions are True"
+   ],
+   "answer": 2,
+   "explanation": "Her values satisfy the WARNING test first, so the chain stops there and CRITICAL is never reached. The more serious, narrower rule must be checked first. In the options, a vertical bar separates lines of output.",
+   "walkthrough": [
+    "att is fifty eight and grade is forty nine.",
+    "The first test asks whether att is below seventy five or grade below sixty. That is True, so WARNING prints.",
+    "The elif for CRITICAL is never checked, even though her values meet it.",
+    "The narrower, more serious CRITICAL rule must come first in the chain."
+   ]
+  },
+  {
+   "id": "py-067",
+   "topic": "u3",
+   "scenario": "Kevin used two separate if statements instead of if-elif for a score of 90.",
+   "question": "What does this program print?",
+   "code": "score = 90\nif score >= 50:\n    print(\"Pass\")\nif score >= 80:\n    print(\"Merit\")",
+   "options": [
+    "Merit",
+    "Pass | Merit",
+    "Merit | Pass",
+    "Pass"
+   ],
+   "answer": 1,
+   "explanation": "Separate if statements are each tested on their own, so both conditions are True and both lines print. With elif, only Pass would print. In the options, a vertical bar separates lines of output.",
+   "walkthrough": [
+    "score is ninety.",
+    "The first if asks whether ninety is at least fifty. True, so Pass prints.",
+    "The second if is a separate statement, not an elif, so it is also checked.",
+    "Ninety is at least eighty, so Merit prints too."
+   ]
+  },
+  {
+   "id": "py-068",
+   "topic": "u3",
+   "scenario": "Sasha typed this code in her eligibility checker and Python reported invalid syntax.",
+   "question": "What is missing?",
+   "code": "age = 20\nif age >= 18\n    print(\"Adult\")",
+   "options": [
+    "Brackets around age >= 18",
+    "An else block",
+    "A semicolon after print",
+    "A colon at the end of the if line"
+   ],
+   "answer": 3,
+   "explanation": "Every if, elif and else line must end with a colon before its indented block. else is optional and brackets are not required.",
+   "walkthrough": [
+    "The first line stores twenty in age.",
+    "The if line has no colon at the end.",
+    "Python requires a colon before an indented block, so it stops with a SyntaxError.",
+    "Adding a colon after eighteen fixes it."
+   ]
+  },
+  {
+   "id": "py-069",
+   "topic": "u3",
+   "scenario": "A student wrote this code to check for a perfect score.",
+   "question": "Why does Python reject this line?",
+   "code": "score = 100\nif score = 100:\n    print(\"Perfect\")",
+   "options": [
+    "if cannot test numbers",
+    "100 must be written as 100.0",
+    "The colon should be a semicolon",
+    "= is assignment; a comparison needs =="
+   ],
+   "answer": 3,
+   "explanation": "Inside a condition you must compare with ==. A single = tries to assign and causes a SyntaxError.",
+   "walkthrough": [
+    "The first line correctly stores one hundred in score with one equals sign.",
+    "The if line also uses one equals sign, which means store, not compare.",
+    "Python does not allow an assignment inside an if condition this way, so it reports a SyntaxError.",
+    "Writing score double equals one hundred compares the values."
+   ]
+  },
+  {
+   "id": "py-070",
+   "topic": "u3",
+   "scenario": "A restricted-area gate at a Kingston data centre uses the not operator.",
+   "question": "What does this program print?",
+   "code": "is_banned = False\nallowed = not is_banned\nprint(\"Allowed:\", allowed)",
+   "options": [
+    "Allowed: not False",
+    "Allowed: None",
+    "Allowed: True",
+    "Allowed: False"
+   ],
+   "answer": 2,
+   "explanation": "not reverses a Boolean value, so not False is True.",
+   "walkthrough": [
+    "is banned is set to False.",
+    "not reverses a Boolean, so not False becomes True, which is stored in allowed.",
+    "print shows Allowed colon True."
+   ]
+  },
+  {
+   "id": "py-071",
+   "topic": "u3",
+   "scenario": "A programme admits students who are 18 or older with a passing mark, or who have special approval: (p and q) or r.",
+   "question": "What does this program print?",
+   "code": "p = False\nq = True\nr = True\nprint((p and q) or r)",
+   "options": [
+    "False",
+    "True",
+    "None",
+    "p"
+   ],
+   "answer": 1,
+   "explanation": "p and q is False because p is False, but r is True, so False or True gives True.",
+   "walkthrough": [
+    "p is False, q is True and r is True.",
+    "The brackets are worked out first: False and True gives False.",
+    "Then False or True gives True, which is printed."
+   ]
+  },
+  {
+   "id": "py-072",
+   "topic": "u3",
+   "scenario": "Using the OR truth table from Discrete Mathematics, a student studies when entry with an ID card or passport is denied.",
+   "question": "When does p or q produce False?",
+   "code": "for p in [True, False]:\n    for q in [True, False]:\n        print(p, q, p or q)",
+   "options": [
+    "When exactly one of them is False",
+    "Whenever p is False",
+    "Only when p and q are both False",
+    "When both are True"
+   ],
+   "answer": 2,
+   "explanation": "Disjunction is True if at least one part is True. It is False only in the single row where both are False.",
+   "walkthrough": [
+    "The outer loop gives p the values True and then False, and the inner loop does the same for q.",
+    "Each line prints p, q, and the result of p or q.",
+    "Only the last row, where both are False, shows False. Every other row shows True."
+   ]
+  },
+  {
+   "id": "py-073",
+   "topic": "u3",
+   "scenario": "A driving eligibility rule says a person needs to be 18 or older and have a driver's licence (p and q).",
+   "question": "In the truth table for p and q, how many of the four rows give True?",
+   "code": "for p in [True, False]:\n    for q in [True, False]:\n        print(p, q, p and q)",
+   "options": [
+    "Three",
+    "One",
+    "Two",
+    "Four"
+   ],
+   "answer": 1,
+   "explanation": "Conjunction is True only when both p and q are True, which happens in one row out of four.",
+   "walkthrough": [
+    "The two loops print all four combinations of p and q.",
+    "The third value on each line is p and q.",
+    "Only the first row, where both are True, gives True. The other three rows give False."
+   ]
+  },
+  {
+   "id": "py-074",
+   "topic": "u3",
+   "scenario": "A temperature check for a server room runs with temp equal to 20.",
+   "question": "What does this program print?",
+   "code": "temp = 20\nif temp > 30:\n    print(\"Too hot\")\nprint(\"Done\")",
+   "options": [
+    "Too hot",
+    "Too hot | Done",
+    "Nothing is printed",
+    "Done"
+   ],
+   "answer": 3,
+   "explanation": "The condition is False so the indented line is skipped. print(\"Done\") is not indented, so it runs regardless. In the options, a vertical bar separates lines of output.",
+   "walkthrough": [
+    "temp is twenty.",
+    "The if asks whether twenty is greater than thirty. It is not, so the indented print is skipped.",
+    "The last print is not indented, so it runs anyway and shows Done."
+   ]
+  },
+  {
+   "id": "py-075",
+   "topic": "u3",
+   "scenario": "A driving school checks a 17-year-old who already holds a learner's licence.",
+   "question": "What does this program print?",
+   "code": "age = 17\nhas_license = True\nif age >= 18 and has_license:\n    print(\"You can drive.\")\nelse:\n    print(\"You cannot drive.\")",
+   "options": [
+    "You cannot drive.",
+    "You can drive.",
+    "An error, because has_license is not a number",
+    "You can drive. | You cannot drive."
+   ],
+   "answer": 0,
+   "explanation": "With and, both conditions must be True. age >= 18 is False, so the else block runs. In the options, a vertical bar separates lines of output.",
+   "walkthrough": [
+    "age is seventeen and has license is True.",
+    "The condition needs age at least eighteen and has license.",
+    "Seventeen is not at least eighteen, so the and gives False.",
+    "The else block runs and prints You cannot drive."
+   ]
+  },
+  {
+   "id": "py-076",
+   "topic": "u3",
+   "scenario": "A raffle program in Montego Bay gives a prize to even ticket numbers.",
+   "question": "Which condition correctly tests that ticket is even?",
+   "code": "for ticket in [14, 15]:\n    print(ticket, ticket % 2)",
+   "options": [
+    "ticket / 2 == 0",
+    "ticket // 2 == 1",
+    "ticket % 2 == 1",
+    "ticket % 2 == 0"
+   ],
+   "answer": 3,
+   "explanation": "An even number leaves remainder 0 when divided by 2. Remainder 1 means odd, and ticket / 2 is only 0 when ticket is 0.",
+   "walkthrough": [
+    "The loop takes two ticket numbers, fourteen and fifteen.",
+    "Each line prints the ticket and its remainder after dividing by two, using the percent sign.",
+    "Fourteen leaves remainder zero and fifteen leaves remainder one.",
+    "So an even ticket is one where ticket percent two double equals zero."
+   ]
+  },
+  {
+   "id": "py-077",
+   "topic": "u3",
+   "scenario": "A survey asks 'Continue? (yes/no)'. Users type Yes, YES or yes, but only the lowercase answer is accepted. Here the user types Yes.",
+   "question": "Which change makes all three spellings work?",
+   "code": "answer = input(\"Continue? \")\nif answer == \"yes\":\n    print(\"Continuing\")\nelse:\n    print(\"Stopped\")",
+   "options": [
+    "if answer == \"Yes\" or \"YES\":",
+    "if answer = \"yes\":",
+    "answer = int(input(\"Continue? \"))",
+    "answer = input(\"Continue? \").lower()"
+   ],
+   "answer": 3,
+   "explanation": "Calling lower() turns any capitals into lowercase before comparing, as the course notes do for yes and no questions.",
+   "walkthrough": [
+    "The input line reads the user's answer. Here the user types Yes with a capital Y.",
+    "The if compares it with lowercase yes using the double equals sign.",
+    "Capital Yes is not equal to lowercase yes, so the else prints Stopped.",
+    "Adding dot lower after input turns Yes into yes first, so the test would pass."
+   ]
+  },
+  {
+   "id": "py-078",
+   "topic": "u3",
+   "scenario": "A voting check reads an age with input() and compares it with 18. To show the problem, the typed value \"20\" is written in directly.",
+   "question": "What is the cause?",
+   "code": "age = \"20\"\nif age >= 18:\n    print(\"You can vote\")",
+   "options": [
+    "A NameError, because age is not defined",
+    "A SyntaxError, because 18 must be written in quotes",
+    "A TypeError, because input() returns a string, which cannot be compared with the int 18",
+    "A ValueError, because >= cannot be used with input"
+   ],
+   "answer": 2,
+   "explanation": "A string and an integer cannot be ordered with >=. Converting with int(input(...)) fixes it.",
+   "walkthrough": [
+    "age is the string two zero, the kind of value input returns.",
+    "The if tries to check whether that string is greater than or equal to the number eighteen.",
+    "Python cannot compare a string with an integer this way, so it raises a TypeError.",
+    "Using int around input converts the text into a number first."
+   ]
+  },
+  {
+   "id": "py-079",
+   "topic": "u3",
+   "scenario": "An exam entry form must reject marks outside 0 to 100.",
+   "question": "This check wrongly prints True for 105. Which condition is True only for a valid mark?",
+   "code": "mark = 105\nprint(mark >= 0 or mark <= 100)",
+   "options": [
+    "0 <= mark <= 100",
+    "not (mark >= 0)",
+    "mark >= 0 or mark <= 100",
+    "mark < 0 and mark > 100"
+   ],
+   "answer": 0,
+   "explanation": "The chained comparison requires both limits to hold. Using or would accept every number, because every number is either at least 0 or at most 100.",
+   "walkthrough": [
+    "mark is one hundred and five, which is not a valid mark.",
+    "The expression asks whether mark is at least zero, or at most one hundred.",
+    "The first part is True, so or gives True and the bad mark is accepted.",
+    "A chained comparison, zero less than or equal to mark less than or equal to one hundred, needs both limits to hold."
+   ]
+  },
+  {
+   "id": "py-080",
+   "topic": "u3",
+   "scenario": "The past paper asked for the largest of three numbers. Romario tests his solution with a = 4, b = 9, c = 7.",
+   "question": "What does this program print?",
+   "code": "a, b, c = 4, 9, 7\nlargest = a\nif b > largest:\n    largest = b\nif c > largest:\n    largest = c\nprint(largest)",
+   "options": [
+    "20",
+    "4",
+    "9",
+    "7"
+   ],
+   "answer": 2,
+   "explanation": "largest starts as 4, becomes 9 because 9 > 4, and stays 9 because 7 is not greater than 9.",
+   "walkthrough": [
+    "a, b and c are four, nine and seven, and largest starts as four.",
+    "The first if asks whether nine is greater than four. It is, so largest becomes nine.",
+    "The second if asks whether seven is greater than nine. It is not, so largest stays nine.",
+    "The program prints nine."
+   ]
+  },
+  {
+   "id": "py-081",
+   "topic": "u3",
+   "scenario": "A gate program uses the nested check below.",
+   "question": "Which single condition makes the same decision?",
+   "code": "age = 20\nhas_id = True\nif age >= 18:\n    if has_id:\n        print(\"Enter\")",
+   "options": [
+    "if age >= 18 and has_id:",
+    "if not age >= 18 and has_id:",
+    "if age >= 18 == has_id:",
+    "if age >= 18 or has_id:"
+   ],
+   "answer": 0,
+   "explanation": "The inner print only runs when both conditions are True, which is exactly what and expresses. or would admit someone with only one of them.",
+   "walkthrough": [
+    "age is twenty and has id is True.",
+    "The outer if checks age, and only if that is True does the inner if check has id.",
+    "Both are True, so Enter is printed.",
+    "Because both must be True, the same decision can be written as one if with and."
+   ]
+  },
+  {
+   "id": "py-082",
+   "topic": "u3",
+   "scenario": "A supermarket in Half Way Tree gives 10 percent off bills of 5000 dollars or more.",
+   "question": "What does this program print?",
+   "code": "total = 6000\nif total >= 5000:\n    total = total - total * 10 / 100\nprint(total)",
+   "options": [
+    "6000",
+    "5400",
+    "5400.0",
+    "600.0"
+   ],
+   "answer": 2,
+   "explanation": "6000 qualifies, the discount is 600.0, and subtracting gives 5400.0. The division makes the result a float.",
+   "walkthrough": [
+    "total is six thousand.",
+    "The if asks whether six thousand is at least five thousand. It is, so the discount line runs.",
+    "Six thousand times ten divided by one hundred is six hundred point zero, and six thousand minus that is five thousand four hundred point zero.",
+    "The single slash makes the result a float, so it prints five four zero zero point zero."
+   ]
+  },
+  {
+   "id": "py-083",
+   "topic": "u3",
+   "scenario": "A weather app in Kingston labels the day based on the temperature of 30 degrees.",
+   "question": "What does this program print?",
+   "code": "temp = 30\nif temp > 32:\n    print(\"Hot\")\nelif temp >= 25:\n    print(\"Warm\")\nelse:\n    print(\"Cool\")",
+   "options": [
+    "Cool",
+    "Warm | Cool",
+    "Hot",
+    "Warm"
+   ],
+   "answer": 3,
+   "explanation": "30 > 32 is False and 30 >= 25 is True, so Warm prints and the else is skipped. In the options, a vertical bar separates lines of output.",
+   "walkthrough": [
+    "temp is thirty.",
+    "Thirty greater than thirty two is False, so Hot is skipped.",
+    "Thirty greater than or equal to twenty five is True, so Warm is printed and the else is skipped."
+   ]
+  },
+  {
+   "id": "py-084",
+   "topic": "u3",
+   "scenario": "A logic exercise combines not with and.",
+   "question": "What does this program print?",
+   "code": "a = True\nb = False\nprint(not (a and b), not a and b)",
+   "options": [
+    "False True",
+    "True False",
+    "False False",
+    "True True"
+   ],
+   "answer": 1,
+   "explanation": "a and b is False, so not of it is True. In the second expression not applies to a first, giving False and False, which is False.",
+   "walkthrough": [
+    "a is True and b is False.",
+    "In the first expression the brackets come first: True and False is False, and not False is True.",
+    "In the second expression not applies only to a, giving False, and False and False is False.",
+    "print shows True False."
+   ]
+  },
+  {
+   "id": "py-085",
+   "topic": "u3",
+   "scenario": "A calendar program uses the leap-year rule and tests the year 1900.",
+   "question": "What does this program print?",
+   "code": "y = 1900\nleap = (y % 4 == 0 and y % 100 != 0) or y % 400 == 0\nprint(leap)",
+   "options": [
+    "1900",
+    "False",
+    "True",
+    "None"
+   ],
+   "answer": 1,
+   "explanation": "1900 divides by 4 but also by 100, so the first part is False, and it does not divide by 400, so the result is False.",
+   "walkthrough": [
+    "y is nineteen hundred.",
+    "Nineteen hundred divides by four, but it also divides by one hundred, so the first bracket is False.",
+    "Nineteen hundred does not divide by four hundred, so the last part is False too.",
+    "False or False gives False, which is printed."
+   ]
+  },
+  {
+   "id": "py-086",
+   "topic": "u3",
+   "scenario": "A loan office needs to place customers into one of four risk bands based on a credit score.",
+   "question": "Which decision structure fits best?",
+   "code": "score = 650\nif score >= 750:\n    print(\"Band A\")\nelif score >= 600:\n    print(\"Band B\")\nelif score >= 500:\n    print(\"Band C\")\nelse:\n    print(\"Band D\")",
+   "options": [
+    "A single if",
+    "if-elif-else",
+    "if-else",
+    "A for loop"
+   ],
+   "answer": 1,
+   "explanation": "Choosing one outcome out of several alternatives is what an if-elif-else chain is for. if-else only gives two outcomes.",
+   "walkthrough": [
+    "score is six hundred and fifty.",
+    "The chain tests the bands from highest to lowest and stops at the first True condition.",
+    "Six fifty is not at least seven fifty, but it is at least six hundred, so Band B prints.",
+    "Choosing one band out of several is exactly what if, elif, else is for."
+   ]
+  },
+  {
+   "id": "py-087",
+   "topic": "u3",
+   "scenario": "The lecturer described three forms of program control: sequence, selection and iteration.",
+   "question": "Which form does an if-elif-else statement belong to?",
+   "code": "age = 16\nif age >= 18:\n    print(\"Adult\")\nelse:\n    print(\"Minor\")",
+   "options": [
+    "Repetition",
+    "Sequence",
+    "Iteration",
+    "Selection"
+   ],
+   "answer": 3,
+   "explanation": "Selection chooses between alternatives using if, elif and else. Iteration means repeating with for or while.",
+   "walkthrough": [
+    "age is sixteen.",
+    "The if checks whether sixteen is at least eighteen, which is False, so the else prints Minor.",
+    "Choosing one of two paths like this is selection. Sequence is running lines in order, and iteration is repeating with loops."
+   ]
+  },
+  {
+   "id": "py-088",
+   "topic": "u3",
+   "scenario": "Leon's code has a print statement at the same indent level as the if, not inside it.",
+   "question": "What does this program print?",
+   "code": "logged_in = False\nif logged_in:\n    print(\"Welcome\")\n    print(\"Dashboard\")\nprint(\"Goodbye\")",
+   "options": [
+    "Welcome | Dashboard | Goodbye",
+    "Dashboard | Goodbye",
+    "Nothing is printed",
+    "Goodbye"
+   ],
+   "answer": 3,
+   "explanation": "Both indented lines belong to the if, which is False, so they are skipped. Goodbye is outside the block and always runs. In the options, a vertical bar separates lines of output.",
+   "walkthrough": [
+    "logged in is False.",
+    "The two indented prints belong to the if, so both are skipped.",
+    "The last print is at the same level as the if, so it is outside the block and always runs.",
+    "Only Goodbye is printed."
+   ]
+  },
+  {
+   "id": "py-089",
+   "topic": "u3",
+   "scenario": "A pass-mark program uses mark >= 50. A student scores exactly 50.",
+   "question": "What does this program print?",
+   "code": "mark = 50\nif mark > 50:\n    print(\"Pass\")\nelse:\n    print(\"Fail\")",
+   "options": [
+    "Fail",
+    "Pass",
+    "Pass | Fail",
+    "Nothing is printed"
+   ],
+   "answer": 0,
+   "explanation": "This code uses > instead of >=, so 50 > 50 is False and the student fails. The boundary value needs >= to be included. In the options, a vertical bar separates lines of output.",
+   "walkthrough": [
+    "mark is fifty.",
+    "The condition uses greater than, not greater than or equal.",
+    "Fifty greater than fifty is False, so the else prints Fail.",
+    "To include fifty as a pass, the condition should be mark greater than or equal to fifty."
+   ]
+  },
+  {
+   "id": "py-090",
+   "topic": "u3",
+   "scenario": "A scholarship checker stores its decision in a Boolean variable and then uses it in an if statement.",
+   "question": "What does this program print?",
+   "code": "age = 20\nmark = 45\neligible = age >= 18 and mark >= 50\nif eligible:\n    print(\"Eligible\")\nelse:\n    print(\"Not eligible\")",
+   "options": [
+    "Eligible | Not eligible",
+    "False",
+    "Eligible",
+    "Not eligible"
+   ],
+   "answer": 3,
+   "explanation": "mark >= 50 is False, so eligible holds False and the else branch runs. A Boolean variable can be used directly as the condition. In the options, a vertical bar separates lines of output.",
+   "walkthrough": [
+    "age is twenty and mark is forty five.",
+    "eligible stores the result of age at least eighteen and mark at least fifty.",
+    "Age passes but mark does not, so eligible is False.",
+    "The if uses the Boolean directly, so the else prints Not eligible."
+   ]
+  },
+  {
+   "id": "py-091",
+   "topic": "u4",
+   "scenario": "A fundraiser in Mandeville adds up the numbers one to five for a raffle prize draw.",
+   "question": "What does this program print?",
+   "code": "total = 0\nfor n in range(1, 6):\n    total = total + n\nprint(total)",
+   "options": [
+    "15",
+    "5",
+    "10",
+    "21"
+   ],
+   "answer": 0,
+   "explanation": "range(1, 6) gives 1, 2, 3, 4 and 5, stopping before 6. Their sum is 15.",
+   "walkthrough": [
+    "total starts at zero.",
+    "range of one to six gives one, two, three, four and five.",
+    "Each pass adds n to total: one, three, six, ten, fifteen.",
+    "After the loop, fifteen is printed."
+   ]
+  },
+  {
+   "id": "py-092",
+   "topic": "u4",
+   "scenario": "A bus schedule lists every third stop number starting from zero.",
+   "question": "What does this program print?",
+   "code": "print(list(range(0, 10, 3)))",
+   "options": [
+    "[0, 3, 6, 9, 12]",
+    "[3, 6, 9]",
+    "[0, 3, 6, 9]",
+    "[0, 3, 6]"
+   ],
+   "answer": 2,
+   "explanation": "The third argument is the step. Starting at 0 and adding 3 each time gives 0, 3, 6 and 9; 12 would pass the stop value of 10.",
+   "walkthrough": [
+    "range of zero to ten in steps of three starts at zero.",
+    "It adds three each time: zero, three, six, nine.",
+    "Twelve would pass the stop value of ten, so it stops at nine, and list shows the four numbers."
+   ]
+  },
+  {
+   "id": "py-093",
+   "topic": "u4",
+   "scenario": "A rocket-launch demo at a science fair counts down.",
+   "question": "What does this program print?",
+   "code": "print(list(range(5, 0, -1)))",
+   "options": [
+    "[1, 2, 3, 4, 5]",
+    "[5, 4, 3, 2, 1]",
+    "[5, 4, 3, 2, 1, 0]",
+    "[]"
+   ],
+   "answer": 1,
+   "explanation": "A negative step counts down, and the stop value 0 is not included.",
+   "walkthrough": [
+    "range of five to zero with a step of minus one counts down.",
+    "It gives five, four, three, two and one.",
+    "The stop value zero is never included."
+   ]
+  },
+  {
+   "id": "py-094",
+   "topic": "u4",
+   "scenario": "A queue system at a Kingston clinic calls patient numbers with a while loop.",
+   "question": "What does this program print?",
+   "code": "count = 1\nwhile count <= 3:\n    print(count)\n    count = count + 1",
+   "options": [
+    "1 | 2 | 3",
+    "0 | 1 | 2",
+    "1 | 2 | 3 | 4",
+    "1 | 2"
+   ],
+   "answer": 0,
+   "explanation": "The loop runs while count is 1, 2 and 3. When count becomes 4, the condition is False and the loop stops. In the options, a vertical bar separates lines of output.",
+   "walkthrough": [
+    "count starts at one.",
+    "The while checks count less than or equal to three. One passes, so one is printed and count becomes two.",
+    "The same happens for two and three.",
+    "When count becomes four the condition is False and the loop ends."
+   ]
+  },
+  {
+   "id": "py-095",
+   "topic": "u4",
+   "scenario": "Jordan's attendance counter below never stops running.",
+   "question": "Which fix stops the infinite loop?",
+   "code": "count = 1\nwhile count <= 5:\n    print(\"Student\", count)",
+   "options": [
+    "Change <= to <",
+    "Add break before the print",
+    "Add count = count + 1 inside the loop",
+    "Change while to if"
+   ],
+   "answer": 2,
+   "explanation": "The condition depends on count, but count never changes, so it stays True forever. Updating the counter inside the loop lets it end.",
+   "walkthrough": [
+    "count starts at one.",
+    "The while condition count less than or equal to five is True.",
+    "The body prints a line but never changes count, so the condition stays True forever.",
+    "Adding count equals count plus one inside the loop lets count reach six and stop the loop. Do not run this version, because it never ends."
+   ]
+  },
+  {
+   "id": "py-096",
+   "topic": "u4",
+   "scenario": "A ticket scanner stops as soon as it reaches ticket number 4.",
+   "question": "What does this program print?",
+   "code": "for n in range(1, 10):\n    if n == 4:\n        break\n    print(n)",
+   "options": [
+    "4",
+    "1 | 2 | 3",
+    "1 | 2 | 3 | 5 | 6 | 7 | 8 | 9",
+    "1 | 2 | 3 | 4"
+   ],
+   "answer": 1,
+   "explanation": "break ends the loop immediately when n is 4, before the print for 4 runs. In the options, a vertical bar separates lines of output.",
+   "walkthrough": [
+    "The loop takes n from one up to nine.",
+    "For one, two and three, the if is False, so each is printed.",
+    "When n is four, break ends the loop immediately, before the print.",
+    "So the output is one, two, three."
+   ]
+  },
+  {
+   "id": "py-097",
+   "topic": "u4",
+   "scenario": "A seat-numbering program skips seat 3 because it is broken.",
+   "question": "What does this program print?",
+   "code": "for seat in range(1, 6):\n    if seat == 3:\n        continue\n    print(seat)",
+   "options": [
+    "1 | 2",
+    "1 | 2 | 4 | 5",
+    "3",
+    "1 | 2 | 3 | 4 | 5"
+   ],
+   "answer": 1,
+   "explanation": "continue skips the rest of the body for that one pass and moves to the next value. Unlike break, the loop keeps going. In the options, a vertical bar separates lines of output.",
+   "walkthrough": [
+    "seat takes the values one to five.",
+    "When seat is three, continue skips the print and jumps to the next value.",
+    "Every other seat is printed, so the output is one, two, four, five."
+   ]
+  },
+  {
+   "id": "py-098",
+   "topic": "u4",
+   "scenario": "A small multiplication grid uses nested loops.",
+   "question": "What does this program print?",
+   "code": "for i in range(1, 3):\n    for j in range(1, 3):\n        print(i * j)",
+   "options": [
+    "2 | 4 | 6 | 8",
+    "1 | 4",
+    "1 | 2 | 2 | 4",
+    "1 | 2 | 3 | 4"
+   ],
+   "answer": 2,
+   "explanation": "For each value of i, the inner loop runs fully. i = 1 gives 1 and 2; i = 2 gives 2 and 4. In the options, a vertical bar separates lines of output.",
+   "walkthrough": [
+    "The outer loop runs with i equal to one and then two.",
+    "For each i, the inner loop runs j as one and then two.",
+    "When i is one it prints one and two. When i is two it prints two and four."
+   ]
+  },
+  {
+   "id": "py-099",
+   "topic": "u4",
+   "scenario": "A school timetable program has an outer loop over 3 classes and an inner loop over 4 periods, with one print in the inner loop.",
+   "question": "How many times does the inner print run?",
+   "code": "for c in range(1, 4):\n    for p in range(1, 5):\n        print(\"Class\", c, \"Period\", p)",
+   "options": [
+    "3",
+    "12",
+    "7",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "The inner loop runs completely for every pass of the outer loop, so 3 times 4 gives 12 prints.",
+   "walkthrough": [
+    "The outer loop runs three times, once for each class.",
+    "For every class, the inner loop runs four times, once for each period.",
+    "So the inner print runs three times four, which is twelve times."
+   ]
+  },
+  {
+   "id": "py-100",
+   "topic": "u4",
+   "scenario": "A shop bill adds the prices in a list using an accumulator.",
+   "question": "What does this program print?",
+   "code": "total = 0\nfor price in [250, 175, 300]:\n    total += price\nprint(\"Total:\", total)",
+   "options": [
+    "Total: 725",
+    "Total: 250175300",
+    "Total: 0",
+    "Total: 300"
+   ],
+   "answer": 0,
+   "explanation": "The accumulator starts at 0 and each price is added in turn: 250, then 425, then 725.",
+   "walkthrough": [
+    "total starts at zero.",
+    "The loop takes each price: two fifty, one seventy five, three hundred.",
+    "total grows to two fifty, then four twenty five, then seven twenty five.",
+    "print shows Total colon seven twenty five."
+   ]
+  },
+  {
+   "id": "py-101",
+   "topic": "u4",
+   "scenario": "A lab exercise counts how many even numbers are between 1 and 10.",
+   "question": "What does this program print?",
+   "code": "count = 0\nfor n in range(1, 11):\n    if n % 2 == 0:\n        count += 1\nprint(count)",
+   "options": [
+    "4",
+    "10",
+    "5",
+    "30"
+   ],
+   "answer": 2,
+   "explanation": "The even numbers 2, 4, 6, 8 and 10 each add 1 to the counter. 30 would be their sum, not their count.",
+   "walkthrough": [
+    "count starts at zero.",
+    "The loop checks the numbers one to ten.",
+    "Each time n percent two is zero, the number is even and count goes up by one.",
+    "Two, four, six, eight and ten are even, so five is printed."
+   ]
+  },
+  {
+   "id": "py-102",
+   "topic": "u4",
+   "scenario": "Using a trace table, Ashani follows x through this loop.",
+   "question": "What does this program print?",
+   "code": "x = 1\nwhile x < 20:\n    x = x * 3\nprint(x)",
+   "options": [
+    "20",
+    "27",
+    "9",
+    "81"
+   ],
+   "answer": 1,
+   "explanation": "x takes the values 1, 3, 9 and 27. When x is 27 the condition x < 20 is False, so the loop stops at 27.",
+   "walkthrough": [
+    "x starts at one.",
+    "While x is less than twenty, x is multiplied by three: it becomes three, then nine, then twenty seven.",
+    "When x is twenty seven, x less than twenty is False, so the loop stops.",
+    "print shows twenty seven."
+   ]
+  },
+  {
+   "id": "py-103",
+   "topic": "u4",
+   "scenario": "A cashier enters item prices until she types 0 to finish. She types 5, 7 and then 0.",
+   "question": "What does this program print?",
+   "code": "total = 0\nprice = int(input())\nwhile price != 0:\n    total += price\n    price = int(input())\nprint(total)",
+   "options": [
+    "0",
+    "12",
+    "5",
+    "7"
+   ],
+   "answer": 1,
+   "explanation": "0 is the sentinel that ends the loop and is not added. 5 plus 7 gives 12.",
+   "walkthrough": [
+    "total starts at zero, and the first input, five, is read before the loop.",
+    "Five is not zero, so it is added and the next input, seven, is read.",
+    "Seven is added, making twelve, and then zero is read.",
+    "Zero is the sentinel, so the loop stops without adding it, and twelve is printed."
+   ]
+  },
+  {
+   "id": "py-104",
+   "topic": "u4",
+   "scenario": "A sign-maker program loops through each letter of a word.",
+   "question": "What does this program print?",
+   "code": "for ch in \"abc\":\n    print(ch.upper(), end=\"\")",
+   "options": [
+    "ABC",
+    "A | B | C",
+    "A B C",
+    "abc"
+   ],
+   "answer": 0,
+   "explanation": "A for loop over a string visits each character. end=\"\" stops print from moving to a new line, so the letters join on one line. In the options, a vertical bar separates lines of output.",
+   "walkthrough": [
+    "The for loop takes each character of a b c in turn.",
+    "upper turns each one into a capital letter.",
+    "end equals empty quotes stops print from starting a new line, so the letters appear together as A B C."
+   ]
+  },
+  {
+   "id": "py-105",
+   "topic": "u4",
+   "scenario": "A student is unsure what range with one argument produces.",
+   "question": "What does this program print?",
+   "code": "print(list(range(3)))",
+   "options": [
+    "[3]",
+    "[1, 2, 3]",
+    "[0, 1, 2]",
+    "[0, 1, 2, 3]"
+   ],
+   "answer": 2,
+   "explanation": "With one argument, range starts at 0 and stops before that number.",
+   "walkthrough": [
+    "range with one argument, three, starts at zero.",
+    "It stops before three, so it gives zero, one and two.",
+    "list shows them in square brackets."
+   ]
+  },
+  {
+   "id": "py-106",
+   "topic": "u4",
+   "scenario": "Brittany wants a loop to print the numbers 1 to 10 for a classroom roll call.",
+   "question": "This loop stops at 9. Which loop header prints 1 to 10?",
+   "code": "for n in range(1, 10):\n    print(n, end=\" \")",
+   "options": [
+    "for n in range(1, 11):",
+    "for n in range(10):",
+    "for n in range(0, 10):",
+    "for n in range(1, 10):"
+   ],
+   "answer": 0,
+   "explanation": "The stop value is excluded, so it must be 11 to include 10. range(10) and range(0, 10) give 0 to 9.",
+   "walkthrough": [
+    "This loop uses range of one to ten.",
+    "The stop value is never included, so it prints one to nine only.",
+    "To include ten, the stop value must be eleven."
+   ]
+  },
+  {
+   "id": "py-107",
+   "topic": "u4",
+   "scenario": "An ATM keeps asking for a PIN until the correct one is typed, and nobody knows in advance how many tries a customer will need.",
+   "question": "Which loop is the most suitable?",
+   "code": "attempts = [\"1111\", \"2580\", \"1234\"]\npin = \"\"\ni = 0\nwhile pin != \"1234\":\n    pin = attempts[i]\n    i = i + 1\nprint(\"Unlocked after\", i, \"tries\")",
+   "options": [
+    "A while loop",
+    "An if-else statement",
+    "A for loop over range(3)",
+    "A nested for loop"
+   ],
+   "answer": 0,
+   "explanation": "A while loop repeats as long as a condition holds, which suits an unknown number of repetitions. A for loop suits a known count or a sequence.",
+   "walkthrough": [
+    "The list holds the PINs the customer will type, and the correct PIN is one two three four.",
+    "The while loop keeps going as long as pin is not equal to the correct PIN.",
+    "Each pass takes the next attempt and adds one to i.",
+    "It stops on the third try. Because the number of tries is not known in advance, a while loop is the natural choice."
+   ]
+  },
+  {
+   "id": "py-108",
+   "topic": "u4",
+   "scenario": "A Grade 7 revision tool prints part of the five times table.",
+   "question": "What does this program print?",
+   "code": "for i in range(1, 4):\n    print(f\"5 x {i} = {5 * i}\")",
+   "options": [
+    "5 x 1 = 5 | 5 x 2 = 10 | 5 x 3 = 15 | 5 x 4 = 20",
+    "5 x 1 = 5 | 5 x 2 = 10 | 5 x 3 = 15",
+    "5 x i = 5i",
+    "5 x 0 = 0 | 5 x 1 = 5 | 5 x 2 = 10"
+   ],
+   "answer": 1,
+   "explanation": "range(1, 4) gives 1, 2 and 3, and the f-string inserts i and the product each time. In the options, a vertical bar separates lines of output.",
+   "walkthrough": [
+    "range of one to four gives one, two and three.",
+    "On each pass the f-string inserts i and five times i.",
+    "So three lines print: five times one is five, five times two is ten, five times three is fifteen."
+   ]
+  },
+  {
+   "id": "py-109",
+   "topic": "u4",
+   "scenario": "A pattern-printing exercise builds a small triangle of stars.",
+   "question": "What does this program print?",
+   "code": "for i in range(1, 4):\n    print(\"*\" * i)",
+   "options": [
+    "* | * | *",
+    "** | *** | ****",
+    "*** | ** | *",
+    "* | ** | ***"
+   ],
+   "answer": 3,
+   "explanation": "On each pass the star is repeated i times, so the lines have 1, 2 and 3 stars. In the options, a vertical bar separates lines of output.",
+   "walkthrough": [
+    "range of one to four gives i as one, two and three.",
+    "The star string is repeated i times.",
+    "The lines have one, two and three stars."
+   ]
+  },
+  {
+   "id": "py-110",
+   "topic": "u4",
+   "scenario": "A login screen allows at most 3 attempts. The user types wrong, then secret.",
+   "question": "What does this program print?",
+   "code": "for attempt in range(1, 4):\n    pin = input()\n    if pin == \"secret\":\n        print(\"Access on try\", attempt)\n        break",
+   "options": [
+    "Access on try 2 | Access on try 3",
+    "Access on try 1",
+    "Access on try 3",
+    "Access on try 2"
+   ],
+   "answer": 3,
+   "explanation": "The first try fails, the second matches, and break stops the loop so no third prompt happens. In the options, a vertical bar separates lines of output.",
+   "walkthrough": [
+    "The loop allows attempts one, two and three.",
+    "On attempt one the user types wrong, which does not match, so the loop continues.",
+    "On attempt two the user types secret, so Access on try two is printed.",
+    "break then ends the loop, so there is no third attempt."
+   ]
+  },
+  {
+   "id": "py-111",
+   "topic": "u4",
+   "scenario": "A maths club computes 4 factorial with a loop.",
+   "question": "What does this program print?",
+   "code": "result = 1\nfor i in range(1, 5):\n    result *= i\nprint(result)",
+   "options": [
+    "120",
+    "24",
+    "0",
+    "10"
+   ],
+   "answer": 1,
+   "explanation": "result becomes 1, 2, 6 and finally 24. Starting result at 0 would make the answer 0, which is why it starts at 1.",
+   "walkthrough": [
+    "result starts at one.",
+    "range of one to five gives one, two, three and four.",
+    "result is multiplied by each: one, two, six, twenty four.",
+    "Twenty four is printed."
+   ]
+  },
+  {
+   "id": "py-112",
+   "topic": "u4",
+   "scenario": "Davian traces a countdown loop that subtracts 2 before printing.",
+   "question": "What does this program print?",
+   "code": "n = 7\nwhile n > 0:\n    n = n - 2\n    print(n)",
+   "options": [
+    "5 | 3 | 1",
+    "7 | 5 | 3 | 1 | -1",
+    "5 | 3 | 1 | -1",
+    "7 | 5 | 3 | 1"
+   ],
+   "answer": 2,
+   "explanation": "The value is printed after it is reduced. When n is 1 the loop still runs, prints -1, and then the condition fails. In the options, a vertical bar separates lines of output.",
+   "walkthrough": [
+    "n starts at seven.",
+    "Inside the loop, two is subtracted before printing, so five is printed, then three, then one.",
+    "When n is one the condition n greater than zero is still True, so it becomes minus one and is printed.",
+    "Now minus one is not greater than zero, so the loop stops."
+   ]
+  },
+  {
+   "id": "py-113",
+   "topic": "u4",
+   "scenario": "A class list prints each student's position and name.",
+   "question": "What does this program print?",
+   "code": "names = [\"Ana\", \"Ben\"]\nfor i in range(len(names)):\n    print(i, names[i])",
+   "options": [
+    "1 Ana | 2 Ben",
+    "Ana | Ben",
+    "0 Ben | 1 Ana",
+    "0 Ana | 1 Ben"
+   ],
+   "answer": 3,
+   "explanation": "range(len(names)) gives the indexes 0 and 1, and names[i] looks up the item at each index. In the options, a vertical bar separates lines of output.",
+   "walkthrough": [
+    "names has two items, Ana and Ben.",
+    "len of names is two, so range gives the indexes zero and one.",
+    "Each pass prints the index and the name at that index: zero Ana, then one Ben."
+   ]
+  },
+  {
+   "id": "py-114",
+   "topic": "u4",
+   "scenario": "A sports day program finds the top score without using max().",
+   "question": "What does this program print?",
+   "code": "scores = [45, 91, 60]\nlargest = scores[0]\nfor s in scores:\n    if s > largest:\n        largest = s\nprint(largest)",
+   "options": [
+    "91",
+    "196",
+    "60",
+    "45"
+   ],
+   "answer": 0,
+   "explanation": "largest starts at 45, changes to 91, and 60 is not bigger, so 91 is printed.",
+   "walkthrough": [
+    "largest starts as the first score, forty five.",
+    "The loop compares each score with largest.",
+    "Ninety one is bigger, so largest becomes ninety one. Sixty is not bigger.",
+    "Ninety one is printed."
+   ]
+  },
+  {
+   "id": "py-115",
+   "topic": "u4",
+   "scenario": "A raffle uses range(2, 11, 2) to choose ticket numbers.",
+   "question": "How many numbers does this range produce?",
+   "code": "for t in range(2, 11, 2):\n    print(t)",
+   "options": [
+    "5",
+    "6",
+    "10",
+    "4"
+   ],
+   "answer": 0,
+   "explanation": "It gives 2, 4, 6, 8 and 10. The stop value 11 is excluded, but 10 is below it, so it is included.",
+   "walkthrough": [
+    "range of two to eleven in steps of two starts at two.",
+    "It gives two, four, six, eight and ten, one per line.",
+    "Eleven is the stop value and is never reached, so there are five numbers."
+   ]
+  },
+  {
+   "id": "py-116",
+   "topic": "u4",
+   "scenario": "Keisha wonders what value the loop variable keeps after a for loop ends.",
+   "question": "What does this program print?",
+   "code": "for i in range(4):\n    pass\nprint(i)",
+   "options": [
+    "4",
+    "0",
+    "3",
+    "An error, because i only exists inside the loop"
+   ],
+   "answer": 2,
+   "explanation": "range(4) ends at 3, and the loop variable keeps its last value after the loop finishes.",
+   "walkthrough": [
+    "range of four gives zero, one, two and three.",
+    "pass means do nothing, so the loop just runs.",
+    "After the loop, i keeps its last value, three, which is printed."
+   ]
+  },
+  {
+   "id": "py-117",
+   "topic": "u4",
+   "scenario": "In a nested loop that searches a seating chart, a break statement is placed inside the inner loop.",
+   "question": "What does that break do?",
+   "code": "for row in range(1, 3):\n    for seat in range(1, 4):\n        if seat == 2:\n            break\n        print(row, seat)",
+   "options": [
+    "It skips just one value of the outer loop",
+    "It exits both loops and ends the program",
+    "It restarts the inner loop from the beginning",
+    "It exits only the inner loop; the outer loop continues"
+   ],
+   "answer": 3,
+   "explanation": "break affects only the loop it is directly inside. The outer loop goes on to its next value.",
+   "walkthrough": [
+    "The outer loop goes through rows one and two.",
+    "For each row, the inner loop starts with seat one and prints it.",
+    "When seat is two, break leaves only the inner loop.",
+    "The outer loop carries on with the next row, so the output is row one seat one, then row two seat one."
+   ]
+  },
+  {
+   "id": "py-118",
+   "topic": "u4",
+   "scenario": "A reorder alert loop is tested with a stock level that is already high.",
+   "question": "What does this program print?",
+   "code": "stock = 10\nwhile stock < 5:\n    print(\"Reorder\")\n    stock += 1\nprint(\"Done\")",
+   "options": [
+    "Reorder | Done",
+    "Reorder",
+    "Done",
+    "Nothing is printed"
+   ],
+   "answer": 2,
+   "explanation": "The condition 10 < 5 is False at the start, so the loop body never runs. Only the line after the loop prints. In the options, a vertical bar separates lines of output.",
+   "walkthrough": [
+    "stock is ten.",
+    "The while asks whether ten is less than five. It is False straight away.",
+    "The loop body never runs, so Reorder is never printed.",
+    "The line after the loop prints Done."
+   ]
+  },
+  {
+   "id": "py-119",
+   "topic": "u4",
+   "scenario": "A check-digit routine adds the digits of the number 472.",
+   "question": "What does this program print?",
+   "code": "n = 472\ntotal = 0\nwhile n > 0:\n    total += n % 10\n    n = n // 10\nprint(total)",
+   "options": [
+    "274",
+    "13",
+    "472",
+    "7"
+   ],
+   "answer": 1,
+   "explanation": "n % 10 takes the last digit and n // 10 removes it, so the loop adds 2, 7 and 4 to get 13.",
+   "walkthrough": [
+    "n is four seven two and total is zero.",
+    "n percent ten takes the last digit, two, and n double slash ten removes it, leaving forty seven.",
+    "Next seven is added and n becomes four, then four is added and n becomes zero.",
+    "Two plus seven plus four is thirteen, which is printed."
+   ]
+  },
+  {
+   "id": "py-120",
+   "topic": "u4",
+   "scenario": "A teacher calculates the class average from a list of marks with a loop.",
+   "question": "What does this program print?",
+   "code": "marks = [70, 80, 90]\ntotal = 0\nfor m in marks:\n    total += m\nprint(total / len(marks))",
+   "options": [
+    "240",
+    "80",
+    "240.0",
+    "80.0"
+   ],
+   "answer": 3,
+   "explanation": "The loop adds the marks to 240, and dividing by 3 with / gives the float 80.0.",
+   "walkthrough": [
+    "marks holds seventy, eighty and ninety, and total starts at zero.",
+    "The loop adds each mark, so total becomes two hundred and forty.",
+    "len of marks is three, and two forty divided by three is eighty point zero, which is printed."
+   ]
+  },
+  {
+   "id": "py-121",
+   "topic": "u5",
+   "scenario": "A welcome kiosk at a Kingston college greets students by name using a function.",
+   "question": "What does this program print?",
+   "code": "def greet(name):\n    return \"Hello \" + name\n\nprint(greet(\"Kemar\"))",
+   "options": [
+    "None",
+    "Hello name",
+    "greet(Kemar)",
+    "Hello Kemar"
+   ],
+   "answer": 3,
+   "explanation": "The argument Kemar is passed into the parameter name, and the function returns the joined string, which print displays.",
+   "walkthrough": [
+    "def greet defines a function with one parameter, name.",
+    "The return line joins Hello and a space with name and sends the result back.",
+    "The call greet of Kemar passes Kemar into name, so the function returns Hello Kemar.",
+    "print displays the returned text."
+   ]
+  },
+  {
+   "id": "py-122",
+   "topic": "u5",
+   "scenario": "Chantel's function prints a message but has no return statement.",
+   "question": "What does this program print?",
+   "code": "def show():\n    print(\"Hi\")\n\nx = show()\nprint(x)",
+   "options": [
+    "Hi | Hi",
+    "None",
+    "Hi",
+    "Hi | None"
+   ],
+   "answer": 3,
+   "explanation": "Calling show() prints Hi. A function without return gives back None, which is stored in x and then printed. In the options, a vertical bar separates lines of output.",
+   "walkthrough": [
+    "def show defines a function that prints Hi but has no return line.",
+    "x equals show calls the function, so Hi is printed.",
+    "A function with no return gives back None, so x holds None.",
+    "The last line prints None."
+   ]
+  },
+  {
+   "id": "py-123",
+   "topic": "u5",
+   "scenario": "A garden program defines and calls an area function.",
+   "question": "Which statement is correct?",
+   "code": "def area(length, width):\n    return length * width\n\nprint(area(12, 8))",
+   "options": [
+    "All four are parameters",
+    "12 and 8 are parameters; length and width are arguments",
+    "length and width are parameters; 12 and 8 are arguments",
+    "All four are arguments"
+   ],
+   "answer": 2,
+   "explanation": "Parameters are the names in the function definition. Arguments are the actual values passed in when the function is called.",
+   "walkthrough": [
+    "def area has two parameters, length and width, listed in the brackets.",
+    "The call area of twelve and eight passes two arguments, the actual values.",
+    "Twelve goes into length and eight into width, so the function returns ninety six, which is printed."
+   ]
+  },
+  {
+   "id": "py-124",
+   "topic": "u5",
+   "scenario": "A juice stand function has a default quantity so most calls only need the price.",
+   "question": "What does this program print?",
+   "code": "def total(price, qty=1):\n    return price * qty\n\nprint(total(250), total(250, 3))",
+   "options": [
+    "250 250",
+    "An error, because qty is missing",
+    "250 750",
+    "750 750"
+   ],
+   "answer": 2,
+   "explanation": "When qty is not given, the default value 1 is used. In the second call 3 replaces the default.",
+   "walkthrough": [
+    "def total has a parameter qty with a default value of one.",
+    "total of two fifty leaves out qty, so the default one is used and the result is two fifty.",
+    "total of two fifty and three replaces the default with three, giving seven fifty.",
+    "print shows both: two fifty and seven fifty."
+   ]
+  },
+  {
+   "id": "py-125",
+   "topic": "u5",
+   "scenario": "A registration function is called with keyword arguments in a different order from the definition.",
+   "question": "What does this program print?",
+   "code": "def describe(name, age):\n    print(name, \"is\", age)\n\ndescribe(age=19, name=\"Andre\")",
+   "options": [
+    "Andre is 19",
+    "19 is Andre",
+    "An error, because the order is wrong",
+    "name is age"
+   ],
+   "answer": 0,
+   "explanation": "Keyword arguments are matched by name, not position, so name gets Andre and age gets 19.",
+   "walkthrough": [
+    "def describe has parameters name and age in that order.",
+    "The call uses keyword arguments, age equals nineteen and name equals Andre.",
+    "Keyword arguments are matched by name, not by position, so name is Andre and age is nineteen.",
+    "The function prints Andre is nineteen."
+   ]
+  },
+  {
+   "id": "py-126",
+   "topic": "u5",
+   "scenario": "Rohan creates a variable inside a function and tries to print it afterwards.",
+   "question": "What happens?",
+   "code": "def calc():\n    result = 10 * 5\n\ncalc()\nprint(result)",
+   "options": [
+    "It prints 50",
+    "It prints None",
+    "A NameError, because result is local to calc",
+    "It prints 0"
+   ],
+   "answer": 2,
+   "explanation": "Variables created inside a function exist only inside it. To use the value outside, the function must return it.",
+   "walkthrough": [
+    "Inside calc, result is set to fifty. That makes result a local variable.",
+    "The call calc runs the function, and when it ends, result disappears.",
+    "The last line tries to print result outside the function, where it does not exist.",
+    "Python raises a NameError. Returning the value and storing it would fix this."
+   ]
+  },
+  {
+   "id": "py-127",
+   "topic": "u5",
+   "scenario": "A game sets a global score, and a function assigns to a variable with the same name.",
+   "question": "What does this program print?",
+   "code": "x = 5\ndef change():\n    x = 10\n\nchange()\nprint(x)",
+   "options": [
+    "None",
+    "5",
+    "10",
+    "15"
+   ],
+   "answer": 1,
+   "explanation": "The x inside change is a new local variable, so the global x is untouched and stays 5.",
+   "walkthrough": [
+    "x is set to five outside any function, so it is global.",
+    "Inside change, x equals ten creates a new local x, separate from the global one.",
+    "Calling change does not touch the global x.",
+    "So the last line prints five."
+   ]
+  },
+  {
+   "id": "py-128",
+   "topic": "u5",
+   "scenario": "A visitor counter uses the global keyword inside a function.",
+   "question": "What does this program print?",
+   "code": "count = 0\ndef visit():\n    global count\n    count = count + 1\nvisit()\nprint(count)",
+   "options": [
+    "1",
+    "0",
+    "None",
+    "An error, because count is local"
+   ],
+   "answer": 0,
+   "explanation": "global tells Python to use the module-level count, so the function updates it from 0 to 1.",
+   "walkthrough": [
+    "count starts at zero as a global variable.",
+    "Inside visit, the global keyword tells Python to use that same count.",
+    "count equals count plus one changes the global value to one.",
+    "After the call, print shows one."
+   ]
+  },
+  {
+   "id": "py-129",
+   "topic": "u5",
+   "scenario": "A sign checker returns early when the number is positive.",
+   "question": "What does this program print?",
+   "code": "def check(n):\n    if n > 0:\n        return \"positive\"\n    return \"not positive\"\n\nprint(check(5), check(0))",
+   "options": [
+    "not positive not positive",
+    "positive | not positive",
+    "positive not positive",
+    "positive positive"
+   ],
+   "answer": 2,
+   "explanation": "return ends the function immediately. For 5 the first return runs; for 0 the condition fails and the second return runs. In the options, a vertical bar separates lines of output.",
+   "walkthrough": [
+    "check of five: five greater than zero is True, so the function returns positive and stops.",
+    "check of zero: the if is False, so Python reaches the second return and gives not positive.",
+    "print shows both results on one line."
+   ]
+  },
+  {
+   "id": "py-130",
+   "topic": "u5",
+   "scenario": "A geometry helper returns two results at once.",
+   "question": "What does this program print?",
+   "code": "def stats(a, b):\n    return a + b, a * b\n\ns, p = stats(3, 4)\nprint(s, p)",
+   "options": [
+    "7",
+    "7 12",
+    "(7, 12)",
+    "12 7"
+   ],
+   "answer": 1,
+   "explanation": "Returning two values separated by a comma gives a tuple, which is unpacked into s and p.",
+   "walkthrough": [
+    "stats returns two values, a plus b and a times b, separated by a comma.",
+    "For three and four, that is seven and twelve, packed together as a tuple.",
+    "s comma p equals unpacks them, so s is seven and p is twelve.",
+    "print shows seven twelve."
+   ]
+  },
+  {
+   "id": "py-131",
+   "topic": "u5",
+   "scenario": "A student's grade program uses the functions len, print, calculate_average and int.",
+   "question": "Which one is user-defined?",
+   "code": "def calculate_average(marks):\n    return sum(marks) / len(marks)\n\nmarks = [70, 80, 90]\nprint(len(marks))\nprint(int(calculate_average(marks)))",
+   "options": [
+    "print",
+    "calculate_average",
+    "len",
+    "int"
+   ],
+   "answer": 1,
+   "explanation": "len, print and int come built into Python. calculate_average must be written by the programmer with def.",
+   "walkthrough": [
+    "The program uses len, print and int, which come built into Python.",
+    "calculate average is created by the programmer with def, so it is user-defined.",
+    "It returns two hundred and forty divided by three, eighty point zero, and int turns that into eighty."
+   ]
+  },
+  {
+   "id": "py-132",
+   "topic": "u5",
+   "scenario": "Okeno calls a function on the first line and defines it below.",
+   "question": "What happens?",
+   "code": "print(area(3, 4))\ndef area(l, w):\n    return l * w",
+   "options": [
+    "A TypeError, because 3 and 4 are ints",
+    "It prints 12",
+    "It prints None",
+    "A NameError, because area is not defined yet when it is called"
+   ],
+   "answer": 3,
+   "explanation": "Python runs from top to bottom, so the function must be defined before the line that calls it.",
+   "walkthrough": [
+    "The first line calls area before Python has reached the def.",
+    "Python runs from top to bottom, so at that moment area does not exist yet.",
+    "It raises a NameError. Moving the def above the call fixes it."
+   ]
+  },
+  {
+   "id": "py-133",
+   "topic": "u5",
+   "scenario": "A billing function needs three values but is called with only two.",
+   "question": "What happens?",
+   "code": "def bill(price, qty, discount):\n    return price * qty - discount\n\nbill(500, 2)",
+   "options": [
+    "It returns 1000",
+    "A TypeError, because the discount argument is missing",
+    "A NameError, because bill is undefined",
+    "discount becomes 0 automatically"
+   ],
+   "answer": 1,
+   "explanation": "Every parameter without a default must receive an argument. Python raises a TypeError naming the missing argument.",
+   "walkthrough": [
+    "def bill needs three arguments: price, quantity and discount.",
+    "The call passes only five hundred and two.",
+    "discount has no default value, so Python raises a TypeError saying an argument is missing."
+   ]
+  },
+  {
+   "id": "py-134",
+   "topic": "u5",
+   "scenario": "One function calls another to build a result.",
+   "question": "What does this program print?",
+   "code": "def square(x):\n    return x * x\n\ndef sum_squares(a, b):\n    return square(a) + square(b)\n\nprint(sum_squares(2, 3))",
+   "options": [
+    "36",
+    "13",
+    "10",
+    "25"
+   ],
+   "answer": 1,
+   "explanation": "square(2) is 4 and square(3) is 9, and their sum is 13. Functions can call other functions to break a task into parts.",
+   "walkthrough": [
+    "square returns a number times itself.",
+    "sum squares calls square of two, which is four, and square of three, which is nine.",
+    "It returns four plus nine, thirteen, which is printed."
+   ]
+  },
+  {
+   "id": "py-135",
+   "topic": "u5",
+   "scenario": "Tash wrote an add function that prints instead of returning, then used its result.",
+   "question": "What happens when this runs?",
+   "code": "def add(a, b):\n    print(a + b)\n\nresult = add(2, 3)\nprint(result * 2)",
+   "options": [
+    "It prints 10 only",
+    "It prints 5, then None",
+    "It prints 5, then raises a TypeError because result is None",
+    "It prints 5, then 10"
+   ],
+   "answer": 2,
+   "explanation": "print only displays the value; the function returns None. Multiplying None by 2 is not allowed, so a TypeError follows.",
+   "walkthrough": [
+    "add prints a plus b, so calling add of two and three prints five.",
+    "add has no return line, so result holds None.",
+    "The last line tries None times two, which is not allowed.",
+    "Python raises a TypeError after printing five. Changing print to return inside add fixes it."
+   ]
+  },
+  {
+   "id": "py-136",
+   "topic": "u5",
+   "scenario": "A team splits its school fees program into functions for input, calculations and the receipt.",
+   "question": "What is the main benefit of this modular design?",
+   "code": "def get_fees():\n    return [5000, 3000]\n\ndef total_fees(fees):\n    return sum(fees)\n\ndef print_receipt(total):\n    print(\"Total fees:\", total)\n\nprint_receipt(total_fees(get_fees()))",
+   "options": [
+    "Functions make the program run without errors",
+    "It removes the need for input()",
+    "The program no longer needs variables",
+    "Each part can be written, tested and reused on its own"
+   ],
+   "answer": 3,
+   "explanation": "Modular design breaks a problem into small functions that are easier to test, fix and reuse. It does not guarantee the code has no errors.",
+   "walkthrough": [
+    "get fees returns the list of fees.",
+    "total fees adds them with sum, giving eight thousand.",
+    "print receipt displays the total.",
+    "Each function has one job, so each can be tested and reused on its own."
+   ]
+  },
+  {
+   "id": "py-137",
+   "topic": "u5",
+   "scenario": "A geometry program uses the math module from the standard library.",
+   "question": "What does this program print?",
+   "code": "import math\nprint(math.sqrt(16))",
+   "options": [
+    "256",
+    "4",
+    "4.0",
+    "16"
+   ],
+   "answer": 2,
+   "explanation": "math.sqrt always returns a float, so the square root of 16 is shown as 4.0.",
+   "walkthrough": [
+    "import math loads the math module.",
+    "math dot sqrt of sixteen finds the square root, four.",
+    "sqrt always returns a float, so it prints four point zero."
+   ]
+  },
+  {
+   "id": "py-138",
+   "topic": "u5",
+   "scenario": "A shopping helper function adds an item to the list it receives.",
+   "question": "What does this program print?",
+   "code": "def add_item(basket):\n    basket.append(\"rice\")\n\nitems = [\"flour\"]\nadd_item(items)\nprint(items)",
+   "options": [
+    "['flour', 'rice']",
+    "['flour']",
+    "['rice']",
+    "None"
+   ],
+   "answer": 0,
+   "explanation": "The list is passed by reference, so append changes the same list object that items refers to.",
+   "walkthrough": [
+    "add item appends rice to the list it receives.",
+    "items starts as a list holding flour.",
+    "Passing items gives the function the same list object, not a copy.",
+    "So after the call, items holds flour and rice."
+   ]
+  },
+  {
+   "id": "py-139",
+   "topic": "u5",
+   "scenario": "A grading function converts a mark into a letter. It is called with 72.",
+   "question": "What does this program print?",
+   "code": "def letter(mark):\n    if mark >= 80:\n        return \"A\"\n    elif mark >= 70:\n        return \"B\"\n    return \"C\"\nprint(letter(72))",
+   "options": [
+    "A",
+    "B",
+    "B | C",
+    "C"
+   ],
+   "answer": 1,
+   "explanation": "72 is not at least 80 but is at least 70, so the function returns B and stops. The final return is never reached. In the options, a vertical bar separates lines of output.",
+   "walkthrough": [
+    "letter of seventy two starts by checking seventy two greater than or equal to eighty, which is False.",
+    "The elif checks seventy two greater than or equal to seventy, which is True, so it returns B.",
+    "return ends the function at once, so the final return C never runs.",
+    "print shows B."
+   ]
+  },
+  {
+   "id": "py-140",
+   "topic": "u5",
+   "scenario": "A tax helper for a Jamaican shop adds 15 percent GCT to a price of 1000.",
+   "question": "What does this program print?",
+   "code": "def with_gct(price):\n    return price + price * 15 / 100\n\nprint(with_gct(1000))",
+   "options": [
+    "1015",
+    "150.0",
+    "1150",
+    "1150.0"
+   ],
+   "answer": 3,
+   "explanation": "price times 15 divided by 100 is 150.0, a float because of /, and adding it to 1000 gives 1150.0.",
+   "walkthrough": [
+    "with gct receives a price of one thousand.",
+    "One thousand times fifteen divided by one hundred is one hundred and fifty point zero.",
+    "Adding that to one thousand gives one thousand one hundred and fifty point zero, which is returned and printed."
+   ]
+  },
+  {
+   "id": "py-141",
+   "topic": "u5",
+   "scenario": "Several students tried to start a function that calculates area.",
+   "question": "Following the same pattern, which first line correctly starts a function that calculates area?",
+   "code": "def perimeter(length, width):\n    return 2 * (length + width)\n\nprint(perimeter(10, 6))",
+   "options": [
+    "function area(length, width):",
+    "def area(length, width)",
+    "def area(length, width):",
+    "def area length, width:"
+   ],
+   "answer": 2,
+   "explanation": "A Python function starts with def, the name, parameters in brackets, and a colon at the end.",
+   "walkthrough": [
+    "The perimeter function starts with def, then the name, then the parameters in brackets, then a colon.",
+    "Its body is indented and returns two times length plus width.",
+    "Calling it with ten and six prints thirty two.",
+    "An area function must start the same way: def, name, parameters in brackets, and a colon."
+   ]
+  },
+  {
+   "id": "py-142",
+   "topic": "u5",
+   "scenario": "A quick test uses two built-in functions together.",
+   "question": "What does this program print?",
+   "code": "print(len(\"Jamaica\"), max(4, 9, 2))",
+   "options": [
+    "7 4",
+    "6 9",
+    "7 2",
+    "7 9"
+   ],
+   "answer": 3,
+   "explanation": "len counts the 7 characters of Jamaica and max returns the largest argument, 9.",
+   "walkthrough": [
+    "len of Jamaica counts seven characters.",
+    "max of four, nine and two returns the largest, nine.",
+    "print shows seven nine."
+   ]
+  },
+  {
+   "id": "py-143",
+   "topic": "u5",
+   "scenario": "A function doubles its parameter, and the caller then prints its own variable.",
+   "question": "What does this program print?",
+   "code": "def double(x):\n    x = x * 2\n    return x\n\nx = 3\ndouble(x)\nprint(x)",
+   "options": [
+    "6",
+    "None",
+    "9",
+    "3"
+   ],
+   "answer": 3,
+   "explanation": "The function changes its own local x, and the returned 6 is never stored. The outer x is still 3.",
+   "walkthrough": [
+    "x is set to three outside the function.",
+    "double receives three, sets its own local x to six, and returns six.",
+    "The returned six is not stored anywhere.",
+    "The outer x is unchanged, so three is printed."
+   ]
+  },
+  {
+   "id": "py-144",
+   "topic": "u5",
+   "scenario": "A search function returns the first even number in a list.",
+   "question": "What does this program print?",
+   "code": "def first_even(nums):\n    for n in nums:\n        if n % 2 == 0:\n            return n\n    return -1\nprint(first_even([3, 7, 8, 10]))",
+   "options": [
+    "8",
+    "3",
+    "-1",
+    "10"
+   ],
+   "answer": 0,
+   "explanation": "return inside the loop stops the function at the first match, 8, so 10 is never checked.",
+   "walkthrough": [
+    "first even loops through three, seven, eight and ten.",
+    "Three and seven are odd, so nothing happens.",
+    "Eight percent two is zero, so the function returns eight immediately.",
+    "Ten is never checked, and eight is printed."
+   ]
+  },
+  {
+   "id": "py-145",
+   "topic": "u5",
+   "scenario": "An age check function returns a Boolean value.",
+   "question": "What does this program print?",
+   "code": "def is_adult(age):\n    return age >= 18\n\nprint(is_adult(17))",
+   "options": [
+    "None",
+    "True",
+    "17",
+    "False"
+   ],
+   "answer": 3,
+   "explanation": "The function returns the result of the comparison 17 >= 18, which is False.",
+   "walkthrough": [
+    "is adult returns the result of age greater than or equal to eighteen.",
+    "For seventeen, that comparison is False.",
+    "So False is returned and printed."
+   ]
+  },
+  {
+   "id": "py-146",
+   "topic": "u5",
+   "scenario": "A student asks where a variable created inside a function can be used.",
+   "question": "Which statement about local variables is correct?",
+   "code": "def calc():\n    result = 10 * 5\n    print(\"inside:\", result)\n\ncalc()",
+   "options": [
+    "They must be declared with the global keyword",
+    "They can be used anywhere in the program",
+    "They keep their value between separate calls",
+    "They can only be used inside the function where they are created"
+   ],
+   "answer": 3,
+   "explanation": "A local variable belongs to its function and disappears when the function finishes. global is only used to change a module-level variable.",
+   "walkthrough": [
+    "Inside calc, result is set to fifty and printed, so inside colon fifty appears.",
+    "result is a local variable that belongs to calc.",
+    "When the function finishes, result no longer exists, so it cannot be used outside."
+   ]
+  },
+  {
+   "id": "py-147",
+   "topic": "u5",
+   "scenario": "A program has a def main(): block followed by a final line main().",
+   "question": "Why is the final main() line needed?",
+   "code": "def main():\n    print(\"Fees program started\")\n\nmain()",
+   "options": [
+    "It imports the main module",
+    "It is a comment for the reader",
+    "Defining a function does not run it; main() calls it to start the program",
+    "It deletes the main function after use"
+   ],
+   "answer": 2,
+   "explanation": "def only creates the function. Nothing inside it runs until it is called.",
+   "walkthrough": [
+    "def main creates a function but does not run it.",
+    "The last line, main with brackets, calls the function.",
+    "Only then does the print inside main run and show Fees program started."
+   ]
+  },
+  {
+   "id": "py-148",
+   "topic": "u5",
+   "scenario": "A results page rounds an average with a built-in function.",
+   "question": "What does this program print?",
+   "code": "average = 81.666\nprint(round(average, 1))",
+   "options": [
+    "81.6",
+    "81.7",
+    "81.67",
+    "82"
+   ],
+   "answer": 1,
+   "explanation": "round with 1 as the second argument keeps one decimal place, and 81.666 rounds up to 81.7.",
+   "walkthrough": [
+    "average holds eighty one point six six six.",
+    "round with one as the second argument keeps one decimal place.",
+    "The next digit is six, so it rounds up to eighty one point seven."
+   ]
+  },
+  {
+   "id": "py-149",
+   "topic": "u5",
+   "scenario": "A function to find the area of a triangle uses a return value in a larger calculation.",
+   "question": "What does this program print?",
+   "code": "def tri_area(b, h):\n    return 0.5 * b * h\n\ntotal = tri_area(10, 6) + tri_area(4, 2)\nprint(total)",
+   "options": [
+    "34.0",
+    "4.0",
+    "34",
+    "30.0"
+   ],
+   "answer": 0,
+   "explanation": "The two calls return 30.0 and 4.0, and their sum is 34.0. A returned value can be used directly in an expression.",
+   "walkthrough": [
+    "tri area returns zero point five times base times height.",
+    "tri area of ten and six is thirty point zero, and tri area of four and two is four point zero.",
+    "Adding them gives thirty four point zero, which is printed."
+   ]
+  },
+  {
+   "id": "py-150",
+   "topic": "u5",
+   "scenario": "A temperature module has a function with a parameter that is never given a value in the call.",
+   "question": "Which change makes the program run correctly for 25 degrees?",
+   "code": "def to_f(c):\n    return c * 9 / 5 + 32\n\nprint(to_f())",
+   "options": [
+    "Change def to_f(c): to def to_f():",
+    "Call it as print(to_f)",
+    "Add return 25 before the formula",
+    "Call it as print(to_f(25))"
+   ],
+   "answer": 3,
+   "explanation": "The parameter c needs an argument. Passing 25 makes the function return 77.0; printing to_f without brackets shows the function object.",
+   "walkthrough": [
+    "to f has one parameter, c, and returns c times nine divided by five plus thirty two.",
+    "The call to f with empty brackets gives no value for c.",
+    "Python raises a TypeError for the missing argument.",
+    "Calling to f of twenty five would return seventy seven point zero."
+   ]
+  },
+  {
+   "id": "py-151",
+   "topic": "u6",
+   "scenario": "A delivery app in St. Catherine stores the parishes it serves in a list.",
+   "question": "What does this program print?",
+   "code": "parishes = [\"Kingston\", \"St. Andrew\", \"St. Catherine\"]\nprint(parishes[1])",
+   "options": [
+    "St. Andrew",
+    "Kingston",
+    "St. Catherine",
+    "An IndexError"
+   ],
+   "answer": 0,
+   "explanation": "List indexes start at 0, so index 1 is the second item, St. Andrew.",
+   "walkthrough": [
+    "parishes is a list of three strings.",
+    "Indexes start at zero, so Kingston is zero, St. Andrew is one and St. Catherine is two.",
+    "parishes of one is St. Andrew, which is printed."
+   ]
+  },
+  {
+   "id": "py-152",
+   "topic": "u6",
+   "scenario": "A market basket list grows as a customer shops in Coronation Market.",
+   "question": "What does this program print?",
+   "code": "basket = [\"yam\"]\nbasket.append(\"plantain\")\nprint(basket)",
+   "options": [
+    "['yam', 'plantain']",
+    "['plantain', 'yam']",
+    "['yamplantain']",
+    "['yam']"
+   ],
+   "answer": 0,
+   "explanation": "append adds the new item to the end of the existing list.",
+   "walkthrough": [
+    "basket starts with one item, yam.",
+    "append adds plantain to the end.",
+    "The list now holds yam and plantain, in that order."
+   ]
+  },
+  {
+   "id": "py-153",
+   "topic": "u6",
+   "scenario": "A queue of numbers is missing the value 2 in position 1.",
+   "question": "What does this program print?",
+   "code": "items = [1, 3, 4]\nitems.insert(1, 2)\nprint(items)",
+   "options": [
+    "[1, 1, 3, 4]",
+    "[1, 3, 4, 2]",
+    "[1, 2, 3, 4]",
+    "[2, 1, 3, 4]"
+   ],
+   "answer": 2,
+   "explanation": "insert(1, 2) places the value 2 at index 1 and shifts the later items right.",
+   "walkthrough": [
+    "items holds one, three and four.",
+    "insert with one and two puts the value two at index one.",
+    "Three and four shift right, giving one, two, three, four."
+   ]
+  },
+  {
+   "id": "py-154",
+   "topic": "u6",
+   "scenario": "A teacher removes a student who left the class list.",
+   "question": "What does this program print?",
+   "code": "class_list = [\"Ana\", \"Ben\", \"Cara\"]\nclass_list.remove(\"Ben\")\nprint(class_list)",
+   "options": [
+    "['Ana', 'Cara']",
+    "['Ben']",
+    "['Ana', 'Ben']",
+    "['Ana', 'Ben', 'Cara']"
+   ],
+   "answer": 0,
+   "explanation": "remove deletes the first item that matches the given value.",
+   "walkthrough": [
+    "class list holds Ana, Ben and Cara.",
+    "remove of Ben deletes the first item equal to Ben.",
+    "The list printed is Ana and Cara."
+   ]
+  },
+  {
+   "id": "py-155",
+   "topic": "u6",
+   "scenario": "A stock list removes an item by position and keeps the removed value.",
+   "question": "What does this program print?",
+   "code": "items = [10, 20, 30]\npopped = items.pop(1)\nprint(items, popped)",
+   "options": [
+    "[20, 30] 10",
+    "[10, 20] 30",
+    "[10, 30] 20",
+    "[10, 30] 1"
+   ],
+   "answer": 2,
+   "explanation": "pop(1) removes the item at index 1, which is 20, and returns it.",
+   "walkthrough": [
+    "items holds ten, twenty and thirty.",
+    "pop of one removes the item at index one, which is twenty, and returns it into popped.",
+    "items is now ten and thirty, and print shows the list then twenty."
+   ]
+  },
+  {
+   "id": "py-156",
+   "topic": "u6",
+   "scenario": "A scoreboard sorts results before display.",
+   "question": "What does this program print?",
+   "code": "scores = [4, 1, 3, 2]\nscores.sort()\nprint(scores)",
+   "options": [
+    "[4, 3, 2, 1]",
+    "[4, 1, 3, 2]",
+    "[1, 2, 3, 4]",
+    "None"
+   ],
+   "answer": 2,
+   "explanation": "sort arranges the list in ascending order in place.",
+   "walkthrough": [
+    "scores holds four, one, three and two.",
+    "sort rearranges the same list in ascending order.",
+    "print shows one, two, three, four."
+   ]
+  },
+  {
+   "id": "py-157",
+   "topic": "u6",
+   "scenario": "A map program stores a fixed location as a tuple and later tries to change it.",
+   "question": "What happens?",
+   "code": "point = (4, 5)\npoint[0] = 9",
+   "options": [
+    "An IndexError, because index 0 does not exist",
+    "A TypeError, because tuples cannot be changed",
+    "point becomes (4, 5, 9)",
+    "point becomes (9, 5)"
+   ],
+   "answer": 1,
+   "explanation": "Tuples are immutable. To change a value you would create a new tuple or use a list instead.",
+   "walkthrough": [
+    "point is a tuple holding four and five.",
+    "The second line tries to change the item at index zero to nine.",
+    "Tuples are immutable, so Python raises a TypeError."
+   ]
+  },
+  {
+   "id": "py-158",
+   "topic": "u6",
+   "scenario": "Marcia checks the types of two values that look almost the same.",
+   "question": "What does this program print?",
+   "code": "a = (42)\nb = (42,)\nprint(type(a), type(b))",
+   "options": [
+    "<class 'tuple'> <class 'tuple'>",
+    "<class 'int'> <class 'int'>",
+    "<class 'int'> <class 'tuple'>",
+    "<class 'tuple'> <class 'int'>"
+   ],
+   "answer": 2,
+   "explanation": "Brackets alone just group an expression, so (42) is an int. The trailing comma is what makes a single-item tuple.",
+   "walkthrough": [
+    "a equals forty two in brackets. The brackets only group, so a is an integer.",
+    "b has a comma after forty two, which makes a one-item tuple.",
+    "type shows class int for a and class tuple for b."
+   ]
+  },
+  {
+   "id": "py-159",
+   "topic": "u6",
+   "scenario": "A car dealership in Kingston stores a vehicle record in a dictionary.",
+   "question": "What does this program print?",
+   "code": "car = {\"brand\": \"Toyota\", \"year\": 2020}\nprint(car[\"brand\"])",
+   "options": [
+    "Toyota",
+    "brand",
+    "{'brand': 'Toyota'}",
+    "2020"
+   ],
+   "answer": 0,
+   "explanation": "A dictionary value is accessed with its key in square brackets.",
+   "walkthrough": [
+    "car is a dictionary with two keys, brand and year.",
+    "car with the key brand in square brackets looks up that key's value.",
+    "So Toyota is printed."
+   ]
+  },
+  {
+   "id": "py-160",
+   "topic": "u6",
+   "scenario": "A lookup must not crash when a student ID is missing.",
+   "question": "What does this program print?",
+   "code": "data = {\"a\": 1}\nprint(data.get(\"b\", \"Not Found\"))",
+   "options": [
+    "A KeyError",
+    "b",
+    "None",
+    "Not Found"
+   ],
+   "answer": 3,
+   "explanation": "get returns the default value when the key is missing instead of raising an error.",
+   "walkthrough": [
+    "data has one key, a.",
+    "get looks for the key b, which is missing.",
+    "Instead of crashing, get returns the default value given, Not Found."
+   ]
+  },
+  {
+   "id": "py-161",
+   "topic": "u6",
+   "scenario": "A price list program looks up an item that is not in the dictionary using square brackets.",
+   "question": "What happens?",
+   "code": "prices = {\"bread\": 250}\nprint(prices[\"milk\"])",
+   "options": [
+    "A KeyError, because milk is not a key",
+    "It prints 0",
+    "It prints None",
+    "It prints milk"
+   ],
+   "answer": 0,
+   "explanation": "Square-bracket access with a missing key raises KeyError. get() is the safe alternative.",
+   "walkthrough": [
+    "prices has only one key, bread.",
+    "Square brackets with the key milk look for a key that does not exist.",
+    "Python raises a KeyError. The get method would avoid the crash."
+   ]
+  },
+  {
+   "id": "py-162",
+   "topic": "u6",
+   "scenario": "An admin panel changes a user's account status.",
+   "question": "What does this program print?",
+   "code": "profile = {\"user\": \"admin\", \"status\": \"pending\"}\nprofile[\"status\"] = \"active\"\nprint(profile[\"status\"])",
+   "options": [
+    "A KeyError",
+    "pending",
+    "active",
+    "['pending', 'active']"
+   ],
+   "answer": 2,
+   "explanation": "Assigning to an existing key replaces its value. Dictionaries are mutable.",
+   "walkthrough": [
+    "profile starts with status set to pending.",
+    "Assigning to the existing key status replaces its value with active.",
+    "Looking up status now prints active."
+   ]
+  },
+  {
+   "id": "py-163",
+   "topic": "u6",
+   "scenario": "A sign-up sheet records student IDs, and some students signed twice.",
+   "question": "What does this program print?",
+   "code": "ids = {101, 102, 102, 103}\nprint(len(ids))",
+   "options": [
+    "2",
+    "102",
+    "4",
+    "3"
+   ],
+   "answer": 3,
+   "explanation": "A set keeps only unique values, so the repeated 102 is stored once.",
+   "walkthrough": [
+    "ids is a set written with one zero two twice.",
+    "A set keeps only unique values, so the duplicate is dropped.",
+    "There are three different IDs, so len prints three."
+   ]
+  },
+  {
+   "id": "py-164",
+   "topic": "u6",
+   "scenario": "Two clubs compare their member numbers to see who belongs to both.",
+   "question": "What does this program print?",
+   "code": "s1 = {1, 2, 3}\ns2 = {2, 3, 4}\nprint(s1.intersection(s2))",
+   "options": [
+    "{1, 4}",
+    "{1, 2, 3, 4}",
+    "{2, 3}",
+    "{1}"
+   ],
+   "answer": 2,
+   "explanation": "intersection keeps only the values found in both sets.",
+   "walkthrough": [
+    "s1 holds one, two, three and s2 holds two, three, four.",
+    "intersection keeps only the values in both sets.",
+    "Two and three are shared, so it prints the set two, three."
+   ]
+  },
+  {
+   "id": "py-165",
+   "topic": "u6",
+   "scenario": "A coach finds players who are on the football team but not the cricket team.",
+   "question": "What does this program print?",
+   "code": "football = {1, 2, 3}\ncricket = {3, 4}\nprint(football.difference(cricket))",
+   "options": [
+    "{4}",
+    "{3}",
+    "{1, 2, 3, 4}",
+    "{1, 2}"
+   ],
+   "answer": 3,
+   "explanation": "difference keeps values in the first set that are not in the second.",
+   "walkthrough": [
+    "football holds one, two, three and cricket holds three, four.",
+    "difference keeps values in football that are not in cricket.",
+    "Three is in both, so it is removed, leaving one and two."
+   ]
+  },
+  {
+   "id": "py-166",
+   "topic": "u6",
+   "scenario": "A JUTC fare system must store each passenger's TRN and quickly find the passenger's name from it.",
+   "question": "Which data structure is the best choice?",
+   "code": "passengers = {\"123456789\": \"Shanice Brown\", \"987654321\": \"Andre Smith\"}\nprint(passengers[\"123456789\"])",
+   "options": [
+    "A list of TRNs only",
+    "A set of names",
+    "A tuple of names",
+    "A dictionary with TRN as key and name as value"
+   ],
+   "answer": 3,
+   "explanation": "A dictionary links each unique key to a value and allows direct lookup by key.",
+   "walkthrough": [
+    "passengers is a dictionary. Each key is a TRN and each value is a name.",
+    "Square brackets with a TRN look up that passenger's name directly.",
+    "Here it prints Shanice Brown. A dictionary is built for this kind of fast lookup by a unique key."
+   ]
+  },
+  {
+   "id": "py-167",
+   "topic": "u6",
+   "scenario": "An event app must record which parishes have registered at least one guest, and a parish should be counted only once.",
+   "question": "Which data structure is the best choice?",
+   "code": "parishes = set()\nparishes.add(\"St. Ann\")\nparishes.add(\"Kingston\")\nparishes.add(\"St. Ann\")\nprint(len(parishes))",
+   "options": [
+    "A set",
+    "A tuple",
+    "A list",
+    "A string"
+   ],
+   "answer": 0,
+   "explanation": "A set automatically discards duplicates, so each parish appears only once.",
+   "walkthrough": [
+    "parishes starts as an empty set.",
+    "add is called for St. Ann twice and Kingston once.",
+    "The set ignores the repeat, so len shows two parishes.",
+    "That automatic removal of duplicates is why a set suits this job."
+   ]
+  },
+  {
+   "id": "py-168",
+   "topic": "u6",
+   "scenario": "A survey program stores the latitude and longitude of the Kingston office, which must never change during the run.",
+   "question": "Which data structure is the best choice?",
+   "code": "office = (18.0179, -76.8099)\nlat, lon = office\nprint(lat, lon)",
+   "options": [
+    "A dictionary",
+    "A tuple",
+    "A set",
+    "A list"
+   ],
+   "answer": 1,
+   "explanation": "A tuple is an ordered, immutable group of values, which suits fixed coordinates.",
+   "walkthrough": [
+    "office is a tuple holding a latitude and a longitude.",
+    "The second line unpacks the tuple into lat and lon.",
+    "print shows the two numbers. Because a tuple cannot be changed, the location stays fixed."
+   ]
+  },
+  {
+   "id": "py-169",
+   "topic": "u6",
+   "scenario": "A clinic's waiting list must keep patients in arrival order, allow duplicates of common names, and let staff add and remove people.",
+   "question": "Which data structure is the best choice?",
+   "code": "queue = [\"Ana\", \"Ben\", \"Ana\"]\nqueue.append(\"Cara\")\nqueue.pop(0)\nprint(queue)",
+   "options": [
+    "A tuple",
+    "A frozenset",
+    "A set",
+    "A list"
+   ],
+   "answer": 3,
+   "explanation": "A list is ordered, changeable and allows duplicates. Tuples cannot change and sets do not keep order or duplicates.",
+   "walkthrough": [
+    "queue is a list in arrival order, and it can hold the name Ana twice.",
+    "append adds a new patient to the end.",
+    "pop of zero removes the first patient, Ana, when she is seen.",
+    "The list prints the remaining patients in order, so a list fits a changing, ordered queue."
+   ]
+  },
+  {
+   "id": "py-170",
+   "topic": "u6",
+   "scenario": "A menu board loops over a dictionary of prices.",
+   "question": "What does this program print?",
+   "code": "prices = {\"patty\": 250, \"coco bread\": 120}\nfor item, cost in prices.items():\n    print(item, cost)",
+   "options": [
+    "('patty', 250) ('coco bread', 120)",
+    "patty | coco bread",
+    "patty 250 | coco bread 120",
+    "250 | 120"
+   ],
+   "answer": 2,
+   "explanation": "items() gives each key and value pair, which the loop unpacks into item and cost. In the options, a vertical bar separates lines of output.",
+   "walkthrough": [
+    "prices is a dictionary of two items and their costs.",
+    "items gives each key and value pair, and the loop unpacks them into item and cost.",
+    "Each pass prints one pair: patty two fifty, then coco bread one twenty."
+   ]
+  },
+  {
+   "id": "py-171",
+   "topic": "u6",
+   "scenario": "A reading list takes a slice of the books.",
+   "question": "What does this program print?",
+   "code": "books = [\"A\", \"B\", \"C\", \"D\"]\nprint(books[1:3])",
+   "options": [
+    "['A', 'B', 'C']",
+    "['B', 'C']",
+    "['B', 'C', 'D']",
+    "['C', 'D']"
+   ],
+   "answer": 1,
+   "explanation": "The slice starts at index 1 and stops before index 3.",
+   "walkthrough": [
+    "books holds A, B, C and D at indexes zero to three.",
+    "The slice one to three starts at index one and stops before index three.",
+    "So it gives B and C in a new list."
+   ]
+  },
+  {
+   "id": "py-172",
+   "topic": "u6",
+   "scenario": "A leaderboard shows the last entry in a list of names.",
+   "question": "What does this program print?",
+   "code": "names = [\"Kemar\", \"Shanice\", \"Tyrese\"]\nprint(names[-1])",
+   "options": [
+    "An IndexError",
+    "Kemar",
+    "Tyrese",
+    "Shanice"
+   ],
+   "answer": 2,
+   "explanation": "Index minus 1 always refers to the last item in a list.",
+   "walkthrough": [
+    "names holds three names.",
+    "Index minus one always means the last item.",
+    "So Tyrese is printed."
+   ]
+  },
+  {
+   "id": "py-173",
+   "topic": "u6",
+   "scenario": "A seating chart is stored as a list of rows.",
+   "question": "What does this program print?",
+   "code": "rows = [[1, 2], [3, 4], [5, 6]]\nprint(len(rows), rows[2][0])",
+   "options": [
+    "2 3",
+    "3 5",
+    "6 5",
+    "3 6"
+   ],
+   "answer": 1,
+   "explanation": "The outer list has 3 rows. rows[2] is [5, 6] and index 0 of that row is 5.",
+   "walkthrough": [
+    "rows is a list of three smaller lists.",
+    "len of rows counts the three inner lists.",
+    "rows of two is the third row, five and six, and index zero of it is five.",
+    "print shows three five."
+   ]
+  },
+  {
+   "id": "py-174",
+   "topic": "u6",
+   "scenario": "A teacher averages the marks in a list using built-in functions.",
+   "question": "What does this program print?",
+   "code": "marks = [80, 75, 85]\nprint(sum(marks) / len(marks))",
+   "options": [
+    "80",
+    "80.0",
+    "3",
+    "240"
+   ],
+   "answer": 1,
+   "explanation": "sum gives 240 and len gives 3. The / operator returns the float 80.0.",
+   "walkthrough": [
+    "marks holds eighty, seventy five and eighty five.",
+    "sum adds them to two hundred and forty, and len counts three.",
+    "Two forty divided by three with a single slash is eighty point zero."
+   ]
+  },
+  {
+   "id": "py-175",
+   "topic": "u6",
+   "scenario": "A login system checks whether a word is in a dictionary.",
+   "question": "What does this program print?",
+   "code": "user = {\"name\": \"Bob\", \"age\": 30}\nprint(\"name\" in user, \"Bob\" in user)",
+   "options": [
+    "False False",
+    "True False",
+    "False True",
+    "True True"
+   ],
+   "answer": 1,
+   "explanation": "The in operator on a dictionary checks its keys, not its values. name is a key, but Bob is only a value.",
+   "walkthrough": [
+    "user is a dictionary with keys name and age.",
+    "The in operator on a dictionary checks the keys.",
+    "name is a key, so the first result is True. Bob is only a value, so the second is False."
+   ]
+  },
+  {
+   "id": "py-176",
+   "topic": "u6",
+   "scenario": "A tally of exam results is stored in a tuple.",
+   "question": "What does this program print?",
+   "code": "vals = (1, 2, 3, 2, 2)\nprint(vals.count(2), vals.index(3))",
+   "options": [
+    "1 2",
+    "3 2",
+    "2 3",
+    "3 3"
+   ],
+   "answer": 1,
+   "explanation": "count(2) finds three 2s, and index(3) gives the position of the first 3, which is index 2.",
+   "walkthrough": [
+    "vals is a tuple: one, two, three, two, two.",
+    "count of two finds three twos.",
+    "index of three finds the first three at position two.",
+    "print shows three two."
+   ]
+  },
+  {
+   "id": "py-177",
+   "topic": "u6",
+   "scenario": "A list of user records holds a dictionary for each user.",
+   "question": "What does this program print?",
+   "code": "users = [{\"id\": 1, \"tags\": [\"admin\"]}, {\"id\": 2, \"tags\": [\"user\"]}]\nprint(users[1][\"tags\"][0])",
+   "options": [
+    "user",
+    "2",
+    "admin",
+    "['user']"
+   ],
+   "answer": 0,
+   "explanation": "users[1] is the second dictionary, [\"tags\"] gets its list, and [0] gets the first item, user.",
+   "walkthrough": [
+    "users is a list of two dictionaries.",
+    "users of one is the second dictionary, with id two.",
+    "Its tags key holds a list with user, and index zero of that list is user, which is printed."
+   ]
+  },
+  {
+   "id": "py-178",
+   "topic": "u6",
+   "scenario": "Odane copies a list with b = a and then changes b.",
+   "question": "What does this program print?",
+   "code": "a = [1, 2, 3]\nb = a\nb.append(4)\nprint(a)",
+   "options": [
+    "[1, 2, 3, 4]",
+    "[1, 2, 3, 4, 4]",
+    "[1, 2, 3]",
+    "[4]"
+   ],
+   "answer": 0,
+   "explanation": "b = a does not copy the list; both names refer to the same list, so changing b also changes a.",
+   "walkthrough": [
+    "a holds one, two, three.",
+    "b equals a does not copy the list; b and a now name the same list.",
+    "Appending four through b changes that one list.",
+    "So printing a shows one, two, three, four."
+   ]
+  },
+  {
+   "id": "py-179",
+   "topic": "u6",
+   "scenario": "A student tries to get the first item of a set.",
+   "question": "What happens?",
+   "code": "colours = {\"red\", \"gold\", \"green\"}\nprint(colours[0])",
+   "options": [
+    "It prints red",
+    "An IndexError, because the set is empty",
+    "A TypeError, because sets are unordered and cannot be indexed",
+    "It prints green"
+   ],
+   "answer": 2,
+   "explanation": "Sets have no positions, so indexing is not allowed. Convert to a list or loop over the set instead.",
+   "walkthrough": [
+    "colours is a set of three strings.",
+    "colours of zero tries to get the item at position zero.",
+    "Sets have no positions, so Python raises a TypeError."
+   ]
+  },
+  {
+   "id": "py-180",
+   "topic": "u6",
+   "scenario": "An election officer counts votes with a dictionary inside a loop.",
+   "question": "What does this program print?",
+   "code": "votes = [\"A\", \"B\", \"A\", \"A\"]\ncount = {}\nfor v in votes:\n    count[v] = count.get(v, 0) + 1\nprint(count)",
+   "options": [
+    "{'A': 4}",
+    "{'A': 1, 'B': 1}",
+    "{'A': 3, 'B': 1}",
+    "['A', 'B', 'A', 'A']"
+   ],
+   "answer": 2,
+   "explanation": "get(v, 0) starts each new candidate at 0, and each vote adds 1, giving A three votes and B one.",
+   "walkthrough": [
+    "votes is a list of four votes, and count starts as an empty dictionary.",
+    "For each vote, get returns the current count or zero if the candidate is new, and one is added.",
+    "A gets three votes and B gets one.",
+    "The dictionary printed is A colon three, B colon one."
+   ]
+  }
+ ]
+}

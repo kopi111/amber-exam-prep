@@ -1,0 +1,2398 @@
+{
+ "id": "ethics",
+ "name": "AI Ethics & Responsible AI",
+ "examDate": "2026-12-07",
+ "examTime": "1:30 PM – 3:30 PM",
+ "topics": [
+  {
+   "id": "foundations",
+   "name": "Ethics, Law & AI Ethics Foundations",
+   "notes": [
+    "Ethics is the set of principles that help us decide what we should do. Law is the set of rules made and enforced by legitimate authorities that say what we must or must not do.",
+    "Responsible AI means designing, building, deploying and using AI in ways that reduce harm, respect rights, promote fairness and keep a human accountable. It combines ethics, governance, risk management and technical controls.",
+    "AI ethics is the study of what AI systems should do, beyond what they technically can do.",
+    "AI needs ethics because it can make decisions about real people at a speed and scale no human process can match, and it can get those decisions systematically wrong without anyone noticing.",
+    "AI needs law because ethics alone has no enforcement mechanism. Law is what happens when society decides a should is important enough to become a must.",
+    "The course framework asks five questions. Can we is technical feasibility. May we is legal permission. Should we is ethical reasoning. How do we is responsible engineering. Who answers is accountability.",
+    "Just because we can build an AI system does not mean we should build or deploy it. Answering only the can we question is how most AI harm happens.",
+    "Something can be legal but unethical, such as quietly collecting far more data than a service needs when the privacy policy technically allows it.",
+    "Something can be ethical in intent but still create legal problems, such as a security researcher who accesses a system without permission to report a dangerous flaw.",
+    "When judging a scenario, classify it as A, legal and ethical; B, legal but potentially unethical; C, potentially illegal and unethical; or D, unclear and needing more investigation. The reasoning matters more than the letter.",
+    "Jamaica has no standalone AI statute. AI in Jamaica is governed by applying existing law, such as the Data Protection Act 2020, the Cybercrimes Act 2015 and the Electronic Transactions Act 2006, amended in 2023.",
+    "Jamaica's National AI Task Force was set up in August 2023, and its National AI Policy Recommendations were published in February 2025. They are policy direction, not binding law.",
+    "The Cybercrimes Act 2015 criminalises unauthorised computer access. The Electronic Transactions Act gives legal recognition to electronic signatures and records.",
+    "The UNESCO Recommendation on the Ethics of AI, adopted in 2021, is the first global standard on AI ethics. It is a non-binding framework that countries such as Jamaica draw on.",
+    "The NIST AI Risk Management Framework is voluntary and has four functions in order: Govern, Map, Measure and Manage.",
+    "Govern builds a culture of AI risk management. Map identifies the context and risks of a system before it is built. Measure tracks risks such as bias and performance across groups. Manage puts resources into treating risks and monitoring them over time.",
+    "The EU AI Act is the world's first comprehensive AI law. It sorts AI into unacceptable risk, which is banned, high risk with strict duties, limited risk with transparency duties such as labelling chatbots and deepfakes, and minimal risk.",
+    "Credit scoring is a high-risk use under the EU AI Act, so a lender would face strict obligations before deploying it in the EU.",
+    "AI law is usually a mix of existing laws, AI-specific rules, standards, policies, contracts and professional duties. Ask what the system does, who it affects, what risk it creates, and which rules might apply.",
+    "Utilitarianism judges an action by its consequences, aiming for the greatest good for the greatest number. Deontology judges by duties and rules, whatever the outcome.",
+    "Virtue ethics asks what a person of good character and integrity would do. Care ethics focuses on relationships and on protecting the vulnerable.",
+    "Rights-based ethics asks whether people's rights, such as the right to an explanation or to contest a decision, are respected. Justice or fairness ethics asks whether benefits and burdens are shared fairly across groups.",
+    "Human dignity means treating people as ends in themselves and not just data points. Beneficence means actively doing good, and non-maleficence means avoiding harm as a baseline duty.",
+    "Responsible AI does not guarantee a system will never fail. It is about managing and reducing risk, and it has real costs in time, money, people and documentation."
+   ]
+  },
+  {
+   "id": "bias",
+   "name": "Bias, Fairness & Inclusion",
+   "notes": [
+    "Bias in AI is a systematic tendency for a system's outputs to favour or disadvantage particular people or groups in a way the task does not justify.",
+    "AI does not have to be intentionally discriminatory to produce discriminatory outcomes. Bias often hides behind the appearance of objectivity.",
+    "The causal chain is simple. Bad data leads to bad patterns, which lead to bad predictions, which can lead to unfair outcomes.",
+    "Historical bias happens when training data reflects past unfair decisions, such as a hiring model trained on a decade of data from a company that rarely promoted women.",
+    "Representation bias, or underrepresentation, happens when some groups are missing or scarce in the training data, such as face recognition trained mostly on lighter-skinned faces.",
+    "Sampling bias happens when some groups are over or under sampled during data collection. Measurement bias happens when the way an outcome is measured or labelled is itself flawed.",
+    "Using healthcare cost as a stand-in for health need is a measurement and proxy problem. It underestimated the needs of Black patients who historically received less care for the same illness.",
+    "Automation bias is when people over-trust AI output just because it came from a computer, such as a loan officer approving every recommendation without reading the file.",
+    "Confirmation bias is when developers unconsciously favour data or results that match what they already expect.",
+    "A proxy variable is a feature that is not a protected characteristic itself but correlates strongly with one. Postal code can stand in for race or income, and nationality can stand in for race.",
+    "Removing a protected characteristic from the data does not remove the risk of discrimination, because proxy variables can bring the same information back in.",
+    "A feedback loop happens when a system's own past decisions become its future training data, such as a policing tool that sends more patrols to an area, records more arrests, and then rates the area as even higher risk.",
+    "Labelling bias happens when human labellers' cultural judgements become the ground truth, and definition-of-success bias happens when the chosen target, such as fraud catch rate alone, ignores the harm of false accusations.",
+    "Equal accuracy means the model is right about the same proportion of the time for each group.",
+    "Equal false-positive rate means each group is wrongly flagged at the same rate. It matters when being wrongly flagged, such as being investigated for fraud, is itself a harm.",
+    "Equal opportunity means that among people who truly deserve a positive outcome, such as applicants who would repay a loan, each group receives it at the same rate.",
+    "A model can be equally accurate for two groups and still be unfair, for example by approving one group far less often. Accurate does not mean fair.",
+    "When base rates differ between groups, it is usually mathematically impossible to satisfy all fairness definitions at once. Choosing which to prioritise is an ethical and legal choice, not just a technical one.",
+    "Every bias fix has limits. Diverse data does not fix biased labels, fairness constraints can worsen another metric, human review does not fix who gets selected for review, and diverse teams are not enough without testing.",
+    "In the Bridges case, the UK Court of Appeal found police use of live facial recognition unlawful partly because the force never properly investigated whether the software was biased, and did not even know what data it was trained on.",
+    "In the UK Home Office visa streaming case, an algorithm used nationality to rate applications red, amber or green. It created a feedback loop, and the Home Office scrapped the tool before a full hearing.",
+    "The UK benefit fraud algorithm showed disparities across age, disability, marital status and nationality. A human reviewing every flagged case does not fix bias in who gets flagged in the first place.",
+    "The COMPAS tool flagged Black defendants as high risk more often than white defendants with similar records, even though race was never an input. Gender Shades showed that high overall accuracy can hide much higher error rates for darker-skinned women.",
+    "UK discrimination law is mostly effects-based, not intent-based. An organisation can be liable for a discriminatory outcome even when nobody meant to discriminate.",
+    "Inclusion means designing for the full range of real users from the start, such as testing a Jamaican government chatbot with Patois phrasing and testing voice tools across accents. It asks who have we built this for, not who did we accidentally exclude."
+   ]
+  },
+  {
+   "id": "privacy",
+   "name": "Privacy & Data Protection",
+   "notes": [
+    "Privacy is a person's reasonable control over information about themselves and how it is collected, used, shared and disclosed. It is not simply keeping secrets.",
+    "Data protection is the legal, organisational and technical approach to handling personal data responsibly across collection, use, access, storage, sharing, security, retention and disposal.",
+    "Privacy asks should we collect or use this information. Data protection asks how we manage it responsibly. Cybersecurity asks how we protect systems and data from threats, focusing on confidentiality, integrity and availability.",
+    "The developer rule is: collect what you need, protect what you collect, explain what you do, and retain only what is justified.",
+    "Lawfulness and fairness means there must be a proper legal basis for processing, and you must not secretly collect data just because the technology allows it.",
+    "Transparency means people get meaningful information about what is happening to their data, including whether AI is involved, why data is used and who receives it.",
+    "Purpose limitation means data collected for one purpose should not be reused for unrelated purposes. An email collected for course registration should not become an advertising list.",
+    "Data minimisation means collecting only what is necessary. An attendance AI does not need a student's financial records.",
+    "Accuracy means personal data must be correct and up to date, because a wrong qualification in a recruitment dataset can cause an unfair rejection.",
+    "Storage limitation means keeping data only as long as justified. Do not keep every chatbot conversation forever, and do not keep unsuccessful job applicants' data indefinitely.",
+    "Security means using safeguards such as authentication, role-based access, encryption, logging, backups and monitoring. Least privilege means people get only the access their role needs.",
+    "Accountability in data protection means the organisation can demonstrate responsible handling through documented decisions, controls, assessments and policies.",
+    "Jamaica's Data Protection Act 2020 has been fully enforceable since December 2023. It requires a lawful basis for processing personal data.",
+    "Under the Data Protection Act, a breach must be reported to the Office of the Information Commissioner within 72 hours. Failing to report is a criminal offence that can carry up to seven years.",
+    "AI does not create a free zone. The Data Protection Act applies to personal data whether or not an AI system is involved.",
+    "The AI data pipeline has seven stages: collection, preparation, training, model development, deployment, inference, and storage and monitoring. Each stage has its own privacy check.",
+    "At the model development stage, ask whether the model could memorise or reveal sensitive information. At the inference stage, ask whether the new inputs are appropriate and protected.",
+    "Ask why five times before collecting a piece of data: what it is for, what decision it supports, whether a less intrusive option exists, and what happens if you do not collect it.",
+    "Sensitive or special category data, such as health information, needs extra protection because exposure causes serious harm.",
+    "Pseudonymisation replaces identifiers with codes but can be reversed with a key, so it is still personal data. Anonymisation removes the link to the person so that they cannot be identified.",
+    "Privacy by design builds protections into a system from the start. Privacy by default means the most protective settings apply automatically unless the user chooses otherwise.",
+    "Never paste confidential customer information into a public AI chatbot without checking whether your organisation allows it.",
+    "Using customers' chat conversations to retrain a model, when the privacy notice only says service improvement, breaks transparency and purpose limitation and is likely both illegal and unethical."
+   ]
+  },
+  {
+   "id": "accountability",
+   "name": "Accountability, Transparency & Human Oversight",
+   "notes": [
+    "Accountability means a real person or organisation, not the algorithm, answers when something goes wrong. Saying the AI did it is never an adequate answer.",
+    "The accountability chain has seven roles: data provider, developer, AI engineer, model provider, organisation or deployer, human operator, and end user.",
+    "Spreading responsibility across many roles is exactly what lets the algorithm did it become an excuse. The deployer that chose to use the system stays accountable.",
+    "Ethical responsibility and legal liability often differ. A junior employee may carry real ethical responsibility but little legal liability, which usually sits with the organisation.",
+    "A vendor contract that refuses liability for decisions may shift legal risk, but it does not remove the deploying organisation's ethical responsibility to its customers.",
+    "Good accountability leaves a paper trail: documentation, audit trails, model cards, datasheets for data, testing records, risk assessments, human oversight logs and incident reporting.",
+    "Every deployed AI system should have a specific named owner. For example, a bank's Data Protection Officer, not the vendor, answers to Jamaica's Information Commissioner for the bank's data handling.",
+    "Transparency means being open that an AI system exists, what it is used for, and what data and logic it relies on, for example through a published model card.",
+    "Explainability means being able to say, in terms a person understands, why a particular decision was reached, such as telling a loan applicant which factors drove the rejection.",
+    "The model is too complex to explain is not an acceptable final answer for a high-stakes decision. Interpretable models should be preferred where possible.",
+    "Human in the loop means a human must approve before the AI's action takes effect, such as a loan officer signing off every decline.",
+    "Human on the loop means the AI acts automatically while a human monitors and can step in, such as a supervisor sampling automatic small-loan approvals.",
+    "Human in command means a human keeps the authority to override, switch off or redesign the whole system, such as leadership suspending the loan scoring tool.",
+    "A review step that is not genuinely exercised is a rubber stamp. If reviews take forty seconds and ninety-seven percent of declines are confirmed unchanged, that points to automation bias, not real oversight.",
+    "Genuine oversight needs enough time, access to the reasons behind the recommendation, training, and real authority to overturn the AI.",
+    "A good decline letter says an AI was used and a human reviewed it, gives the main reasons in plain language, explains how to ask for human review or contest the decision, and says who to contact.",
+    "Claiming a system is one hundred percent objective with no human bias is a transparency failure, because it hides known limitations.",
+    "Under EU GDPR Article 22, people have a right not to be subject to a decision based solely on automated processing that has legal or similarly significant effects.",
+    "The UK's Articles 22A to 22D, in force from 5 February 2026, allow solely automated decisions more widely but only with safeguards: transparency, a route to human review, and a right to contest.",
+    "When a cheating detector flags an essay with no appeal, the institution that deployed it without an appeals process is responsible. A flag should start a human review, never act as an automatic verdict.",
+    "In the 2018 Uber self-driving crash, the system failed to classify a pedestrian in time and the safety driver was not watching. Accountability was shared, and relying on one human monitor was a design weakness.",
+    "In the 2024 Arup deepfake fraud, an employee transferred about twenty-five million US dollars after a fake video call. High-value transfers need verification that does not rely only on recognising a face or voice."
+   ]
+  },
+  {
+   "id": "responsible",
+   "name": "Responsible AI in Practice & Engineering Reports",
+   "notes": [
+    "The ethical decision-making framework has six steps: Stop, Check, Think, Test, Decide and Monitor.",
+    "Stop asks what we are about to do. Check asks which laws, policies and rules apply. Think asks who could benefit and who could be harmed.",
+    "Test asks whether the AI works fairly, safely and reliably, including for each subgroup. Decide asks whether deployment is justified and with which safeguards. Monitor asks what happens after deployment and who owns it.",
+    "The do list includes testing before deployment, checking training data for bias, protecting personal data, documenting decisions, keeping human oversight, explaining limits honestly and monitoring after launch.",
+    "The don't list includes assuming AI is always correct, hiding known limits, uploading confidential data into unapproved tools, ignoring bias because the algorithm is objective, and blaming the AI when humans chose to deploy it.",
+    "Launching on time and promising to fix a known bias in version two puts schedule ahead of people. A person of integrity would delay, escalate or limit the launch until the gap is fixed.",
+    "An ethics board verdict should be one of three options with reasoning: deploy now, modify first, or investigate further.",
+    "Safety means testing under realistic and edge-case conditions, not just in the lab. A hospital triage tool should be validated on local patient data before use.",
+    "Reliability means a system performs consistently over time, so monitoring after deployment is required, not a one-time check.",
+    "A limited pilot in one region with a fairness re-audit at three months is a responsible middle path when a model is strong but has an unresolved disparity.",
+    "In an engineering report, the executive summary is the most-read section. It must stand alone and is written last, even though it appears first.",
+    "The introduction states the purpose, the scope, including what the report does not cover, and the background a reader needs.",
+    "The data description section is where a careful reader looks for the root cause of problems found later in results and fairness testing.",
+    "Vague methodology is the most common weakness in early-career reports. Mixing results with interpretation is the second most common.",
+    "The bias, fairness and ethics section is what separates a modern AI report from a traditional one. It exists because a model can be accurate and still produce inequitable outcomes.",
+    "The fairness section should state whether equal accuracy, equal false-positive rate and equal opportunity are satisfied, and why.",
+    "A report with no stated limitations should make a reader more suspicious, not more confident.",
+    "The conclusion must answer the exact question asked in the purpose section, directly and without hedging.",
+    "Every recommendation needs a specific action, an owner named by role, and a target date. Vague recommendations push the thinking back onto the reader.",
+    "References make legal and standards claims traceable, and auditors often check them first. Nothing in an appendix should be required to understand the conclusions.",
+    "In the sample credit report, the test set was not touched until final evaluation, records missing income checks were excluded rather than guessed, and an explainable gradient-boosted tree was chosen over a neural network.",
+    "Good technical writing uses plain language, active voice, numbered steps, defined acronyms and measurable terms, and every document needs an owner who keeps it up to date.",
+    "Ethical dilemmas such as privacy versus security, accuracy versus speed, and transparency versus trade secrets have no clean answer. The skill being tested is weighing the competing interests and justifying a position.",
+    "In Getty Images versus Stability AI, the UK court rejected most copyright claims on narrow grounds, leaving open whether AI training itself infringes copyright. Licensing data before training is the safer path."
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "et-001",
+   "topic": "foundations",
+   "scenario": "A Kingston startup can build an app that rates tenants from their social media photos for landlords. Its lawyer confirms no Jamaican law specifically bans it. The founders are ready to launch.",
+   "question": "Which question from the course framework has the team still not answered?",
+   "options": [
+    "Can we, the technical question",
+    "Should we, the ethical question",
+    "May we, the legal question",
+    "Who pays, the commercial question"
+   ],
+   "answer": 1,
+   "explanation": "Feasibility and legal permission are settled, but whether it is right to build it is a separate ethical question. Legal approval alone does not make a system ethical."
+  },
+  {
+   "id": "et-002",
+   "topic": "foundations",
+   "scenario": "A Jamaican telco's privacy policy, written in broad terms, technically allows it to collect customers' contacts, location history and browsing data. The service only needs a phone number and billing address.",
+   "question": "How is this practice best classified?",
+   "options": [
+    "Ethical but illegal",
+    "Legal and ethical, because the policy allows it",
+    "Legal but potentially unethical",
+    "Clearly illegal, because the policy is too long"
+   ],
+   "answer": 2,
+   "explanation": "The notes use excess collection permitted by a privacy policy as the classic legal but unethical example. It may also cross into illegality under data minimisation duties."
+  },
+  {
+   "id": "et-003",
+   "topic": "foundations",
+   "scenario": "A university student discovers a flaw in a hospital booking system by logging in without permission, then reports it privately so it can be fixed before criminals find it.",
+   "question": "Which statement best describes the student's actions?",
+   "options": [
+    "Ethical in intent, but it may still break the Cybercrimes Act",
+    "Legal because no data was sold",
+    "Fully legal, because Jamaican law excuses access made for a good motive",
+    "Unethical and harmless at the same time"
+   ],
+   "answer": 0,
+   "explanation": "Good intentions do not change the law. Unauthorised access is an offence under the Cybercrimes Act 2015, so ethical motives can still create legal problems."
+  },
+  {
+   "id": "et-004",
+   "topic": "foundations",
+   "scenario": "At a bank meeting, a manager says: Ethics is optional. If the law doesn't require it, we don't need to think about it.",
+   "question": "Which response best reflects the course's view of ethics and law?",
+   "options": [
+    "Law sets the minimum we must do; ethics asks what we should do beyond it",
+    "Ethics always overrides law in court",
+    "Law only applies after an internal ethics review has failed and been documented",
+    "Ethics and law are identical, so the manager is right"
+   ],
+   "answer": 0,
+   "explanation": "Law is the enforceable must, while ethics is the should. Many harmful practices are legal, so meeting the law is not the same as acting responsibly."
+  },
+  {
+   "id": "et-005",
+   "topic": "foundations",
+   "scenario": "A credit union's IT director says Responsible AI is just a slogan the marketing team uses.",
+   "question": "Which description of Responsible AI matches the course notes?",
+   "options": [
+    "A marketing term for safe-sounding products",
+    "Ethics, governance, risk management and technical controls put into practice",
+    "A legal requirement that replaces data protection law for any company using AI tools",
+    "Another name for AI safety testing only"
+   ],
+   "answer": 1,
+   "explanation": "Responsible AI is the hands-on implementation of ethical principles through governance, risk management and technical controls. It is broader than safety testing and is not itself a law."
+  },
+  {
+   "id": "et-006",
+   "topic": "foundations",
+   "scenario": "An overseas vendor selling an AI chatbot to a Jamaican bank asks which AI law it must comply with in Jamaica.",
+   "question": "What is the most accurate answer?",
+   "options": [
+    "No law applies until an AI statute is passed",
+    "The Jamaica Artificial Intelligence Act 2025, which licenses every chatbot sold in the island",
+    "Only the UNESCO Recommendation applies, as binding law",
+    "No AI-specific statute exists; existing laws like the Data Protection Act apply"
+   ],
+   "answer": 3,
+   "explanation": "Jamaica has no standalone AI law. AI is regulated through existing laws like the Data Protection Act 2020 and Cybercrimes Act 2015, so it is not unregulated."
+  },
+  {
+   "id": "et-007",
+   "topic": "foundations",
+   "scenario": "A student writing a report states that Jamaica's National AI Policy Recommendations of February 2025 make it a criminal offence to deploy biased AI.",
+   "question": "What is wrong with this statement?",
+   "options": [
+    "They were replaced in Jamaica by the EU AI Act, which now applies directly to all firms",
+    "They only apply to government ministries",
+    "They were published in 2015, not 2025",
+    "The Recommendations are policy direction, not binding law"
+   ],
+   "answer": 3,
+   "explanation": "The notes separate current law, developing policy and ethical guidelines. The Recommendations are developing policy and create no criminal offences."
+  },
+  {
+   "id": "et-008",
+   "topic": "foundations",
+   "scenario": "A ministry consultant cites the UNESCO Recommendation on the Ethics of AI as a law that fines Jamaican companies for unfair algorithms.",
+   "question": "How should the UNESCO Recommendation be correctly described?",
+   "options": [
+    "A binding treaty that UNESCO enforces through fines on member states' companies",
+    "A non-binding global ethics framework that countries draw on",
+    "A Jamaican statute passed in 2021",
+    "A US standard published by NIST"
+   ],
+   "answer": 1,
+   "explanation": "The 2021 UNESCO Recommendation was the first global standard on AI ethics, but it is normative guidance, not enforceable law."
+  },
+  {
+   "id": "et-009",
+   "topic": "foundations",
+   "scenario": "A team at a public hospital in Mandeville is planning an AI triage tool. Before writing any code, they document where it will be used, who it affects and what could go wrong.",
+   "question": "Which NIST AI RMF function are they carrying out?",
+   "options": [
+    "Map",
+    "Manage",
+    "Measure",
+    "Govern"
+   ],
+   "answer": 0,
+   "explanation": "Map identifies the context and risks of a specific system before it is built. Measure comes later, when risks are analysed and tracked."
+  },
+  {
+   "id": "et-010",
+   "topic": "foundations",
+   "scenario": "After building the triage tool, the team tests its accuracy separately for rural and urban patients and tracks the gap each month.",
+   "question": "Which NIST AI RMF function does this activity represent?",
+   "options": [
+    "Measure",
+    "Manage",
+    "Map",
+    "Govern"
+   ],
+   "answer": 0,
+   "explanation": "Measure analyses and tracks identified risks, including bias and performance across groups. Map is the earlier step of identifying the context and risks."
+  },
+  {
+   "id": "et-011",
+   "topic": "foundations",
+   "scenario": "A telco's board approves an AI risk policy, assigns roles and requires every AI project to report risks to a committee.",
+   "question": "Which NIST AI RMF function does this represent?",
+   "options": [
+    "Manage",
+    "Measure",
+    "Govern",
+    "Map"
+   ],
+   "answer": 2,
+   "explanation": "Govern builds an organisation-wide culture and structure for AI risk management. It is not tied to one system's testing."
+  },
+  {
+   "id": "et-012",
+   "topic": "foundations",
+   "scenario": "Having found a rural accuracy gap, the hospital funds extra local data collection and schedules quarterly checks to confirm the gap closes.",
+   "question": "Which NIST AI RMF function does this represent?",
+   "options": [
+    "Measure",
+    "Map",
+    "Govern",
+    "Manage"
+   ],
+   "answer": 3,
+   "explanation": "Manage puts resources into treating identified risks and monitoring them over time. Measure only finds and tracks the risk."
+  },
+  {
+   "id": "et-013",
+   "topic": "foundations",
+   "scenario": "A Jamaican tourism company launches a customer-service chatbot for European visitors. Users are not told they are talking to an AI.",
+   "question": "Under the EU AI Act's risk tiers, which obligation is most relevant?",
+   "options": [
+    "An outright ban as unacceptable risk",
+    "A limited-risk transparency duty to disclose that it is an AI",
+    "High-risk conformity checks for credit scoring",
+    "No obligation at all, because chatbots always fall in the minimal-risk tier of the Act"
+   ],
+   "answer": 1,
+   "explanation": "The transparency or limited-risk tier covers disclosure duties such as labelling chatbots and deepfakes. It is not banned and not high risk."
+  },
+  {
+   "id": "et-014",
+   "topic": "foundations",
+   "scenario": "A Caribbean bank wants to use an AI credit-scoring model for customers in the European Union.",
+   "question": "How does the EU AI Act classify this use?",
+   "options": [
+    "High risk, with strict obligations before deployment",
+    "Minimal risk, because banks are already supervised by their own financial regulators",
+    "Limited risk, needing only a chatbot label",
+    "Unacceptable risk, so it is banned"
+   ],
+   "answer": 0,
+   "explanation": "Credit scoring is listed as high risk under the EU AI Act. It is allowed, but only with strict obligations before deployment."
+  },
+  {
+   "id": "et-015",
+   "topic": "foundations",
+   "scenario": "A government proposes an AI system that scores every citizen's trustworthiness from their social behaviour and limits services for low scorers.",
+   "question": "Under the EU AI Act's risk structure, where would such a system fall?",
+   "options": [
+    "Unacceptable risk, banned outright",
+    "High risk, allowed with documentation",
+    "Limited risk, allowed with a label",
+    "Minimal risk, largely unregulated"
+   ],
+   "answer": 0,
+   "explanation": "The top tier of the EU AI Act covers practices banned outright, and social scoring of citizens by public authorities is the classic example."
+  },
+  {
+   "id": "et-016",
+   "topic": "foundations",
+   "scenario": "A hospital AI ranks patients for surgery using only a risk score. Staff stop reading patients' histories and refer to people by their score number.",
+   "question": "Which principle is most directly at risk?",
+   "options": [
+    "Accessibility",
+    "Human dignity",
+    "Sustainability",
+    "Robustness"
+   ],
+   "answer": 1,
+   "explanation": "Human dignity means treating people as ends in themselves, not just data points. Reducing a patient to a risk score alone is the notes' example of this failure."
+  },
+  {
+   "id": "et-017",
+   "topic": "foundations",
+   "scenario": "A school software company finds an unresolved bug that sometimes gives students wrong exam grades. The CEO refuses to release the product until it is fixed.",
+   "question": "Which principle best explains the CEO's decision?",
+   "options": [
+    "Beneficence",
+    "Inclusiveness",
+    "Sustainability",
+    "Non-maleficence"
+   ],
+   "answer": 3,
+   "explanation": "Non-maleficence is the baseline duty to avoid harm, such as refusing to deploy a system with a known unresolved problem. Beneficence is the separate duty to actively do good."
+  },
+  {
+   "id": "et-018",
+   "topic": "foundations",
+   "scenario": "An edtech firm designs its AI tutor around evidence of what improves learning, rather than what keeps students clicking longest.",
+   "question": "Which principle does this design choice reflect?",
+   "options": [
+    "Data minimisation",
+    "Beneficence",
+    "Human-in-command",
+    "Non-maleficence"
+   ],
+   "answer": 1,
+   "explanation": "Beneficence means actively aiming to do good, such as designing an AI tutor that genuinely improves learning outcomes. Non-maleficence is only about avoiding harm."
+  },
+  {
+   "id": "et-019",
+   "topic": "foundations",
+   "scenario": "An Operations Manager argues: Launching the loan AI now helps 85,000 members get faster loans. The rural approval gap hurts fewer people, so the overall benefit wins.",
+   "question": "Which ethical theory is the manager relying on?",
+   "options": [
+    "Virtue ethics",
+    "Care ethics",
+    "Deontology",
+    "Utilitarianism"
+   ],
+   "answer": 3,
+   "explanation": "Weighing total benefits against total harms to maximise overall good is utilitarian reasoning. A key weakness is that it can overlook harm to a smaller group."
+  },
+  {
+   "id": "et-020",
+   "topic": "foundations",
+   "scenario": "A compliance officer says: Whatever the business benefits, we have a duty to tell members the truth about how decisions are made. Breaking that rule is wrong in itself.",
+   "question": "Which ethical theory does this reasoning reflect?",
+   "options": [
+    "Justice ethics",
+    "Utilitarianism",
+    "Deontology",
+    "Virtue ethics"
+   ],
+   "answer": 2,
+   "explanation": "Deontology judges actions by duties and rules, regardless of outcomes. A utilitarian would instead weigh the consequences."
+  },
+  {
+   "id": "et-021",
+   "topic": "foundations",
+   "scenario": "A trainer asks staff facing a launch decision: What would an honest, courageous professional do here, and what would they be proud of later?",
+   "question": "Which ethical lens is the trainer using?",
+   "options": [
+    "Deontology",
+    "Utilitarianism",
+    "Virtue ethics",
+    "Rights-based ethics"
+   ],
+   "answer": 2,
+   "explanation": "Virtue ethics asks what a person of good character and integrity would do. It focuses on the person's character rather than rules or outcomes."
+  },
+  {
+   "id": "et-022",
+   "topic": "foundations",
+   "scenario": "A St. Elizabeth farmer who has repaid every loan for 12 years is declined by an AI with no explanation. A counsellor focuses on the relationship of trust between the credit union and this vulnerable member.",
+   "question": "Which ethical lens is the counsellor using?",
+   "options": [
+    "Care ethics",
+    "Deontology",
+    "Utilitarianism",
+    "Legal positivism"
+   ],
+   "answer": 0,
+   "explanation": "Care ethics centres relationships, responsibility and protecting the vulnerable. Utilitarianism would look at total outcomes instead."
+  },
+  {
+   "id": "et-023",
+   "topic": "foundations",
+   "scenario": "An engineer notes a loan model is 86 percent accurate for rural applicants and 88 percent for urban ones, yet rural approval is 49 percent against 71 percent. She argues the burden falls unfairly on one group.",
+   "question": "Which ethical lens best supports her argument?",
+   "options": [
+    "Care ethics",
+    "Virtue ethics",
+    "Utilitarianism",
+    "Justice ethics"
+   ],
+   "answer": 3,
+   "explanation": "Justice ethics asks whether benefits and burdens are shared fairly between groups. It explains how a model can be accurate yet still unfair."
+  },
+  {
+   "id": "et-024",
+   "topic": "foundations",
+   "scenario": "A member argues that she is entitled to know why the AI refused her and to challenge the result, whatever it costs the credit union.",
+   "question": "Which ethical lens is she using?",
+   "options": [
+    "Rights-based ethics",
+    "Utilitarianism",
+    "Care ethics",
+    "Virtue ethics"
+   ],
+   "answer": 0,
+   "explanation": "Rights-based ethics protects entitlements such as the right to an explanation and to contest a decision, even when that is costly."
+  },
+  {
+   "id": "et-025",
+   "topic": "foundations",
+   "scenario": "A UTech student uses a generative AI tool to brainstorm essay ideas. The course policy allows AI for idea generation, and she writes the essay herself.",
+   "question": "How is her use best classified?",
+   "options": [
+    "Legal but unethical",
+    "Illegal and unethical",
+    "Legal and ethical",
+    "Unclear and needing investigation"
+   ],
+   "answer": 2,
+   "explanation": "The notes classify brainstorming that is allowed by institutional policy as A, legal and ethical. The work and judgement remain hers."
+  },
+  {
+   "id": "et-026",
+   "topic": "foundations",
+   "scenario": "Another student submits an essay written entirely by an AI tool as his own work.",
+   "question": "How is this best classified?",
+   "options": [
+    "Legal and ethical, since AI tools are public",
+    "Legal but ethical, because he paid for the tool and the output belongs to him",
+    "Potentially illegal and unethical, an academic integrity breach",
+    "Ethically neutral, because no one was harmed"
+   ],
+   "answer": 2,
+   "explanation": "The notes classify this as C. Presenting AI work as your own is dishonest and breaches academic integrity, whatever the tool's terms say."
+  },
+  {
+   "id": "et-027",
+   "topic": "foundations",
+   "scenario": "A news chatbot generates a false claim that a named Montego Bay businessman was arrested for fraud.",
+   "question": "How is this best classified, and why?",
+   "options": [
+    "Potentially illegal and unethical, as it may be defamatory",
+    "Legal and ethical, because AI cannot defame",
+    "Unclear, because chatbots have no owners",
+    "Legal but unethical, because no human typed the false claim, so no law can apply"
+   ],
+   "answer": 0,
+   "explanation": "False statements about a real person can engage defamation and data-accuracy duties. The organisation running the chatbot remains answerable."
+  },
+  {
+   "id": "et-028",
+   "topic": "foundations",
+   "scenario": "A health information chatbot gives a user incorrect advice about medication doses. It is unclear how the app was marketed or what disclaimers it showed.",
+   "question": "Which classification fits best?",
+   "options": [
+    "Ethical but illegal",
+    "Automatically a criminal offence by the developer, whatever the marketing or disclaimers",
+    "Legal and ethical, since users should check",
+    "Unclear, needing investigation of marketing and disclaimers"
+   ],
+   "answer": 3,
+   "explanation": "The notes say legal exposure here depends on how the system was marketed and what disclaimers existed, so it needs further investigation."
+  },
+  {
+   "id": "et-029",
+   "topic": "foundations",
+   "scenario": "An AI startup demo shows its loan model works exactly as designed and hits its accuracy target, but it denies loans to a whole community for reasons unrelated to creditworthiness.",
+   "question": "What central danger of AI does this illustrate?",
+   "options": [
+    "The demo data was too small to matter",
+    "AI cannot be used in lending at all",
+    "The model is simply not accurate enough yet and needs more training data to fix it",
+    "A system can be technically successful yet ethically harmful"
+   ],
+   "answer": 3,
+   "explanation": "The module's central concern is that a system can work exactly as designed and still hurt people. Technical success does not answer the ethical question."
+  },
+  {
+   "id": "et-030",
+   "topic": "foundations",
+   "scenario": "A Jamaican developer says monitoring new AI regulations is someone else's job, since Jamaica has no AI statute yet.",
+   "question": "What does the course say about this attitude?",
+   "options": [
+    "Monitoring regulatory change is a professional responsibility",
+    "The developer is correct, because duties only begin once an AI statute is passed",
+    "Only lawyers need to follow AI regulation",
+    "Foreign AI laws never affect Jamaican firms"
+   ],
+   "answer": 0,
+   "explanation": "The notes stress that the law will change and that tracking it is a professional duty, not an optional interest. Existing laws also already apply."
+  },
+  {
+   "id": "et-031",
+   "topic": "foundations",
+   "scenario": "A Jamaican credit union's AI system sends loan agreements that members sign electronically on their phones. A member later claims an e-signature is not legally valid.",
+   "question": "Which existing Jamaican law is most relevant to this question?",
+   "options": [
+    "The UNESCO Recommendation",
+    "The National AI Policy Recommendations",
+    "The Electronic Transactions Act",
+    "The Cybercrimes Act"
+   ],
+   "answer": 2,
+   "explanation": "The Electronic Transactions Act 2006, amended in 2023, gives legal recognition to electronic signatures and records."
+  },
+  {
+   "id": "et-032",
+   "topic": "bias",
+   "scenario": "A Jamaican insurance firm trains a hiring AI on ten years of past hires. In that period, almost no women were promoted into claims management, and the AI now ranks male candidates higher for those roles.",
+   "question": "Which type of bias is this?",
+   "options": [
+    "Historical bias",
+    "Measurement bias",
+    "Automation bias",
+    "Confirmation bias"
+   ],
+   "answer": 0,
+   "explanation": "The data faithfully records past unfair decisions, and the model reproduces them. That is historical bias, even though nobody told it to discriminate."
+  },
+  {
+   "id": "et-033",
+   "topic": "bias",
+   "scenario": "A face-verification system for a Caribbean bank app was trained mostly on lighter-skinned faces. It fails far more often for darker-skinned customers.",
+   "question": "Which type of bias best explains this?",
+   "options": [
+    "Automation bias",
+    "Historical bias",
+    "Representation bias",
+    "Confirmation bias"
+   ],
+   "answer": 2,
+   "explanation": "Some groups are missing or scarce in the training data, so the model performs worse for them. The Gender Shades research found this pattern in commercial systems."
+  },
+  {
+   "id": "et-034",
+   "topic": "bias",
+   "scenario": "A loan officer at a credit union approves every AI recommendation without opening the applicant's file, saying the system is the expert.",
+   "question": "Which type of bias is the officer showing?",
+   "options": [
+    "Historical bias",
+    "Automation bias",
+    "Sampling bias",
+    "Representation bias"
+   ],
+   "answer": 1,
+   "explanation": "Automation bias is over-trusting AI output just because a computer produced it. It turns human review into a rubber stamp."
+  },
+  {
+   "id": "et-035",
+   "topic": "bias",
+   "scenario": "A health ministry algorithm uses past healthcare spending to estimate how sick a patient is. Patients from poorer areas, who historically spent less on care, are rated as healthier than they really are.",
+   "question": "What is the core problem with the model's target?",
+   "options": [
+    "Automation bias by the doctors",
+    "Measurement bias, because cost is a flawed stand-in for need",
+    "Confirmation bias by the patients",
+    "Sampling bias, because too many patients from wealthy areas were included in the data"
+   ],
+   "answer": 1,
+   "explanation": "The outcome is measured with a flawed proxy, so the label itself is biased. This mirrors the Obermeyer study, where cost underestimated Black patients' needs."
+  },
+  {
+   "id": "et-036",
+   "topic": "bias",
+   "scenario": "A team builds a crop-loan model using survey data gathered only through a smartphone app. Older farmers in rural parishes rarely use smartphones and are barely in the data.",
+   "question": "Which bias arose during data collection?",
+   "options": [
+    "Algorithmic amplification only",
+    "Sampling bias",
+    "Automation bias",
+    "Confirmation bias"
+   ],
+   "answer": 1,
+   "explanation": "Sampling bias happens when some groups are under-sampled during collection. The collection method shaped who was included."
+  },
+  {
+   "id": "et-037",
+   "topic": "bias",
+   "scenario": "A data scientist expects her model to be fair. When one test shows a gap for older applicants, she dismisses it as noise but accepts every test that shows no gap.",
+   "question": "Which bias is she showing?",
+   "options": [
+    "Representation bias",
+    "Automation bias",
+    "Historical bias",
+    "Confirmation bias"
+   ],
+   "answer": 3,
+   "explanation": "Confirmation bias is favouring results that match what you already expect. Every result, including unwelcome ones, should be investigated."
+  },
+  {
+   "id": "et-038",
+   "topic": "bias",
+   "scenario": "A predictive policing tool sends extra patrols to one Kingston community. More patrols lead to more recorded arrests there, and the next model update rates the community as even higher risk.",
+   "question": "What mechanism is driving this growing bias?",
+   "options": [
+    "Confirmation bias by residents",
+    "Measurement of true crime rates",
+    "A feedback loop",
+    "Representation bias in face data"
+   ],
+   "answer": 2,
+   "explanation": "The system's own decisions become its future training data, so its first assumption is confirmed with no outside check. The Home Office visa tool showed the same loop."
+  },
+  {
+   "id": "et-039",
+   "topic": "bias",
+   "scenario": "A social media company hires overseas moderators to label posts as toxic for a training dataset. Many harmless posts written in Jamaican Patois are labelled toxic.",
+   "question": "Where has bias entered this system?",
+   "options": [
+    "Through a feedback loop in which flagged posts lead to more arrests and more flags",
+    "Through labelling decisions that became the ground truth",
+    "Through automation bias by users",
+    "Through the data retention schedule"
+   ],
+   "answer": 1,
+   "explanation": "Labellers' cultural assumptions get baked into the training labels, and the model learns them as fact."
+  },
+  {
+   "id": "et-040",
+   "topic": "bias",
+   "scenario": "A tax authority's fraud tool is tuned purely to maximise how many fraud cases it catches. Nobody tracks how many honest taxpayers it wrongly flags.",
+   "question": "What source of bias does this illustrate?",
+   "options": [
+    "Automation bias by auditors",
+    "Historical bias in tax laws",
+    "A biased definition of success",
+    "Representation bias in tax data"
+   ],
+   "answer": 2,
+   "explanation": "Choosing catch rate as the only target is not neutral, because it ignores the cost of false accusations. The success metric itself shapes who gets harmed."
+  },
+  {
+   "id": "et-041",
+   "topic": "bias",
+   "scenario": "A credit union removes race and gender from its loan dataset and declares the model can no longer discriminate. The model still uses postal district, which tracks income and race closely.",
+   "question": "Why is the credit union's claim unsafe?",
+   "options": [
+    "Postal district can act as a proxy for the removed traits",
+    "Postal district has no link to people",
+    "The model will now be less accurate for everyone",
+    "Removing race and gender makes the model illegal under the Data Protection Act"
+   ],
+   "answer": 0,
+   "explanation": "A proxy variable correlates with a protected characteristic and brings its effect back in. The notes warn against assuming removal of a field solves discrimination."
+  },
+  {
+   "id": "et-042",
+   "topic": "bias",
+   "scenario": "A loan model is 86 percent accurate for rural applicants and 88 percent for urban applicants. It approves 49 percent of rural applicants and 71 percent of urban applicants.",
+   "question": "Which statement about fairness is correct?",
+   "options": [
+    "The model fails equal accuracy badly",
+    "Equal accuracy is roughly met, but approval outcomes are very unequal",
+    "Approval gaps cannot indicate a fairness problem",
+    "The model is fair, because similar accuracy for both groups proves equal treatment"
+   ],
+   "answer": 1,
+   "explanation": "Similar accuracy does not mean fair outcomes. The 22-point approval gap needs investigating, as accurate and fair are different things."
+  },
+  {
+   "id": "et-043",
+   "topic": "bias",
+   "scenario": "A benefits fraud model wrongly flags 12 percent of honest claimants with disabilities, but only 4 percent of honest claimants without disabilities. Flagged claimants face stressful investigations.",
+   "question": "Which fairness metric is failed?",
+   "options": [
+    "Equal false-positive rate",
+    "Data minimisation",
+    "Equal accuracy only",
+    "Equal opportunity"
+   ],
+   "answer": 0,
+   "explanation": "Equal false-positive rate requires each group to be wrongly flagged at the same rate. Being wrongly investigated is a real harm even if the person is later cleared."
+  },
+  {
+   "id": "et-044",
+   "topic": "bias",
+   "scenario": "An audit looks only at applicants who later repaid their loans in full. The model approved 90 percent of these urban applicants but only 70 percent of these rural applicants.",
+   "question": "Which fairness definition does this check, and is it met?",
+   "options": [
+    "Equal accuracy, and it is met",
+    "Equal opportunity, and it is met",
+    "Equal false-positive rate, and it is met",
+    "Equal opportunity, and it is not met"
+   ],
+   "answer": 3,
+   "explanation": "Equal opportunity asks whether people who truly deserve the positive outcome receive it at the same rate in each group. A 90 versus 70 gap fails it."
+  },
+  {
+   "id": "et-045",
+   "topic": "bias",
+   "scenario": "A diabetic eye-screening AI used in Jamaican clinics is right 95 percent of the time for one ethnic group and 80 percent for another.",
+   "question": "Which fairness metric is most directly failed?",
+   "options": [
+    "Equal false-positive rate only",
+    "Purpose limitation",
+    "Equal accuracy",
+    "Equal opportunity only"
+   ],
+   "answer": 2,
+   "explanation": "Equal accuracy means the model is right the same proportion of the time for each group. A 15-point accuracy gap fails it directly."
+  },
+  {
+   "id": "et-046",
+   "topic": "bias",
+   "scenario": "A data team tries to tune a model to meet equal accuracy, equal false-positive rate and equal opportunity at the same time. The groups have different underlying rates of default, and they keep failing.",
+   "question": "What is the best explanation?",
+   "options": [
+    "The team has not tried hard enough yet",
+    "Different base rates usually make meeting all three at once impossible",
+    "Fairness metrics only apply to facial recognition systems, not to lending or credit models",
+    "They should drop fairness testing completely"
+   ],
+   "answer": 1,
+   "explanation": "This is a proven mathematical result, not a failure of effort. Choosing which definition to prioritise is an ethical and legal decision that should be documented."
+  },
+  {
+   "id": "et-047",
+   "topic": "bias",
+   "scenario": "A Ministry of Labour tool flags people for benefit fraud investigation. Campaigners say being wrongly investigated causes stress, lost payments and stigma.",
+   "question": "Which fairness metric would most directly address the campaigners' concern?",
+   "options": [
+    "Equal accuracy",
+    "Overall catch rate",
+    "Equal false-positive rate",
+    "Equal opportunity"
+   ],
+   "answer": 2,
+   "explanation": "The harm comes from wrongful flags, so equal false-positive rate is the most relevant measure."
+  },
+  {
+   "id": "et-048",
+   "topic": "bias",
+   "scenario": "A scholarship AI in Jamaica must ensure that, among students who genuinely meet the criteria, students from rural schools are selected at the same rate as urban students.",
+   "question": "Which fairness definition matches this goal?",
+   "options": [
+    "Equal accuracy",
+    "Equal opportunity",
+    "Equal false-positive rate",
+    "Storage limitation"
+   ],
+   "answer": 1,
+   "explanation": "Equal opportunity is about equal positive outcomes among those who truly deserve them. It focuses on qualified people, not on overall accuracy."
+  },
+  {
+   "id": "et-049",
+   "topic": "bias",
+   "scenario": "To fix bias, a team simply deletes the nationality column from a visa-risk model, but keeps place of birth and first language.",
+   "question": "What is the main weakness of this mitigation?",
+   "options": [
+    "It removes all bias, so there is no weakness as long as nationality is fully deleted",
+    "Proxies like birthplace and language can carry the same information",
+    "It makes the model impossible to train",
+    "Deleting columns is illegal in Jamaica"
+   ],
+   "answer": 1,
+   "explanation": "Removing protected characteristics is simple and well meant, but proxy variables can smuggle the same information back in."
+  },
+  {
+   "id": "et-050",
+   "topic": "bias",
+   "scenario": "A team collects far more diverse training data for a CV screener. However, the original labels of good hire still reflect managers' past biased judgements.",
+   "question": "What limitation of diversifying data does this show?",
+   "options": [
+    "It fixes who is covered, but not biased labels",
+    "It is cheap and fast to do",
+    "It always removes all bias, because a larger dataset cancels out unfair patterns",
+    "It breaks data protection law"
+   ],
+   "answer": 0,
+   "explanation": "Diverse data addresses underrepresentation but does nothing about labels that encode biased judgements. It can also be expensive and slow."
+  },
+  {
+   "id": "et-051",
+   "topic": "bias",
+   "scenario": "Engineers add a constraint forcing equal false-positive rates across groups. Afterwards, accuracy for one group drops noticeably.",
+   "question": "Which known disadvantage of fairness constraints does this show?",
+   "options": [
+    "Constraints only work on small datasets",
+    "Constraints are not measurable",
+    "Enforcing one fairness metric can worsen another",
+    "Constraints remove the need for any further testing once the model has been trained"
+   ],
+   "answer": 2,
+   "explanation": "Fairness constraints directly target a chosen metric, but you must choose which one and accept trade-offs. Improving one measure can worsen another."
+  },
+  {
+   "id": "et-052",
+   "topic": "bias",
+   "scenario": "A government agency says its fraud AI is fair because a human caseworker reviews every case the AI flags before action is taken.",
+   "question": "What is the key weakness in this defence?",
+   "options": [
+    "Human reviewers are never biased",
+    "Flagged cases do not need review at all",
+    "Review makes the AI more accurate automatically, because caseworkers retrain it daily",
+    "Human review does not fix bias in who gets flagged"
+   ],
+   "answer": 3,
+   "explanation": "This mirrors the UK DWP case. If the AI selects one group more often, that group still faces more scrutiny, even if reviewers act fairly."
+  },
+  {
+   "id": "et-053",
+   "topic": "bias",
+   "scenario": "A bank uses a tool that highlights which features drove each loan decision. An auditor finds the highlighted reasons are only approximations of what the complex model actually did.",
+   "question": "What disadvantage of explainability tooling does this illustrate?",
+   "options": [
+    "Explanations always reveal the exact internal logic of the model, so they cannot mislead",
+    "Explanations can mislead if they approximate the real reasoning",
+    "Explainability tools increase bias directly",
+    "Explanations break the right to contest"
+   ],
+   "answer": 1,
+   "explanation": "Explainability tools support trust and the right to contest, but for complex models their explanations may only approximate the true reasoning."
+  },
+  {
+   "id": "et-054",
+   "topic": "bias",
+   "scenario": "A fintech hires a highly diverse development team but skips bias testing and trains on historical data that disadvantages women.",
+   "question": "What is the most likely result?",
+   "options": [
+    "It can still be biased, since team diversity alone is not enough",
+    "Regulators will exempt the system",
+    "It will be fair, because a diverse team automatically balances out any bias in the data",
+    "The data bias cancels out automatically"
+   ],
+   "answer": 0,
+   "explanation": "Diverse teams catch blind spots, but with biased data and no testing process they will still ship a biased system."
+  },
+  {
+   "id": "et-055",
+   "topic": "bias",
+   "scenario": "A telco commissions an independent bias audit before launching an AI credit tool for phone financing.",
+   "question": "What is a key advantage, and a key limit, of such audits?",
+   "options": [
+    "They remove legal duties from the telco",
+    "They guarantee the system stays bias free for as long as it is in use, so no monitoring is needed",
+    "They are free and replace monitoring",
+    "They catch problems early, but depend on their metrics and test data"
+   ],
+   "answer": 3,
+   "explanation": "Pre-deployment audits catch problems before harm and create a documented record. Their quality depends on the fairness definitions and test data used."
+  },
+  {
+   "id": "et-056",
+   "topic": "bias",
+   "scenario": "A Jamaican government agency's voice assistant works well in formal Standard English but often fails when citizens speak Patois or have strong rural accents. Managers want to launch because it works for most users.",
+   "question": "Which principle is being neglected, and what is the best step?",
+   "options": [
+    "Non-maleficence; launch now for most users and fix the complaints in a later update",
+    "Data minimisation; collect fewer voice samples",
+    "Storage limitation; delete recordings faster",
+    "Inclusiveness; test and improve across accents before launch"
+   ],
+   "answer": 3,
+   "explanation": "Inclusiveness means designing for the full range of real users. The notes use Patois testing as their Jamaican example."
+  },
+  {
+   "id": "et-057",
+   "topic": "bias",
+   "scenario": "A product team designing an online exam platform asks at the very start: who will use this, including students with dyslexia, older phones or slow internet?",
+   "question": "Which approach does this reflect?",
+   "options": [
+    "Automation bias prevention",
+    "Purpose limitation",
+    "Designing for inclusion from the start",
+    "Bias mitigation after launch, once complaints from excluded users have been collected"
+   ],
+   "answer": 2,
+   "explanation": "Inclusion asks who have we built this for at the start, instead of who did we accidentally exclude after launch."
+  },
+  {
+   "id": "et-058",
+   "topic": "bias",
+   "scenario": "A police force uses live facial recognition in public. A court later finds it never checked whether the software was biased by race or sex, and did not know what data it was trained on.",
+   "question": "Based on the Bridges case, what was the central failure?",
+   "options": [
+    "Suffering a data breach",
+    "Breaching copyright in the photos",
+    "Not properly investigating the risk of bias before deployment",
+    "Using facial recognition in public at all, which the court said is always unlawful"
+   ],
+   "answer": 2,
+   "explanation": "In Bridges, the UK Court of Appeal found failing to ask about bias was itself part of the unlawfulness under the Public Sector Equality Duty."
+  },
+  {
+   "id": "et-059",
+   "topic": "bias",
+   "scenario": "A visa-processing algorithm rates applications red, amber or green using the applicant's nationality. Applicants from some countries are refused more, and those refusals feed back into the risk scores.",
+   "question": "Why did campaigners argue this was racial discrimination in substance?",
+   "options": [
+    "Nationality acted as a proxy for race, reinforced by a feedback loop",
+    "The tool kept data longer than needed",
+    "The tool was too slow to process visas",
+    "Race was typed directly into the model as an input, alongside nationality and age"
+   ],
+   "answer": 0,
+   "explanation": "In the UK Home Office case, nationality stood in for race and the loop confirmed its own scores. The government scrapped the tool before a full hearing."
+  },
+  {
+   "id": "et-060",
+   "topic": "bias",
+   "scenario": "A sentencing-support tool never uses race as an input, yet it flags Black defendants as high risk more often than white defendants with similar records.",
+   "question": "What does this case show?",
+   "options": [
+    "Bias can only occur when race is typed into the model as a direct input variable",
+    "Bias can arise through proxies even without a race field",
+    "Risk tools cannot be used by courts at all",
+    "The tool must be perfectly accurate"
+   ],
+   "answer": 1,
+   "explanation": "The COMPAS case showed proxy bias without race as an input. A court later allowed its use only as advisory, not determinative."
+  },
+  {
+   "id": "et-061",
+   "topic": "bias",
+   "scenario": "A vendor advertises its face recognition as 95 percent accurate overall. Independent tests show error rates far higher for darker-skinned women than lighter-skinned men.",
+   "question": "What lesson does this teach?",
+   "options": [
+    "The tests must be wrong",
+    "High overall accuracy can hide large subgroup disparities",
+    "Subgroup testing breaks privacy law",
+    "Overall accuracy is the only figure that matters when buying a commercial system"
+   ],
+   "answer": 1,
+   "explanation": "Gender Shades found that aggregate accuracy hid serious subgroup gaps. Results should always be broken down by group."
+  },
+  {
+   "id": "et-062",
+   "topic": "bias",
+   "scenario": "A hospital algorithm uses a plausible-looking proxy to decide who gets extra care. Later it is found to underrate the needs of a disadvantaged group.",
+   "question": "What should the developers have done first?",
+   "options": [
+    "Validated the proxy against actual health outcomes",
+    "Relied on doctors to spot any errors later, once the tool had been in use for a year",
+    "Removed all patient data",
+    "Used a larger neural network"
+   ],
+   "answer": 0,
+   "explanation": "In the Obermeyer case, cost was a reasonable-sounding proxy that encoded inequity. Validating it against real outcomes would have revealed the gap."
+  },
+  {
+   "id": "et-063",
+   "topic": "bias",
+   "scenario": "A recruitment AI was scrapped after learning to downgrade CVs mentioning women's clubs. The company says the algorithm was to blame.",
+   "question": "According to the course, who is accountable and what was missing?",
+   "options": [
+    "The female applicants, for their CVs",
+    "Only the algorithm, since it learned the pattern on its own without any instruction",
+    "The company that approved it; subgroup bias testing was missing",
+    "Nobody, because the tool was experimental"
+   ],
+   "answer": 2,
+   "explanation": "In the Amazon case, accountability sits with the organisation that approved the training approach. Testing by subgroup before deployment would have caught it."
+  },
+  {
+   "id": "et-064",
+   "topic": "bias",
+   "scenario": "Your company's CV screener downgrades applicants who mention a career break. Many people with career breaks are mothers or carers.",
+   "question": "What is the best first move?",
+   "options": [
+    "Investigate why career breaks link to rejection and whether it is a proxy",
+    "Ship it as it is, because career breaks are not a protected characteristic under law",
+    "Hide career breaks from recruiters only",
+    "Remove all women from the training data"
+   ],
+   "answer": 0,
+   "explanation": "A career break may act as a proxy for gender or caring duties. Understanding the cause comes before choosing a fix."
+  },
+  {
+   "id": "et-065",
+   "topic": "bias",
+   "scenario": "A bank executive says: Our AI cannot be biased because it is maths, and nobody programmed it to discriminate.",
+   "question": "Which statement from the course best answers the executive?",
+   "options": [
+    "Unintentional bias is legally irrelevant",
+    "Bias only exists if a developer intends it and writes discriminatory rules into the code",
+    "Maths-based systems are always objective",
+    "AI does not need to intend discrimination to produce discriminatory outcomes"
+   ],
+   "answer": 3,
+   "explanation": "Bias comes from data, proxies and design choices, not intent. It hides behind the appearance of objectivity."
+  },
+  {
+   "id": "et-066",
+   "topic": "bias",
+   "scenario": "A UK employer's AI screening tool produces worse outcomes for older applicants. Nobody meant to discriminate and age was never an input.",
+   "question": "How does UK discrimination law generally treat this?",
+   "options": [
+    "Only direct use of age as a model input can create liability under equality law",
+    "It is intent-based, so there is no liability",
+    "It is effects-based, so the employer can still be liable",
+    "AI decisions are exempt from equality law"
+   ],
+   "answer": 2,
+   "explanation": "UK law is mostly effects-based. Indirect discrimination through proxies can create liability even without intent."
+  },
+  {
+   "id": "et-067",
+   "topic": "bias",
+   "scenario": "A Jamaican recruitment AI rejects nearly all applicants from two rural parishes. Parish is not a protected characteristic, but the pattern reflects regional poverty.",
+   "question": "Which principle is most at risk?",
+   "options": [
+    "Non-discrimination, through indirect regional bias",
+    "Electronic signature validity under the Electronic Transactions Act and its amendment",
+    "Human-in-command",
+    "Storage limitation"
+   ],
+   "answer": 0,
+   "explanation": "The notes give this as the Jamaican example of non-discrimination. A proxy such as parish can encode socioeconomic or regional bias."
+  },
+  {
+   "id": "et-068",
+   "topic": "privacy",
+   "scenario": "A high school in Spanish Town installs an AI attendance system. The vendor's form asks for each student's photo, class and parents' bank details.",
+   "question": "Which data protection principle does the bank-details request most clearly breach?",
+   "options": [
+    "Data minimisation",
+    "Storage limitation",
+    "Electronic transactions",
+    "Accuracy"
+   ],
+   "answer": 0,
+   "explanation": "An attendance AI does not need financial records. Data minimisation means collecting only what is necessary for the purpose."
+  },
+  {
+   "id": "et-069",
+   "topic": "privacy",
+   "scenario": "A college collects students' email addresses for course registration. Marketing later adds every address to a promotional mailing list for a partner company.",
+   "question": "Which principle is breached?",
+   "options": [
+    "Purpose limitation",
+    "Robustness",
+    "Accuracy",
+    "Data minimisation"
+   ],
+   "answer": 0,
+   "explanation": "Data collected for registration should not be reused for an unrelated purpose like advertising. This is the notes' own purpose limitation example."
+  },
+  {
+   "id": "et-070",
+   "topic": "privacy",
+   "scenario": "A telco's support chatbot stores every customer conversation permanently, with no reason given or deletion schedule.",
+   "question": "Which principle does this breach?",
+   "options": [
+    "Accuracy",
+    "Storage limitation",
+    "Lawful basis only",
+    "Purpose limitation"
+   ],
+   "answer": 1,
+   "explanation": "Storage limitation means keeping personal data only as long as justified. Keeping chat logs forever with no reason breaks it."
+  },
+  {
+   "id": "et-071",
+   "topic": "privacy",
+   "scenario": "A recruitment AI holds an applicant's degree as a diploma when she actually has a bachelor's degree. She is automatically screened out.",
+   "question": "Which principle has failed?",
+   "options": [
+    "Transparency",
+    "Storage limitation",
+    "Purpose limitation",
+    "Accuracy"
+   ],
+   "answer": 3,
+   "explanation": "Personal data must be correct and kept up to date. A wrong qualification in a recruitment dataset can produce an unfair result."
+  },
+  {
+   "id": "et-072",
+   "topic": "privacy",
+   "scenario": "A credit union retrains its loan model on members' chats with its website assistant. Its privacy notice only says data may be used for service improvement.",
+   "question": "What is the main data protection problem?",
+   "options": [
+    "The chats were too short to be useful",
+    "Retraining models on customer chats is banned outright in Jamaica under the Cybercrimes Act",
+    "The notice was written in plain English",
+    "Data reused for a purpose members were not clearly told about"
+   ],
+   "answer": 3,
+   "explanation": "This breaks transparency and purpose limitation. The notes classify secretly using customer conversations to improve a model as likely illegal and unethical."
+  },
+  {
+   "id": "et-073",
+   "topic": "privacy",
+   "scenario": "A data processor discovers a misconfigured cloud folder exposing 12,000 members' loan records on 20 July and tells the credit union the same day. The credit union reports it to the regulator on 1 September.",
+   "question": "What did Jamaica's Data Protection Act require?",
+   "options": [
+    "Reporting only if members complain",
+    "No report is needed, since a contractor caused the breach and told the credit union",
+    "Reporting to the Information Commissioner within 72 hours",
+    "Reporting within 30 days"
+   ],
+   "answer": 2,
+   "explanation": "The Act requires breach reporting to the Office of the Information Commissioner within 72 hours. Failing to report is a criminal offence carrying up to seven years."
+  },
+  {
+   "id": "et-074",
+   "topic": "privacy",
+   "scenario": "A Montego Bay hotel's AI booking system suffers a breach that exposes guests' passport details.",
+   "question": "To which Jamaican body must the breach be reported?",
+   "options": [
+    "The National AI Task Force",
+    "UNESCO",
+    "The Office of the Information Commissioner",
+    "The Electronic Transactions Registry at the Ministry of Science and Technology"
+   ],
+   "answer": 2,
+   "explanation": "Under the Data Protection Act 2020, breaches are reported to the Office of the Information Commissioner, the regulator for personal data."
+  },
+  {
+   "id": "et-075",
+   "topic": "privacy",
+   "scenario": "To finish a report quickly, a bank analyst pastes a client's account details and complaint history into a free public AI chatbot.",
+   "question": "What should the analyst have done instead?",
+   "options": [
+    "Checked the bank's policy and used only an approved tool",
+    "Used a VPN to hide the upload",
+    "Pasted the data anyway, but deleted the chat history from the tool afterwards",
+    "Shortened the text before pasting it"
+   ],
+   "answer": 0,
+   "explanation": "The notes say never upload confidential customer data to an unapproved AI tool. Deleting the chat later does not undo the disclosure."
+  },
+  {
+   "id": "et-076",
+   "topic": "privacy",
+   "scenario": "A fitness app notices a user's step pattern changing and infers she may be pregnant. It starts showing baby-product ads without asking her.",
+   "question": "What is the main ethical and privacy issue?",
+   "options": [
+    "The step counter was not accurate enough to make a reliable inference about anyone",
+    "The ads were too expensive",
+    "The app was not open source",
+    "Inferring sensitive information and using it without clear consent"
+   ],
+   "answer": 3,
+   "explanation": "This is the notes' privacy example. Inferred health information is sensitive, and using it for ads without clear consent breaches privacy."
+  },
+  {
+   "id": "et-077",
+   "topic": "privacy",
+   "scenario": "A hospital research team replaces patient names with codes before sharing data with analysts. The hospital keeps a key that links each code back to a name.",
+   "question": "How should this data be described?",
+   "options": [
+    "Fully anonymised data, which falls outside data protection law and can be shared",
+    "Encrypted data that needs no protection",
+    "Pseudonymised data, which is still personal data",
+    "Public data, free to share"
+   ],
+   "answer": 2,
+   "explanation": "Pseudonymisation can be reversed with the key, so the data is still personal. Anonymisation removes the link entirely."
+  },
+  {
+   "id": "et-078",
+   "topic": "privacy",
+   "scenario": "A new Jamaican social app shares users' live location with all other users unless the user finds a hidden setting to turn it off.",
+   "question": "Which privacy concept does this design violate?",
+   "options": [
+    "Purpose limitation",
+    "Privacy by default",
+    "Data accuracy",
+    "Human-in-the-loop"
+   ],
+   "answer": 1,
+   "explanation": "Privacy by default means the most protective setting applies automatically. Here the user must act to get privacy."
+  },
+  {
+   "id": "et-079",
+   "topic": "privacy",
+   "scenario": "Before writing any code for a patient app, architects decide to store only the fields the app needs and to encrypt health records from the start.",
+   "question": "Which approach are they following?",
+   "options": [
+    "Automation bias prevention",
+    "Privacy by default only",
+    "Equal opportunity testing",
+    "Privacy by design"
+   ],
+   "answer": 3,
+   "explanation": "Privacy by design builds protections into the system's architecture from the beginning rather than adding them later."
+  },
+  {
+   "id": "et-080",
+   "topic": "privacy",
+   "scenario": "In a design meeting, someone asks: Should this school app be collecting students' home GPS location at all?",
+   "question": "Which domain does this question belong to?",
+   "options": [
+    "Cybersecurity",
+    "Privacy",
+    "Model accuracy",
+    "Electronic transactions"
+   ],
+   "answer": 1,
+   "explanation": "Privacy asks whether we should collect or use the information at all. Cybersecurity asks how to protect it from threats."
+  },
+  {
+   "id": "et-081",
+   "topic": "privacy",
+   "scenario": "After a breach at a Jamaican utility, the IT team focuses on firewalls, encryption and keeping systems available during attacks.",
+   "question": "Which domain is the team mainly addressing?",
+   "options": [
+    "Data minimisation",
+    "Privacy",
+    "Purpose limitation",
+    "Cybersecurity"
+   ],
+   "answer": 3,
+   "explanation": "Cybersecurity focuses on confidentiality, integrity, availability and resilience against threats. Privacy concerns whether data should be used at all."
+  },
+  {
+   "id": "et-082",
+   "topic": "privacy",
+   "scenario": "An engineer worries that a large language model trained on patient letters could repeat a real patient's diagnosis word for word when prompted.",
+   "question": "At which stage of the AI data pipeline does this risk mainly arise?",
+   "options": [
+    "Storage, where backups are kept",
+    "Data collection, where the sign-up forms and consent boxes are designed and tested",
+    "Deployment, where users get logins",
+    "Model development, where the model may memorise sensitive data"
+   ],
+   "answer": 3,
+   "explanation": "The booklet's check at model development is whether the model could reveal or memorise sensitive information."
+  },
+  {
+   "id": "et-083",
+   "topic": "privacy",
+   "scenario": "A pharmacy chatbot is live. Customers type their symptoms and prescriptions into it to get answers in real time.",
+   "question": "Which pipeline stage is this, and what is the key check?",
+   "options": [
+    "Preparation; whether duplicates exist",
+    "Collection; whether the surveys used to gather the letters were long enough to be useful",
+    "Training; whether labels are accurate",
+    "Inference; whether the new inputs are appropriate and protected"
+   ],
+   "answer": 3,
+   "explanation": "Inference is when the AI uses new information to produce responses. The check is whether those inputs are appropriate and protected."
+  },
+  {
+   "id": "et-084",
+   "topic": "privacy",
+   "scenario": "An AI healthcare assistant at a Kingston clinic lets every staff member, including cleaners and IT interns, open full patient records.",
+   "question": "What access control should apply?",
+   "options": [
+    "Role-based access with least privilege",
+    "Access only for the software vendor, who maintains the system and its servers",
+    "Open access for faster service",
+    "One shared password for all staff"
+   ],
+   "answer": 0,
+   "explanation": "Only authorised staff whose roles require it should see health records. Least privilege limits access to what each role needs."
+  },
+  {
+   "id": "et-085",
+   "topic": "privacy",
+   "scenario": "A company's AI recruitment system keeps unsuccessful applicants' CVs and interview recordings indefinitely in case they are useful later.",
+   "question": "What is the best fix?",
+   "options": [
+    "Move the data to a cheaper server",
+    "Set a documented retention schedule and delete data when it expires",
+    "Ask applicants to delete their own data through a portal whenever they remember to",
+    "Keep the data, but encrypt it"
+   ],
+   "answer": 1,
+   "explanation": "Storage limitation requires a justified retention period. The booklet says unsuccessful applicant data should not be kept indefinitely without a reason."
+  },
+  {
+   "id": "et-086",
+   "topic": "privacy",
+   "scenario": "A customer tricks a bank's AI assistant with clever wording into revealing another customer's recent transactions.",
+   "question": "Which safeguard would best prevent this?",
+   "options": [
+    "Storing chats for longer",
+    "A friendlier chatbot personality that politely declines suspicious requests from customers",
+    "Removing the privacy notice",
+    "Strong authentication and limiting what data the assistant can reach"
+   ],
+   "answer": 3,
+   "explanation": "The booklet lists manipulation of the AI into revealing information as a banking risk. Authentication and least-privilege access limit what can leak."
+  },
+  {
+   "id": "et-087",
+   "topic": "privacy",
+   "scenario": "A user uploads her elderly father's medical report to a health chatbot to get advice for him, without his permission.",
+   "question": "Why does this create a privacy risk?",
+   "options": [
+    "Uploads are always anonymous",
+    "The father is too old to have privacy rights under the Data Protection Act, so nothing applies",
+    "Another person's sensitive data is processed without authorisation",
+    "Health data is not personal data"
+   ],
+   "answer": 2,
+   "explanation": "The booklet flags this exact risk. Health information about a third party is sensitive and needs a proper basis for processing."
+  },
+  {
+   "id": "et-088",
+   "topic": "privacy",
+   "scenario": "A startup says that because its product is an AI model, Jamaica's Data Protection Act does not apply until an AI law is passed.",
+   "question": "Why is this wrong?",
+   "options": [
+    "AI companies are exempt for five years while the National AI Policy is finalised",
+    "The Act applies to personal data whether or not AI is used",
+    "The Act only covers paper records",
+    "The Act was repealed in 2025"
+   ],
+   "answer": 1,
+   "explanation": "AI does not create a free zone. The Data Protection Act already governs personal data processing regardless of the technology."
+  },
+  {
+   "id": "et-089",
+   "topic": "privacy",
+   "scenario": "A gym's AI access system scans members' fingerprints and stores their health conditions for workout planning.",
+   "question": "How should this data be treated?",
+   "options": [
+    "As sensitive data needing extra protection",
+    "As non-personal technical logs",
+    "As ordinary contact data",
+    "As public data, since members agreed to join"
+   ],
+   "answer": 0,
+   "explanation": "Biometric and health data are sensitive or special-category data. Exposure causes serious harm, so stronger safeguards apply."
+  },
+  {
+   "id": "et-090",
+   "topic": "privacy",
+   "scenario": "A developer wants a loan app to collect applicants' social media passwords. A privacy analyst keeps asking why it is needed and whether a less intrusive option exists.",
+   "question": "Which booklet technique is the analyst using?",
+   "options": [
+    "Human-on-the-loop review",
+    "Equal opportunity testing",
+    "Stop-check-think",
+    "Asking why five times"
+   ],
+   "answer": 3,
+   "explanation": "Asking why repeatedly tests whether data is really needed, what decision it supports and whether a less intrusive option exists."
+  },
+  {
+   "id": "et-091",
+   "topic": "privacy",
+   "scenario": "A marketing firm secretly scrapes customers' contact lists from their phones through its app, because the phone's permissions technically allow it.",
+   "question": "Which principle is most directly breached?",
+   "options": [
+    "Robustness",
+    "Accuracy",
+    "Storage limitation",
+    "Lawfulness and fairness"
+   ],
+   "answer": 3,
+   "explanation": "The booklet's example is do not secretly collect information simply because the technology allows it. Processing needs a proper and fair basis."
+  },
+  {
+   "id": "et-092",
+   "topic": "privacy",
+   "scenario": "After an inquiry, a regulator asks a bank to prove how it decided what data its AI uses, who approved it and what controls exist. The bank has no records.",
+   "question": "Which data protection principle has the bank failed?",
+   "options": [
+    "Accuracy",
+    "Data minimisation",
+    "Accountability",
+    "Inclusiveness"
+   ],
+   "answer": 2,
+   "explanation": "Accountability means the organisation must be able to demonstrate responsible handling through documents, assessments and policies."
+  },
+  {
+   "id": "et-093",
+   "topic": "privacy",
+   "scenario": "A Jamaican bank drafts the privacy notice for its new AI loan assistant.",
+   "question": "Which point is most important to include?",
+   "options": [
+    "The model's full source code",
+    "The names of every engineer",
+    "A promise that the AI never makes mistakes, so customers need not check its answers",
+    "That AI is involved, why data is used, and how to reach a human"
+   ],
+   "answer": 3,
+   "explanation": "The booklet says users should be told what is collected, why, whether AI is involved, its limits, who receives the data and how to get human help."
+  },
+  {
+   "id": "et-094",
+   "topic": "privacy",
+   "scenario": "A credit union hires a data firm to prepare training data. The firm leaves a cloud folder open to the public, exposing 12,000 members' records.",
+   "question": "Which statement is most accurate?",
+   "options": [
+    "Only the junior contractor is responsible",
+    "Only the credit union is responsible",
+    "No one is responsible, because the exposure was an accident by a junior contractor",
+    "The credit union stays accountable, and the firm also has exposure"
+   ],
+   "answer": 3,
+   "explanation": "Responsibility is shared along the chain. The credit union chose and oversaw the processor, while the processor failed the security principle."
+  },
+  {
+   "id": "et-095",
+   "topic": "privacy",
+   "scenario": "An insurance company wants AI to read all employee emails and chats to detect cyber threats.",
+   "question": "Which considerations best balance this privacy versus security dilemma?",
+   "options": [
+    "Monitoring only the most junior staff",
+    "Proportionality, minimisation and transparency to staff",
+    "No monitoring, because privacy always wins",
+    "Maximum monitoring of everything, because security always outweighs employee privacy"
+   ],
+   "answer": 1,
+   "explanation": "The notes list security benefit, privacy, consent, minimisation, proportionality, false positives and accountability. There is no automatic winner."
+  },
+  {
+   "id": "et-096",
+   "topic": "privacy",
+   "scenario": "A music streaming service in Jamaica wants to use users' location, contacts and microphone audio to improve its recommendations.",
+   "question": "What is the key ethical question here?",
+   "options": [
+    "Whether the songs are copyrighted",
+    "At what point personalisation becomes surveillance",
+    "Whether users like the colour scheme and layout of the recommendation screens",
+    "Whether the app loads quickly"
+   ],
+   "answer": 1,
+   "explanation": "This is the privacy versus personalisation dilemma: how much personal data should be used before helpful personalisation turns into surveillance."
+  },
+  {
+   "id": "et-097",
+   "topic": "privacy",
+   "scenario": "In 2026, a Jamaican company tells its board that the Data Protection Act is not yet enforceable, so breach reporting is optional.",
+   "question": "What is the correct position?",
+   "options": [
+    "The Act becomes enforceable in 2030",
+    "Only government bodies must comply",
+    "The Act has been fully enforceable since December 2023",
+    "Breach reporting is voluntary under the Act until the Information Commissioner says otherwise"
+   ],
+   "answer": 2,
+   "explanation": "The notes state the Act has been fully enforceable since December 2023, with a mandatory 72-hour breach report."
+  },
+  {
+   "id": "et-098",
+   "topic": "privacy",
+   "scenario": "A credit model's team removes names, national ID numbers and exact addresses, but keeps postal district for regional economic indicators.",
+   "question": "What concern remains after this preparation?",
+   "options": [
+    "The data is now fully anonymous",
+    "Postal district can still help identify people and act as a proxy",
+    "Postal district is never personal information, so it creates no privacy or fairness concern",
+    "No concern remains after removing names"
+   ],
+   "answer": 1,
+   "explanation": "The sample report says keeping only district reduces, but does not eliminate, its power as an identifying or proxy variable."
+  },
+  {
+   "id": "et-099",
+   "topic": "privacy",
+   "scenario": "A school wants to use AI on classroom CCTV to read students' emotions and score their attention for parents.",
+   "question": "Which principles are most at stake?",
+   "options": [
+    "Electronic signature validity",
+    "Copyright and licensing",
+    "Data minimisation and proportionality",
+    "Model accuracy only"
+   ],
+   "answer": 2,
+   "explanation": "Collecting intimate behavioural data on children for scoring goes beyond what the purpose needs. The privacy question comes first: should we collect this at all?"
+  },
+  {
+   "id": "et-100",
+   "topic": "accountability",
+   "scenario": "A journalist reports that a credit union's AI declines far more rural applicants. The CEO responds: The algorithm made those decisions, not our staff. The vendor built it.",
+   "question": "Why is the CEO's answer unacceptable?",
+   "options": [
+    "Algorithms can be prosecuted directly",
+    "The vendor is always solely liable",
+    "The deployer chose to use the system, so it stays accountable",
+    "The CEO should have blamed the data firm instead, since it supplied the training records"
+   ],
+   "answer": 2,
+   "explanation": "Accountability means a real person or organisation answers, not the algorithm. Spreading roles along the chain does not let the deployer escape."
+  },
+  {
+   "id": "et-101",
+   "topic": "accountability",
+   "scenario": "An overseas AI vendor's contract says it accepts no liability for lending decisions made by the client. The client's members were harmed by biased decisions.",
+   "question": "What effect does the clause have?",
+   "options": [
+    "It may shift legal risk, but not ethical responsibility",
+    "It makes the members responsible",
+    "It removes all responsibility from everyone, since contracts override ethical duties",
+    "It transfers ethical duty to the regulator"
+   ],
+   "answer": 0,
+   "explanation": "Contracts allocate legal liability between parties, but they cannot erase the deployer's ethical duty to the people affected."
+  },
+  {
+   "id": "et-102",
+   "topic": "accountability",
+   "scenario": "Audit logs show loan officers spend an average of 40 seconds reviewing each AI Decline, and confirm 97 percent unchanged while handling 300 files a day.",
+   "question": "What do these numbers most strongly suggest?",
+   "options": [
+    "The AI is almost always correct",
+    "Genuine human-in-the-loop oversight, since every Decline was reviewed by a person",
+    "Automation bias, with review acting as a rubber stamp",
+    "Human-in-command over the system"
+   ],
+   "answer": 2,
+   "explanation": "Very short reviews and near-total agreement under heavy workload point to rubber-stamping. The oversight looks real but has no substance."
+  },
+  {
+   "id": "et-103",
+   "topic": "accountability",
+   "scenario": "At a Jamaican credit union, no AI-recommended Decline becomes final until a loan officer reviews and signs it.",
+   "question": "Which level of human oversight is this?",
+   "options": [
+    "Human-on-the-loop",
+    "Fully automated decision-making",
+    "Human-in-the-loop",
+    "Human-in-command"
+   ],
+   "answer": 2,
+   "explanation": "Human-in-the-loop means a human must approve before the AI's action takes effect."
+  },
+  {
+   "id": "et-104",
+   "topic": "accountability",
+   "scenario": "A bank's AI approves small loans automatically. A supervisor reviews a weekly sample and can pause the system if something looks wrong.",
+   "question": "Which oversight level is this?",
+   "options": [
+    "Human-in-command",
+    "Human-in-the-loop",
+    "Human-on-the-loop",
+    "No human oversight"
+   ],
+   "answer": 2,
+   "explanation": "Human-on-the-loop means the AI acts on its own while a human monitors and can intervene."
+  },
+  {
+   "id": "et-105",
+   "topic": "accountability",
+   "scenario": "After a scandal, a credit union's board uses its authority to switch off the entire AI loan scoring system pending redesign.",
+   "question": "Which oversight level does the board's power represent?",
+   "options": [
+    "Human-in-command",
+    "Human-in-the-loop",
+    "Automation bias",
+    "Human-on-the-loop"
+   ],
+   "answer": 0,
+   "explanation": "Human-in-command is the overall authority to override, disable or redesign the system entirely."
+  },
+  {
+   "id": "et-106",
+   "topic": "accountability",
+   "scenario": "A credit union keeps human review of every AI Decline but wants it to be meaningful rather than a formality.",
+   "question": "Which change would most make the oversight genuine?",
+   "options": [
+    "Let the AI approve its own Declines",
+    "Hide the AI score so officers guess",
+    "Give reviewers time, the AI's reasons, and power to overturn",
+    "Raise each officer's daily file quota so that more Declines receive at least a quick look"
+   ],
+   "answer": 2,
+   "explanation": "Genuine oversight needs time, access to the reasons, training and authority to change the outcome. Otherwise it is a rubber stamp."
+  },
+  {
+   "id": "et-107",
+   "topic": "accountability",
+   "scenario": "A junior data analyst knew about a bias problem and said nothing. The company is later fined.",
+   "question": "How do ethical responsibility and legal liability most likely compare here?",
+   "options": [
+    "Some ethical responsibility for the analyst; most legal liability for the company",
+    "Ethical and legal responsibility are always identical, so the analyst carries all of both",
+    "The analyst carries all legal liability",
+    "Neither has any responsibility"
+   ],
+   "answer": 0,
+   "explanation": "The notes explain that these often differ. Junior staff may carry real ethical responsibility while legal liability usually sits with the organisation."
+  },
+  {
+   "id": "et-108",
+   "topic": "accountability",
+   "scenario": "An AI engineer emails his manager that a model approves rural applicants far less often and recommends a two-week delay. The manager says launch cannot move. The engineer then does nothing more.",
+   "question": "What further step would best meet his professional responsibility?",
+   "options": [
+    "Post the internal data on social media",
+    "Accept the manager's decision, since raising it once in writing fully meets his duty",
+    "Escalate with documented evidence to compliance, the DPO or the board",
+    "Quietly delete the problem feature himself"
+   ],
+   "answer": 2,
+   "explanation": "Raising the issue in writing is a start, but it may not be enough. Escalating through proper internal channels with evidence gives decision makers a real chance to act."
+  },
+  {
+   "id": "et-109",
+   "topic": "accountability",
+   "scenario": "A rejected applicant receives this letter: Your application was reviewed by our advanced AI system and was not successful. Thank you for banking with us.",
+   "question": "Which principle does the letter most clearly fail?",
+   "options": [
+    "Robustness",
+    "Explainability, since no reasons are given",
+    "Storage limitation",
+    "Data minimisation, since the letter mentions an AI system without asking consent"
+   ],
+   "answer": 1,
+   "explanation": "Explainability means saying, in terms a person understands, why a decision was reached. Without reasons, the applicant cannot challenge it."
+  },
+  {
+   "id": "et-110",
+   "topic": "accountability",
+   "scenario": "A credit union's website says its loan decisions are 100 percent objective, made by advanced AI with no human bias. Its own engineer had found a large rural approval gap.",
+   "question": "What is the main problem with this claim?",
+   "options": [
+    "It shows good transparency",
+    "It is required wording under the Data Protection Act for any AI-assisted decision",
+    "It is misleading and hides known limitations",
+    "It is a fair summary of how AI works"
+   ],
+   "answer": 2,
+   "explanation": "Responsible practice requires explaining AI limitations honestly. Claiming objectivity while knowing of a disparity is a transparency failure."
+  },
+  {
+   "id": "et-111",
+   "topic": "accountability",
+   "scenario": "A decline letter ends with: Decisions are final.",
+   "question": "Why is this line a problem?",
+   "options": [
+    "It reveals trade secrets",
+    "It denies the member a route to human review or contest",
+    "It makes the letter too long",
+    "It breaks storage limitation, because final decisions must be kept on file forever"
+   ],
+   "answer": 1,
+   "explanation": "People affected by significant automated decisions should be able to seek human review and contest the result. Saying decisions are final shuts that door."
+  },
+  {
+   "id": "et-112",
+   "topic": "accountability",
+   "scenario": "A Jamaican agency publishes a model card describing what its benefits screening AI does, what data trained it, and its limits. Separately, it tells each applicant the top three factors in their own result.",
+   "question": "Which pairing is correct?",
+   "options": [
+    "Both are only explainability, because each describes how the system reaches its outputs",
+    "Model card is transparency; per-applicant factors are explainability",
+    "Model card is explainability; factors are transparency",
+    "Both are only accountability"
+   ],
+   "answer": 1,
+   "explanation": "Transparency is openness about how the system works and its use. Explainability is about why a particular decision was reached."
+  },
+  {
+   "id": "et-113",
+   "topic": "accountability",
+   "scenario": "Citizens find out only after being refused that an automated system screens applications for a government grant. The agency never mentioned it.",
+   "question": "Which principle did the agency fail most clearly?",
+   "options": [
+    "Robustness",
+    "Explainability of a single decision",
+    "Sustainability",
+    "Transparency"
+   ],
+   "answer": 3,
+   "explanation": "The notes say people should be told when they are assessed by an AI. Hiding automated decision-making behind a generic notice breaks transparency."
+  },
+  {
+   "id": "et-114",
+   "topic": "accountability",
+   "scenario": "A student at a Jamaican college challenges an AI-assisted grade. The lecturer explains which parts of the essay lost marks and why.",
+   "question": "Which principle is the lecturer applying?",
+   "options": [
+    "Data minimisation",
+    "Human-on-the-loop",
+    "Explainability",
+    "Purpose limitation"
+   ],
+   "answer": 2,
+   "explanation": "Giving a substantive reason for a specific outcome, not just a score, is explainability."
+  },
+  {
+   "id": "et-115",
+   "topic": "accountability",
+   "scenario": "An applicant asks why she was given a high risk score. The bank's data scientist says the model is too complex for anyone to explain.",
+   "question": "What does the course say about this answer for a high-stakes decision?",
+   "options": [
+    "It is not acceptable; interpretable approaches should be preferred",
+    "It is acceptable if the vendor agrees",
+    "It is acceptable, as long as the model's overall accuracy is higher than the manual process",
+    "It is required to protect trade secrets"
+   ],
+   "answer": 0,
+   "explanation": "Too complex to explain is not a final answer for high-stakes decisions. The sample report chose an explainable tree model for this reason."
+  },
+  {
+   "id": "et-116",
+   "topic": "accountability",
+   "scenario": "A local firm supplied five years of a credit union's loan records to train an AI model.",
+   "question": "Which role in the accountability chain does the firm fill?",
+   "options": [
+    "Human operator",
+    "End user",
+    "Model provider",
+    "Data provider"
+   ],
+   "answer": 3,
+   "explanation": "The data provider supplies the data used to train or tune the model. The overseas vendor that built the model is the model provider."
+  },
+  {
+   "id": "et-117",
+   "topic": "accountability",
+   "scenario": "A credit union licensed a loan AI from a vendor, integrated it, and uses it to decide members' loans.",
+   "question": "Which role does the credit union fill in the accountability chain?",
+   "options": [
+    "Data provider",
+    "Model provider",
+    "End user",
+    "Deployer"
+   ],
+   "answer": 3,
+   "explanation": "The deployer chooses to use the system on real people. That is why it cannot hand accountability to the vendor."
+  },
+  {
+   "id": "et-118",
+   "topic": "accountability",
+   "scenario": "Loan officers at the credit union review each AI recommendation before it becomes final.",
+   "question": "Which role do the loan officers fill in the accountability chain?",
+   "options": [
+    "Human operator",
+    "Developer",
+    "Data provider",
+    "Model provider"
+   ],
+   "answer": 0,
+   "explanation": "Human operators run and oversee the system day to day. Their review is the human-in-the-loop step."
+  },
+  {
+   "id": "et-119",
+   "topic": "accountability",
+   "scenario": "A regulator asks a bank to show, for each AI decision last month, which officer reviewed it, when, and whether they changed the outcome.",
+   "question": "Which accountability record would answer this?",
+   "options": [
+    "The privacy notice",
+    "Human oversight logs and audit trails",
+    "The model's source code only, since it shows exactly how decisions were made",
+    "The marketing brochure"
+   ],
+   "answer": 1,
+   "explanation": "Audit trails and oversight logs record who did what and when, so they show whether human review really happened."
+  },
+  {
+   "id": "et-120",
+   "topic": "accountability",
+   "scenario": "A hospital wants one short, standard document describing its AI triage tool's purpose, training data and known limits for staff and auditors.",
+   "question": "Which artefact fits best?",
+   "options": [
+    "A decline letter",
+    "A press release",
+    "A software licence",
+    "A model card"
+   ],
+   "answer": 3,
+   "explanation": "A model card is a standardised summary of what a model does and does not do, including training data and limits."
+  },
+  {
+   "id": "et-121",
+   "topic": "accountability",
+   "scenario": "A Jamaican company with European customers uses a fully automated system to refuse loans, with no human involvement.",
+   "question": "Under EU GDPR Article 22, what right do customers have?",
+   "options": [
+    "To receive the model's full source code and training data so they can check it themselves",
+    "To be paid for their data",
+    "Not to face solely automated decisions with significant effects",
+    "To demand the AI be deleted"
+   ],
+   "answer": 2,
+   "explanation": "Article 22 gives a right not to be subject to decisions based solely on automated processing that have legal or similarly significant effects."
+  },
+  {
+   "id": "et-122",
+   "topic": "accountability",
+   "scenario": "A UK fintech wants to make solely automated credit decisions after 5 February 2026.",
+   "question": "Under the UK's Articles 22A to 22D, what must it provide?",
+   "options": [
+    "Nothing, as automated decisions are now unrestricted",
+    "Transparency, a route to human review, and a right to contest",
+    "Approval from UNESCO first",
+    "A ban on all automated decisions, so a human must make every credit decision personally"
+   ],
+   "answer": 1,
+   "explanation": "The UK rules allow solely automated decisions more widely, but only with documented safeguards of transparency, human review and a right to contest."
+  },
+  {
+   "id": "et-123",
+   "topic": "accountability",
+   "scenario": "A Caribbean university uses an AI tool that flags essays as likely AI-generated. Flagged students automatically get zero with no appeal.",
+   "question": "Who is responsible, and what should change?",
+   "options": [
+    "The students, who should write differently",
+    "The vendor only, because the university simply bought the tool and followed its instructions",
+    "Nobody, since the AI flagged it",
+    "The university; a flag should trigger human review, not a verdict"
+   ],
+   "answer": 3,
+   "explanation": "The institution that deployed the tool without an appeals process is responsible. A flag should prompt human review, never act as an automatic verdict."
+  },
+  {
+   "id": "et-124",
+   "topic": "accountability",
+   "scenario": "A self-driving test car detects a pedestrian but fails to classify her in time. Its safety driver was looking at a phone, and a fatal crash follows.",
+   "question": "What does the course conclude about accountability in such a case?",
+   "options": [
+    "It is shared, and relying on one human monitor was a design flaw",
+    "It is purely a technology failure",
+    "It is purely the pedestrian's fault",
+    "It is purely the safety driver's fault, because a human was present and should have braked"
+   ],
+   "answer": 0,
+   "explanation": "The Uber case shows both a classification failure and weak oversight design. Over-reliance on a single human monitor is the lesson."
+  },
+  {
+   "id": "et-125",
+   "topic": "accountability",
+   "scenario": "A finance clerk at a Jamaican firm joins a video call where the CFO, appearing on screen, urgently orders a large overseas transfer.",
+   "question": "What safeguard does the Arup deepfake case recommend?",
+   "options": [
+    "Let only junior staff approve transfers",
+    "Verify large transfers through a channel not relying on face or voice",
+    "Trust video calls more than emails, since seeing a familiar face confirms who is speaking",
+    "Make transfers faster to reduce risk"
+   ],
+   "answer": 1,
+   "explanation": "In the Arup case about US$25 million was lost to deepfakes. Verification should not depend only on recognising someone's face or voice."
+  },
+  {
+   "id": "et-126",
+   "topic": "accountability",
+   "scenario": "A bank deploys several AI systems but none has a named owner. When one causes harm, each department says it was another team's system.",
+   "question": "What problem does this create?",
+   "options": [
+    "Better collaboration between teams, since every department shares ownership equally",
+    "Stronger data minimisation",
+    "An accountability vacuum where nobody answers for the harm",
+    "Improved model accuracy"
+   ],
+   "answer": 2,
+   "explanation": "Without named ownership, harm happens and no one is positioned to answer. Every deployed system should have a specific accountable owner."
+  },
+  {
+   "id": "et-127",
+   "topic": "accountability",
+   "scenario": "A Jamaican bank uses a foreign vendor's AI that processes customer data. The Information Commissioner opens an inquiry.",
+   "question": "Who is accountable to the Commissioner for the bank's data handling?",
+   "options": [
+    "Only the foreign vendor, since it built and hosts the AI that processes the data",
+    "The customers who used the app",
+    "The National AI Task Force",
+    "The bank, through its Data Protection Officer"
+   ],
+   "answer": 3,
+   "explanation": "The notes give this exact example. The institution, not the vendor, remains accountable for its data handling."
+  },
+  {
+   "id": "et-128",
+   "topic": "accountability",
+   "scenario": "A credit union rewrites its decline letter. The draft says an AI was used and a human reviewed the decision, gives the main reasons in plain language, and names who to contact.",
+   "question": "Which required element is still missing?",
+   "options": [
+    "The vendor's contract terms",
+    "How to ask for human review or contest the decision",
+    "The engineer's personal phone number and the name of the model that made the decision",
+    "The model's score threshold"
+   ],
+   "answer": 1,
+   "explanation": "A good letter must also explain how to request review or contest the decision. It should avoid jargon such as score threshold."
+  },
+  {
+   "id": "et-129",
+   "topic": "accountability",
+   "scenario": "An engineer must explain to a rural farmer why a model declined him, without using technical words.",
+   "question": "Which explanation is most appropriate?",
+   "options": [
+    "Where you live counted against you because of past repayments in your area",
+    "The gradient-boosted ensemble returned a negative class",
+    "The postal-district feature had a high SHAP value",
+    "Your score fell below the model's threshold"
+   ],
+   "answer": 0,
+   "explanation": "Explainability means terms the person understands. Jargon like feature, threshold or model fails the farmer even if it is accurate."
+  },
+  {
+   "id": "et-130",
+   "topic": "accountability",
+   "scenario": "A police force deploys live facial recognition and is later found to have acted unlawfully.",
+   "question": "In the Bridges case, who was held accountable?",
+   "options": [
+    "No one, as it was a trial",
+    "The camera manufacturer alone",
+    "The deploying public authority",
+    "The members of the public scanned"
+   ],
+   "answer": 2,
+   "explanation": "The court held the police force, as deployer, responsible for failing its equality and privacy duties."
+  },
+  {
+   "id": "et-131",
+   "topic": "accountability",
+   "scenario": "A government sets up a benefits AI where caseworkers review every flagged case. Campaigners say the selection itself is skewed.",
+   "question": "Is a human reviewing every flagged case genuine accountability?",
+   "options": [
+    "No, because humans can never review AI",
+    "Yes, a human reviewing each flagged case removes all bias from the overall system",
+    "Yes, if reviewers work quickly",
+    "Not fully, because bias in who gets flagged remains"
+   ],
+   "answer": 3,
+   "explanation": "The DWP debate shows human review can create the appearance of accountability while the selection stage stays biased."
+  },
+  {
+   "id": "et-132",
+   "topic": "accountability",
+   "scenario": "A deployment checklist ends with the question: When something goes wrong, who will respond and answer for it?",
+   "question": "Which part of the course framework does this question represent?",
+   "options": [
+    "Who answers, accountability",
+    "How do we, responsible engineering",
+    "May we, legal permission",
+    "Can we, technical feasibility"
+   ],
+   "answer": 0,
+   "explanation": "Who answers is the accountability question in the can we, may we, should we, how do we, who answers framework."
+  },
+  {
+   "id": "et-133",
+   "topic": "accountability",
+   "scenario": "Before deploying a model, a credit union asks: Who designed it? Who chose the data? Who tested it? Who approved it? Who monitors it now?",
+   "question": "What is the purpose of these questions?",
+   "options": [
+    "To measure the model's accuracy",
+    "To calculate the licence fee",
+    "To map the accountability chain for the system",
+    "To meet the electronic signature rules for documents produced by the system"
+   ],
+   "answer": 2,
+   "explanation": "These are the course's accountability questions. They make each role in the chain visible so no one can hide behind the algorithm."
+  },
+  {
+   "id": "et-134",
+   "topic": "responsible",
+   "scenario": "A Jamaican telco's AI team starts a review by writing one clear sentence describing exactly what its new credit-scoring feature will do and for whom.",
+   "question": "Which step of the ethical decision-making framework is this?",
+   "options": [
+    "Monitor",
+    "Think",
+    "Check",
+    "Stop"
+   ],
+   "answer": 3,
+   "explanation": "Stop asks what we are about to do. Stating the system's purpose clearly comes before checking laws or weighing harms."
+  },
+  {
+   "id": "et-135",
+   "topic": "responsible",
+   "scenario": "Next, the telco team lists the Data Protection Act, its own AI policy and sector rules that apply to the credit feature.",
+   "question": "Which framework step is this?",
+   "options": [
+    "Check",
+    "Decide",
+    "Test",
+    "Stop"
+   ],
+   "answer": 0,
+   "explanation": "Check asks which laws, policies and rules apply."
+  },
+  {
+   "id": "et-136",
+   "topic": "responsible",
+   "scenario": "The team then lists who could benefit, such as customers needing quick phone financing, and who could be harmed, such as customers with thin credit histories.",
+   "question": "Which framework step is this?",
+   "options": [
+    "Monitor",
+    "Think",
+    "Test",
+    "Check"
+   ],
+   "answer": 1,
+   "explanation": "Think asks who could benefit and who could be harmed, naming specific groups."
+  },
+  {
+   "id": "et-137",
+   "topic": "responsible",
+   "scenario": "Before launch, the team checks the model's accuracy, false-positive rate and approvals separately for each parish and age group.",
+   "question": "Which framework step is this?",
+   "options": [
+    "Test",
+    "Decide",
+    "Stop",
+    "Think"
+   ],
+   "answer": 0,
+   "explanation": "Test asks whether the AI works fairly, safely and reliably, including subgroup performance."
+  },
+  {
+   "id": "et-138",
+   "topic": "responsible",
+   "scenario": "The team writes a justification for a limited launch with human review of every decline and a re-audit in three months.",
+   "question": "Which framework step is this?",
+   "options": [
+    "Monitor",
+    "Decide",
+    "Check",
+    "Test"
+   ],
+   "answer": 1,
+   "explanation": "Decide asks whether deployment is justified and with which safeguards, documented in writing."
+  },
+  {
+   "id": "et-139",
+   "topic": "responsible",
+   "scenario": "Six months after launch, a named model owner reviews fairness and accuracy reports every month and can pause the system.",
+   "question": "Which framework step is this?",
+   "options": [
+    "Monitor",
+    "Test",
+    "Decide",
+    "Think"
+   ],
+   "answer": 0,
+   "explanation": "Monitor covers what happens after deployment, with a named owner and an ongoing process."
+  },
+  {
+   "id": "et-140",
+   "topic": "responsible",
+   "scenario": "A public hospital's AI triage tool works well overall, but testing shows a small, statistically significant accuracy gap for rural patients.",
+   "question": "What should happen before deployment continues?",
+   "options": [
+    "Hide the result until after launch",
+    "Investigate the gap, retest, and continue only with safeguards",
+    "Scrap all AI use at the hospital forever",
+    "Deploy at once, since overall accuracy is high and the rural gap is only small"
+   ],
+   "answer": 1,
+   "explanation": "The framework requires testing subgroup performance and documenting safeguards before deciding. A known gap should not be ignored."
+  },
+  {
+   "id": "et-141",
+   "topic": "responsible",
+   "scenario": "Two days before launch, your own bias audit finds a real disparity against rural applicants. Leadership asks if it can wait until the next version.",
+   "question": "Using virtue ethics, what would a person of integrity do?",
+   "options": [
+    "Push to delay or limit launch until the gap is fixed",
+    "Delete the audit to avoid liability",
+    "Launch as planned and keep quiet, since leadership has accepted the risk in writing",
+    "Resign without telling anyone why"
+   ],
+   "answer": 0,
+   "explanation": "Virtue ethics asks what an honest, courageous professional would do. Knowingly shipping harm to meet a date is not it."
+  },
+  {
+   "id": "et-142",
+   "topic": "responsible",
+   "scenario": "A school ethics board reviews a proposed AI student-monitoring system. It is useful, but the privacy risks are not yet addressed.",
+   "question": "Which verdict best reflects responsible practice?",
+   "options": [
+    "Approve without stating reasons",
+    "Approve now, because the vendor is reputable and has deployed it in other schools",
+    "Deploy immediately",
+    "Modify first, then reconsider deployment"
+   ],
+   "answer": 3,
+   "explanation": "Ethics boards choose deploy now, modify first, or investigate further, with reasons. Unresolved risks call for modification first."
+  },
+  {
+   "id": "et-143",
+   "topic": "responsible",
+   "scenario": "A senior manager will read only one part of an AI engineering report before deciding whether to fund a pilot.",
+   "question": "Which section must be able to stand alone, and when should it be written?",
+   "options": [
+    "The references, written last",
+    "The appendices, written first",
+    "The methodology, written first so the rest of the report can follow its structure",
+    "The executive summary, written last"
+   ],
+   "answer": 3,
+   "explanation": "The executive summary is the most-read section and must stand alone. It is written last because it summarises everything else."
+  },
+  {
+   "id": "et-144",
+   "topic": "responsible",
+   "scenario": "A student's report says: Results show the model is great and clearly better for everyone. The section mixes numbers with opinions about what they mean.",
+   "question": "Which weakness does this show?",
+   "options": [
+    "Defining acronyms too often, which makes the results section harder to read",
+    "Missing references",
+    "Too many appendices",
+    "Mixing results with interpretation"
+   ],
+   "answer": 3,
+   "explanation": "Results should report the numbers, and the Discussion should interpret them. Mixing the two is the second most common weakness."
+  },
+  {
+   "id": "et-145",
+   "topic": "responsible",
+   "scenario": "A report's methodology says only: We trained a model and tested it. It works well.",
+   "question": "What is the problem?",
+   "options": [
+    "It contains too much data",
+    "It is too long for a methodology section and should be cut to one sentence",
+    "It is vague, so the work cannot be checked or repeated",
+    "It should be in the appendix"
+   ],
+   "answer": 2,
+   "explanation": "Vague methodology is the single most common weakness in early-career reports. Methodology makes the report verifiable rather than just a claim."
+  },
+  {
+   "id": "et-146",
+   "topic": "responsible",
+   "scenario": "An AI report for a bank lists no limitations at all and says the model is ready for every situation.",
+   "question": "How should a careful reader react?",
+   "options": [
+    "Assume the model is perfect",
+    "Skip straight to the appendices",
+    "Become more suspicious of the report",
+    "Become more confident, since a report without limitations shows thorough work"
+   ],
+   "answer": 2,
+   "explanation": "Every report has limitations. A report with none stated should make a reader more suspicious, not more confident."
+  },
+  {
+   "id": "et-147",
+   "topic": "responsible",
+   "scenario": "A traditional software report has no section on fairness. A modern AI report adds a section on bias, fairness and ethical considerations.",
+   "question": "Why does this extra section exist?",
+   "options": [
+    "Regulators ban accurate models",
+    "It is only needed for medical AI, where errors can cause physical harm to patients",
+    "It replaces the results section",
+    "A model can be accurate yet still produce unfair outcomes"
+   ],
+   "answer": 3,
+   "explanation": "The section exists because accuracy does not guarantee fair outcomes, and regulators and the public expect the question answered in writing."
+  },
+  {
+   "id": "et-148",
+   "topic": "responsible",
+   "scenario": "A report recommends: We should look into the rural approval gap more at some point.",
+   "question": "How should this recommendation be improved?",
+   "options": [
+    "Move it into the appendix",
+    "Name a specific action, an owner role and a target date",
+    "Make it longer and more technical",
+    "Remove it to keep the report positive for leadership, who prefer clear good news"
+   ],
+   "answer": 1,
+   "explanation": "Recommendations must be specific, with an owner and a date. Vague ones force the reader to do the thinking."
+  },
+  {
+   "id": "et-149",
+   "topic": "responsible",
+   "scenario": "A report's purpose asks: Is the model ready for deployment? The conclusion talks about interesting trends but never answers.",
+   "question": "What is wrong with the conclusion?",
+   "options": [
+    "It should be in a table",
+    "It must answer the purpose question directly",
+    "It should contain new data",
+    "It should only repeat the methodology so readers remember how the model was built"
+   ],
+   "answer": 1,
+   "explanation": "The conclusion answers the exact question in the purpose section, directly and without hedging, qualified if necessary."
+  },
+  {
+   "id": "et-150",
+   "topic": "responsible",
+   "scenario": "A report's main conclusion only makes sense after reading a raw data table in Appendix A.",
+   "question": "What should the author do?",
+   "options": [
+    "Leave it there, as appendices are required reading for anyone checking the conclusions",
+    "Move the essential information into the main body",
+    "Add the table to the references",
+    "Delete the appendix entirely"
+   ],
+   "answer": 1,
+   "explanation": "Nothing in an appendix should be required to understand the conclusions. If it is, it belongs in the main body."
+  },
+  {
+   "id": "et-151",
+   "topic": "responsible",
+   "scenario": "During a model audit, a compliance officer turns first to the list of laws, standards and internal policies the report relies on.",
+   "question": "Which report section is the auditor checking?",
+   "options": [
+    "References",
+    "Appendix glossary",
+    "Executive summary",
+    "Discussion"
+   ],
+   "answer": 0,
+   "explanation": "References make legal and standards claims traceable. In regulated industries, auditors often check them first."
+  },
+  {
+   "id": "et-152",
+   "topic": "responsible",
+   "scenario": "Fairness testing finds a rural approval gap. A reviewer wants to find the root cause in the training data and features.",
+   "question": "Which report section should the reviewer examine?",
+   "options": [
+    "Conclusions",
+    "Recommendations",
+    "Data description",
+    "Executive summary"
+   ],
+   "answer": 2,
+   "explanation": "The data description shows what data trained the system and what was done to it. It is where a careful reader checks for root causes."
+  },
+  {
+   "id": "et-153",
+   "topic": "responsible",
+   "scenario": "An engineering team tunes its credit model by checking results on the test set after every change.",
+   "question": "Why is this poor practice?",
+   "options": [
+    "Tuning should never happen",
+    "The test set should stay untouched until final evaluation",
+    "Test sets should always be bigger than training sets, so this team's split is wrong",
+    "Results should be checked only by vendors"
+   ],
+   "answer": 1,
+   "explanation": "The sample report tuned only on the validation set and kept the test set unseen until the end, so final results are honest."
+  },
+  {
+   "id": "et-154",
+   "topic": "responsible",
+   "scenario": "A bank must choose between a slightly more accurate deep neural network and a gradient-boosted tree whose factors can be shown to loan officers and regulators.",
+   "question": "Why might the bank choose the tree model?",
+   "options": [
+    "Its decisions can be explained to people affected",
+    "It is always more accurate than a neural network on any kind of lending data",
+    "It needs no testing",
+    "It avoids data protection law"
+   ],
+   "answer": 0,
+   "explanation": "The sample report chose the tree model to prioritise explainability, which supports the right to contest high-stakes decisions."
+  },
+  {
+   "id": "et-155",
+   "topic": "responsible",
+   "scenario": "A strong credit model shows an unresolved urban and rural approval gap. Leadership wants either full launch or no launch.",
+   "question": "Which option best reflects the sample report's approach?",
+   "options": [
+    "Cancelling the project permanently",
+    "Full national launch with no conditions, since accuracy beats the manual process",
+    "Launching but removing human review",
+    "A limited single-region pilot with a fairness re-audit"
+   ],
+   "answer": 3,
+   "explanation": "The sample report recommended conditional approval for a limited pilot, removing the proxy feature, testing equal opportunity and re-auditing at three months."
+  },
+  {
+   "id": "et-156",
+   "topic": "responsible",
+   "scenario": "A company says responsible AI practices will guarantee its new chatbot never makes a harmful mistake.",
+   "question": "What does the course say about this claim?",
+   "options": [
+    "It reduces and manages risk, but cannot guarantee zero failure",
+    "It is accurate if the model is tested once",
+    "Responsible AI is free and risk-free",
+    "The claim is fair, because responsible AI practices make post-launch monitoring unnecessary"
+   ],
+   "answer": 0,
+   "explanation": "The notes warn against presenting responsible AI as cost-free or risk-eliminating. It brings real costs and trade-offs."
+  },
+  {
+   "id": "et-157",
+   "topic": "responsible",
+   "scenario": "A Jamaican bank's fraud AI could become more accurate by holding suspicious transactions for 24 hours, but customers would wait for urgent payments.",
+   "question": "Which ethical dilemma does this illustrate?",
+   "options": [
+    "Accuracy versus speed",
+    "Automation versus employment",
+    "Open research versus misuse",
+    "Innovation versus regulation"
+   ],
+   "answer": 0,
+   "explanation": "The notes list accuracy versus speed as a dilemma. There is no clean answer; the skill is weighing both interests and justifying a position."
+  },
+  {
+   "id": "et-158",
+   "topic": "responsible",
+   "scenario": "Regulators ask a vendor to explain how its scoring model works. The vendor fears revealing proprietary methods to competitors.",
+   "question": "Which dilemma is this, and what is a reasonable path?",
+   "options": [
+    "Safety versus convenience; publish everything",
+    "Transparency versus trade secrets; disclose purpose, data and limits",
+    "Automation versus jobs; replace the regulator",
+    "Privacy versus security; refuse all disclosure to protect the company's systems and customers"
+   ],
+   "answer": 1,
+   "explanation": "Meaningful transparency about purpose, data, logic and limits is possible without publishing proprietary code."
+  },
+  {
+   "id": "et-159",
+   "topic": "responsible",
+   "scenario": "A Jamaican startup plans to train an image generator on photographers' work scraped from the web without permission.",
+   "question": "Based on Getty Images versus Stability AI, what is the safer path?",
+   "options": [
+    "Train first and ask later",
+    "Assume all scraping is settled as legal",
+    "Negotiate licences before training",
+    "Remove watermarks before training"
+   ],
+   "answer": 2,
+   "explanation": "The UK court left open whether AI training infringes copyright. Licensing before training respects creators and reduces legal risk."
+  },
+  {
+   "id": "et-160",
+   "topic": "responsible",
+   "scenario": "A new AI incident procedure says: Issues should be escalated soon, and the system will be restarted as needed.",
+   "question": "Based on the technical writing guidance, what is the main weakness?",
+   "options": [
+    "It is too short to be useful and should include more background before the steps",
+    "It uses numbered steps",
+    "It defines its acronyms",
+    "Vague language and passive voice hide when and who acts"
+   ],
+   "answer": 3,
+   "explanation": "Words like soon and as needed are vague, and passive voice hides who is responsible. Use measurable times and name who does each step."
+  }
+ ]
+}

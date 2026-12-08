@@ -1,0 +1,41 @@
+Timetable — Weeks 15–16 (Nov 16 – 27)
+
+AI Associate Degree — Weekly Timetable
+Weeks 15 – 16  ·  November 16 – 27, 2026
+Time
+Monday
+Tuesday
+Wednesday
+Thursday
+Friday
+8:30 – 9:30
+Agentic Development
+B.C. Rajesh
+Data Structures and Algorithms
+B.M. Rajesh
+Discrete Mathematics — Revision
+B.C. Rajesh & B.M. Rajesh(alternating weekly)
+Programming I (Python) — Revision
+B.M. Rajesh
+Introduction to AI — Revision
+B.C. Rajesh
+9:30 – 10:30
+10:30 – 11:30
+11:30 – 12:30
+LUNCH
+12:30 – 1:30
+Communication Skills — Revision
+S. Moffatt
+Data Structures & AI Project Work Labs
+J. Burrowes
+Agentic Development Labs
+S. Jones
+Ethics and Responsible AI
+S. Moffatt
+Agentic Development Labs
+J. Burrowes
+1:30 – 2:30
+2:30 – 3:30
+Note: Probability & Statistics for AI has concluded — Monday mornings move to Agentic Development, led by Prof. B.C. Rajesh. Discrete Mathematics has also concluded and moves to weekly revision (still alternating trainers). Wednesday and Friday afternoons move to Agentic Development Labs. Data Structures & Algorithms and Ethics continue as normal. Lunch is 11:30 AM – 12:30 PM daily.
+Last modified: Wednesday, 19 August 2026, 10:56 AM
+            Close drawer

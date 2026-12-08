@@ -1,0 +1,12 @@
+# Build output and tool caches
+app/build/
+**/.dart_tool/
+*.apk
+*.aab
+__pycache__/
+*.pyc
+# Machine-specific and signing files
+app/android/local.properties
+app/android/key.properties
+*.jks
+*.keystore

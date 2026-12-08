@@ -1,0 +1,2330 @@
+{
+ "id": "discrete_math",
+ "name": "Discrete Mathematics",
+ "examDate": "2026-12-10",
+ "examTime": "9:00 AM – 12:00 PM",
+ "topics": [
+  {
+   "id": "relfun",
+   "name": "Relations and Functions",
+   "notes": [
+    "A relation from set A to set B is any subset of the Cartesian product A cross B. It picks out which elements of A are connected to which elements of B.",
+    "The Cartesian product A cross B is the set of all ordered pairs a comma b, with a from A and b from B. If A has 3 elements and B has 4, the product has 3 times 4, which is 12 pairs.",
+    "An ordered pair a comma b is not the same as b comma a. The first position and the second position have different meanings, so the order gives the direction of the relationship.",
+    "For example, the pair student S1 comma AI means student S1 studies AI. Reversing it to AI comma S1 does not carry the same meaning.",
+    "A relation can be shown three ways: as a list of ordered pairs, as a relation matrix of ones and zeros, or as a graph with nodes and arrows.",
+    "In a relation matrix, a one in row i and column j means the pair i comma j is in the relation, and a zero means it is not. The number of ones equals the number of pairs.",
+    "In the graph of a relation, the elements become nodes and each ordered pair becomes an arrow. A pair like three comma three is drawn as a self-loop.",
+    "A relation on a set A is reflexive if every element is related to itself, meaning the pair a comma a is present for every a in A. Extra pairs are allowed.",
+    "To prove a relation is not reflexive, one missing self-pair is enough. For example, on the set one, two, three, the relation is not reflexive if the pair three comma three is missing.",
+    "A relation is symmetric if whenever a comma b is in the relation, b comma a is also in it. Friendship is symmetric, but following someone on social media is not.",
+    "A similarity matrix is symmetric when it equals its own transpose, meaning the value from item i to item j equals the value from item j to item i. Ones on the diagonal show reflexive self-similarity.",
+    "A relation is transitive if whenever a comma b and b comma c are in the relation, a comma c is also in it. Think of it as a chain: a to b, b to c, so a to c.",
+    "The relation one comma two, two comma three is not transitive, because the pair one comma three is missing. Self-loops alone do not make a relation transitive.",
+    "Transitivity lets an AI knowledge graph infer new facts. If brain cancer is a cancer, and cancer is a disease, the system can infer that brain cancer is a disease.",
+    "Memory trick: reflexive means a relates to a. Symmetric means a relates to b gives b relates to a. Transitive means a relates to b and b relates to c gives a relates to c.",
+    "An equivalence relation is one that is reflexive, symmetric and transitive all at once, such as lives in the same parish as. It splits a set into separate groups called equivalence classes.",
+    "A function from A to B is a special relation in which every element of A has exactly one output in B. Two inputs may share the same output, but one input may never have two outputs.",
+    "The relation one comma A, one comma B, two comma C is not a function, because input one has two outputs. The set one comma A, two comma B, three comma B is a function.",
+    "The domain is the set of all inputs. The codomain is the set of all possible outputs. The range is the set of outputs actually produced, so the range is always a subset of the codomain.",
+    "For f of x equals two x, with domain one, two, three, four and codomain two, four, six, eight, ten, the range is two, four, six, eight. Ten is in the codomain but not in the range.",
+    "A function is one-to-one, also called injective, when different inputs always give different outputs. f of x equals x squared on negative two to two is not one-to-one, because negative two and two both give four.",
+    "A function is onto, also called surjective, when every element of the codomain is actually produced, so the range equals the codomain. A function that is both one-to-one and onto is a bijection.",
+    "Only a bijection has an inverse function. To undo f of x equals two x plus three at the output eleven, subtract three and divide by two to get four.",
+    "The inverse of a relation reverses every ordered pair, so a comma b becomes b comma a. Composition chains two mappings: g of f of x means apply f first, then g, and the order matters.",
+    "Every function is a relation, but not every relation is a function. In AI, a relation is a connection, such as users linked to movies, and a function is a mapping, such as an image mapped to one class label."
+   ]
+  },
+  {
+   "id": "permcomb",
+   "name": "Permutations and Combinations",
+   "notes": [
+    "Counting principles are rules for finding how many choices, arrangements or selections are possible without listing every one.",
+    "The addition principle: if a task can be done in one of several separate ways, add the numbers of choices. The key word is OR, so OR means add.",
+    "For example, with four books or three pens to choose from, there are four plus three, which is seven, choices.",
+    "The addition principle applies directly when the alternatives are mutually exclusive, meaning you pick from one group or the other, not both.",
+    "The multiplication principle: if a task has several steps done one after another, multiply the number of choices for each step. The key word is AND, so AND means multiply.",
+    "For example, two kinds of rice and three kinds of meat give two times three, which is six, different lunches.",
+    "Codes and passwords with repetition allowed use multiplication for each position. A four digit PIN using digits zero to nine has ten to the power four, which is ten thousand, possibilities.",
+    "n factorial is the product of all whole numbers from n down to one. Five factorial is five times four times three times two times one, which equals one hundred and twenty.",
+    "Zero factorial is defined to be one. Factorials grow very fast: ten factorial is over three point six million.",
+    "The number of ways to arrange n different objects in a row is n factorial. Six students can line up in six factorial, which is seven hundred and twenty, ways.",
+    "A permutation is an arrangement where order matters, such as president, vice-president and secretary, or gold, silver and bronze.",
+    "The number of permutations of r items chosen from n is n P r, which equals n factorial divided by n minus r factorial. For example, ten P three is ten times nine times eight, which is seven hundred and twenty.",
+    "A combination is a selection where order does not matter, such as a committee, a team, or a handful of pizza toppings.",
+    "The number of combinations, n choose r, is n factorial divided by r factorial times n minus r factorial. Ten choose three is one hundred and twenty.",
+    "n choose r equals n P r divided by r factorial, because each group of r items can be ordered in r factorial ways. That is why permutation answers are always at least as big as combination answers.",
+    "Ask yourself: if I swap two of the chosen items, do I get a different result? If yes, order matters and you use permutations. If no, use combinations.",
+    "n choose r equals n choose n minus r. Choosing eight people to go is the same as choosing two people to stay, so ten choose eight equals ten choose two, which is forty-five.",
+    "When letters repeat, divide by the factorial of each repeat count. BANANA has six letters with three As and two Ns, so it has six factorial divided by three factorial times two factorial, which is sixty, arrangements.",
+    "A common mistake is to forget to divide by the repeats. JAMAICA has seven letters with three As, so it has seven factorial divided by three factorial, which is eight hundred and forty, arrangements, not five thousand and forty.",
+    "For people who must sit together, treat them as one block, arrange the blocks, then multiply by the ways to arrange people inside the block.",
+    "For people who must not sit together, count all arrangements and subtract the arrangements where they are together.",
+    "For at least one questions, it is often easiest to subtract: total selections minus the selections that have none of the required kind.",
+    "For committees with conditions, such as two men and two women, choose each group separately and multiply, for example four choose two times five choose two.",
+    "Handshakes and round-robin matches are combinations of two. Twelve people shaking hands once each make twelve choose two, which is sixty-six, handshakes.",
+    "Around a circular table, fix one person and arrange the others, so n people can be seated in n minus one factorial ways."
+   ]
+  },
+  {
+   "id": "sets",
+   "name": "Set Theory (foundation for relations)",
+   "notes": [
+    "A set is a well-defined collection of distinct objects, called elements or members, written inside curly brackets. Repeated elements are written only once, and order does not matter.",
+    "The cardinality of a set is the number of distinct elements in it. The empty set has cardinality zero, while the set containing just zero has cardinality one.",
+    "A set can be written in roster form, by listing elements, or in set-builder form, by giving a rule, such as the set of all x such that x is a natural number less than five.",
+    "Types of sets include the empty set with no elements, a singleton set with exactly one element, finite and infinite sets, and equal sets that contain exactly the same elements.",
+    "The universal set, called U, contains all the elements being considered in a problem, such as all students in a class.",
+    "The union of A and B contains everything in A or B or both. Think of union as OR.",
+    "The intersection of A and B contains only the elements in both sets. Think of intersection as AND.",
+    "The difference A minus B contains the elements in A but not in B. Difference has a direction, so A minus B is usually not the same as B minus A.",
+    "The complement of A contains everything in the universal set that is not in A. A set together with its complement gives U, and they share no elements.",
+    "For two sets, the number in A union B equals the number in A plus the number in B minus the number in both, because the overlap was counted twice. Neither equals the total minus at least one.",
+    "De Morgan's laws say that not A or B is the same as not A and not B, and not A and B is the same as not A or not B.",
+    "In Python, the bar symbol gives union, the ampersand gives intersection, the minus sign gives difference, and U minus A gives the complement."
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "dm-001",
+   "topic": "relfun",
+   "scenario": "At UTech, the timetable office has a set A of 3 students and a set B of 4 elective courses. They want to list every possible student-course pairing before deciding who takes what.",
+   "question": "How many ordered pairs are in the Cartesian product A x B?",
+   "options": [
+    "64",
+    "7",
+    "12",
+    "81"
+   ],
+   "answer": 2,
+   "explanation": "The Cartesian product pairs every element of A with every element of B, so it has 3 times 4 = 12 ordered pairs."
+  },
+  {
+   "id": "dm-002",
+   "topic": "relfun",
+   "scenario": "A data clerk at a Montego Bay hotel has a set A of 2 guests and a set B of 3 rooms. Any subset of A x B counts as a possible relation between guests and rooms.",
+   "question": "How many different relations from A to B are possible?",
+   "options": [
+    "8",
+    "9",
+    "64",
+    "6"
+   ],
+   "answer": 2,
+   "explanation": "A x B has 2 times 3 = 6 pairs, and a relation is any subset of those pairs, so there are 2 to the power 6 = 64 relations."
+  },
+  {
+   "id": "dm-003",
+   "topic": "relfun",
+   "scenario": "In a Discrete Mathematics tutorial at UWI Mona, the lecturer asks the class to give the formal definition of a relation from set A to set B.",
+   "question": "Which statement is the correct definition?",
+   "options": [
+    "The set of elements common to A and B",
+    "The union of set A and set B",
+    "Any subset of the Cartesian product A x B",
+    "A rule that sends every element of A to exactly one element of B"
+   ],
+   "answer": 2,
+   "explanation": "A relation R from A to B is any subset of A x B. The rule with exactly one output per input describes a function, which is a special kind of relation."
+  },
+  {
+   "id": "dm-004",
+   "topic": "relfun",
+   "scenario": "A maths club in Spanish Town uses A = {1, 2, 3, 4} and B = {2, 4, 6}. They define the relation 'b is twice a', where a is from A and b is from B.",
+   "question": "How many ordered pairs are in this relation?",
+   "options": [
+    "4",
+    "12",
+    "2",
+    "3"
+   ],
+   "answer": 3,
+   "explanation": "The pairs are (1, 2), (2, 4) and (3, 6). The value 4 would need 8, which is not in B, so there are 3 pairs."
+  },
+  {
+   "id": "dm-005",
+   "topic": "relfun",
+   "scenario": "A JUTC planner records the pair (Route 75, Half Way Tree) to mean that Route 75 ends at Half Way Tree. A new intern writes (Half Way Tree, Route 75) instead.",
+   "question": "Why does the order inside the pair matter?",
+   "options": [
+    "Order never matters in a relation because relations are sets",
+    "The two pairs are equal because they contain the same items",
+    "Ordered pairs only matter when both items are numbers",
+    "The first and second positions have different meanings, so (a, b) and (b, a) are different in general"
+   ],
+   "answer": 3,
+   "explanation": "An ordered pair gives the direction of the relationship. Swapping the positions changes the meaning, so (a, b) is not equal to (b, a) in general."
+  },
+  {
+   "id": "dm-006",
+   "topic": "relfun",
+   "scenario": "At a Kingston college, student S1 studies AI and ML, student S2 studies AI, and student S3 studies DBMS. The registry stores this as a relation from students to courses.",
+   "question": "Which set correctly represents the relation?",
+   "options": [
+    "{(S1, AI), (S2, ML), (S3, DBMS)}",
+    "{(S1, AI), (S1, ML), (S2, AI), (S3, DBMS)}",
+    "{S1, S2, S3, AI, ML, DBMS}",
+    "{(AI, S1), (ML, S1), (AI, S2), (DBMS, S3)}"
+   ],
+   "answer": 1,
+   "explanation": "Each ordered pair is (student, course), and S1 appears twice because S1 studies two courses."
+  },
+  {
+   "id": "dm-007",
+   "topic": "relfun",
+   "scenario": "Using the same registry relation {(S1, AI), (S1, ML), (S2, AI), (S3, DBMS)}, a programmer wants to store it as a Python dictionary from student to course.",
+   "question": "Is this relation a function from students to courses?",
+   "options": [
+    "Yes, because there are only three students",
+    "No, because S1 is paired with two different courses",
+    "No, because AI is paired with two students",
+    "Yes, because every student appears in the relation"
+   ],
+   "answer": 1,
+   "explanation": "A function needs exactly one output for each input. S1 maps to both AI and ML, so this is a relation but not a function. Two students sharing AI is allowed."
+  },
+  {
+   "id": "dm-008",
+   "topic": "relfun",
+   "scenario": "A network admin at Digicel models links between three servers A = {1, 2, 3} with the relation R = {(1, 1), (1, 2), (2, 3), (3, 3)} and stores it as a relation matrix, rows in order 1, 2, 3.",
+   "question": "What is the row for server 2?",
+   "options": [
+    "0 1 0",
+    "0 0 1",
+    "1 1 0",
+    "0 1 1"
+   ],
+   "answer": 1,
+   "explanation": "Row 2 records pairs starting with 2. Only (2, 3) is present, so the row is 0, 0, 1."
+  },
+  {
+   "id": "dm-009",
+   "topic": "relfun",
+   "scenario": "A librarian stores links between documents in a relation matrix. The matrix for four documents contains exactly seven entries equal to 1 and the rest are 0.",
+   "question": "How many ordered pairs are in the relation?",
+   "options": [
+    "7",
+    "4",
+    "16",
+    "9"
+   ],
+   "answer": 0,
+   "explanation": "Each 1 in a relation matrix stands for one ordered pair that is present, so seven 1s means seven pairs."
+  },
+  {
+   "id": "dm-010",
+   "topic": "relfun",
+   "scenario": "A search engine records document links in a matrix M, where M[i, j] = 1 means document Di links to document Dj. For the Gleaner archive, M[3, 1] = 0.",
+   "question": "What does M[3, 1] = 0 tell you?",
+   "options": [
+    "Document D3 links to every document",
+    "Document D3 does not link to document D1",
+    "Document D3 links to document D1 once",
+    "Document D1 does not link to document D3"
+   ],
+   "answer": 1,
+   "explanation": "Row 3, column 1 checks the pair (D3, D1). A value of 0 means that relationship does not exist."
+  },
+  {
+   "id": "dm-011",
+   "topic": "relfun",
+   "scenario": "A teacher draws the relation R = {(1, 2), (2, 3), (3, 3)} as a diagram for her Form 5 class in Mandeville.",
+   "question": "In the graph representation of a relation, what do the elements and the ordered pairs become?",
+   "options": [
+    "Elements become rows and pairs become columns of a table",
+    "Elements become nodes and ordered pairs become arrows (edges)",
+    "Elements become arrows and ordered pairs become nodes",
+    "Elements become circles of a Venn diagram"
+   ],
+   "answer": 1,
+   "explanation": "In a relation graph each element is a node, and each ordered pair (a, b) is drawn as an arrow from a to b."
+  },
+  {
+   "id": "dm-012",
+   "topic": "relfun",
+   "scenario": "In a graph of a relation on the parishes of Jamaica, the node for St. Ann has an arrow that starts and ends at St. Ann.",
+   "question": "Which ordered pair does this self-loop represent?",
+   "options": [
+    "No pair, loops are decoration only",
+    "(St. Ann, St. Ann)",
+    "(St. Mary, St. Ann)",
+    "(St. Ann, St. Mary)"
+   ],
+   "answer": 1,
+   "explanation": "A self-loop on a node a stands for the pair (a, a), which is exactly what reflexivity checks for."
+  },
+  {
+   "id": "dm-013",
+   "topic": "relfun",
+   "scenario": "A quality checker examines the relation R = {(1, 1), (2, 2), (1, 2)} on the set A = {1, 2, 3}.",
+   "question": "Is R reflexive?",
+   "options": [
+    "No, because (2, 1) is missing",
+    "Yes, because R contains a pair starting with every element",
+    "Yes, because (1, 1) and (2, 2) are present",
+    "No, because (3, 3) is missing"
+   ],
+   "answer": 3,
+   "explanation": "Reflexive needs (a, a) for every a in A. The pair (3, 3) is missing, and one missing self-pair is enough to show R is not reflexive."
+  },
+  {
+   "id": "dm-014",
+   "topic": "relfun",
+   "scenario": "A face-recognition system in a Kingston bank compares three customer photos {a, b, c}. Each relation below lists which photos were marked as a match.",
+   "question": "Which relation on {a, b, c} is reflexive?",
+   "options": [
+    "{(a, a), (b, b), (c, c), (a, b)}",
+    "{(a, a), (a, b), (a, c)}",
+    "{(a, a), (b, b), (a, b), (b, a)}",
+    "{(a, b), (b, c), (c, a)}"
+   ],
+   "answer": 0,
+   "explanation": "A reflexive relation must contain (a, a), (b, b) and (c, c). Extra pairs such as (a, b) are allowed."
+  },
+  {
+   "id": "dm-015",
+   "topic": "relfun",
+   "scenario": "A student is fixing the relation R = {(1, 1), (2, 3), (3, 3)} on A = {1, 2, 3, 4} so that it becomes reflexive, adding as few pairs as possible.",
+   "question": "How many pairs must be added?",
+   "options": [
+    "2",
+    "1",
+    "4",
+    "3"
+   ],
+   "answer": 0,
+   "explanation": "The self-pairs (2, 2) and (4, 4) are missing, while (1, 1) and (3, 3) are already there, so 2 pairs are needed."
+  },
+  {
+   "id": "dm-016",
+   "topic": "relfun",
+   "scenario": "A study-buddy app stores R = {(1, 2), (2, 1), (2, 3)}, where (a, b) means student a has added student b as a study partner.",
+   "question": "Which single pair must be added to make R symmetric?",
+   "options": [
+    "(1, 3)",
+    "(3, 2)",
+    "(2, 2)",
+    "(3, 3)"
+   ],
+   "answer": 1,
+   "explanation": "Symmetric means every pair has its reverse. (1, 2) and (2, 1) are both there, but (2, 3) needs (3, 2)."
+  },
+  {
+   "id": "dm-017",
+   "topic": "relfun",
+   "scenario": "A youth club in Portmore is studying relationships between people for a project on social networks.",
+   "question": "Which relation is symmetric?",
+   "options": [
+    "'is the parent of'",
+    "'is older than'",
+    "'follows on Instagram'",
+    "'is a cousin of'"
+   ],
+   "answer": 3,
+   "explanation": "If a is a cousin of b then b is a cousin of a, so the reverse always holds. Following someone does not mean they follow you back."
+  },
+  {
+   "id": "dm-018",
+   "topic": "relfun",
+   "scenario": "A course database at NCU stores the relation R = {(1, 2), (2, 3)} on A = {1, 2, 3}, where (a, b) means course a leads to course b.",
+   "question": "Why is R not transitive?",
+   "options": [
+    "(2, 1) is missing",
+    "(1, 2) and (2, 3) are present but (1, 3) is missing",
+    "(3, 2) is missing",
+    "(1, 1), (2, 2) and (3, 3) are missing"
+   ],
+   "answer": 1,
+   "explanation": "Transitive needs: if (a, b) and (b, c) are in R then (a, c) is in R. The chain 1 to 2 to 3 requires (1, 3), which is absent."
+  },
+  {
+   "id": "dm-019",
+   "topic": "relfun",
+   "scenario": "At HEART/NSTA, Python is a prerequisite for Data Structures, and Data Structures is a prerequisite for Machine Learning. The relation 'must be completed before' is meant to be transitive.",
+   "question": "Which pair must also be in the relation?",
+   "options": [
+    "(Machine Learning, Data Structures)",
+    "(Machine Learning, Python)",
+    "(Python, Machine Learning)",
+    "(Data Structures, Python)"
+   ],
+   "answer": 2,
+   "explanation": "From (Python, Data Structures) and (Data Structures, Machine Learning), transitivity requires (Python, Machine Learning)."
+  },
+  {
+   "id": "dm-020",
+   "topic": "relfun",
+   "scenario": "A netball coach in Clarendon lists players using the relation 'is taller than'.",
+   "question": "Which properties does 'is taller than' have?",
+   "options": [
+    "Reflexive, symmetric and transitive",
+    "Transitive only, not reflexive and not symmetric",
+    "Reflexive and transitive only",
+    "Symmetric and transitive only"
+   ],
+   "answer": 1,
+   "explanation": "No one is taller than themselves, so it is not reflexive. If a is taller than b, b is not taller than a. But taller than taller means taller, so it is transitive."
+  },
+  {
+   "id": "dm-021",
+   "topic": "relfun",
+   "scenario": "A genealogy website for Maroon families in Accompong stores the relation 'is an ancestor of'. Grandma Nanny is an ancestor of Joseph, and Joseph is an ancestor of Kezia.",
+   "question": "Which conclusion follows because the relation is transitive?",
+   "options": [
+    "Joseph is an ancestor of Grandma Nanny",
+    "Kezia is an ancestor of Grandma Nanny",
+    "Grandma Nanny is an ancestor of Kezia",
+    "Kezia is an ancestor of herself"
+   ],
+   "answer": 2,
+   "explanation": "Transitive means a to b and b to c gives a to c, so Nanny is an ancestor of Kezia."
+  },
+  {
+   "id": "dm-022",
+   "topic": "relfun",
+   "scenario": "A food knowledge graph built for a Jamaican recipe app stores the triples (Ackee, isA, Fruit) and (Fruit, isA, Food).",
+   "question": "Which new fact can the reasoning engine infer, and which property makes this possible?",
+   "options": [
+    "(Fruit, isA, Ackee), because isA is symmetric",
+    "(Food, isA, Ackee), because isA is symmetric",
+    "(Ackee, isA, Food), because isA is transitive",
+    "(Ackee, isA, Ackee), because isA is reflexive"
+   ],
+   "answer": 2,
+   "explanation": "Following the chain Ackee to Fruit to Food, the transitive property lets the system infer that Ackee is a Food, just like Brain Cancer is a Disease in the notes."
+  },
+  {
+   "id": "dm-023",
+   "topic": "relfun",
+   "scenario": "An image system at a Montego Bay airport compares three photos. Its similarity matrix has every diagonal entry equal to 1.",
+   "question": "Which relation property does the diagonal of 1s show?",
+   "options": [
+    "Not a relation, because the values are numbers",
+    "Transitive, because 1 is the largest value",
+    "Reflexive, because every photo is related to itself",
+    "Symmetric, because the matrix is square"
+   ],
+   "answer": 2,
+   "explanation": "The diagonal entry S(i, i) compares a photo with itself. All 1s means every element is related to itself, which is reflexivity."
+  },
+  {
+   "id": "dm-024",
+   "topic": "relfun",
+   "scenario": "A document checker at the Ministry of Education produces a similarity matrix S in which S(1, 2) = S(2, 1) = 0.9, S(1, 3) = S(3, 1) = 0.2, and S(2, 3) = S(3, 2) = 0.3.",
+   "question": "What does it mean that S equals its transpose?",
+   "options": [
+    "The relation is a function",
+    "The documents are all identical",
+    "The similarity relation is symmetric",
+    "The similarity relation is transitive"
+   ],
+   "answer": 2,
+   "explanation": "When S equals its transpose, the value from Di to Dj equals the value from Dj to Di, so every relationship works in both directions."
+  },
+  {
+   "id": "dm-025",
+   "topic": "relfun",
+   "scenario": "A maths teacher in Ocho Rios defines the relation 'a divides b' on the set {1, 2, 3, 6}.",
+   "question": "Which properties does this relation have?",
+   "options": [
+    "Transitive only, not reflexive",
+    "Reflexive and transitive, but not symmetric",
+    "Symmetric only",
+    "Reflexive, symmetric and transitive"
+   ],
+   "answer": 1,
+   "explanation": "Every number divides itself, and if a divides b and b divides c then a divides c. But 2 divides 6 while 6 does not divide 2, so it is not symmetric."
+  },
+  {
+   "id": "dm-026",
+   "topic": "relfun",
+   "scenario": "The Electoral Office groups voters by the relation 'lives in the same parish as'.",
+   "question": "Which description fits this relation?",
+   "options": [
+    "It is a function from voters to voters",
+    "It is reflexive only",
+    "It is symmetric but not transitive",
+    "It is an equivalence relation: reflexive, symmetric and transitive"
+   ],
+   "answer": 3,
+   "explanation": "Everyone lives in their own parish, the relation works both ways, and same-as-same means same. All three properties hold, so it is an equivalence relation."
+  },
+  {
+   "id": "dm-027",
+   "topic": "relfun",
+   "scenario": "Seven students at a Mandeville school come from three different parishes. The teacher uses the equivalence relation 'lives in the same parish as' to split the class.",
+   "question": "How many equivalence classes does this create?",
+   "options": [
+    "7",
+    "21",
+    "3",
+    "1"
+   ],
+   "answer": 2,
+   "explanation": "An equivalence relation splits the set into groups of related elements. Students from the same parish form one class, so there are 3 classes."
+  },
+  {
+   "id": "dm-028",
+   "topic": "relfun",
+   "scenario": "A lecturer at UWI Five Islands asks which three properties together make a relation an equivalence relation.",
+   "question": "Which combination is correct?",
+   "options": [
+    "Reflexive and transitive only",
+    "Reflexive, symmetric and transitive",
+    "Symmetric, transitive and onto",
+    "Reflexive, symmetric and one-to-one"
+   ],
+   "answer": 1,
+   "explanation": "An equivalence relation must be reflexive, symmetric and transitive all at once."
+  },
+  {
+   "id": "dm-029",
+   "topic": "relfun",
+   "scenario": "A tutor gives the relation R = {(1, 1), (2, 2), (3, 3), (1, 2), (2, 1)} on A = {1, 2, 3}.",
+   "question": "Is R an equivalence relation?",
+   "options": [
+    "No, it is not symmetric",
+    "Yes, it is reflexive, symmetric and transitive",
+    "No, it is not reflexive",
+    "No, it is not transitive"
+   ],
+   "answer": 1,
+   "explanation": "All three self-pairs are present, (1, 2) has its reverse, and every chain such as 1 to 2 to 1 ends at a pair already in R."
+  },
+  {
+   "id": "dm-030",
+   "topic": "relfun",
+   "scenario": "A tutor gives the relation R = {(1, 1), (2, 2), (3, 3), (1, 2), (2, 1), (2, 3), (3, 2)} on A = {1, 2, 3}.",
+   "question": "Why is R not an equivalence relation?",
+   "options": [
+    "It is not transitive, because (1, 2) and (2, 3) are present but (1, 3) is not",
+    "It has too many pairs to be a relation",
+    "It is not reflexive, because (1, 3) is missing",
+    "It is not symmetric, because (2, 3) has no reverse"
+   ],
+   "answer": 0,
+   "explanation": "R is reflexive and symmetric, but the chain 1 to 2 to 3 needs (1, 3), which is missing, so transitivity fails."
+  },
+  {
+   "id": "dm-031",
+   "topic": "relfun",
+   "scenario": "A scheduling app groups days 1 to 9 of a festival by the relation 'has the same remainder when divided by 3'. This relation is an equivalence relation.",
+   "question": "Which equivalence class contains day 4?",
+   "options": [
+    "{3, 6, 9}",
+    "{1, 4, 7}",
+    "{4, 8}",
+    "{2, 4, 6, 8}"
+   ],
+   "answer": 1,
+   "explanation": "Day 4 leaves remainder 1 when divided by 3. The days with remainder 1 are 1, 4 and 7."
+  },
+  {
+   "id": "dm-032",
+   "topic": "relfun",
+   "scenario": "A programmer creates an empty relation R = {} on the set A = {1, 2} as a placeholder for a game-pairing feature.",
+   "question": "Which statement about the empty relation on A is true?",
+   "options": [
+    "It is reflexive only",
+    "It is symmetric and transitive but not reflexive",
+    "It is none of reflexive, symmetric or transitive",
+    "It is reflexive, symmetric and transitive"
+   ],
+   "answer": 1,
+   "explanation": "There are no pairs to break symmetry or transitivity, so both hold automatically. But (1, 1) and (2, 2) are missing, so it is not reflexive."
+  },
+  {
+   "id": "dm-033",
+   "topic": "relfun",
+   "scenario": "A software tester wants to count every possible relation on a set A of 3 network nodes, meaning every subset of A x A.",
+   "question": "How many relations on A are possible?",
+   "options": [
+    "9",
+    "512",
+    "27",
+    "64"
+   ],
+   "answer": 1,
+   "explanation": "A x A has 3 times 3 = 9 pairs, and each pair is either in or out, so there are 2 to the power 9 = 512 relations."
+  },
+  {
+   "id": "dm-034",
+   "topic": "relfun",
+   "scenario": "A calculator app has a 'total' function that adds a 50 dollar delivery fee to any price: total(price) = price + 50.",
+   "question": "What key rule makes 'total' a function?",
+   "options": [
+    "Each input price gives exactly one output total",
+    "The output must always be larger than 1000",
+    "Each output total comes from exactly one price",
+    "Every price must be different from every total"
+   ],
+   "answer": 0,
+   "explanation": "A function maps each input to exactly one output. For any price there is only one total."
+  },
+  {
+   "id": "dm-035",
+   "topic": "relfun",
+   "scenario": "A tuck shop in May Pen pairs product codes with price bands: f = {(1, A), (2, B), (3, B)}.",
+   "question": "Is f a function from {1, 2, 3} to {A, B}?",
+   "options": [
+    "Yes, every input has exactly one output, and sharing output B is allowed",
+    "No, because B is used twice",
+    "Yes, but only because there are three pairs",
+    "No, because A is used only once"
+   ],
+   "answer": 0,
+   "explanation": "Each of 1, 2 and 3 appears once as an input. Two inputs having the same output is perfectly valid for a function."
+  },
+  {
+   "id": "dm-036",
+   "topic": "relfun",
+   "scenario": "A grading script produces R = {(1, A), (1, B), (2, C)}, where the first item is a student number and the second is a grade.",
+   "question": "Is R a function from student numbers to grades?",
+   "options": [
+    "Yes, because each grade appears once",
+    "No, because student 2 has only one grade",
+    "Yes, because it is a set of ordered pairs",
+    "No, because student 1 has two different grades"
+   ],
+   "answer": 3,
+   "explanation": "Input 1 is connected to both A and B. A function needs exactly one output per input, so R is a relation but not a function."
+  },
+  {
+   "id": "dm-037",
+   "topic": "relfun",
+   "scenario": "A Flow customer system maps account numbers A = {1, 2, 3} to plans B = {a, b, c} using f = {(1, a), (2, b)}.",
+   "question": "Is f a function from A to B?",
+   "options": [
+    "Yes, because the range is {a, b}",
+    "No, because input 3 has no output",
+    "Yes, because no input has two outputs",
+    "No, because c is never used"
+   ],
+   "answer": 1,
+   "explanation": "For a function from A to B, every element of A must have exactly one output. Account 3 has none."
+  },
+  {
+   "id": "dm-038",
+   "topic": "relfun",
+   "scenario": "A teacher uses f(x) = 2x with domain A = {1, 2, 3, 4} and codomain B = {2, 4, 6, 8, 10} to convert lesson numbers into page numbers.",
+   "question": "What is the range of f?",
+   "options": [
+    "{2, 4, 6, 8, 10}",
+    "{2, 4, 6, 8}",
+    "{1, 2, 3, 4}",
+    "{10}"
+   ],
+   "answer": 1,
+   "explanation": "The range is the set of outputs actually produced: f(1) = 2, f(2) = 4, f(3) = 6 and f(4) = 8."
+  },
+  {
+   "id": "dm-039",
+   "topic": "relfun",
+   "scenario": "For the same function f(x) = 2x from A = {1, 2, 3, 4} to B = {2, 4, 6, 8, 10}, a student notices that 10 never appears as an output.",
+   "question": "Which statement is correct about 10?",
+   "options": [
+    "10 is in the codomain but not in the range",
+    "10 is in both the range and the codomain",
+    "10 is in the domain",
+    "10 is in the range but not in the codomain"
+   ],
+   "answer": 0,
+   "explanation": "The codomain lists possible outputs, including 10. The range only contains outputs actually produced, and no input gives 10."
+  },
+  {
+   "id": "dm-040",
+   "topic": "relfun",
+   "scenario": "A hospital AI in Kingston classifies chest X-rays into {Normal, Pneumonia, COVID}. This week it only output Normal and Pneumonia.",
+   "question": "What is the range of the classifier for this week?",
+   "options": [
+    "{COVID}",
+    "The set of X-ray images",
+    "{Normal, Pneumonia, COVID}",
+    "{Normal, Pneumonia}"
+   ],
+   "answer": 3,
+   "explanation": "The codomain is all possible classes. The range is only the outputs actually produced, which are Normal and Pneumonia."
+  },
+  {
+   "id": "dm-041",
+   "topic": "relfun",
+   "scenario": "A student is revising the link between the range and the codomain of a function f from A to B.",
+   "question": "Which statement is always true?",
+   "options": [
+    "The range is a subset of the codomain",
+    "The codomain is a subset of the range",
+    "The range always equals the codomain",
+    "The range is a subset of the domain"
+   ],
+   "answer": 0,
+   "explanation": "Every output actually produced must be one of the possible outputs, so the range is a subset of the codomain. It may be smaller."
+  },
+  {
+   "id": "dm-042",
+   "topic": "relfun",
+   "scenario": "A CXC marking script uses the rule: mark 50 or more gives Pass, otherwise Fail. It is applied to the marks 80, 45 and 70, with codomain {Pass, Fail}.",
+   "question": "What is the range for these three marks?",
+   "options": [
+    "{Fail}",
+    "{80, 45, 70}",
+    "{Pass, Fail}",
+    "{Pass}"
+   ],
+   "answer": 2,
+   "explanation": "80 and 70 give Pass and 45 gives Fail, so both outputs are actually produced."
+  },
+  {
+   "id": "dm-043",
+   "topic": "relfun",
+   "scenario": "A physics lab in Morant Bay uses f(x) = x squared on the domain {-2, -1, 0, 1, 2}.",
+   "question": "What is the range of f?",
+   "options": [
+    "{-2, -1, 0, 1, 2}",
+    "{1, 4}",
+    "{0, 1, 4}",
+    "{-4, -1, 0, 1, 4}"
+   ],
+   "answer": 2,
+   "explanation": "f(-2) = f(2) = 4, f(-1) = f(1) = 1 and f(0) = 0, so the outputs produced are 0, 1 and 4."
+  },
+  {
+   "id": "dm-044",
+   "topic": "relfun",
+   "scenario": "A school assigns exam seats with the dictionary {Anu: A1, Ravi: A2, Kezia: A3}, so different students always get different seats.",
+   "question": "What type of function is this?",
+   "options": [
+    "Not a function, because each seat is used once",
+    "Onto, because every student has a seat",
+    "Many-to-one, because there are three students",
+    "One-to-one (injective), because different inputs give different outputs"
+   ],
+   "answer": 3,
+   "explanation": "A function is one-to-one when no two different inputs share an output. Each student has a different seat."
+  },
+  {
+   "id": "dm-045",
+   "topic": "relfun",
+   "scenario": "Using f(x) = x squared on the domain {-2, -1, 0, 1, 2}, a student claims f is one-to-one.",
+   "question": "Why is the claim wrong?",
+   "options": [
+    "Because f(-2) = f(2) = 4, two different inputs share an output",
+    "Because negative numbers cannot be inputs",
+    "Because f(0) = 0",
+    "Because the range has three elements"
+   ],
+   "answer": 0,
+   "explanation": "One-to-one means different inputs always give different outputs. Here -2 and 2 both give 4."
+  },
+  {
+   "id": "dm-046",
+   "topic": "relfun",
+   "scenario": "A tutor assigns 4 students to 3 tutorial groups {G1, G2, G3}, and every group ends up with at least one student.",
+   "question": "What property does this assignment function have?",
+   "options": [
+    "It is a bijection, because no group is empty",
+    "It is not a function, because a group has two students",
+    "It is onto (surjective), because every group in the codomain is used",
+    "It is one-to-one, because every student has a group"
+   ],
+   "answer": 2,
+   "explanation": "Onto means every element of the codomain is the output of at least one input, so the range equals the codomain. It cannot be one-to-one, since 4 students share 3 groups."
+  },
+  {
+   "id": "dm-047",
+   "topic": "relfun",
+   "scenario": "The function f(x) = 2x maps A = {1, 2, 3, 4} into B = {2, 4, 6, 8, 10}.",
+   "question": "Which description is correct?",
+   "options": [
+    "One-to-one but not onto",
+    "Both one-to-one and onto",
+    "Onto but not one-to-one",
+    "Neither one-to-one nor onto"
+   ],
+   "answer": 0,
+   "explanation": "Different inputs give different outputs, so it is one-to-one. But 10 in B is never produced, so it is not onto."
+  },
+  {
+   "id": "dm-048",
+   "topic": "relfun",
+   "scenario": "A gym at Liguanea gives each of its 30 members their own locker, and there are exactly 30 lockers, all used.",
+   "question": "What kind of function from members to lockers is this?",
+   "options": [
+    "Onto only",
+    "One-to-one only",
+    "A bijection, because it is both one-to-one and onto",
+    "A relation that is not a function"
+   ],
+   "answer": 2,
+   "explanation": "No two members share a locker (one-to-one) and every locker is used (onto). A function that is both is a bijection."
+  },
+  {
+   "id": "dm-049",
+   "topic": "relfun",
+   "scenario": "A security office at Sabina Park must assign 5 guards to 4 gates, each guard to exactly one gate.",
+   "question": "Can this assignment be one-to-one?",
+   "options": [
+    "No, because some gate must be empty",
+    "Yes, because every guard has one gate",
+    "No, at least two guards must share a gate",
+    "Yes, if the guards are chosen carefully"
+   ],
+   "answer": 2,
+   "explanation": "There are more inputs (5) than outputs (4), so two guards must map to the same gate. A one-to-one function is impossible."
+  },
+  {
+   "id": "dm-050",
+   "topic": "relfun",
+   "scenario": "A coding club writes all possible functions from A = {x, y, z} to B = {On, Off}, as settings for three smart bulbs.",
+   "question": "How many functions from A to B are there?",
+   "options": [
+    "6",
+    "8",
+    "5",
+    "9"
+   ],
+   "answer": 1,
+   "explanation": "Each of the 3 inputs independently picks one of 2 outputs, so there are 2 times 2 times 2 = 8 functions."
+  },
+  {
+   "id": "dm-051",
+   "topic": "relfun",
+   "scenario": "A tour operator in Negril assigns 3 tour groups to 5 different guides so that no guide gets two groups.",
+   "question": "How many one-to-one assignments are possible?",
+   "options": [
+    "125",
+    "10",
+    "15",
+    "60"
+   ],
+   "answer": 3,
+   "explanation": "The first group has 5 choices, the next 4, the next 3: 5 times 4 times 3 = 60."
+  },
+  {
+   "id": "dm-052",
+   "topic": "relfun",
+   "scenario": "A pricing system uses f(x) = 2x + 3, which is a bijection on the real numbers. A manager sees an output of 11 and wants the original input.",
+   "question": "What is f inverse of 11?",
+   "options": [
+    "7",
+    "4",
+    "5.5",
+    "25"
+   ],
+   "answer": 1,
+   "explanation": "Solve 2x + 3 = 11: subtract 3 to get 2x = 8, then x = 4."
+  },
+  {
+   "id": "dm-053",
+   "topic": "relfun",
+   "scenario": "A student wants to reverse a function so that every output leads back to exactly one input.",
+   "question": "When does a function f from A to B have an inverse function from B to A?",
+   "options": [
+    "Whenever f is a function",
+    "Only when the domain is a set of numbers",
+    "Only when f is onto",
+    "Only when f is a bijection (one-to-one and onto)"
+   ],
+   "answer": 3,
+   "explanation": "The inverse must be a function from B to A, so every element of B needs exactly one input. That requires f to be one-to-one and onto."
+  },
+  {
+   "id": "dm-054",
+   "topic": "relfun",
+   "scenario": "A courier stores the relation R = {(1, a), (2, b), (3, b)}, meaning parcel 1 goes to van a and so on.",
+   "question": "What is the inverse relation of R?",
+   "options": [
+    "{(1, b), (2, a), (3, a)}",
+    "{(a, 1), (b, 2)}",
+    "{(1, a), (2, b), (3, b)}",
+    "{(a, 1), (b, 2), (b, 3)}"
+   ],
+   "answer": 3,
+   "explanation": "The inverse relation reverses every ordered pair. Note it is not a function, since b goes to both 2 and 3."
+  },
+  {
+   "id": "dm-055",
+   "topic": "relfun",
+   "scenario": "An online shop applies two steps to a price x: first f(x) = x + 50 adds delivery, then g(y) = 2y doubles it for a bulk order.",
+   "question": "What is g(f(100))?",
+   "options": [
+    "300",
+    "150",
+    "250",
+    "200"
+   ],
+   "answer": 0,
+   "explanation": "First f(100) = 150, then g(150) = 300. Doing g first would give f(g(100)) = 250, which is the classic order mistake."
+  },
+  {
+   "id": "dm-056",
+   "topic": "relfun",
+   "scenario": "Using f(x) = x + 50 and g(y) = 2y, a student checks whether the order of composition matters.",
+   "question": "What is f(g(100))?",
+   "options": [
+    "300",
+    "150",
+    "200",
+    "250"
+   ],
+   "answer": 3,
+   "explanation": "Apply g first: g(100) = 200, then f(200) = 250. Since g(f(100)) = 300, composition order matters."
+  },
+  {
+   "id": "dm-057",
+   "topic": "relfun",
+   "scenario": "A school maps students to houses with R = {(Kemar, Red), (Shanice, Blue)} and houses to colours of jerseys with S = {(Red, Jersey1), (Blue, Jersey2)}.",
+   "question": "What is the composition 'S after R'?",
+   "options": [
+    "{(Kemar, Jersey1), (Shanice, Jersey2)}",
+    "{(Kemar, Red), (Shanice, Blue)}",
+    "{(Kemar, Jersey2), (Shanice, Jersey1)}",
+    "{(Jersey1, Kemar), (Jersey2, Shanice)}"
+   ],
+   "answer": 0,
+   "explanation": "Follow each chain: Kemar to Red to Jersey1, and Shanice to Blue to Jersey2."
+  },
+  {
+   "id": "dm-058",
+   "topic": "relfun",
+   "scenario": "A payroll app uses minutes(hours) = hours times 60 to convert work time.",
+   "question": "What is minutes(2), and what is the input set called?",
+   "options": [
+    "30, and the set of inputs is the codomain",
+    "62, and the set of inputs is the domain",
+    "120, and the set of inputs is the domain",
+    "120, and the set of inputs is the range"
+   ],
+   "answer": 2,
+   "explanation": "2 times 60 = 120. The set of allowed inputs (hours) is the domain."
+  },
+  {
+   "id": "dm-059",
+   "topic": "relfun",
+   "scenario": "A programmer stores data two ways: seats = {Anu: A1, Ravi: A2} as a dictionary, and interests = [(U1, Music), (U1, Sports)] as a list of pairs.",
+   "question": "Which statement is correct?",
+   "options": [
+    "interests represents a function, seats does not",
+    "Neither is a relation",
+    "Both represent functions",
+    "seats represents a function, while interests is a relation that is not a function"
+   ],
+   "answer": 3,
+   "explanation": "In seats every key has one value, which is a function. In interests U1 has two outputs, so it is only a relation."
+  },
+  {
+   "id": "dm-060",
+   "topic": "relfun",
+   "scenario": "A streaming service in Jamaica stores (User1, MovieA), (User1, MovieB), (User2, MovieA), (User3, MovieC).",
+   "question": "How is this best described?",
+   "options": [
+    "A one-to-one function",
+    "A function from users to movies",
+    "A relation, not a function, shown as a bipartite graph of users and movies",
+    "A reflexive relation on movies"
+   ],
+   "answer": 2,
+   "explanation": "User1 is linked to two movies, so it is not a function. The two kinds of nodes, users and movies, form a bipartite graph."
+  },
+  {
+   "id": "dm-061",
+   "topic": "relfun",
+   "scenario": "During revision, a group at UTech debates how functions and relations are connected.",
+   "question": "Which statement is true?",
+   "options": [
+    "Every relation is a function, but not every function is a relation",
+    "A relation is a function whenever it has at least one pair",
+    "Functions and relations have nothing in common",
+    "Every function is a relation, but not every relation is a function"
+   ],
+   "answer": 3,
+   "explanation": "A function is a special relation in which every input has exactly one output. Many relations break that rule."
+  },
+  {
+   "id": "dm-062",
+   "topic": "relfun",
+   "scenario": "An image classifier maps X = {I1, I2, I3, I4} to Y = {Cat, Dog, Bird} with f(I1) = Cat, f(I2) = Dog, f(I3) = Cat and f(I4) = Bird.",
+   "question": "Is f onto Y?",
+   "options": [
+    "No, because Cat is used twice",
+    "Yes, because the range {Cat, Dog, Bird} equals the codomain",
+    "Yes, because every image has one label",
+    "No, because there are more images than classes"
+   ],
+   "answer": 1,
+   "explanation": "Onto means every element of the codomain is produced. Cat, Dog and Bird all appear as outputs."
+  },
+  {
+   "id": "dm-063",
+   "topic": "relfun",
+   "scenario": "For the same classifier with f(I1) = Cat, f(I2) = Dog, f(I3) = Cat and f(I4) = Bird, a tester checks whether f is one-to-one.",
+   "question": "What is the answer?",
+   "options": [
+    "Yes, because every image has an output",
+    "Yes, because the range equals the codomain",
+    "No, because I1 and I3 both map to Cat",
+    "No, because Bird is used only once"
+   ],
+   "answer": 2,
+   "explanation": "One-to-one needs different inputs to have different outputs. I1 and I3 share Cat, so it fails."
+  },
+  {
+   "id": "dm-064",
+   "topic": "relfun",
+   "scenario": "A route planner stores R = {(A, B), (A, C), (B, D), (C, E)} as an adjacency list and runs a breadth-first search from A.",
+   "question": "In what order does BFS visit the nodes?",
+   "options": [
+    "A, D, E, B, C",
+    "A, C, E, B, D",
+    "A, B, D, C, E",
+    "A, B, C, D, E"
+   ],
+   "answer": 3,
+   "explanation": "BFS visits all neighbours of A first (B, C), then their neighbours (D, E). A, B, D, C, E is the depth-first order."
+  },
+  {
+   "id": "dm-065",
+   "topic": "relfun",
+   "scenario": "A knowledge graph about Jamaican athletes stores the triple (Usain, bornIn, Trelawny).",
+   "question": "In the subject, relation, object pattern, which part is the relation?",
+   "options": [
+    "The whole triple",
+    "Trelawny",
+    "bornIn",
+    "Usain"
+   ],
+   "answer": 2,
+   "explanation": "A triple is written subject, relation, object. Usain is the subject, bornIn is the relation and Trelawny is the object."
+  },
+  {
+   "id": "dm-066",
+   "topic": "relfun",
+   "scenario": "A logistics firm records the relation 'can drive directly to': (Kingston, Spanish Town) and (Spanish Town, May Pen). They want a relation 'can reach' that is transitive.",
+   "question": "Which pair must be added to make it transitive?",
+   "options": [
+    "(Spanish Town, Kingston)",
+    "(May Pen, Kingston)",
+    "(Kingston, May Pen)",
+    "(May Pen, Spanish Town)"
+   ],
+   "answer": 2,
+   "explanation": "Kingston reaches Spanish Town and Spanish Town reaches May Pen, so transitivity needs Kingston to reach May Pen."
+  },
+  {
+   "id": "dm-067",
+   "topic": "relfun",
+   "scenario": "A messaging app stores R = {(1, 2), (2, 3), (3, 3)} and wants to make it symmetric by adding as few pairs as possible.",
+   "question": "How many pairs must be added?",
+   "options": [
+    "2",
+    "3",
+    "1",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "The reverses (2, 1) and (3, 2) are missing. (3, 3) is its own reverse, so 2 pairs are needed."
+  },
+  {
+   "id": "dm-068",
+   "topic": "relfun",
+   "scenario": "An analyst checks the relation R = {(1, 1), (2, 2), (3, 3), (1, 3)} on A = {1, 2, 3}.",
+   "question": "Which properties does R have?",
+   "options": [
+    "Reflexive and transitive, but not symmetric",
+    "Symmetric and transitive only",
+    "Reflexive, symmetric and transitive",
+    "Reflexive only"
+   ],
+   "answer": 0,
+   "explanation": "All self-pairs are present, and every chain ends in a pair already in R. But (1, 3) has no reverse (3, 1), so it is not symmetric."
+  },
+  {
+   "id": "dm-069",
+   "topic": "relfun",
+   "scenario": "A college stores the enrolment relation R = {(Anu, Python), (Anu, AI), (Ravi, Python)}.",
+   "question": "What are the domain (first elements) and range (second elements) of R?",
+   "options": [
+    "Domain {Anu}, range {Python}",
+    "Domain {Anu, Ravi, Python, AI}, range {AI}",
+    "Domain {Anu, Ravi}, range {Python, AI}",
+    "Domain {Python, AI}, range {Anu, Ravi}"
+   ],
+   "answer": 2,
+   "explanation": "The domain of a relation is the set of first elements and the range is the set of second elements actually used."
+  },
+  {
+   "id": "dm-070",
+   "topic": "relfun",
+   "scenario": "A temperature monitor uses state(temp) = Hot if temp is 30 or more, otherwise Cool. Readings 25, 31 and 34 are taken in Kingston.",
+   "question": "Which statement about this mapping is correct?",
+   "options": [
+    "It is one-to-one",
+    "Its range is {25, 31, 34}",
+    "It is a function, and its range for these readings is {Hot, Cool}",
+    "It is not a function because Hot appears twice"
+   ],
+   "answer": 2,
+   "explanation": "Each reading gives exactly one label, so it is a function. 25 gives Cool, 31 and 34 give Hot, so the range is {Hot, Cool}."
+  },
+  {
+   "id": "dm-071",
+   "topic": "permcomb",
+   "scenario": "A bookshop in Mandeville has 4 different novels and 3 different pens on a promotion shelf. Shanice may take either one novel or one pen as a free gift.",
+   "question": "How many gift choices does she have?",
+   "options": [
+    "3",
+    "4",
+    "12",
+    "7"
+   ],
+   "answer": 3,
+   "explanation": "She picks a novel OR a pen, so use the addition principle: 4 + 3 = 7."
+  },
+  {
+   "id": "dm-072",
+   "topic": "permcomb",
+   "scenario": "A student in Portmore can get to UWI using any one of 3 JUTC bus routes or any one of 2 route taxis.",
+   "question": "How many travel choices are there?",
+   "options": [
+    "1",
+    "9",
+    "5",
+    "6"
+   ],
+   "answer": 2,
+   "explanation": "Bus OR taxi is a single choice from separate groups, so add: 3 + 2 = 5."
+  },
+  {
+   "id": "dm-073",
+   "topic": "permcomb",
+   "scenario": "A cookshop in Half Way Tree offers 2 kinds of rice (white rice, rice and peas) and 3 meats (curry goat, fried chicken, stew peas). A lunch is one rice AND one meat.",
+   "question": "How many different lunches are possible?",
+   "options": [
+    "8",
+    "5",
+    "9",
+    "6"
+   ],
+   "answer": 3,
+   "explanation": "One rice AND one meat is a two-step choice, so multiply: 2 times 3 = 6."
+  },
+  {
+   "id": "dm-074",
+   "topic": "permcomb",
+   "scenario": "For Jamaica Day, Kemar has 4 shirts, 3 pairs of pants and 2 pairs of shoes. An outfit uses one of each.",
+   "question": "How many outfits can he make?",
+   "options": [
+    "24",
+    "12",
+    "9",
+    "36"
+   ],
+   "answer": 0,
+   "explanation": "Three steps, so multiply: 4 times 3 times 2 = 24."
+  },
+  {
+   "id": "dm-075",
+   "topic": "permcomb",
+   "scenario": "A vehicle registration system uses 2 letters (A to Z) followed by 4 digits (0 to 9), and repetition is allowed.",
+   "question": "How many different plates are possible?",
+   "options": [
+    "5,040",
+    "6,760,000",
+    "676",
+    "3,276,000"
+   ],
+   "answer": 1,
+   "explanation": "Multiply the choices for each position: 26 times 26 times 10 times 10 times 10 times 10 = 6,760,000."
+  },
+  {
+   "id": "dm-076",
+   "topic": "permcomb",
+   "scenario": "An ATM card at a Jamaican bank uses a 4-digit PIN with digits 0 to 9, and digits may repeat.",
+   "question": "How many PINs are possible?",
+   "options": [
+    "5,040",
+    "40",
+    "210",
+    "10,000"
+   ],
+   "answer": 3,
+   "explanation": "Each of the 4 positions has 10 choices: 10 to the power 4 = 10,000."
+  },
+  {
+   "id": "dm-077",
+   "topic": "permcomb",
+   "scenario": "A school locker uses a 4-digit code made from the digits 0 to 9, but no digit may be repeated.",
+   "question": "How many codes are possible?",
+   "options": [
+    "24",
+    "10,000",
+    "210",
+    "5,040"
+   ],
+   "answer": 3,
+   "explanation": "Order matters and there is no repetition, so 10 times 9 times 8 times 7 = 10 P 4 = 5,040."
+  },
+  {
+   "id": "dm-078",
+   "topic": "permcomb",
+   "scenario": "A phone app needs a 4-digit PIN where the first digit cannot be 0, but digits may repeat.",
+   "question": "How many PINs are allowed?",
+   "options": [
+    "9,000",
+    "10,000",
+    "6,561",
+    "4,536"
+   ],
+   "answer": 0,
+   "explanation": "The first digit has 9 choices and each of the other three has 10: 9 times 1,000 = 9,000."
+  },
+  {
+   "id": "dm-079",
+   "topic": "permcomb",
+   "scenario": "A college Wi-Fi password is 3 capital letters followed by 2 digits, with repetition allowed.",
+   "question": "How many passwords are possible?",
+   "options": [
+    "17,576",
+    "1,757,600",
+    "1,560,000",
+    "2,600"
+   ],
+   "answer": 1,
+   "explanation": "26 times 26 times 26 times 10 times 10 = 1,757,600."
+  },
+  {
+   "id": "dm-080",
+   "topic": "permcomb",
+   "scenario": "A patty shop offers either one patty (5 flavours) or a combo of one coco bread (2 kinds) AND one drink (4 kinds).",
+   "question": "How many different orders are possible?",
+   "options": [
+    "40",
+    "13",
+    "11",
+    "20"
+   ],
+   "answer": 1,
+   "explanation": "The combo is 2 times 4 = 8 choices. Patty OR combo means add: 5 + 8 = 13."
+  },
+  {
+   "id": "dm-081",
+   "topic": "permcomb",
+   "scenario": "A teacher writes five factorial on the board to count how 5 students can line up for a photo.",
+   "question": "What is the value of five factorial?",
+   "options": [
+    "15",
+    "120",
+    "60",
+    "25"
+   ],
+   "answer": 1,
+   "explanation": "Five factorial is 5 times 4 times 3 times 2 times 1 = 120."
+  },
+  {
+   "id": "dm-082",
+   "topic": "permcomb",
+   "scenario": "While simplifying a counting formula, a student reaches zero factorial.",
+   "question": "What is the value of zero factorial?",
+   "options": [
+    "10",
+    "0",
+    "Undefined",
+    "1"
+   ],
+   "answer": 3,
+   "explanation": "By definition zero factorial equals 1. This keeps formulas such as n P n = n factorial divided by zero factorial correct."
+  },
+  {
+   "id": "dm-083",
+   "topic": "permcomb",
+   "scenario": "A calculator question in a CXC mock exam asks for seven factorial divided by five factorial.",
+   "question": "What is the answer?",
+   "options": [
+    "5,040",
+    "2",
+    "42",
+    "24"
+   ],
+   "answer": 2,
+   "explanation": "Seven factorial over five factorial cancels to 7 times 6 = 42."
+  },
+  {
+   "id": "dm-084",
+   "topic": "permcomb",
+   "scenario": "Six students are lining up in a single row for a school assembly in Ocho Rios.",
+   "question": "In how many ways can they line up?",
+   "options": [
+    "720",
+    "120",
+    "21",
+    "36"
+   ],
+   "answer": 0,
+   "explanation": "All 6 are arranged in order: six factorial = 720."
+  },
+  {
+   "id": "dm-085",
+   "topic": "permcomb",
+   "scenario": "A librarian places 5 different books on a display shelf in a row.",
+   "question": "How many arrangements are possible?",
+   "options": [
+    "5",
+    "60",
+    "25",
+    "120"
+   ],
+   "answer": 3,
+   "explanation": "Five factorial = 5 times 4 times 3 times 2 times 1 = 120."
+  },
+  {
+   "id": "dm-086",
+   "topic": "permcomb",
+   "scenario": "A youth club of 10 members must choose a president, a vice-president and a secretary. No member can hold two posts.",
+   "question": "In how many ways can the posts be filled?",
+   "options": [
+    "720",
+    "120",
+    "30",
+    "1,000"
+   ],
+   "answer": 0,
+   "explanation": "The posts are different, so order matters: 10 P 3 = 10 times 9 times 8 = 720. Using 10 C 3 = 120 ignores the different roles."
+  },
+  {
+   "id": "dm-087",
+   "topic": "permcomb",
+   "scenario": "Eight sprinters run the 100 m final at Champs. Medals are gold, silver and bronze.",
+   "question": "How many ways can the medals be awarded?",
+   "options": [
+    "56",
+    "512",
+    "24",
+    "336"
+   ],
+   "answer": 3,
+   "explanation": "Order matters, so 8 P 3 = 8 times 7 times 6 = 336. 8 C 3 = 56 would ignore which medal is which."
+  },
+  {
+   "id": "dm-088",
+   "topic": "permcomb",
+   "scenario": "A DJ at a Montego Bay party picks 4 songs out of 9 and plays them in a set order.",
+   "question": "How many different playlists are possible?",
+   "options": [
+    "3,024",
+    "6,561",
+    "36",
+    "126"
+   ],
+   "answer": 0,
+   "explanation": "Order matters with no repeats: 9 P 4 = 9 times 8 times 7 times 6 = 3,024."
+  },
+  {
+   "id": "dm-089",
+   "topic": "permcomb",
+   "scenario": "A school must choose a 3-person committee from 10 teachers. All committee members have the same role.",
+   "question": "How many committees are possible?",
+   "options": [
+    "30",
+    "1,000",
+    "120",
+    "720"
+   ],
+   "answer": 2,
+   "explanation": "Order does not matter, so use 10 C 3 = 720 divided by 3 factorial = 120."
+  },
+  {
+   "id": "dm-090",
+   "topic": "permcomb",
+   "scenario": "A pizza shop in Kingston lets customers choose 2 different toppings from a list of 6.",
+   "question": "How many topping pairs are possible?",
+   "options": [
+    "30",
+    "15",
+    "36",
+    "12"
+   ],
+   "answer": 1,
+   "explanation": "The order of toppings does not matter: 6 C 2 = 15. 6 P 2 = 30 counts each pair twice."
+  },
+  {
+   "id": "dm-091",
+   "topic": "permcomb",
+   "scenario": "On an exam paper, a student must answer any 5 questions out of 8.",
+   "question": "How many ways can the student choose the questions?",
+   "options": [
+    "336",
+    "56",
+    "6,720",
+    "40"
+   ],
+   "answer": 1,
+   "explanation": "Only which questions are chosen matters, so 8 C 5 = 56."
+  },
+  {
+   "id": "dm-092",
+   "topic": "permcomb",
+   "scenario": "A student is asked to find 10 choose 8 quickly without a calculator.",
+   "question": "What is 10 choose 8?",
+   "options": [
+    "45",
+    "1,814,400",
+    "90",
+    "80"
+   ],
+   "answer": 0,
+   "explanation": "10 C 8 equals 10 C 2, since choosing 8 to take is the same as choosing 2 to leave: 10 times 9 over 2 = 45."
+  },
+  {
+   "id": "dm-093",
+   "topic": "permcomb",
+   "scenario": "At a networking event in New Kingston, each of 12 people shakes hands once with every other person.",
+   "question": "How many handshakes take place?",
+   "options": [
+    "66",
+    "132",
+    "144",
+    "24"
+   ],
+   "answer": 0,
+   "explanation": "Each handshake is a pair of people with no order: 12 C 2 = 66. Using 12 P 2 = 132 double counts."
+  },
+  {
+   "id": "dm-094",
+   "topic": "permcomb",
+   "scenario": "Six schools play a round-robin football competition, and every pair of schools plays each other once.",
+   "question": "How many matches are played?",
+   "options": [
+    "36",
+    "15",
+    "6",
+    "30"
+   ],
+   "answer": 1,
+   "explanation": "A match is an unordered pair of schools: 6 C 2 = 15."
+  },
+  {
+   "id": "dm-095",
+   "topic": "permcomb",
+   "scenario": "A parish council wants a committee of 2 men and 2 women chosen from 4 men and 5 women.",
+   "question": "How many committees are possible?",
+   "options": [
+    "126",
+    "9",
+    "20",
+    "60"
+   ],
+   "answer": 3,
+   "explanation": "Choose the men AND the women: 4 C 2 times 5 C 2 = 6 times 10 = 60."
+  },
+  {
+   "id": "dm-096",
+   "topic": "permcomb",
+   "scenario": "A project team of 3 is chosen from 7 Year 1 students and 4 Year 2 students, and it must contain exactly one Year 2 student.",
+   "question": "How many teams are possible?",
+   "options": [
+    "84",
+    "28",
+    "165",
+    "120"
+   ],
+   "answer": 0,
+   "explanation": "Choose 1 of 4 Year 2 students AND 2 of 7 Year 1 students: 4 times 21 = 84."
+  },
+  {
+   "id": "dm-097",
+   "topic": "permcomb",
+   "scenario": "A committee of 3 is chosen from 5 men and 4 women, and it must include at least one woman.",
+   "question": "How many committees are possible?",
+   "options": [
+    "40",
+    "84",
+    "74",
+    "10"
+   ],
+   "answer": 2,
+   "explanation": "Total 9 C 3 = 84, minus all-men committees 5 C 3 = 10, gives 74."
+  },
+  {
+   "id": "dm-098",
+   "topic": "permcomb",
+   "scenario": "A sign maker is arranging all the letters of the word JAMAICA on a banner.",
+   "question": "How many different arrangements are possible?",
+   "options": [
+    "210",
+    "5,040",
+    "2,520",
+    "840"
+   ],
+   "answer": 3,
+   "explanation": "7 letters with A repeated 3 times: seven factorial divided by three factorial = 840."
+  },
+  {
+   "id": "dm-099",
+   "topic": "permcomb",
+   "scenario": "A word game uses all the letters of the word BANANA.",
+   "question": "How many different arrangements are possible?",
+   "options": [
+    "360",
+    "60",
+    "120",
+    "720"
+   ],
+   "answer": 1,
+   "explanation": "6 letters with A three times and N twice: six factorial divided by (three factorial times two factorial) = 60."
+  },
+  {
+   "id": "dm-100",
+   "topic": "permcomb",
+   "scenario": "A tourism ad agency wants to arrange all the letters of MONTEGO.",
+   "question": "How many different arrangements are possible?",
+   "options": [
+    "5,040",
+    "1,260",
+    "2,520",
+    "720"
+   ],
+   "answer": 2,
+   "explanation": "7 letters with O appearing twice: seven factorial divided by two factorial = 2,520."
+  },
+  {
+   "id": "dm-101",
+   "topic": "permcomb",
+   "scenario": "A music school is arranging all the letters of the word REGGAE for a logo design.",
+   "question": "How many different arrangements are possible?",
+   "options": [
+    "180",
+    "720",
+    "90",
+    "360"
+   ],
+   "answer": 0,
+   "explanation": "6 letters with G twice and E twice: six factorial divided by (two factorial times two factorial) = 180."
+  },
+  {
+   "id": "dm-102",
+   "topic": "permcomb",
+   "scenario": "A souvenir shop wants to arrange all the letters of KINGSTON on a keyring.",
+   "question": "How many different arrangements are possible?",
+   "options": [
+    "336",
+    "10,080",
+    "40,320",
+    "20,160"
+   ],
+   "answer": 3,
+   "explanation": "8 letters with N appearing twice: eight factorial divided by two factorial = 20,160."
+  },
+  {
+   "id": "dm-103",
+   "topic": "permcomb",
+   "scenario": "For Independence Day a school hangs 6 flags in a row: 3 identical black, 2 identical green and 1 gold.",
+   "question": "How many different displays are possible?",
+   "options": [
+    "60",
+    "36",
+    "120",
+    "720"
+   ],
+   "answer": 0,
+   "explanation": "Divide by the repeats: six factorial divided by (three factorial times two factorial times one factorial) = 60."
+  },
+  {
+   "id": "dm-104",
+   "topic": "permcomb",
+   "scenario": "Six friends sit around a round table at a restaurant in Negril. Only their positions relative to each other matter.",
+   "question": "How many seating arrangements are possible?",
+   "options": [
+    "60",
+    "360",
+    "720",
+    "120"
+   ],
+   "answer": 3,
+   "explanation": "For a circle, fix one person and arrange the rest: (6 minus 1) factorial = 120."
+  },
+  {
+   "id": "dm-105",
+   "topic": "permcomb",
+   "scenario": "Five friends sit in a row at the cinema, and two of them, Tash and Rohan, insist on sitting together.",
+   "question": "How many arrangements are possible?",
+   "options": [
+    "120",
+    "24",
+    "48",
+    "72"
+   ],
+   "answer": 2,
+   "explanation": "Treat Tash and Rohan as one block: 4 factorial = 24, times 2 for the order inside the block = 48."
+  },
+  {
+   "id": "dm-106",
+   "topic": "permcomb",
+   "scenario": "Five friends sit in a row, but Tash and Rohan have argued and must NOT sit next to each other.",
+   "question": "How many arrangements are possible?",
+   "options": [
+    "48",
+    "120",
+    "72",
+    "96"
+   ],
+   "answer": 2,
+   "explanation": "Total 5 factorial = 120 minus the 48 arrangements where they sit together = 72."
+  },
+  {
+   "id": "dm-107",
+   "topic": "permcomb",
+   "scenario": "A lottery kiosk forms 4-digit numbers using the digits 1 to 6, with no digit repeated.",
+   "question": "How many such numbers are possible?",
+   "options": [
+    "1,296",
+    "15",
+    "360",
+    "24"
+   ],
+   "answer": 2,
+   "explanation": "Order matters with no repetition: 6 P 4 = 6 times 5 times 4 times 3 = 360."
+  },
+  {
+   "id": "dm-108",
+   "topic": "permcomb",
+   "scenario": "A raffle uses 3-digit numbers made from the digits {1, 2, 3, 4, 5} with no repetition, and the number must be even.",
+   "question": "How many such numbers are possible?",
+   "options": [
+    "24",
+    "36",
+    "60",
+    "48"
+   ],
+   "answer": 0,
+   "explanation": "The last digit must be 2 or 4 (2 choices), then 4 choices and 3 choices for the others: 2 times 4 times 3 = 24."
+  },
+  {
+   "id": "dm-109",
+   "topic": "permcomb",
+   "scenario": "A hotel set menu has 3 starters, 4 main courses and 2 desserts. A guest has one of each.",
+   "question": "How many three-course meals are possible?",
+   "options": [
+    "12",
+    "9",
+    "24",
+    "48"
+   ],
+   "answer": 2,
+   "explanation": "Starter AND main AND dessert: 3 times 4 times 2 = 24."
+  },
+  {
+   "id": "dm-110",
+   "topic": "permcomb",
+   "scenario": "In a probability class, a coin is tossed 4 times and the sequence of heads and tails is recorded.",
+   "question": "How many different sequences are possible?",
+   "options": [
+    "24",
+    "4",
+    "8",
+    "16"
+   ],
+   "answer": 3,
+   "explanation": "Each toss has 2 outcomes: 2 times 2 times 2 times 2 = 16."
+  },
+  {
+   "id": "dm-111",
+   "topic": "permcomb",
+   "scenario": "A sports teacher is deciding which counting method to use for several tasks.",
+   "question": "Which situation is a permutation, where order matters?",
+   "options": [
+    "Choosing 2 players to carry the water bottles",
+    "Choosing a captain and a vice-captain from 15 players",
+    "Choosing 11 players for the team sheet",
+    "Choosing 3 players to sit out a match"
+   ],
+   "answer": 1,
+   "explanation": "Captain and vice-captain are different roles, so swapping the two people gives a different result. The others are just groups."
+  },
+  {
+   "id": "dm-112",
+   "topic": "permcomb",
+   "scenario": "A club secretary is deciding which counting method to use.",
+   "question": "Which situation is a combination, where order does not matter?",
+   "options": [
+    "Assigning 1st, 2nd and 3rd prizes",
+    "Arranging speakers in a speaking order",
+    "Choosing 4 members to attend a workshop",
+    "Setting a 4-digit door code"
+   ],
+   "answer": 2,
+   "explanation": "Only who attends matters, not the order, so it is a combination. Prizes, codes and speaking order all depend on position."
+  },
+  {
+   "id": "dm-113",
+   "topic": "permcomb",
+   "scenario": "A student is revising formulas for the number of ways to arrange r items chosen from n different items.",
+   "question": "Which formula gives n P r?",
+   "options": [
+    "n factorial divided by (n minus r) factorial",
+    "n factorial divided by (r factorial times (n minus r) factorial)",
+    "n to the power r",
+    "n factorial times r factorial"
+   ],
+   "answer": 0,
+   "explanation": "n P r = n factorial over (n minus r) factorial. Dividing also by r factorial gives n C r, which ignores order."
+  },
+  {
+   "id": "dm-114",
+   "topic": "permcomb",
+   "scenario": "A student knows that 5 P 3 = 60 and wants 5 C 3 without starting again.",
+   "question": "What is 5 C 3?",
+   "options": [
+    "60",
+    "180",
+    "10",
+    "20"
+   ],
+   "answer": 2,
+   "explanation": "n C r = n P r divided by r factorial, so 60 divided by 6 = 10."
+  },
+  {
+   "id": "dm-115",
+   "topic": "permcomb",
+   "scenario": "A lottery game asks players to pick 6 different numbers from 1 to 38. The order of the numbers does not matter.",
+   "question": "How many different tickets are possible?",
+   "options": [
+    "2,760,681",
+    "3,010,936,384",
+    "228",
+    "1,987,690,320"
+   ],
+   "answer": 0,
+   "explanation": "Order does not matter, so use 38 C 6 = 2,760,681. Using 38 P 6 would count each ticket 720 times."
+  },
+  {
+   "id": "dm-116",
+   "topic": "permcomb",
+   "scenario": "A daily draw picks a 3-digit number from 000 to 999, where order matters and digits can repeat.",
+   "question": "How many different results are possible?",
+   "options": [
+    "120",
+    "30",
+    "720",
+    "1,000"
+   ],
+   "answer": 3,
+   "explanation": "Each of the 3 positions has 10 choices: 10 times 10 times 10 = 1,000."
+  },
+  {
+   "id": "dm-117",
+   "topic": "permcomb",
+   "scenario": "An exam paper has 6 questions. Students must answer 4, and Question 1 is compulsory.",
+   "question": "How many ways can a student choose the questions?",
+   "options": [
+    "20",
+    "10",
+    "15",
+    "5"
+   ],
+   "answer": 1,
+   "explanation": "Question 1 is fixed, so choose the other 3 from the remaining 5: 5 C 3 = 10."
+  },
+  {
+   "id": "dm-118",
+   "topic": "permcomb",
+   "scenario": "A computer stores data as bit strings of length 8, each bit being 0 or 1.",
+   "question": "How many different bit strings are there?",
+   "options": [
+    "16",
+    "40,320",
+    "64",
+    "256"
+   ],
+   "answer": 3,
+   "explanation": "Each of the 8 positions has 2 choices: 2 to the power 8 = 256."
+  },
+  {
+   "id": "dm-119",
+   "topic": "permcomb",
+   "scenario": "A data scientist needs bit strings of length 8 that contain exactly three 1s.",
+   "question": "How many such strings are there?",
+   "options": [
+    "56",
+    "256",
+    "24",
+    "336"
+   ],
+   "answer": 0,
+   "explanation": "Choose which 3 of the 8 positions hold a 1: 8 C 3 = 56."
+  },
+  {
+   "id": "dm-120",
+   "topic": "permcomb",
+   "scenario": "A food stall offers 4 side dishes: festival, bammy, fried plantain and breadfruit. A customer must choose at least one side and may take several.",
+   "question": "How many side-dish selections are possible?",
+   "options": [
+    "15",
+    "16",
+    "4",
+    "24"
+   ],
+   "answer": 0,
+   "explanation": "Each side is in or out: 2 to the power 4 = 16, minus the empty selection = 15."
+  },
+  {
+   "id": "dm-121",
+   "topic": "permcomb",
+   "scenario": "A website password has 6 characters, each a lowercase letter or a digit, and repetition is allowed.",
+   "question": "How many passwords are possible?",
+   "options": [
+    "2,176,782,336",
+    "1,947,792",
+    "1,402,410,240",
+    "216"
+   ],
+   "answer": 0,
+   "explanation": "There are 26 + 10 = 36 choices per character, so 36 to the power 6 = 2,176,782,336."
+  },
+  {
+   "id": "dm-122",
+   "topic": "permcomb",
+   "scenario": "A gaming site creates usernames of 2 letters followed by 3 digits, with no letter or digit repeated.",
+   "question": "How many usernames are possible?",
+   "options": [
+    "650,000",
+    "468,000",
+    "3,250",
+    "676,000"
+   ],
+   "answer": 1,
+   "explanation": "26 times 25 for the letters AND 10 times 9 times 8 for the digits = 468,000."
+  },
+  {
+   "id": "dm-123",
+   "topic": "permcomb",
+   "scenario": "Three different prizes (a laptop, a tablet and a phone) are given out among 10 students, and one student may win more than one prize.",
+   "question": "How many ways can the prizes be awarded?",
+   "options": [
+    "1,000",
+    "720",
+    "30",
+    "120"
+   ],
+   "answer": 0,
+   "explanation": "Each prize independently goes to any of 10 students: 10 to the power 3 = 1,000."
+  },
+  {
+   "id": "dm-124",
+   "topic": "permcomb",
+   "scenario": "Three identical book vouchers are given to 10 students, and no student can receive more than one.",
+   "question": "How many ways can the vouchers be given out?",
+   "options": [
+    "120",
+    "1,000",
+    "720",
+    "30"
+   ],
+   "answer": 0,
+   "explanation": "The vouchers are identical, so only which students get them matters: 10 C 3 = 120."
+  },
+  {
+   "id": "dm-125",
+   "topic": "permcomb",
+   "scenario": "There are 3 roads from Kingston to Spanish Town and 2 roads from Spanish Town to May Pen.",
+   "question": "How many routes are there from Kingston to May Pen through Spanish Town?",
+   "options": [
+    "6",
+    "8",
+    "9",
+    "5"
+   ],
+   "answer": 0,
+   "explanation": "Road to Spanish Town AND road to May Pen: 3 times 2 = 6."
+  },
+  {
+   "id": "dm-126",
+   "topic": "permcomb",
+   "scenario": "Using the same 3 roads to Spanish Town and 2 roads on to May Pen, there is also 1 direct toll highway from Kingston to May Pen.",
+   "question": "How many routes are there from Kingston to May Pen in total?",
+   "options": [
+    "8",
+    "12",
+    "6",
+    "7"
+   ],
+   "answer": 3,
+   "explanation": "Through Spanish Town gives 3 times 2 = 6 routes, OR the direct highway gives 1: 6 + 1 = 7."
+  },
+  {
+   "id": "dm-127",
+   "topic": "permcomb",
+   "scenario": "Four students walk into a seminar room with 7 chairs in a row, and each takes a different chair.",
+   "question": "How many seating arrangements are possible?",
+   "options": [
+    "35",
+    "840",
+    "2,401",
+    "24"
+   ],
+   "answer": 1,
+   "explanation": "Order matters: 7 P 4 = 7 times 6 times 5 times 4 = 840."
+  },
+  {
+   "id": "dm-128",
+   "topic": "permcomb",
+   "scenario": "A class of 30 students chooses 2 class representatives who have exactly the same duties.",
+   "question": "How many pairs of representatives are possible?",
+   "options": [
+    "60",
+    "900",
+    "870",
+    "435"
+   ],
+   "answer": 3,
+   "explanation": "The two roles are identical, so order does not matter: 30 C 2 = 435."
+  },
+  {
+   "id": "dm-129",
+   "topic": "permcomb",
+   "scenario": "A high school chooses a head boy from 12 boys and a head girl from 15 girls.",
+   "question": "How many ways can the two be chosen?",
+   "options": [
+    "27",
+    "180",
+    "351",
+    "702"
+   ],
+   "answer": 1,
+   "explanation": "Head boy AND head girl: 12 times 15 = 180."
+  },
+  {
+   "id": "dm-130",
+   "topic": "permcomb",
+   "scenario": "The West Indies coach must choose 11 players from a squad of 14. Batting order is decided later.",
+   "question": "How many teams can be chosen?",
+   "options": [
+    "3",
+    "14",
+    "2,184",
+    "364"
+   ],
+   "answer": 3,
+   "explanation": "Only the group matters: 14 C 11 = 14 C 3 = 364."
+  },
+  {
+   "id": "dm-131",
+   "topic": "permcomb",
+   "scenario": "A five-a-side football team is chosen from 8 players, and then one of the five is made captain.",
+   "question": "How many ways can this be done?",
+   "options": [
+    "56",
+    "280",
+    "40",
+    "6,720"
+   ],
+   "answer": 1,
+   "explanation": "Choose the team, 8 C 5 = 56, AND then the captain from the 5: 56 times 5 = 280."
+  },
+  {
+   "id": "dm-132",
+   "topic": "permcomb",
+   "scenario": "A student meets ten factorial divided by (eight factorial times two factorial) in a revision quiz.",
+   "question": "What is its value?",
+   "options": [
+    "1,814,400",
+    "90",
+    "45",
+    "5"
+   ],
+   "answer": 2,
+   "explanation": "Ten factorial over eight factorial is 10 times 9 = 90. Divide by two factorial = 2 to get 45."
+  },
+  {
+   "id": "dm-133",
+   "topic": "permcomb",
+   "scenario": "A delivery driver in St. Catherine has 10 stops and can visit them in any order.",
+   "question": "How many different routes are possible?",
+   "options": [
+    "3,628,800",
+    "3,628,880",
+    "100",
+    "55"
+   ],
+   "answer": 0,
+   "explanation": "All 10 stops are arranged in order: ten factorial = 3,628,800."
+  },
+  {
+   "id": "dm-134",
+   "topic": "permcomb",
+   "scenario": "A class rep says that there are 56 ways to pick a president and a vice-president from the club, where the two posts are different.",
+   "question": "How many members does the club have?",
+   "options": [
+    "7",
+    "14",
+    "28",
+    "8"
+   ],
+   "answer": 3,
+   "explanation": "n P 2 = n times (n minus 1) = 56, and 8 times 7 = 56, so n = 8."
+  },
+  {
+   "id": "dm-135",
+   "topic": "permcomb",
+   "scenario": "A teacher says there are 28 different ways to choose 2 students from her group to clean the board, with no difference in roles.",
+   "question": "How many students are in the group?",
+   "options": [
+    "14",
+    "8",
+    "28",
+    "7"
+   ],
+   "answer": 1,
+   "explanation": "n C 2 = n times (n minus 1) divided by 2 = 28, so n times (n minus 1) = 56, giving n = 8."
+  },
+  {
+   "id": "dm-136",
+   "topic": "permcomb",
+   "scenario": "A shelf holds 3 different maths books and 2 different science books, and books of the same subject must stay together.",
+   "question": "How many arrangements are possible?",
+   "options": [
+    "6",
+    "24",
+    "120",
+    "12"
+   ],
+   "answer": 1,
+   "explanation": "Arrange the 2 subject blocks (2 factorial) AND the maths books (3 factorial) AND the science books (2 factorial): 2 times 6 times 2 = 24."
+  },
+  {
+   "id": "dm-137",
+   "topic": "permcomb",
+   "scenario": "A design student forms 3-letter codes using letters from the word PATOIS, which has 6 different letters, with no letter repeated.",
+   "question": "How many codes are possible?",
+   "options": [
+    "720",
+    "20",
+    "120",
+    "216"
+   ],
+   "answer": 2,
+   "explanation": "Order matters with no repeats: 6 P 3 = 6 times 5 times 4 = 120."
+  },
+  {
+   "id": "dm-138",
+   "topic": "permcomb",
+   "scenario": "A team of 4 is chosen from 6 boys and 5 girls, and it must have exactly 2 girls.",
+   "question": "How many teams are possible?",
+   "options": [
+    "60",
+    "330",
+    "150",
+    "100"
+   ],
+   "answer": 2,
+   "explanation": "Choose 2 of 5 girls AND 2 of 6 boys: 10 times 15 = 150."
+  },
+  {
+   "id": "dm-139",
+   "topic": "permcomb",
+   "scenario": "A teacher asks the class what to do when the problem says one choice OR another, compared with one choice AND another.",
+   "question": "Which rule is correct?",
+   "options": [
+    "OR means multiply, AND means add",
+    "Always multiply the choices",
+    "OR means add the choices, AND means multiply them",
+    "Always add the choices"
+   ],
+   "answer": 2,
+   "explanation": "The addition principle is used for separate alternatives (OR). The multiplication principle is used for steps done together (AND)."
+  },
+  {
+   "id": "dm-140",
+   "topic": "permcomb",
+   "scenario": "A student wonders when the addition principle can be used directly.",
+   "question": "When does the addition principle apply directly?",
+   "options": [
+    "When the steps happen one after another",
+    "When items can be repeated",
+    "When the order of items matters",
+    "When the alternatives are mutually exclusive, so only one option is chosen"
+   ],
+   "answer": 3,
+   "explanation": "The addition principle needs separate, non-overlapping alternatives. Steps done one after another use multiplication."
+  },
+  {
+   "id": "dm-141",
+   "topic": "sets",
+   "scenario": "A registration clerk types the student IDs 1, 2, 2, 3, 3, 4 into a Python set because some students signed in twice.",
+   "question": "What is the cardinality of the resulting set?",
+   "options": [
+    "6",
+    "3",
+    "4",
+    "2"
+   ],
+   "answer": 2,
+   "explanation": "A set keeps only distinct elements, so it becomes {1, 2, 3, 4}, which has 4 elements."
+  },
+  {
+   "id": "dm-142",
+   "topic": "sets",
+   "scenario": "A lecturer compares the empty set with the set {0} during a lesson on types of sets.",
+   "question": "What is the cardinality of the set {0}?",
+   "options": [
+    "1",
+    "Undefined",
+    "0",
+    "It equals the empty set"
+   ],
+   "answer": 0,
+   "explanation": "{0} contains one element, the number 0. The empty set has cardinality 0, so they are different."
+  },
+  {
+   "id": "dm-143",
+   "topic": "sets",
+   "scenario": "At a Kingston school, P = {Kemar, Shanice, Andre} take Python and J = {Shanice, Andre, Tash} take Java.",
+   "question": "What is P union J?",
+   "options": [
+    "{Kemar, Shanice, Andre, Tash}",
+    "{Kemar, Tash}",
+    "{Shanice, Andre}",
+    "{Kemar}"
+   ],
+   "answer": 0,
+   "explanation": "Union means OR: everyone in P or J or both, with each name written once."
+  },
+  {
+   "id": "dm-144",
+   "topic": "sets",
+   "scenario": "Using P = {Kemar, Shanice, Andre} and J = {Shanice, Andre, Tash}, the teacher wants students who take both languages.",
+   "question": "What is P intersection J?",
+   "options": [
+    "{Kemar, Tash}",
+    "{Kemar, Shanice, Andre, Tash}",
+    "{Shanice, Andre}",
+    "{Tash}"
+   ],
+   "answer": 2,
+   "explanation": "Intersection means AND: only the names in both sets."
+  },
+  {
+   "id": "dm-145",
+   "topic": "sets",
+   "scenario": "A = {1, 2, 3, 4, 5} lists customers who bought patties and B = {4, 5, 6, 7} lists customers who bought juice.",
+   "question": "What is A minus B?",
+   "options": [
+    "{1, 2, 3}",
+    "{4, 5}",
+    "{1, 2, 3, 6, 7}",
+    "{6, 7}"
+   ],
+   "answer": 0,
+   "explanation": "A minus B means in A BUT NOT in B. Removing 4 and 5 leaves {1, 2, 3}. B minus A would be {6, 7}."
+  },
+  {
+   "id": "dm-146",
+   "topic": "sets",
+   "scenario": "The universal set is U = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10}, and A = {2, 4, 6, 8, 10} is the set of even numbers.",
+   "question": "What is the complement of A?",
+   "options": [
+    "{}",
+    "{2, 4, 6, 8, 10}",
+    "{1, 2, 3, 4, 5}",
+    "{1, 3, 5, 7, 9}"
+   ],
+   "answer": 3,
+   "explanation": "The complement is everything in U that is not in A, which is U minus A."
+  },
+  {
+   "id": "dm-147",
+   "topic": "sets",
+   "scenario": "In a class of 50 students at UTech, 30 like Python, 25 like Java and 10 like both.",
+   "question": "How many students like neither language?",
+   "options": [
+    "45",
+    "0",
+    "5",
+    "15"
+   ],
+   "answer": 2,
+   "explanation": "At least one = 30 + 25 minus 10 = 45. Neither = 50 minus 45 = 5."
+  },
+  {
+   "id": "dm-148",
+   "topic": "sets",
+   "scenario": "At Coronation Market, 120 shoppers were surveyed: 70 bought yam, 50 bought callaloo and 30 bought both.",
+   "question": "How many bought at least one of the two?",
+   "options": [
+    "120",
+    "90",
+    "60",
+    "150"
+   ],
+   "answer": 1,
+   "explanation": "Use n(A union B) = n(A) + n(B) minus n(A intersection B) = 70 + 50 minus 30 = 90."
+  },
+  {
+   "id": "dm-149",
+   "topic": "sets",
+   "scenario": "In the class of 50 where 30 like Python, 25 like Java and 10 like both, the teacher wants the Venn region 'Python only'.",
+   "question": "How many students like Python only?",
+   "options": [
+    "10",
+    "15",
+    "30",
+    "20"
+   ],
+   "answer": 3,
+   "explanation": "Python only = Python minus both = 30 minus 10 = 20."
+  },
+  {
+   "id": "dm-150",
+   "topic": "sets",
+   "scenario": "A relations exercise starts with the set {a, b, c} and asks how many subsets it has, since every relation is a subset of some set of pairs.",
+   "question": "How many subsets does {a, b, c} have?",
+   "options": [
+    "8",
+    "3",
+    "6",
+    "9"
+   ],
+   "answer": 0,
+   "explanation": "Each element is either in or out of a subset: 2 to the power 3 = 8, including the empty set and the set itself."
+  },
+  {
+   "id": "dm-151",
+   "topic": "sets",
+   "scenario": "A worksheet gives A = {x in N such that x is less than 5}, where N is the natural numbers starting at 1.",
+   "question": "What is A in roster form?",
+   "options": [
+    "{0, 1, 2, 3, 4}",
+    "{1, 2, 3, 4, 5}",
+    "{5}",
+    "{1, 2, 3, 4}"
+   ],
+   "answer": 3,
+   "explanation": "Natural numbers less than 5 are 1, 2, 3 and 4. 5 is not less than 5."
+  },
+  {
+   "id": "dm-152",
+   "topic": "sets",
+   "scenario": "A survey office has U = all residents surveyed, A = residents who use Digicel and B = residents who use Flow.",
+   "question": "Which set describes residents who use neither network?",
+   "options": [
+    "The complement of (A union B), which equals the complement of A intersected with the complement of B",
+    "The complement of (A intersection B)",
+    "A minus B",
+    "A union B"
+   ],
+   "answer": 0,
+   "explanation": "By De Morgan's law, not (A or B) equals not A and not B."
+  },
+  {
+   "id": "dm-153",
+   "topic": "sets",
+   "scenario": "A teacher asks for an example of an empty set during a Set Theory lesson.",
+   "question": "Which of these is an empty set?",
+   "options": [
+    "The set {0}",
+    "The set of vowels",
+    "The set of weekend days",
+    "The set of months with 32 days"
+   ],
+   "answer": 3,
+   "explanation": "No month has 32 days, so the set has no elements. {0} has one element."
+  },
+  {
+   "id": "dm-154",
+   "topic": "sets",
+   "scenario": "A student lists the sets {Python}, {1, 2}, {} and {a, b, c} on the board.",
+   "question": "Which one is a singleton set?",
+   "options": [
+    "{a, b, c}",
+    "{}",
+    "{Python}",
+    "{1, 2}"
+   ],
+   "answer": 2,
+   "explanation": "A singleton set has exactly one element."
+  },
+  {
+   "id": "dm-155",
+   "topic": "sets",
+   "scenario": "Two clerks record A = {1, 2, 3} and B = {3, 1, 2} for the same delivery route.",
+   "question": "Are A and B equal?",
+   "options": [
+    "Only if both are written in Python",
+    "Yes, sets are equal when they have the same elements, whatever the order",
+    "No, because 3 is in a different place",
+    "No, because the order is different"
+   ],
+   "answer": 1,
+   "explanation": "Order does not matter in a set, so A = B."
+  },
+  {
+   "id": "dm-156",
+   "topic": "sets",
+   "scenario": "With U = {1, 2, 3, 4, 5, 6} and A = {1, 2, 3}, a student checks A union its complement.",
+   "question": "What is A union the complement of A?",
+   "options": [
+    "{1, 2, 3}",
+    "{}",
+    "{4, 5, 6}",
+    "{1, 2, 3, 4, 5, 6}, which is U"
+   ],
+   "answer": 3,
+   "explanation": "The complement of A is {4, 5, 6}. Together with A it gives the whole universal set U."
+  },
+  {
+   "id": "dm-157",
+   "topic": "sets",
+   "scenario": "A programmer has two Python sets, A and B, of students on two sports teams.",
+   "question": "Which Python expression finds students on both teams?",
+   "options": [
+    "A & B",
+    "A - B",
+    "A | B",
+    "U - A"
+   ],
+   "answer": 0,
+   "explanation": "In Python, & gives the intersection (AND), | gives the union, and - gives the difference."
+  },
+  {
+   "id": "dm-158",
+   "topic": "sets",
+   "scenario": "A lecturer explains what U stands for when working with sets of students in a Discrete Mathematics problem.",
+   "question": "What is the universal set?",
+   "options": [
+    "The set with no elements",
+    "The set of common elements",
+    "The set of all numbers that exist",
+    "The set of all elements being considered in the problem"
+   ],
+   "answer": 3,
+   "explanation": "The universal set U contains everything under discussion, such as all students in the class."
+  },
+  {
+   "id": "dm-159",
+   "topic": "sets",
+   "scenario": "With A = {1, 2, 3} and B = {2, 3, 4}, a student works out A union (A intersection B).",
+   "question": "What is A union (A intersection B)?",
+   "options": [
+    "{2, 3}",
+    "{1, 2, 3}",
+    "{4}",
+    "{1, 2, 3, 4}"
+   ],
+   "answer": 1,
+   "explanation": "A intersection B = {2, 3}, and joining it with A gives back A. This is the absorption law."
+  },
+  {
+   "id": "dm-160",
+   "topic": "sets",
+   "scenario": "A school has A = {1, 2, 3, 4, 5}, B = {3, 4, 5, 6, 7} and C = {4, 5, 7, 8, 9} as clubs, using student numbers.",
+   "question": "Which students are in all three clubs?",
+   "options": [
+    "{4, 5, 7}",
+    "{4, 5}",
+    "{1, 2, 3, 4, 5, 6, 7, 8, 9}",
+    "{3, 4, 5}"
+   ],
+   "answer": 1,
+   "explanation": "Only 4 and 5 appear in A, B and C."
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+ASSESSMENT SCHEDULE TIMETABLE September 2026
+
+Assessment & Group Presentation Timetable
+AI Associate Degree  ·  September – October 2026
+REVISION
+Sept 21 – 23
+MOCK MCQ
+Thu Sept 24
+ASSESSMENT
+Sept 29 – Oct 1
+GROUP PRESENTATIONS
+Every 2 Weeks from Oct 8
+Mock MCQ Assessment  |  Thursday, September 24
+Important: In lieu of the Group Presentations previously scheduled for Thursday, September 24, students will complete a Mock MCQ Assessment. The purpose of this session is to provide assessment practice ahead of the formal assessment period.
+Session
+Mock Assessment
+Morning
+Introduction to Artificial Intelligence
++
+Discrete Mathematics for AI
+Mock Assessment — ALL MCQ
+Afternoon
+Programming I (Python)
+Mock Assessment — ALL MCQ
+Formal Assessment Schedule  |  September 29 – October 1  |  All papers delivered via LMS
+Time
+Tuesday, Sept 29
+Wednesday, Sept 30
+Thursday, Oct 1
+8:30 – 9:00Registration
+Students log into LMS & confirm identity
+9:00 – 10:1575 min
+Discrete Mathematics for AI
+Paper 1 – Written
+Communication Skills for Engineers
+Paper 1 – Written
+Ethics and Responsible AI
+Single Paper – Combined
+10:30 – 11:4575 min
+Introduction to Artificial Intelligence
+Paper 1 – MCQ (45 min)
+Introduction to Artificial Intelligence
+Paper 2 – Written Short Answer
+Programming I (Python)
+Paper 1 – Theory (75 min)
+11:45 – 12:45
+LUNCH
+1:00 – 3:30150 min
+Programming I (Python)
+Paper 2 – Practical (Full Afternoon)
+— no afternoon paper in this session —
+— no afternoon paper in this session —
+1:00 – 1:4545 min
+(covered above)
+Discrete Mathematics for AI
+Paper 2 – MCQ
+Communication Skills for Engineers
+Paper 2 – MCQ
+Group Presentations  |  Recurring Every Two Weeks
+Next Group Presentation: Thursday, October 8, 2026
+Group Presentations will take place on a recurring two-week cycle. Following the October 8 presentation, the next scheduled presentation will be Thursday, October 22, followed by November 5, November 19, and every two weeks thereafter. Presentation Topics: Topics for each presentation will be delivered on the Friday immediately before the scheduled presentation.
+Topic Release
+Presentation Date
+Cycle
+Friday, Oct 2
+Thursday, Oct 8
+Presentation Cycle 1
+Friday, Oct 16
+Thursday, Oct 22
+Presentation Cycle 2
+Friday, Oct 30
+Thursday, Nov 5
+Presentation Cycle 3
+Friday, Nov 13
+Thursday, Nov 19
+Presentation Cycle 4
+Expected Group Distribution
+Stony Hill Campus: Approximately 14–15 groupsUTech Campus: Approximately 7 groupsEstimated Total: Approximately 21–22 groups Final group allocations and presentation order will be communicated once the group lists have been confirmed.
+IMPORTANT — GROUP PRESENTATIONS ARE RECURRING
+Group Presentations are not a one-time activity. They will take place every two weeks, beginning Thursday, October 8. Presentation Cycle:Friday before presentation → Topics ReleasedThursday → Group PresentationsFollowing Friday → Next Presentation Cycle Begins
+Schedule Recap: Revision (Sept 21–23) → Mock MCQ Assessment (Sept 24) → Preparation / Study → Formal Assessments (Sept 29–Oct 1) → Group Presentations begin Oct 8 and continue every two weeks. Presentation topics will be released on the Friday before each presentation. Students should monitor Moodle regularly for topics, group allocations, presentation order and assessment notices.
+Last modified: Monday, 21 September 2026, 9:41 AM
+            Close drawer

@@ -1,0 +1,41 @@
+Timetable — Weeks 7–8 (Sep 21 – Oct 2)
+
+AI Associate Degree — Weekly Timetable
+Weeks 7 – 8  ·  September 21 – October 2, 2026
+Time
+Monday
+Tuesday
+Wednesday
+Thursday
+Friday
+8:30 – 9:30
+Probability and Statistics for AI
+B.C. Rajesh
+Programming I (Python)
+B.M. Rajesh
+Discrete Mathematics for AI
+B.C. Rajesh & B.M. Rajesh(alternating weekly)
+Programming I (Python)
+B.M. Rajesh
+Introduction to AI — Revision
+B.C. Rajesh
+9:30 – 10:30
+10:30 – 11:30
+11:30 – 12:30
+LUNCH
+12:30 – 1:30
+Communication Skills for Engineers
+S. Moffatt
+Programming I (Python) – Lab
+J. Burrowes
+Programming I (Python) – Lab
+S. Jones
+Ethics and Responsible AI
+S. Moffatt
+Programming I (Python) – Lab
+J. Burrowes
+1:30 – 2:30
+2:30 – 3:30
+Note: From Week 7, Monday mornings move to Probability & Statistics for AI (Introduction to Artificial Intelligence has concluded) and Friday mornings become weekly AI revision. Discrete Mathematics for AI continues to alternate weekly between Prof. B.C. Rajesh and Prof. B.M. Rajesh. Lunch is 11:30 AM – 12:30 PM daily.
+Last modified: Wednesday, 19 August 2026, 10:56 AM
+            Close drawer

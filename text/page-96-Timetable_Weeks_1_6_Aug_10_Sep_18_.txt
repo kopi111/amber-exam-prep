@@ -1,0 +1,41 @@
+Timetable — Weeks 1–6 (Aug 10 – Sep 18)
+
+AI Associate Degree — Weekly Timetable
+Weeks 1 – 6  ·  August 10 – September 18, 2026
+Time
+Monday
+Tuesday
+Wednesday
+Thursday
+Friday
+8:30 – 9:30
+Introduction to Artificial Intelligence
+B.C. Rajesh
+Programming I (Python)
+B.M. Rajesh
+Discrete Mathematics for AI
+B.C. Rajesh & B.M. Rajesh(alternating weekly)
+Programming I (Python)
+B.M. Rajesh
+Introduction to Artificial Intelligence
+B.C. Rajesh
+9:30 – 10:30
+10:30 – 11:30
+11:30 – 12:30
+LUNCH
+12:30 – 1:30
+Communication Skills for Engineers
+S. Moffatt
+Programming I (Python) – Lab
+J. Burrowes
+Programming I (Python) – Lab
+S. Jones
+Ethics and Responsible AI
+S. Moffatt
+Programming I (Python) – Lab
+J. Burrowes
+1:30 – 2:30
+2:30 – 3:30
+Note: Discrete Mathematics for AI alternates weekly between Prof. B.C. Rajesh and Prof. B.M. Rajesh — both trainers cover this module across the term. Lunch is 11:30 AM – 12:30 PM daily.
+Last modified: Wednesday, 19 August 2026, 10:56 AM
+            Close drawer

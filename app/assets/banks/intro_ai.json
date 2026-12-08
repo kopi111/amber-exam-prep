@@ -1,0 +1,2342 @@
+{
+ "id": "intro_ai",
+ "name": "Introduction to AI & AI Applications",
+ "examDate": "2026-12-09",
+ "examTime": "9:00 AM – 12:00 PM",
+ "topics": [
+  {
+   "id": "search",
+   "name": "AI Search Techniques",
+   "notes": [
+    "An AI search problem is described by an initial state, a goal state, the actions available, a transition model, and a path cost.",
+    "The initial state is where the agent starts, such as your current location in a navigation app, and the goal state is where it wants to end up, such as the airport.",
+    "A state is one snapshot of the world. The state space is the set of all reachable states and the actions that connect them.",
+    "The goal test must capture every requirement. If a shuttle must visit the library on the way, the goal must check both the destination and the library visit.",
+    "Path cost is the total of all step costs along a route, measured in minutes, kilometres, energy or tolls.",
+    "A solution is the sequence of actions that leads from the initial state to a goal state.",
+    "Breadth-first search explores level by level using a first-in, first-out queue. It finds the shallowest goal, so it gives the fewest steps when every step costs the same.",
+    "Breadth-first search uses a lot of memory, because it must store a whole level of the frontier, which grows exponentially with depth.",
+    "Depth-first search follows one branch as deep as possible using a last-in, first-out stack, and backtracks when it hits a dead end.",
+    "Depth-first search uses little memory because it stores mainly the current path, but it is not optimal and can loop forever on a cyclic map without a visited set.",
+    "Uniform cost search always expands the node with the lowest path cost so far. Use it when step costs differ, because breadth-first search only counts hops.",
+    "Uninformed searches, such as breadth-first, depth-first and uniform cost search, use only the problem definition. Informed searches use a heuristic, an estimate of the distance to the goal.",
+    "Greedy best-first search picks the node with the smallest heuristic only. It is fast but ignores the cost already spent, so it can choose an expensive route.",
+    "A star search scores each node as the cost so far plus the heuristic estimate, and expands the lowest total first.",
+    "A heuristic is admissible if it never overestimates the true remaining cost, like straight-line distance on a road map. With an admissible heuristic, A star finds the optimal path.",
+    "If the heuristic is zero everywhere, A star behaves exactly like uniform cost search.",
+    "Tree search does not remember visited states, so on a map with cycles it repeats work or loops forever. Graph search keeps a visited set and expands each state only once.",
+    "A node with two parents, or a loop such as A to B and back to A, means the structure is a graph, not a tree.",
+    "The branching factor is how many children each node has. The depth is how many levels down the goal is found.",
+    "Choose breadth-first search when the goal is probably close and you need the fewest steps. Choose depth-first search when the goal is probably deep and memory is limited.",
+    "In game playing, such as chess, the program builds a game tree of moves and replies, and an evaluation function scores positions it cannot search to the end.",
+    "Machine learning predicts and search decides. For example, a model predicts traffic on each route, and search chooses the best route.",
+    "The real-time AI cycle is: sense, predict, generate possible actions, search or plan, decide, act, and then sense again.",
+    "Problems like university timetabling have too many combinations to try them all, so search and optimisation look for a good solution that satisfies the constraints."
+   ]
+  },
+  {
+   "id": "kr",
+   "name": "Knowledge Representation",
+   "notes": [
+    "Knowledge representation is storing knowledge in a form that lets an AI system understand, reason and make decisions. A useful summary is representation plus storage plus reasoning.",
+    "Data is a raw value, such as thirty-five. Information is data with context, such as room temperature is thirty-five degrees. Knowledge adds rules and relationships, such as if the temperature is above thirty, cooling is required.",
+    "The knowledge representation process runs from the real world, to data, to representation, to the knowledge base, to inference, to reasoning, and finally to a decision or action.",
+    "An entity is an identifiable object, person, place, event or concept. Entities can be physical, like a car, abstract, like security, a location, like Kingston, or an event, like an examination.",
+    "A concept is a general category, like Animal or Vehicle, and categories form a hierarchy. Inheritance means a lower-level concept receives the properties of higher-level concepts. If a dog is a mammal and a mammal is an animal, the system can infer that a dog is an animal.",
+    "An attribute describes an entity, using the entity, attribute, value pattern, such as car, colour, red. In machine learning, attributes become features.",
+    "A relationship links entities. Common types are is-a, has-a, part-of, located-in and works-for. For example, a wheel is part of a car, and a dog is an animal.",
+    "A semantic network shows knowledge as nodes joined by labelled links. A knowledge graph uses the same idea, and a question-answering system can follow its links to find answers.",
+    "A fact is a statement taken as true in the domain, such as Student of Ravi. Static facts rarely change, while dynamic facts, like traffic levels, change over time.",
+    "A rule has the form IF condition THEN conclusion. With AND, every condition must be true. With OR, at least one must be true. NOT reverses true and false.",
+    "A constraint is a restriction every valid solution must satisfy, such as a teacher cannot teach two classes at once, or a room cannot hold more students than its capacity.",
+    "An event is something that happens, like a person entering a room, and it can change the situation, which is the current state of the environment.",
+    "A state transition diagram shows how an agent moves between states when events occur. For example, a game monster in the Attack state moves to Dodge when the enemy fires.",
+    "A good knowledge representation has representational adequacy, inferential adequacy, inferential efficiency and acquisitional efficiency. That means it can express what is needed, reason with it, reason quickly, and accept new knowledge easily.",
+    "Propositional logic treats each whole statement as one true or false unit. Predicate logic, also called first-order logic, breaks it into a predicate and its arguments, as in Studies of Ravi and AI.",
+    "A variable, such as x, stands for any object. The universal quantifier means for all, and the existential quantifier means there exists at least one.",
+    "A rule-based system has a knowledge base holding facts and rules, a working memory holding the current facts, and an inference engine that applies the rules.",
+    "Inference is deriving new knowledge from existing knowledge. Modus Ponens says: if P implies Q, and P is true, then Q is true.",
+    "Forward chaining is data-driven. It starts from known facts and fires rules until it reaches conclusions, which suits monitoring.",
+    "Backward chaining is goal-driven. It starts from the question and works backwards to find the facts needed, which suits diagnosis and queries.",
+    "Deductive reasoning goes from a general rule to a specific, certain conclusion. Inductive reasoning goes from many examples to a probable general pattern, which is how machine learning works.",
+    "Abductive reasoning goes from an observation to the most plausible explanation, such as a wet road suggesting rain. It is useful for diagnosis and troubleshooting, but it is not certain.",
+    "In rule-based AI a human writes the rules. In machine learning, the rules are learned from data. A decision tree is a learned model whose paths can be read as IF-THEN rules.",
+    "Hybrid AI combines machine learning and rules. For example, a fraud model produces a risk score, and a rule decides when extra verification is required.",
+    "Limits of knowledge representation include complex, incomplete or uncertain knowledge, rules with exceptions, such as penguins being birds that cannot fly, and large knowledge bases that are hard to maintain."
+   ]
+  },
+  {
+   "id": "apps",
+   "name": "AI Applications",
+   "notes": [
+    "An AI application takes in data from the environment, processes it with a model, recognises patterns, and produces a prediction, decision or action.",
+    "In healthcare, disease risk prediction from labelled patient records is supervised classification. Medical images are analysed with deep learning models, such as convolutional neural networks.",
+    "Classification answers what category an image belongs to. Segmentation answers which pixels belong to the abnormal region.",
+    "AI in radiology flags and prioritises suspicious images, but the healthcare professional makes the final diagnosis. This is called human in the loop.",
+    "Patient monitoring analyses continuous signals, such as heart rate and ECG readings, and raises an alert when the pattern looks unusual.",
+    "In drug discovery, AI screens and predicts promising molecules, but laboratory validation and clinical research are still required.",
+    "Fraud detection compares a new transaction with the customer's normal behaviour, using amount, location, time, device and frequency. A high anomaly score is a warning, not proof of fraud.",
+    "Credit scoring estimates loan risk, but final lending decisions also involve policy, regulation and human review. Trading predictions never guarantee profit.",
+    "Banks use optical character recognition and natural language processing to pull fields such as name and income from documents into a database.",
+    "A traditional robot follows a fixed program. An AI robot senses its environment, perceives, plans, acts and adapts using feedback.",
+    "Predictive maintenance learns a machine's normal sensor pattern, such as vibration or temperature, and warns when readings drift, before a breakdown happens.",
+    "Collaborative robots, or cobots, work safely beside people. Warehouse robots use localisation, path planning and obstacle avoidance.",
+    "Reinforcement learning teaches a robot or traffic system through rewards and penalties, so that it learns better actions over many attempts.",
+    "Navigation apps predict travel time from traffic data, so a longer road with less traffic can be the better choice.",
+    "Self-driving cars use sensor fusion, combining camera, LiDAR, radar and GPS, followed by object detection, path planning and vehicle control.",
+    "In education, personalised learning finds weak topics, intelligent tutoring systems adjust the difficulty, and learning analytics helps teachers see common mistakes.",
+    "Automated assessment works well for objective work, like test cases for code, but subjective or high-stakes marking still needs human review.",
+    "A voice assistant goes from speech recognition, to natural language processing to detect the intent, to the action.",
+    "Face detection asks whether there is a face in an image. Face recognition asks whose face it is.",
+    "Spam filtering is classification. Recommendation systems learn from user behaviour to suggest content. Generative AI creates new text, images or code, which should be reviewed for accuracy.",
+    "The eight key application concepts are prediction, classification, detection, recommendation, optimisation, automation, generation and decision support.",
+    "The same technique works across many fields. For example, computer vision is used for MRI scans, factory inspection, self-driving cars and face unlock.",
+    "Main limitations of AI are data dependency, also called garbage in, garbage out, bias from unrepresentative data, privacy, explainability, security, and the need for human oversight.",
+    "The AI development cycle is: identify the problem, collect, clean and explore the data, select features and a model, train, validate, evaluate, deploy, monitor, and retrain.",
+    "In Jamaica, AI can help farmers spot crop disease from phone photos, help tourists plan trips using natural language processing, recommenders and generative AI, flag unusual bank transactions, and predict electricity demand."
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "ai-001",
+   "topic": "search",
+   "scenario": "A taxi app in Kingston plans a trip for a passenger standing at Half Way Tree who wants to reach Norman Manley International Airport. The app treats the city as a map of junctions joined by roads.",
+   "question": "In AI search terms, what is Half Way Tree in this problem?",
+   "options": [
+    "The initial state",
+    "The goal state",
+    "The path cost",
+    "The state space"
+   ],
+   "answer": 0,
+   "explanation": "The initial state is where the search begins, which is the passenger's current location. The airport is the goal state, not the starting point."
+  },
+  {
+   "id": "ai-002",
+   "topic": "search",
+   "scenario": "A route planner in Montego Bay has already been given a start point and a destination. The developer now lists every junction the car could possibly reach and every road linking them.",
+   "question": "What has the developer described?",
+   "options": [
+    "The heuristic function",
+    "The goal test",
+    "The state space of the problem",
+    "The solution path"
+   ],
+   "answer": 2,
+   "explanation": "The state space is the set of all reachable states together with the actions that connect them. A solution path is only one route through that space."
+  },
+  {
+   "id": "ai-003",
+   "topic": "search",
+   "scenario": "A delivery van in May Pen can take a road that costs eight minutes, then another that costs five minutes, to reach a customer. The planner adds these numbers together to compare routes.",
+   "question": "What does the added total of thirteen minutes represent?",
+   "options": [
+    "The branching factor of the search",
+    "The depth of the goal node",
+    "The heuristic estimate to the goal",
+    "The path cost of that route"
+   ],
+   "answer": 3,
+   "explanation": "Path cost is the sum of the step costs along a route, here measured in minutes. A heuristic is only an estimate of the remaining cost, not the cost already travelled."
+  },
+  {
+   "id": "ai-004",
+   "topic": "search",
+   "scenario": "A college shuttle must drive from the Main gate to the Hostel, but it must also stop at the Library to collect students. A trainee wrote the goal test as simply: location equals Hostel.",
+   "question": "What is wrong with this goal test?",
+   "options": [
+    "It makes the search revisit the Hostel over and over forever",
+    "It turns the problem into one that has no possible solution",
+    "It forces the search to use a stack",
+    "It accepts routes that reach the Hostel without visiting the Library"
+   ],
+   "answer": 3,
+   "explanation": "A goal test must capture every requirement. Checking only the Hostel would accept a shorter route that skips the Library pickup, so the state must also record whether the Library was visited."
+  },
+  {
+   "id": "ai-005",
+   "topic": "search",
+   "scenario": "A shuttle problem stores each state as a pair: the current location and whether the Library has been visited yet. One state is written as Cafeteria, false.",
+   "question": "What does this pair best describe?",
+   "options": [
+    "The complete graph that the search explores",
+    "The cheapest route from start to goal",
+    "The rule used to estimate distance to goal",
+    "One snapshot of the world at a moment in the search"
+   ],
+   "answer": 3,
+   "explanation": "A state is a single snapshot of the situation, such as being at the Cafeteria before visiting the Library. The state space is the whole collection of such snapshots."
+  },
+  {
+   "id": "ai-006",
+   "topic": "search",
+   "scenario": "A warehouse robot in Spanish Town moves on a grid where every move between neighbouring cells costs exactly one unit. Management wants the robot to always take the fewest steps to a shelf.",
+   "question": "Which uninformed search strategy guarantees the fewest steps here?",
+   "options": [
+    "Breadth-first search",
+    "Depth-first search",
+    "Greedy best-first search",
+    "Depth-first search with random order"
+   ],
+   "answer": 0,
+   "explanation": "Breadth-first search explores level by level, so when every step costs the same, the first time it reaches the goal it has used the fewest steps. Depth-first search may find a long path first."
+  },
+  {
+   "id": "ai-007",
+   "topic": "search",
+   "scenario": "A student codes breadth-first search for a campus Wi-Fi mesh and must choose a data structure to hold the nodes waiting to be explored.",
+   "question": "Which data structure should hold the frontier?",
+   "options": [
+    "A last-in, first-out stack",
+    "A sorted list of heuristic values",
+    "A first-in, first-out queue",
+    "A dictionary of visited nodes only"
+   ],
+   "answer": 2,
+   "explanation": "Breadth-first search expands the oldest discovered node first, which is exactly what a first-in, first-out queue provides. A stack would make it behave like depth-first search."
+  },
+  {
+   "id": "ai-008",
+   "topic": "search",
+   "scenario": "A programmer implements depth-first search to explore folders on a lab computer, always continuing from the most recently discovered folder.",
+   "question": "Which data structure naturally supports this behaviour?",
+   "options": [
+    "A first-in, first-out queue",
+    "A priority queue ordered by path cost",
+    "A last-in, first-out stack",
+    "A hash table of goal states"
+   ],
+   "answer": 2,
+   "explanation": "Depth-first search always continues from the newest node, which is last in, first out. Recursion achieves the same thing through the call stack."
+  },
+  {
+   "id": "ai-009",
+   "topic": "search",
+   "scenario": "A drone at the Kingston Public Hospital must deliver medicine to a clinic. Route One has two hops costing nine energy units each. Route Two has four hops costing two units each.",
+   "question": "Which route would breadth-first search tend to return, and why?",
+   "options": [
+    "Route One, because it counts hops rather than energy",
+    "Route Two, because it uses less total energy",
+    "Route Two, because it has more hops to explore",
+    "Route One, because it has the lower total cost"
+   ],
+   "answer": 0,
+   "explanation": "Breadth-first search finds the shallowest goal, which is Route One with two hops, even though it costs eighteen units. Route Two costs only eight units, so breadth-first search is not optimal when step costs differ."
+  },
+  {
+   "id": "ai-010",
+   "topic": "search",
+   "scenario": "The same delivery drone has Route One costing nine plus nine energy units and Route Two costing two plus two plus two plus two units. The team now switches to uniform cost search.",
+   "question": "Which route does uniform cost search choose, and what is its cost?",
+   "options": [
+    "Route One, with a total cost of eighteen units",
+    "Route Two, with a total cost of four units",
+    "Route Two, with a total cost of eight units",
+    "Route One, with a total cost of nine units"
+   ],
+   "answer": 2,
+   "explanation": "Uniform cost search always expands the node with the lowest path cost so far, so it reaches the goal through Route Two at a cost of eight before Route One's cost of eighteen is ever completed."
+  },
+  {
+   "id": "ai-011",
+   "topic": "search",
+   "scenario": "A logistics firm in Portmore has roads with very different travel times and no reliable estimate of distance to each customer. They need the cheapest route every time.",
+   "question": "Which search strategy fits best?",
+   "options": [
+    "Breadth-first search, expanding the shallowest node first",
+    "Uniform cost search, expanding the lowest path cost first",
+    "Depth-first search, expanding the deepest node first",
+    "Greedy search, expanding the node nearest the goal"
+   ],
+   "answer": 1,
+   "explanation": "With unequal costs and no heuristic, uniform cost search is the uninformed method that guarantees the cheapest path. Breadth-first search only guarantees the fewest steps."
+  },
+  {
+   "id": "ai-012",
+   "topic": "search",
+   "scenario": "A bus route planner compares two stops. Stop X has a cost so far of six minutes and an estimated eight minutes to go. Stop Y has a cost so far of eleven minutes and an estimated five minutes to go.",
+   "question": "Which stop does greedy best-first search pick next?",
+   "options": [
+    "Stop X, because its cost so far is smaller",
+    "Stop Y, because its estimated remaining time is smaller",
+    "Stop X, because its total estimate is smaller",
+    "Stop Y, because its total cost so far is larger"
+   ],
+   "answer": 1,
+   "explanation": "Greedy best-first search looks only at the heuristic, the estimated distance to the goal. Stop Y's estimate of five beats Stop X's estimate of eight, regardless of the cost already spent."
+  },
+  {
+   "id": "ai-013",
+   "topic": "search",
+   "scenario": "Using A star search, a planner sees Stop X with cost so far six and heuristic fourteen, and Stop Y with cost so far eleven and heuristic five.",
+   "question": "Which stop does A star expand first?",
+   "options": [
+    "Stop Y, with a combined score of sixteen",
+    "Stop X, with a combined score of twenty",
+    "Stop X, with a cost so far of six",
+    "Stop Y, with a heuristic of only five"
+   ],
+   "answer": 0,
+   "explanation": "A star adds the cost so far to the heuristic. Stop X scores six plus fourteen, which is twenty, while Stop Y scores eleven plus five, which is sixteen, so Stop Y is lower and is expanded first."
+  },
+  {
+   "id": "ai-014",
+   "topic": "search",
+   "scenario": "A greedy route finder in Ocho Rios picks a junction that looks very close to the beach, but reaching that junction already took thirty minutes through heavy traffic.",
+   "question": "What weakness of greedy best-first search does this show?",
+   "options": [
+    "It ignores the cost already spent reaching a node",
+    "It cannot use any heuristic information at all",
+    "It always explores every node at each level",
+    "It needs a stack and therefore uses more memory"
+   ],
+   "answer": 0,
+   "explanation": "Greedy search uses only the estimated distance to the goal, so it can choose a node that was very expensive to reach. A star fixes this by adding the cost so far."
+  },
+  {
+   "id": "ai-015",
+   "topic": "search",
+   "scenario": "A team uses straight-line distance in kilometres as the heuristic for A star route planning across Jamaica. Real road distance is never shorter than straight-line distance.",
+   "question": "Why is this heuristic considered a good choice?",
+   "options": [
+    "It always equals the true cost, so search is unnecessary",
+    "It never overestimates the true cost, so it is admissible",
+    "It overestimates the cost, which speeds up the search",
+    "It ignores the roads, so it works only for drones"
+   ],
+   "answer": 1,
+   "explanation": "An admissible heuristic never overestimates the real remaining cost, and straight-line distance cannot be longer than the road distance. With an admissible heuristic, A star is guaranteed to find the optimal route."
+  },
+  {
+   "id": "ai-016",
+   "topic": "search",
+   "scenario": "A developer tunes an A star heuristic so that it sometimes predicts twenty minutes to the goal when the true remaining time is only ten minutes.",
+   "question": "What is the main risk of this change?",
+   "options": [
+    "A star will turn into a plain depth-first search of the map",
+    "A star will stop using the cost so far",
+    "A star will be forced to explore every single node in the graph",
+    "A star may no longer be guaranteed to find the optimal path"
+   ],
+   "answer": 3,
+   "explanation": "When a heuristic overestimates, it is no longer admissible, and A star can skip the truly cheapest route. Admissibility is what guarantees optimality."
+  },
+  {
+   "id": "ai-017",
+   "topic": "search",
+   "scenario": "A security robot patrols an office whose floor plan contains a loop: Room One leads to the Hallway, the Hallway leads to Room Two, and Room Two leads back to Room One.",
+   "question": "Which approach should the robot's search use?",
+   "options": [
+    "Graph search with a visited set",
+    "Tree search with no memory of states",
+    "Tree search that restarts at every room",
+    "Depth-first search without backtracking"
+   ],
+   "answer": 0,
+   "explanation": "Because the map has a cycle, tree search would revisit the same rooms repeatedly. Graph search records visited states so each room is expanded only once."
+  },
+  {
+   "id": "ai-018",
+   "topic": "search",
+   "scenario": "A route planner without any memory expands A, then B, then A again, then B again, because road A connects to B and B connects back to A.",
+   "question": "What problem has occurred?",
+   "options": [
+    "The search is trapped in an infinite loop caused by a cycle",
+    "The search has found the optimal path twice in a row by luck",
+    "The heuristic has overestimated the true cost of the trip",
+    "The queue has run out of nodes to explore"
+   ],
+   "answer": 0,
+   "explanation": "A cycle such as A to B to A makes a memoryless search repeat forever and never reach the goal. A visited set stops this by skipping states already expanded."
+  },
+  {
+   "id": "ai-019",
+   "topic": "search",
+   "scenario": "An engineer explains that graph search keeps a list of every state it has already expanded and ignores any state that appears again.",
+   "question": "What is this list commonly called?",
+   "options": [
+    "The frontier or open list",
+    "The visited or explored set",
+    "The heuristic table",
+    "The transition model"
+   ],
+   "answer": 1,
+   "explanation": "The visited, or explored, set records states already expanded so they are not processed again. The frontier holds nodes discovered but not yet expanded."
+  },
+  {
+   "id": "ai-020",
+   "topic": "search",
+   "scenario": "A map of the Wi-Fi mesh shows that both router B and router C connect to router D, so D has two parents.",
+   "question": "What does this tell you about the structure?",
+   "options": [
+    "It is a tree, because every node has a parent",
+    "It is a graph, not a tree, so duplicates are possible",
+    "It is a tree, because D is a leaf node",
+    "It is neither, so search cannot be applied"
+   ],
+   "answer": 1,
+   "explanation": "In a tree each node has exactly one parent. A node with two parents means the structure is a graph, so the same state can be reached by different paths."
+  },
+  {
+   "id": "ai-021",
+   "topic": "search",
+   "scenario": "A logistics robot must search a huge warehouse with thousands of branching aisles, and its onboard memory is very limited. The item is probably far down one long aisle.",
+   "question": "Which strategy is the better fit?",
+   "options": [
+    "Depth-first search, because it stores mainly the current path",
+    "Breadth-first search, because it stores a whole level at once",
+    "Uniform cost search, because it ignores memory limits",
+    "Breadth-first search, because it never backtracks"
+   ],
+   "answer": 0,
+   "explanation": "Depth-first search keeps only the current path and its unexplored siblings, so its memory use is small. Breadth-first search must store an entire frontier level, which grows very quickly."
+  },
+  {
+   "id": "ai-022",
+   "topic": "search",
+   "scenario": "A student runs breadth-first search on a map where every location has ten neighbours, and the goal is eight steps away. The program crashes with an out-of-memory error.",
+   "question": "What is the most likely cause?",
+   "options": [
+    "The frontier grows exponentially with each level",
+    "The stack becomes empty too early in the search",
+    "The heuristic overestimates the cost of each step",
+    "The goal test is checked too often"
+   ],
+   "answer": 0,
+   "explanation": "Breadth-first search stores roughly the branching factor raised to the depth of nodes, which here is ten to the power of eight. Memory, not time alone, is its main weakness."
+  },
+  {
+   "id": "ai-023",
+   "topic": "search",
+   "scenario": "A tree has root A. A's children are B and C. B's children are D and E. C's children are F and G. Children are added left to right.",
+   "question": "In what order does breadth-first search visit the nodes?",
+   "options": [
+    "A, B, D, E, C, F, G",
+    "A, C, G, F, B, E, D",
+    "D, E, B, F, G, C, A",
+    "A, B, C, D, E, F, G"
+   ],
+   "answer": 3,
+   "explanation": "Breadth-first search visits level by level: first A, then B and C, then D, E, F and G. The order A, B, D, E, C, F, G is depth-first."
+  },
+  {
+   "id": "ai-024",
+   "topic": "search",
+   "scenario": "The same tree has root A with children B and C. B has children D and E, and C has children F and G. Children are explored left to right.",
+   "question": "In what order does depth-first search visit the nodes?",
+   "options": [
+    "A, B, D, E, C, F, G",
+    "A, B, C, D, E, F, G",
+    "A, C, F, G, B, D, E",
+    "A, B, C, F, G, D, E"
+   ],
+   "answer": 0,
+   "explanation": "Depth-first search follows one branch to the bottom before backtracking: A, then B, then D, back to B for E, then back to A for C, F and G."
+  },
+  {
+   "id": "ai-025",
+   "topic": "search",
+   "scenario": "A breadth-first search starts at router L. L connects to R1 and R2. R1 connects to R3 and R4. R2 connects to R5. The queue starts holding only L.",
+   "question": "After L and R1 have been visited, what does the queue contain?",
+   "options": [
+    "R3, R4, R5",
+    "R1, R2, R3",
+    "R2, R3, R4",
+    "R2, R5, R3"
+   ],
+   "answer": 2,
+   "explanation": "Visiting L adds R1 and R2. Visiting R1 removes it from the front and adds R3 and R4 at the back, leaving R2, R3 and R4."
+  },
+  {
+   "id": "ai-026",
+   "topic": "search",
+   "scenario": "A depth-first search explores a lab folder. It enters a folder, opens a file with no sub-items, and then returns to the parent folder to try the next file.",
+   "question": "What is this return step called?",
+   "options": [
+    "Heuristic pruning",
+    "Goal testing",
+    "Level expansion",
+    "Backtracking"
+   ],
+   "answer": 3,
+   "explanation": "Backtracking is when depth-first search reaches a dead end and returns to the most recent node that still has unexplored branches."
+  },
+  {
+   "id": "ai-027",
+   "topic": "search",
+   "scenario": "A maze-solving robot at a science fair goes down a corridor until it hits a dead end, then goes back to the last junction and tries a different corridor.",
+   "question": "Which search strategy is the robot using?",
+   "options": [
+    "Breadth-first search level by level",
+    "Depth-first search with backtracking",
+    "Uniform cost search by lowest cost",
+    "A star search with a heuristic"
+   ],
+   "answer": 1,
+   "explanation": "Going as deep as possible and then backing up at a dead end is the signature of depth-first search."
+  },
+  {
+   "id": "ai-028",
+   "topic": "search",
+   "scenario": "A rescue team searches a collapsed building after an earthquake. A missing person is most likely in a room close to the entrance, and the team must not waste time down a long corridor.",
+   "question": "Which strategy is safer for finding the person quickly?",
+   "options": [
+    "Depth-first search, following one corridor to its end",
+    "Depth-first search, because it uses the least memory",
+    "Greedy search, with no estimate of the person's location",
+    "Breadth-first search, checking all near rooms first"
+   ],
+   "answer": 3,
+   "explanation": "Breadth-first search checks every room one step away before going further, so a nearby person is found by the shortest route. Depth-first search might travel far away first."
+  },
+  {
+   "id": "ai-029",
+   "topic": "search",
+   "scenario": "A miner was last seen at the far end of a long, narrow tunnel with very few side passages, and the rescue drone has very little memory.",
+   "question": "Which strategy is best suited to this case?",
+   "options": [
+    "Breadth-first search, checking every level in turn",
+    "Uniform cost search, because all steps are free",
+    "Breadth-first search, because it needs no queue",
+    "Depth-first search, following the tunnel to its end"
+   ],
+   "answer": 3,
+   "explanation": "When the target is likely deep and memory is limited, depth-first search heads straight down the path while storing only the current route."
+  },
+  {
+   "id": "ai-030",
+   "topic": "search",
+   "scenario": "A smart room cleaner works in two rooms, Left and Right. Each room can be Clean or Dirty, and the cleaner can be in either room.",
+   "question": "How many possible states are in the full state space?",
+   "options": [
+    "Four",
+    "Six",
+    "Eight",
+    "Two"
+   ],
+   "answer": 2,
+   "explanation": "There are two possible locations times two states for the left room times two states for the right room, which gives eight states."
+  },
+  {
+   "id": "ai-031",
+   "topic": "search",
+   "scenario": "The two-room cleaner has the goal of leaving both rooms clean. A trainee lists only one goal state: cleaner in the Left room with both rooms clean.",
+   "question": "What did the trainee miss?",
+   "options": [
+    "The goal state must include at least one room left dirty",
+    "The cleaner must always finish its work in the Left room only",
+    "There is no goal state in this problem",
+    "The cleaner in the Right room with both rooms clean is also a goal"
+   ],
+   "answer": 3,
+   "explanation": "The goal only requires both rooms to be clean; the cleaner's location does not matter. So there are two goal states, one for each location."
+  },
+  {
+   "id": "ai-032",
+   "topic": "search",
+   "scenario": "A sliding puzzle app builds a move tree. The starting arrangement is at the top, and each arrangement below it is produced by one legal move.",
+   "question": "What are the arrangements directly below the starting one called?",
+   "options": [
+    "Child nodes of the root",
+    "Leaf nodes of the goal",
+    "Parent nodes of the root",
+    "Heuristic nodes of the tree"
+   ],
+   "answer": 0,
+   "explanation": "The starting arrangement is the root node, and states reached by one move from a node are its child nodes."
+  },
+  {
+   "id": "ai-033",
+   "topic": "search",
+   "scenario": "A puzzle solver without memory reaches the same board arrangement through two different move sequences and expands it fully both times.",
+   "question": "What is the main cost of this behaviour?",
+   "options": [
+    "Repeated work that can grow exponentially",
+    "A guaranteed shorter solution",
+    "A smaller frontier at every level",
+    "A more accurate heuristic value"
+   ],
+   "answer": 0,
+   "explanation": "Expanding repeated states duplicates all the work beneath them, and in large puzzles this duplication grows very quickly. Graph search avoids it with a visited set."
+  },
+  {
+   "id": "ai-034",
+   "topic": "search",
+   "scenario": "A ride-sharing app in Kingston uses a machine learning model to predict that Route A will take twenty minutes, Route B thirty-five, and Route C twenty-five. Another component then picks a route.",
+   "question": "What role does the search component play here?",
+   "options": [
+    "It explores the options and chooses the best route",
+    "It learns traffic patterns from historical data",
+    "It collects GPS readings from the drivers' phones",
+    "It labels each road as busy or quiet"
+   ],
+   "answer": 0,
+   "explanation": "In the notes, machine learning predicts and search decides. The model estimates travel times, and search compares the options to select Route A."
+  },
+  {
+   "id": "ai-035",
+   "topic": "search",
+   "scenario": "A self-driving car approaching a junction has detected a pedestrian with its camera model. It now considers the actions stop, turn, or continue, and evaluates the future states of each.",
+   "question": "Which part of the system is doing the evaluating of these actions?",
+   "options": [
+    "Machine learning perception",
+    "Sensor fusion hardware",
+    "Search and planning",
+    "Data cleaning"
+   ],
+   "answer": 2,
+   "explanation": "Machine learning tells the car what is happening, such as a pedestrian ahead. Search and planning then explore the possible actions and select the safest one."
+  },
+  {
+   "id": "ai-036",
+   "topic": "search",
+   "scenario": "A lecturer summarises the real-time AI cycle for a self-driving car as several stages that repeat continuously.",
+   "question": "Which sequence matches the cycle taught in the course?",
+   "options": [
+    "Act, decide, sense, predict, search or plan, generate actions",
+    "Sense, predict, generate actions, search or plan, decide, act",
+    "Predict, act, sense, decide, generate actions, search or plan",
+    "Search or plan, sense, act, predict, decide, generate actions"
+   ],
+   "answer": 1,
+   "explanation": "The cycle begins with sensing the world, then predicting with machine learning, generating possible actions, searching or planning, deciding and finally acting, after which new sensor data arrives."
+  },
+  {
+   "id": "ai-037",
+   "topic": "search",
+   "scenario": "A chess program at a school club looks at the current board, lists its possible moves, then lists the opponent's possible replies, and goes several levels deep before choosing.",
+   "question": "What is the program building?",
+   "options": [
+    "A knowledge graph of chess facts",
+    "A training dataset of past games",
+    "A semantic network of piece names",
+    "A game tree of possible future positions"
+   ],
+   "answer": 3,
+   "explanation": "Game playing is search: the program explores a tree of moves and replies. An evaluation model then estimates which positions are promising."
+  },
+  {
+   "id": "ai-038",
+   "topic": "search",
+   "scenario": "A chess engine cannot search all the way to the end of the game, so it uses a model that gives each board position a score showing how good it looks.",
+   "question": "What is this scoring model called?",
+   "options": [
+    "A transition model",
+    "A goal test",
+    "An evaluation function",
+    "A visited set"
+   ],
+   "answer": 2,
+   "explanation": "An evaluation function estimates how good a position is when the search cannot reach the end. Search explores, and the evaluation function judges which possibilities are promising."
+  },
+  {
+   "id": "ai-039",
+   "topic": "search",
+   "scenario": "A social media platform wants to find whether User A is connected to User Z through mutual friends. Users are nodes and friendships are edges, and many friendship loops exist.",
+   "question": "What is the best approach?",
+   "options": [
+    "Tree search, because each user has only one friend in total",
+    "Graph search with a visited set to avoid revisiting users",
+    "Machine learning regression on user ages",
+    "Depth-first search that keeps no memory of earlier users"
+   ],
+   "answer": 1,
+   "explanation": "A social network is a graph with cycles such as A to B to C to A. A visited set prevents exploring the same users again and again."
+  },
+  {
+   "id": "ai-040",
+   "topic": "search",
+   "scenario": "A streaming service in the Caribbean uses a model to score candidate shows: Show One gets ninety-one percent, Show Two eighty-two percent, Show Three seventy-four percent. The top shows are then displayed.",
+   "question": "Which step comes after the machine learning scores?",
+   "options": [
+    "Collecting raw sensor data from the television",
+    "Writing new IF-THEN rules for every show",
+    "Retraining the model before any ranking",
+    "Searching and ranking the candidates to choose the best"
+   ],
+   "answer": 3,
+   "explanation": "The notes show recommendation as data, then a model scoring candidates, then search or ranking to choose the best recommendations for the user."
+  },
+  {
+   "id": "ai-041",
+   "topic": "search",
+   "scenario": "A student says that breadth-first search and depth-first search are outdated because modern AI only uses machine learning.",
+   "question": "Which response best reflects the course notes?",
+   "options": [
+    "Search is the decision-making foundation that modern AI combines with machine learning",
+    "Search has been fully replaced by neural networks in every single real-world system",
+    "Search is only useful for sorting lists of numbers in Python",
+    "Search and machine learning are really the same technique given two different names"
+   ],
+   "answer": 0,
+   "explanation": "The notes stress that machine learning helps AI understand or predict, while search helps it explore possibilities. Modern systems frequently combine the two."
+  },
+  {
+   "id": "ai-042",
+   "topic": "search",
+   "scenario": "A planner compares two approaches. Approach One explores states and actions to find a path. Approach Two learns patterns from labelled examples to predict outcomes.",
+   "question": "Which statement correctly labels them?",
+   "options": [
+    "Approach One is machine learning and Approach Two is AI search",
+    "Both approaches are forms of knowledge representation",
+    "Approach One is AI search and Approach Two is machine learning",
+    "Both approaches are forms of uninformed search"
+   ],
+   "answer": 2,
+   "explanation": "AI search explores a state space using states and actions, such as breadth-first search or A star. Machine learning learns a model from data, such as a decision tree."
+  },
+  {
+   "id": "ai-043",
+   "topic": "search",
+   "scenario": "A university in Kingston must build an exam timetable for two hundred courses, forty rooms and thirty time slots, with no student sitting two exams at once.",
+   "question": "Why does the system not simply try every possible timetable?",
+   "options": [
+    "Every possible timetable breaks at least one constraint",
+    "Computers cannot store timetable data at all",
+    "The number of combinations is far too large to check them all",
+    "Trying every timetable always gives the worst one"
+   ],
+   "answer": 2,
+   "explanation": "The number of possible timetables grows explosively with courses, rooms and slots. Search and optimization methods look for a good timetable without checking every combination."
+  },
+  {
+   "id": "ai-044",
+   "topic": "search",
+   "scenario": "A search engine's crawler starts at one web page, follows a link, then follows a link on that page, going deeper and deeper. Many pages link back to pages already seen.",
+   "question": "What must the crawler keep to avoid endless loops?",
+   "options": [
+    "A heuristic of page popularity",
+    "A queue sorted by page length",
+    "A rule that every link is new",
+    "A record of pages already visited"
+   ],
+   "answer": 3,
+   "explanation": "Web pages form a graph with many cycles. Keeping a visited set stops the crawler from fetching the same pages over and over."
+  },
+  {
+   "id": "ai-045",
+   "topic": "search",
+   "scenario": "In a navigation app's search problem, the roads linking one junction to another are drawn as lines between points on the map.",
+   "question": "In search terms, what are these road links?",
+   "options": [
+    "Goal states of the problem",
+    "Heuristic values of the map",
+    "Initial states of the search",
+    "Edges connecting states"
+   ],
+   "answer": 3,
+   "explanation": "Junctions or locations are the states or nodes, and each road connection is an edge. Taking a road is the action that moves along an edge."
+  },
+  {
+   "id": "ai-046",
+   "topic": "search",
+   "scenario": "A tour planner in Negril returns the list: leave hotel, take the coast road, turn at the lighthouse, arrive at Rick's Cafe.",
+   "question": "What does this full list represent in AI search?",
+   "options": [
+    "The full state space of every possible route in Negril",
+    "The heuristic estimate of distance left along the coast road",
+    "The solution: a sequence of actions from start to goal",
+    "The goal test applied to each junction"
+   ],
+   "answer": 2,
+   "explanation": "A solution is the sequence of actions that leads from the initial state to a goal state. The state space contains all possible routes, not just the chosen one."
+  },
+  {
+   "id": "ai-047",
+   "topic": "search",
+   "scenario": "A developer writes a function that, given the current location and a chosen road, returns the location the car ends up at.",
+   "question": "Which part of the problem formulation is this function?",
+   "options": [
+    "The path cost function",
+    "The transition model",
+    "The goal test",
+    "The heuristic function"
+   ],
+   "answer": 1,
+   "explanation": "The transition model describes the result of performing an action in a state. The path cost function adds up costs, and the goal test checks whether a state is a goal."
+  },
+  {
+   "id": "ai-048",
+   "topic": "search",
+   "scenario": "Every move a cleaning robot makes costs exactly one unit. A student asks whether to use breadth-first search or uniform cost search to find the cheapest plan.",
+   "question": "What is the best advice?",
+   "options": [
+    "Uniform cost search is required because costs are unequal",
+    "Depth-first search is required for the cheapest plan",
+    "Breadth-first search is simpler and gives the same cheapest plan",
+    "Neither can find a plan when all costs are equal"
+   ],
+   "answer": 2,
+   "explanation": "When every action costs the same, the shallowest solution is also the cheapest, so breadth-first search finds it without needing a priority queue."
+  },
+  {
+   "id": "ai-049",
+   "topic": "search",
+   "scenario": "A student runs A star search but sets the heuristic to zero for every node, so only the cost so far is used to order the frontier.",
+   "question": "Which search does A star now behave like?",
+   "options": [
+    "Depth-first search",
+    "Greedy best-first search",
+    "Uniform cost search",
+    "Breadth-first search with a stack"
+   ],
+   "answer": 2,
+   "explanation": "With a heuristic of zero, A star's score is just the cost so far, which is exactly how uniform cost search orders nodes."
+  },
+  {
+   "id": "ai-050",
+   "topic": "search",
+   "scenario": "A lecturer separates search methods into two groups: one group uses only the problem definition, and the other uses extra knowledge that estimates distance to the goal.",
+   "question": "Which pair correctly matches the groups?",
+   "options": [
+    "Uninformed: A star search. Informed: depth-first search.",
+    "Uninformed: greedy search. Informed: breadth-first search.",
+    "Uninformed: breadth-first search. Informed: A star search.",
+    "Uninformed: A star search. Informed: uniform cost search."
+   ],
+   "answer": 2,
+   "explanation": "Uninformed methods such as breadth-first, depth-first and uniform cost search have no estimate of distance to goal. Informed methods such as greedy and A star use a heuristic."
+  },
+  {
+   "id": "ai-051",
+   "topic": "search",
+   "scenario": "A depth-first search explores a road map that loops back on itself, and it keeps no record of where it has been. It never returns an answer.",
+   "question": "Which property has depth-first search failed here?",
+   "options": [
+    "Optimality, because it found a costly route",
+    "Completeness, because it may never find a solution",
+    "Admissibility, because its heuristic was too high",
+    "Efficiency, because its queue was too short"
+   ],
+   "answer": 1,
+   "explanation": "A search is complete if it is guaranteed to find a solution when one exists. Without a visited set, depth-first search can loop forever in a cyclic space."
+  },
+  {
+   "id": "ai-052",
+   "topic": "search",
+   "scenario": "A robot in a Mandeville office uses a camera model to report that the target box is in Room F. The robot then plans which corridors to take to get there.",
+   "question": "How is the work divided between machine learning and search?",
+   "options": [
+    "Search provides perception, and machine learning provides navigation",
+    "Machine learning provides perception, and search provides navigation",
+    "Machine learning does both perception and navigation alone",
+    "Search does both perception and navigation alone"
+   ],
+   "answer": 1,
+   "explanation": "The camera model detects the target, which is perception. Search then works out the route through the building, which is navigation."
+  },
+  {
+   "id": "ai-053",
+   "topic": "search",
+   "scenario": "In a search tree, every node has three children and the goal is found at depth four.",
+   "question": "What does the number three describe?",
+   "options": [
+    "The path cost",
+    "The solution depth",
+    "The branching factor",
+    "The number of goal states"
+   ],
+   "answer": 2,
+   "explanation": "The branching factor is the number of children each node generates. The depth is how many levels down the goal sits, which here is four."
+  },
+  {
+   "id": "ai-054",
+   "topic": "search",
+   "scenario": "A lecturer compares a traditional calculator program with a search-based route planner. The calculator always applies the same fixed rules to its input.",
+   "question": "What makes the route planner different?",
+   "options": [
+    "It applies one fixed rule and never considers any other options",
+    "It learns only from labelled examples of past trips it has taken",
+    "It explores possible actions and evaluates choices before acting",
+    "It produces output without any input from the user"
+   ],
+   "answer": 2,
+   "explanation": "Traditional programs follow fixed rules from input to output. A search-based system generates possible actions, evaluates them and chooses the best one."
+  },
+  {
+   "id": "ai-055",
+   "topic": "search",
+   "scenario": "A toll-road app in Jamaica must find the cheapest trip where each road has a toll in dollars, and a reliable estimate of the remaining toll to the destination is available. The estimate never exceeds the real remaining toll.",
+   "question": "Which search is the strongest choice?",
+   "options": [
+    "Breadth-first search, counting the number of roads",
+    "Depth-first search, following one road to its end",
+    "A star search, combining cost so far with the estimate",
+    "Greedy search, using only the estimated remaining toll"
+   ],
+   "answer": 2,
+   "explanation": "A star adds the toll already paid to an admissible estimate of the remaining toll, so it finds the cheapest trip efficiently. Greedy search ignores the toll already paid."
+  },
+  {
+   "id": "ai-056",
+   "topic": "kr",
+   "scenario": "A soil sensor on a farm in Saint Elizabeth sends the single value twenty to a server, with no label or unit attached.",
+   "question": "At this point, what is the value twenty?",
+   "options": [
+    "Information, because it came from a sensor",
+    "Knowledge, because it can trigger irrigation",
+    "A rule, because it describes the soil",
+    "Data, because it is a raw value without context"
+   ],
+   "answer": 3,
+   "explanation": "Data is a raw fact or measurement. It becomes information only when context is added, such as soil moisture equals twenty percent."
+  },
+  {
+   "id": "ai-057",
+   "topic": "kr",
+   "scenario": "A hospital system records the statement: Patient Brown has a temperature of thirty-eight degrees Celsius.",
+   "question": "How is this statement best classified?",
+   "options": [
+    "Information, because the value now has meaning and context",
+    "Data, because it contains a number",
+    "Knowledge, because it includes the name of a real patient",
+    "A constraint, because it sets a limit on the patient's temperature"
+   ],
+   "answer": 0,
+   "explanation": "Information is data with meaning and context. The number thirty-eight is now linked to a patient and to body temperature."
+  },
+  {
+   "id": "ai-058",
+   "topic": "kr",
+   "scenario": "A college stores the statement: students scoring above eighty marks are eligible for a merit scholarship. It also knows that Keisha scored eighty-five.",
+   "question": "What can the system now do that it could not do with the raw score alone?",
+   "options": [
+    "Measure Keisha's score more accurately than before",
+    "Store Keisha's score as a raw value in a spreadsheet",
+    "Remove Keisha's score from the database",
+    "Reason that Keisha is eligible for the merit scholarship"
+   ],
+   "answer": 3,
+   "explanation": "Knowledge adds rules and relationships to information. Combining the scholarship rule with Keisha's score lets the system reach a new conclusion."
+  },
+  {
+   "id": "ai-059",
+   "topic": "kr",
+   "scenario": "A lecturer writes four stages on the board for a smart cooling system: thirty-five; room temperature is thirty-five degrees; if temperature is above thirty, cooling is required; turn on the air conditioner.",
+   "question": "Which sequence of labels matches these stages?",
+   "options": [
+    "Information, data, decision, knowledge",
+    "Data, information, knowledge, decision",
+    "Knowledge, information, data, decision",
+    "Data, knowledge, information, decision"
+   ],
+   "answer": 1,
+   "explanation": "The raw number is data, adding context makes it information, the IF-THEN rule is knowledge, and switching on the cooler is the decision."
+  },
+  {
+   "id": "ai-060",
+   "topic": "kr",
+   "scenario": "A traffic AI for Kingston must tell apart a minibus, a pedestrian, a traffic light and a pothole before it can reason about what to do.",
+   "question": "What is the AI identifying in knowledge representation terms?",
+   "options": [
+    "Entities",
+    "Quantifiers",
+    "Inferences",
+    "Constraints"
+   ],
+   "answer": 0,
+   "explanation": "An entity is an identifiable object, person, place, event or concept. An AI system must know what entities exist before it can reason about them."
+  },
+  {
+   "id": "ai-061",
+   "topic": "kr",
+   "scenario": "A knowledge engineer is classifying entities for a university system. One item on the list is the final examination scheduled for December.",
+   "question": "Which type of entity is the final examination?",
+   "options": [
+    "A physical entity",
+    "An event",
+    "A location",
+    "An attribute"
+   ],
+   "answer": 1,
+   "explanation": "The notes group examinations, accidents, transactions and registrations as events, because they are things that happen."
+  },
+  {
+   "id": "ai-062",
+   "topic": "kr",
+   "scenario": "A cybersecurity knowledge base includes the concept Security alongside objects such as Server and Laptop.",
+   "question": "Which type of entity is Security?",
+   "options": [
+    "A physical entity",
+    "An abstract entity",
+    "An event entity",
+    "A location entity"
+   ],
+   "answer": 1,
+   "explanation": "Abstract entities are ideas or concepts, such as intelligence, knowledge, security and education. Servers and laptops are physical entities."
+  },
+  {
+   "id": "ai-063",
+   "topic": "kr",
+   "scenario": "A car-rental system in Montego Bay stores: Car 12, Colour, Red. Car 12, Fuel, seventy percent.",
+   "question": "What representation model is being used?",
+   "options": [
+    "Initial state, action, goal",
+    "Condition, rule, conclusion",
+    "Predicate, quantifier, variable",
+    "Entity, attribute, value"
+   ],
+   "answer": 3,
+   "explanation": "Each record names an entity, an attribute that describes it and the value of that attribute, which is the entity attribute value model."
+  },
+  {
+   "id": "ai-064",
+   "topic": "kr",
+   "scenario": "A data scientist turns each student's stored attributes, age twenty, attendance eighty-five and marks seventy-five, into a list of numbers for a model.",
+   "question": "What do the attributes become in machine learning?",
+   "options": [
+    "Features used as model input",
+    "Labels the model must predict",
+    "Rules written by an expert",
+    "Quantifiers in predicate logic"
+   ],
+   "answer": 0,
+   "explanation": "Attributes describe an entity, and in machine learning they become features, the inputs the model learns from."
+  },
+  {
+   "id": "ai-065",
+   "topic": "kr",
+   "scenario": "A knowledge base stores these links: Wheel to Car, Engine to Car, and Dog to Animal.",
+   "question": "Which pairing correctly names the relationships?",
+   "options": [
+    "Wheel is-a Car, and Dog is part-of Animal",
+    "Wheel has-a Car, and Dog is located-in Animal",
+    "Wheel is part-of Car, and Dog is-a Animal",
+    "Wheel is located-in Car, and Dog has-a Animal"
+   ],
+   "answer": 2,
+   "explanation": "Part-of links a component to the whole, such as a wheel to a car. Is-a links a member to its category, such as a dog to animal."
+  },
+  {
+   "id": "ai-066",
+   "topic": "kr",
+   "scenario": "A tourism knowledge base records: Ocho Rios located-in Saint Ann, and Saint Ann located-in Jamaica.",
+   "question": "What kind of relationship is located-in?",
+   "options": [
+    "A category inheritance between concepts",
+    "A numeric attribute of a single entity",
+    "A constraint that limits room capacity",
+    "A spatial relationship between two entities"
+   ],
+   "answer": 3,
+   "explanation": "A relationship specifies how entities are connected. Located-in places one location inside another."
+  },
+  {
+   "id": "ai-067",
+   "topic": "kr",
+   "scenario": "A knowledge base knows that a Labrador is a dog, a dog is a mammal, and mammals breathe air. It was never told directly that a Labrador breathes air.",
+   "question": "Which principle lets it conclude that a Labrador breathes air?",
+   "options": [
+    "Abductive reasoning from symptoms",
+    "Backward chaining from a fact",
+    "Existential quantification over dogs",
+    "Inheritance in a concept hierarchy"
+   ],
+   "answer": 3,
+   "explanation": "Inheritance means a lower-level concept receives properties from higher-level concepts, so information does not have to be repeated."
+  },
+  {
+   "id": "ai-068",
+   "topic": "kr",
+   "scenario": "A program stores categories as a dictionary where Dog maps to Mammal and Mammal maps to Animal. It then prints the value of categories at categories at Dog.",
+   "question": "What does the program print?",
+   "options": [
+    "Animal",
+    "Mammal",
+    "Dog",
+    "An error, because the key is missing"
+   ],
+   "answer": 0,
+   "explanation": "The inner lookup turns Dog into Mammal, and the outer lookup turns Mammal into Animal, so the program prints Animal."
+  },
+  {
+   "id": "ai-069",
+   "topic": "kr",
+   "scenario": "A diagram shows circles labelled Tommy, Dog and Animal, with arrows labelled owns, is-a and has between them.",
+   "question": "What kind of representation is this?",
+   "options": [
+    "A semantic network of labelled links",
+    "A decision tree learned from data",
+    "A state transition diagram of game events",
+    "A propositional truth table"
+   ],
+   "answer": 0,
+   "explanation": "A semantic network represents knowledge as nodes for concepts and labelled links for the relationships between them."
+  },
+  {
+   "id": "ai-070",
+   "topic": "kr",
+   "scenario": "A student question bot stores: Kemar studies AI, AI belongs to Computer Science, and Computer Science is offered by the College. It answers which college offers Kemar's subject.",
+   "question": "How does the bot find the answer?",
+   "options": [
+    "By training a neural network on Kemar's past grades and attendance",
+    "By guessing the most common college name in the database",
+    "By traversing the chain of relationships in a knowledge graph",
+    "By applying a constraint on room capacity"
+   ],
+   "answer": 2,
+   "explanation": "Knowledge graphs link entities through relationships, and a question-answering system can follow these links step by step to reach the answer."
+  },
+  {
+   "id": "ai-071",
+   "topic": "kr",
+   "scenario": "A navigation system stores two facts: Kingston is in Jamaica, and traffic on Hope Road is heavy.",
+   "question": "How should these facts be classified?",
+   "options": [
+    "The first is dynamic and the second is static",
+    "The first is static and the second is dynamic",
+    "Both facts are static because they are stored",
+    "Both facts are dynamic because they are text"
+   ],
+   "answer": 1,
+   "explanation": "Static facts rarely change, like a city's location. Dynamic facts change over time, like traffic levels."
+  },
+  {
+   "id": "ai-072",
+   "topic": "kr",
+   "scenario": "An irrigation controller has the rule: IF soil moisture is low THEN activate irrigation.",
+   "question": "Which part of this rule is the condition?",
+   "options": [
+    "Activate irrigation",
+    "The whole rule together",
+    "Soil moisture is low",
+    "The word THEN"
+   ],
+   "answer": 2,
+   "explanation": "The condition is the IF part and the conclusion is the THEN part. Here the condition is soil moisture being low."
+  },
+  {
+   "id": "ai-073",
+   "topic": "kr",
+   "scenario": "A cooling rule says: IF temperature is high AND humidity is low THEN activate cooling. Today the temperature is high but humidity is also high.",
+   "question": "What does the rule conclude?",
+   "options": [
+    "Cooling is activated, because one condition is true",
+    "Cooling is activated, because temperature matters most",
+    "The rule raises an error and stops the system",
+    "Cooling is not activated, because both conditions are not met"
+   ],
+   "answer": 3,
+   "explanation": "With AND, every condition must be true. Humidity is not low, so the rule does not fire."
+  },
+  {
+   "id": "ai-074",
+   "topic": "kr",
+   "scenario": "A Python program sets attendance to eighty-five and marks to forty-five, then checks whether attendance is at least seventy-five and marks are at least fifty, printing Eligible or Not Eligible.",
+   "question": "What does the program print?",
+   "options": [
+    "Eligible",
+    "Nothing, because there is no output",
+    "Not Eligible",
+    "Both Eligible and Not Eligible"
+   ],
+   "answer": 2,
+   "explanation": "The AND condition needs both parts to be true. Attendance passes, but marks of forty-five fail the minimum of fifty, so the else branch prints Not Eligible."
+  },
+  {
+   "id": "ai-075",
+   "topic": "kr",
+   "scenario": "A weather alert program sets rain to False and high humidity to True. It prints Weather condition detected if rain OR high humidity is true.",
+   "question": "What happens when the program runs?",
+   "options": [
+    "It prints nothing at all, because rain is False",
+    "It prints Weather condition detected",
+    "It prints False",
+    "It raises a syntax error and then stops running"
+   ],
+   "answer": 1,
+   "explanation": "OR is true when at least one condition is true. High humidity is True, so the message is printed."
+  },
+  {
+   "id": "ai-076",
+   "topic": "kr",
+   "scenario": "A smart door program sets door open to False and then checks: if not door open, print Door is closed.",
+   "question": "What is printed?",
+   "options": [
+    "Nothing, because the door is not open",
+    "True",
+    "Door is closed",
+    "Door is open"
+   ],
+   "answer": 2,
+   "explanation": "NOT reverses a value. Door open is False, so not door open is True, and the message prints."
+  },
+  {
+   "id": "ai-077",
+   "topic": "kr",
+   "scenario": "A college timetable must ensure that Dr Campbell is never scheduled to teach two classes at the same time.",
+   "question": "What kind of knowledge is this?",
+   "options": [
+    "A fact that is currently true",
+    "An abductive explanation",
+    "An attribute of a classroom",
+    "A constraint that must be satisfied"
+   ],
+   "answer": 3,
+   "explanation": "A constraint is a condition or restriction that every valid solution must satisfy. Constraints are central to scheduling and timetabling."
+  },
+  {
+   "id": "ai-078",
+   "topic": "kr",
+   "scenario": "A room-booking program sets students to sixty-five and capacity to sixty, then prints Allocation valid if students are less than or equal to capacity, otherwise Capacity exceeded.",
+   "question": "What is printed?",
+   "options": [
+    "Allocation valid",
+    "Sixty-five",
+    "Nothing is printed",
+    "Capacity exceeded"
+   ],
+   "answer": 3,
+   "explanation": "Sixty-five is not less than or equal to sixty, so the constraint fails and the else branch prints Capacity exceeded."
+  },
+  {
+   "id": "ai-079",
+   "topic": "kr",
+   "scenario": "A smart home records: Door equals Closed, Temperature equals thirty-two degrees, Light equals Off. Then a person enters the room and the light switches on.",
+   "question": "What is the person entering the room in knowledge representation terms?",
+   "options": [
+    "An event that changes the situation",
+    "A situation that never changes",
+    "A constraint on the light",
+    "A quantifier over rooms"
+   ],
+   "answer": 0,
+   "explanation": "A situation is the current state of the environment, and an event is something that happens and can change that situation."
+  },
+  {
+   "id": "ai-080",
+   "topic": "kr",
+   "scenario": "A video game monster is in the Attack state when the enemy fires at it. The state transition diagram shows the monster moving to a new state.",
+   "question": "Which state does the monster move to?",
+   "options": [
+    "Idle",
+    "Melee",
+    "Search",
+    "Dodge"
+   ],
+   "answer": 3,
+   "explanation": "In the course's monster diagram, Attack plus the event Enemy Fires leads to Dodge. Losing sight of the enemy leads to Search instead."
+  },
+  {
+   "id": "ai-081",
+   "topic": "kr",
+   "scenario": "In the same game, the monster is in the Search state looking for an enemy it lost sight of, and the search times out without finding anyone.",
+   "question": "Which state does the monster return to?",
+   "options": [
+    "Idle",
+    "Attack",
+    "Die",
+    "Dodge"
+   ],
+   "answer": 0,
+   "explanation": "The diagram shows that when the search times out, the monster goes back to Idle. Seeing the enemy again would send it to Attack."
+  },
+  {
+   "id": "ai-082",
+   "topic": "kr",
+   "scenario": "An AI prediction app starts in a Loading state. The model file is missing, so it moves to an Error state, and after a retry it goes back to Loading.",
+   "question": "What does each arrow between states represent?",
+   "options": [
+    "A fact stored permanently in the knowledge base",
+    "A feature used to train the model",
+    "A transition caused by an event or condition",
+    "A quantifier that applies to all states"
+   ],
+   "answer": 2,
+   "explanation": "A state tells us what the system is currently doing, while a transition tells us how and why it moves to another state."
+  },
+  {
+   "id": "ai-083",
+   "topic": "kr",
+   "scenario": "A hospital AI must store patients, symptoms, diseases, medicines and how they relate. The designers check that nothing important is impossible to express.",
+   "question": "Which property of good knowledge representation are they checking?",
+   "options": [
+    "Representational adequacy",
+    "Inferential efficiency",
+    "Acquisitional efficiency",
+    "Inferential adequacy"
+   ],
+   "answer": 0,
+   "explanation": "Representational adequacy means the system can represent all the knowledge the domain requires."
+  },
+  {
+   "id": "ai-084",
+   "topic": "kr",
+   "scenario": "A knowledge base holds Student of Andre and the rule that every student has an ID. Testers check that the system can actually derive that Andre has an ID.",
+   "question": "Which property are the testers confirming?",
+   "options": [
+    "Representational adequacy",
+    "Acquisitional efficiency",
+    "Static fact storage",
+    "Inferential adequacy"
+   ],
+   "answer": 3,
+   "explanation": "Inferential adequacy is the ability to support reasoning, deriving new knowledge such as Andre having an ID from existing facts and rules."
+  },
+  {
+   "id": "ai-085",
+   "topic": "kr",
+   "scenario": "An agricultural expert wants to add a new rule for a recently discovered banana disease without rebuilding the whole system.",
+   "question": "Which property of good knowledge representation makes this easy?",
+   "options": [
+    "Inferential adequacy",
+    "Acquisitional efficiency",
+    "Representational adequacy",
+    "Inferential efficiency"
+   ],
+   "answer": 1,
+   "explanation": "Acquisitional efficiency means new knowledge can be added easily. Inferential efficiency is about reaching conclusions without unnecessary computation."
+  },
+  {
+   "id": "ai-086",
+   "topic": "kr",
+   "scenario": "A fraud system reaches correct conclusions, but it checks thousands of irrelevant rules every time and takes minutes per transaction.",
+   "question": "Which property of good knowledge representation is weak?",
+   "options": [
+    "Inferential efficiency",
+    "Representational adequacy",
+    "Acquisitional efficiency",
+    "Inferential adequacy"
+   ],
+   "answer": 0,
+   "explanation": "Inferential efficiency means the system should reach conclusions without unnecessary computation. Its conclusions are correct, so adequacy is not the issue."
+  },
+  {
+   "id": "ai-087",
+   "topic": "kr",
+   "scenario": "A smart home controller uses P to stand for the room is hot and Q for humidity is low. Each can only be true or false, and the rule is P and Q implies cooling required.",
+   "question": "Which form of logic is this?",
+   "options": [
+    "Propositional logic",
+    "Predicate logic with quantifiers",
+    "Fuzzy machine learning",
+    "Inductive reasoning"
+   ],
+   "answer": 0,
+   "explanation": "Propositional logic treats each whole statement as a single true or false unit joined by operators such as AND, OR and NOT."
+  },
+  {
+   "id": "ai-088",
+   "topic": "kr",
+   "scenario": "A university knowledge base writes the fact Studies, open bracket, Tanya comma AI, close bracket.",
+   "question": "In predicate logic, what is Studies?",
+   "options": [
+    "A constant naming one particular person",
+    "The predicate, linking its two arguments",
+    "A variable standing for any student",
+    "A quantifier meaning for all"
+   ],
+   "answer": 1,
+   "explanation": "Studies is the predicate, Tanya is the first argument and AI is the second. Predicate logic gives more detail than treating the sentence as one proposition."
+  },
+  {
+   "id": "ai-089",
+   "topic": "kr",
+   "scenario": "A rule is written as Student of x implies HasID of x, where x is not a specific person.",
+   "question": "What is x in this rule?",
+   "options": [
+    "A constant naming one student",
+    "A predicate describing a relationship",
+    "A variable representing any object",
+    "A proposition that is always false"
+   ],
+   "answer": 2,
+   "explanation": "A variable stands for an unknown or general object, so the rule applies to anyone who is a student."
+  },
+  {
+   "id": "ai-090",
+   "topic": "kr",
+   "scenario": "A school policy is written in logic as: for all x, Student of x implies HasID of x.",
+   "question": "What does the for all symbol represent?",
+   "options": [
+    "The existential quantifier, meaning at least one student",
+    "The universal quantifier, meaning the rule applies to every student",
+    "A logical OR between two students",
+    "A negation that reverses the rule"
+   ],
+   "answer": 1,
+   "explanation": "The universal quantifier, for all, means the statement holds for every member of the domain."
+  },
+  {
+   "id": "ai-091",
+   "topic": "kr",
+   "scenario": "A clinic's system must express the statement: there is at least one doctor on duty tonight.",
+   "question": "Which logical tool expresses this?",
+   "options": [
+    "The universal quantifier",
+    "The existential quantifier",
+    "Modus Ponens",
+    "Backward chaining"
+   ],
+   "answer": 1,
+   "explanation": "The existential quantifier means there exists at least one. The universal quantifier would wrongly claim that everyone is a doctor on duty."
+  },
+  {
+   "id": "ai-092",
+   "topic": "kr",
+   "scenario": "A rule-based system has three parts: one holds all facts and rules, one holds the facts known about the current case, and one decides which rules to apply.",
+   "question": "Which part decides which rules to apply?",
+   "options": [
+    "The inference engine",
+    "The working memory",
+    "The knowledge base",
+    "The user interface"
+   ],
+   "answer": 0,
+   "explanation": "The knowledge base stores facts and rules, working memory holds current facts, and the inference engine applies the rules to derive conclusions."
+  },
+  {
+   "id": "ai-093",
+   "topic": "kr",
+   "scenario": "During a banking check, the facts transaction amount is high and location is unusual are held temporarily while the current transaction is processed.",
+   "question": "Where are these current facts held in a rule-based system?",
+   "options": [
+    "In the inference engine",
+    "In the training dataset",
+    "In working memory",
+    "In the semantic network"
+   ],
+   "answer": 2,
+   "explanation": "Working memory holds the current facts for the case being processed. The knowledge base holds the general rules."
+  },
+  {
+   "id": "ai-094",
+   "topic": "kr",
+   "scenario": "A knowledge engineer at a Jamaican bank lists what the knowledge base will contain for loan decisions.",
+   "question": "Which list matches what the course says a knowledge base may contain?",
+   "options": [
+    "Only raw sensor readings and the timestamps when they arrived",
+    "Facts, rules, concepts, relationships and constraints",
+    "Only the trained neural network weights and bias values",
+    "Only user passwords and login records"
+   ],
+   "answer": 1,
+   "explanation": "The notes describe a knowledge base as storing facts, rules, concepts, relationships and constraints."
+  },
+  {
+   "id": "ai-095",
+   "topic": "kr",
+   "scenario": "A doctor's assistant system holds the rule: if a person has a fever, the person may be sick. It is told that Marcus has a fever, and concludes that Marcus may be sick.",
+   "question": "Which inference rule has been applied?",
+   "options": [
+    "Abductive reasoning",
+    "Modus Ponens",
+    "Inductive generalisation",
+    "Existential quantification"
+   ],
+   "answer": 1,
+   "explanation": "Modus Ponens says: if P implies Q, and P is true, then Q is true. The rule plus the fact gives the conclusion."
+  },
+  {
+   "id": "ai-096",
+   "topic": "kr",
+   "scenario": "A farm monitoring system starts with the fact that soil moisture is low, applies a rule to conclude irrigation is needed, then applies another rule to switch on the pump.",
+   "question": "Which reasoning strategy is this?",
+   "options": [
+    "Forward chaining, moving from facts to conclusions",
+    "Backward chaining, moving from a goal to facts",
+    "Abductive reasoning, finding an explanation",
+    "Inductive reasoning, finding a pattern"
+   ],
+   "answer": 0,
+   "explanation": "Forward chaining is data-driven: it starts with known facts, fires matching rules and keeps adding new facts until it reaches conclusions."
+  },
+  {
+   "id": "ai-097",
+   "topic": "kr",
+   "scenario": "A technician asks a diagnostic system: can Ravi access the student portal? The system looks for a rule that proves portal access, then asks how to prove Ravi has an ID, then checks whether Ravi is a student.",
+   "question": "Which reasoning strategy is this?",
+   "options": [
+    "Backward chaining, starting from the goal",
+    "Forward chaining, starting from the facts",
+    "Inductive reasoning from many examples",
+    "Breadth-first search over the facts"
+   ],
+   "answer": 0,
+   "explanation": "Backward chaining is goal-driven: it starts with the question and works backwards to find the facts needed to prove it."
+  },
+  {
+   "id": "ai-098",
+   "topic": "kr",
+   "scenario": "An engineer is choosing a reasoning strategy. System One must constantly watch sensor data in a factory and react when anything changes. System Two answers specific questions such as: is this machine faulty?",
+   "question": "Which pairing is most suitable?",
+   "options": [
+    "System One backward chaining, System Two forward chaining",
+    "Both systems should use backward chaining only",
+    "System One forward chaining, System Two backward chaining",
+    "Both systems should use inductive reasoning only"
+   ],
+   "answer": 2,
+   "explanation": "The notes say forward chaining is useful for monitoring, while backward chaining suits diagnosis and queries."
+  },
+  {
+   "id": "ai-099",
+   "topic": "kr",
+   "scenario": "A forward-chaining system knows Student of Ravi, the rule Student implies HasID, and the rule HasID implies CanAccessPortal.",
+   "question": "What is the final conclusion after both rules fire?",
+   "options": [
+    "Ravi can access the portal",
+    "Ravi is not a student",
+    "Ravi needs a new ID first",
+    "No conclusion can be drawn"
+   ],
+   "answer": 0,
+   "explanation": "The first rule adds HasID of Ravi, and the second rule then adds CanAccessPortal of Ravi."
+  },
+  {
+   "id": "ai-100",
+   "topic": "kr",
+   "scenario": "A customs officer at Kingston Wharf knows that all high-risk shipments require inspection, and that Container nine is high risk. She concludes Container nine requires inspection.",
+   "question": "Which type of reasoning is this?",
+   "options": [
+    "Inductive reasoning, from examples to a pattern",
+    "Abductive reasoning, from an observation to an explanation",
+    "Random guessing with no rule",
+    "Deductive reasoning, from a general rule to a specific case"
+   ],
+   "answer": 3,
+   "explanation": "Deduction moves from a general rule to a specific conclusion, and if the rule and fact are true, the conclusion is certain."
+  },
+  {
+   "id": "ai-101",
+   "topic": "kr",
+   "scenario": "A data analyst notices that the last five hundred students with high attendance mostly passed, and concludes that high attendance may be linked to passing.",
+   "question": "Which type of reasoning is this, and how certain is it?",
+   "options": [
+    "Inductive reasoning, and the conclusion is probable, not guaranteed",
+    "Deductive reasoning, and the conclusion is completely guaranteed",
+    "Abductive reasoning, and the conclusion is certain in every case",
+    "Deductive reasoning, and the conclusion is impossible"
+   ],
+   "answer": 0,
+   "explanation": "Induction moves from examples to a general pattern. It is closely related to machine learning, and its conclusions are probabilistic."
+  },
+  {
+   "id": "ai-102",
+   "topic": "kr",
+   "scenario": "Leroy walks out in the morning and sees that the road outside his house in Mandeville is wet. He concludes it probably rained overnight.",
+   "question": "Which type of reasoning is Leroy using?",
+   "options": [
+    "Deductive reasoning, applying a general rule that is certain",
+    "Inductive reasoning, learning a pattern from many past examples",
+    "Forward chaining, firing rules from facts",
+    "Abductive reasoning, choosing the most plausible explanation"
+   ],
+   "answer": 3,
+   "explanation": "Abduction moves from an observation to the most likely explanation. It is not certain, because a burst pipe or a street cleaner could also wet the road."
+  },
+  {
+   "id": "ai-103",
+   "topic": "kr",
+   "scenario": "An IT technician at a school finds that the website is unreachable and suggests the server or network may be down, before running any tests.",
+   "question": "Which statement about the technician's conclusion is correct?",
+   "options": [
+    "It is deductive, and therefore it is guaranteed to be correct every time",
+    "It is abductive and should be treated as a likely cause, not a certainty",
+    "It is inductive, and it was learned from a large set of training data",
+    "It is a constraint that every server must satisfy"
+   ],
+   "answer": 1,
+   "explanation": "Abductive reasoning is used in troubleshooting and diagnosis. It suggests the most plausible cause, which still needs to be checked."
+  },
+  {
+   "id": "ai-104",
+   "topic": "kr",
+   "scenario": "Two teams build a classifier for hot or normal rooms. Team One writes the rule: if temperature is above thirty, predict hot. Team Two gives a model many labelled temperature readings and lets it learn the boundary.",
+   "question": "Which statement is correct?",
+   "options": [
+    "Team One uses machine learning and Team Two uses rule-based AI",
+    "Both teams are using machine learning in the same way",
+    "Team One uses rule-based AI and Team Two uses machine learning",
+    "Both teams are using backward chaining"
+   ],
+   "answer": 2,
+   "explanation": "In rule-based AI the human supplies the rule. In machine learning the algorithm learns the rule from labelled examples."
+  },
+  {
+   "id": "ai-105",
+   "topic": "kr",
+   "scenario": "A trained decision tree for student results first asks if attendance is at least seventy-five, then asks if marks are at least fifty, and predicts Pass only if both answers are yes.",
+   "question": "How can this decision path be written?",
+   "options": [
+    "IF attendance is at least seventy-five AND marks are at least fifty THEN Pass",
+    "IF attendance is at least seventy-five OR marks are at least fifty THEN Pass",
+    "IF attendance is below seventy-five AND marks are below fifty THEN Pass",
+    "IF marks are at least fifty THEN Fail, regardless of attendance"
+   ],
+   "answer": 0,
+   "explanation": "Decision trees are machine learning models, but their paths can be read as IF-THEN rules. Both conditions must be satisfied to reach Pass."
+  },
+  {
+   "id": "ai-106",
+   "topic": "kr",
+   "scenario": "Before training a model, a data team keeps only records where age is at least eighteen and income is above thirty thousand dollars, and drops the rest.",
+   "question": "How is logic being used here?",
+   "options": [
+    "For backward chaining toward a goal",
+    "For data filtering during preprocessing",
+    "For abductive diagnosis of faults",
+    "For writing the final model weights"
+   ],
+   "answer": 1,
+   "explanation": "The notes show logical conditions being used in machine learning pipelines to filter, validate and select records."
+  },
+  {
+   "id": "ai-107",
+   "topic": "kr",
+   "scenario": "An analyst creates a new column called high income that is True whenever a customer's income is above forty thousand dollars.",
+   "question": "What has the logical condition produced?",
+   "options": [
+    "A new training label",
+    "A new inference engine",
+    "A new engineered feature",
+    "A new existential quantifier"
+   ],
+   "answer": 2,
+   "explanation": "Using a logical condition to create a new True or False column is feature engineering."
+  },
+  {
+   "id": "ai-108",
+   "topic": "kr",
+   "scenario": "A Jamaican bank's model gives a transaction a fraud probability of zero point nine one. A rule then states: IF fraud probability is above zero point nine AND the amount is high THEN require extra verification.",
+   "question": "What kind of system is this?",
+   "options": [
+    "A hybrid system combining machine learning with rules",
+    "A pure rule-based system with no learning component at all",
+    "A pure machine learning system with no written rules",
+    "A semantic network with no predictions"
+   ],
+   "answer": 0,
+   "explanation": "The model supplies a risk score and the rule-based layer turns it into a decision. Combining both approaches is called hybrid or neuro-symbolic style AI."
+  },
+  {
+   "id": "ai-109",
+   "topic": "kr",
+   "scenario": "A knowledge base contains the rule: all birds can fly. A user then adds the fact that a penguin is a bird.",
+   "question": "Which limitation of knowledge representation does this expose?",
+   "options": [
+    "Facts can never be added after the knowledge base is created",
+    "Rules can have exceptions that are hard to capture",
+    "Knowledge bases are unable to store any facts about animals",
+    "Rules always require machine learning"
+   ],
+   "answer": 1,
+   "explanation": "The notes list exceptions, uncertainty and incompleteness as limitations. The rule would wrongly conclude that a penguin can fly."
+  },
+  {
+   "id": "ai-110",
+   "topic": "kr",
+   "scenario": "An agricultural expert system for Jamaican farmers holds the rule: IF leaf spots are present AND humidity is high AND temperature is in a certain range THEN consider a particular disease.",
+   "question": "What best describes this system?",
+   "options": [
+    "An expert system with a knowledge base and inference",
+    "An unsupervised clustering model of farm data",
+    "A breadth-first search over every farm on the island",
+    "A generative AI image model"
+   ],
+   "answer": 0,
+   "explanation": "An expert system captures specialist human knowledge as rules and uses an inference mechanism to evaluate them against the facts."
+  },
+  {
+   "id": "ai-111",
+   "topic": "apps",
+   "scenario": "The University Hospital of the West Indies builds a model from past patient records with age, BMI, glucose and blood pressure, each labelled Diabetes Yes or No. New patients are then sorted into risk groups.",
+   "question": "What type of machine learning problem is this?",
+   "options": [
+    "Unsupervised clustering",
+    "Reinforcement learning",
+    "Supervised classification",
+    "Generative text modelling"
+   ],
+   "answer": 2,
+   "explanation": "The model learns from labelled historical outcomes and assigns new patients to a category, which is supervised classification."
+  },
+  {
+   "id": "ai-112",
+   "topic": "apps",
+   "scenario": "A radiology model in Kingston reviews brain MRI scans. Version One answers whether the scan contains a tumour. Version Two outlines exactly which pixels belong to the tumour.",
+   "question": "Which statement correctly describes the two versions?",
+   "options": [
+    "Version One does segmentation and Version Two does classification",
+    "Both versions perform only data cleaning",
+    "Version One does classification and Version Two does segmentation",
+    "Both versions perform speech recognition"
+   ],
+   "answer": 2,
+   "explanation": "Classification answers what category an image belongs to. Segmentation answers which pixels belong to the abnormal region."
+  },
+  {
+   "id": "ai-113",
+   "topic": "apps",
+   "scenario": "A hospital receives one hundred chest X-rays in a morning. An AI tool flags twelve of them as needing urgent review, and radiologists look at those first.",
+   "question": "What is the correct way to describe the AI's role?",
+   "options": [
+    "It gives the final diagnosis for every patient on its own",
+    "It replaces the need for radiologists entirely",
+    "It removes all of the unflagged X-rays from the hospital records",
+    "It prioritises cases to support the radiologists' decisions"
+   ],
+   "answer": 3,
+   "explanation": "The notes stress that AI-assisted triage helps decide what to review first; it does not independently decide the patient's final diagnosis."
+  },
+  {
+   "id": "ai-114",
+   "topic": "apps",
+   "scenario": "A smartwatch worn by a retiree in Mandeville records her heart rate every minute. One evening the pattern changes sharply and the watch sends an alert.",
+   "question": "Which AI task is the watch performing?",
+   "options": [
+    "Generating a brand new heart-rate image for the doctor",
+    "Detecting an unusual pattern in time-series data",
+    "Clustering her friends and family by their age",
+    "Translating her speech into text"
+   ],
+   "answer": 1,
+   "explanation": "Patient monitoring uses AI to analyse continuous signals, such as heart rate or ECG, and raise an alert when the pattern becomes unusual."
+  },
+  {
+   "id": "ai-115",
+   "topic": "apps",
+   "scenario": "A pharmaceutical lab uses a model to predict which of ten thousand candidate molecules might work against a disease. The top fifty are then sent for laboratory testing.",
+   "question": "What role does AI play in this drug discovery process?",
+   "options": [
+    "Final legal approval of the drug for public sale",
+    "Screening and prediction, with lab testing still needed",
+    "Complete replacement of all the laboratory experiments",
+    "Manufacturing the drug in the factory"
+   ],
+   "answer": 1,
+   "explanation": "AI narrows down candidate molecules, but the notes stress it does not replace laboratory validation and clinical research."
+  },
+  {
+   "id": "ai-116",
+   "topic": "apps",
+   "scenario": "Two patients at a Spanish Town clinic have the same disease, but a system combines each patient's history, genetic information and lab results to suggest which treatment each is likely to respond to.",
+   "question": "What is this application called?",
+   "options": [
+    "Hospital bed allocation",
+    "Medical image segmentation",
+    "Algorithmic trading",
+    "Personalised or precision medicine"
+   ],
+   "answer": 3,
+   "explanation": "Personalised medicine uses patient-specific factors to predict how individuals may respond to treatments."
+  },
+  {
+   "id": "ai-117",
+   "topic": "apps",
+   "scenario": "A patient types into a hospital website chat: when is my appointment? The system recognises the request, retrieves the authorised appointment record and displays it.",
+   "question": "Which AI technology mainly allows the system to understand the question?",
+   "options": [
+    "Computer vision",
+    "Natural language processing",
+    "Reinforcement learning",
+    "Predictive maintenance"
+   ],
+   "answer": 1,
+   "explanation": "Virtual health assistants use natural language processing to understand routine questions written in everyday language."
+  },
+  {
+   "id": "ai-118",
+   "topic": "apps",
+   "scenario": "A hospital in Montego Bay uses years of admission records to estimate how many patients will arrive on the Monday after a public holiday, so it can plan staff and beds.",
+   "question": "Which AI application is this?",
+   "options": [
+    "Demand forecasting",
+    "Medical image classification",
+    "Drug molecule screening",
+    "Face recognition for security"
+   ],
+   "answer": 0,
+   "explanation": "AI in hospital management uses historical data to estimate future demand, supporting bed allocation and staff scheduling."
+  },
+  {
+   "id": "ai-119",
+   "topic": "apps",
+   "scenario": "A customer in Kingston usually makes small purchases of a few thousand dollars locally. Suddenly a transaction of nine hundred thousand dollars appears from an overseas location at three in the morning.",
+   "question": "Why would an AI fraud system flag this transaction?",
+   "options": [
+    "It is the very first transaction the customer has ever made",
+    "It matches the customer's usual pattern",
+    "All overseas transactions are always treated as fraud",
+    "It differs sharply from the customer's normal behaviour"
+   ],
+   "answer": 3,
+   "explanation": "Fraud detection compares new transactions with past behaviour, using amount, location, time and device. A large departure from the normal pattern raises the risk score."
+  },
+  {
+   "id": "ai-120",
+   "topic": "apps",
+   "scenario": "A bank uses a fixed rule: reject every transaction above one million dollars. Fraudsters respond by making many smaller transactions just under the limit.",
+   "question": "What weakness of the fixed rule does this show?",
+   "options": [
+    "The rule rejects too few of the large legitimate purchases customers make",
+    "The rule needs far too much training data before it can work",
+    "The rule requires a camera to work",
+    "Fraud is not determined by amount alone, so behaviour patterns matter"
+   ],
+   "answer": 3,
+   "explanation": "The notes point out that a simple amount threshold misses fraud that depends on behaviour, location, timing and frequency, which machine learning can analyse together."
+  },
+  {
+   "id": "ai-121",
+   "topic": "apps",
+   "scenario": "A Jamaican bank's model gives a transaction a very high anomaly score.",
+   "question": "What should happen next according to good practice?",
+   "options": [
+    "The customer is automatically charged with fraud",
+    "The case is investigated by people before any final decision",
+    "The score is ignored because models are unreliable",
+    "The account is deleted with no review"
+   ],
+   "answer": 1,
+   "explanation": "A high anomaly score is a risk indication, not proof. The notes stress AI, then risk indication, then human or organisational investigation, then decision."
+  },
+  {
+   "id": "ai-122",
+   "topic": "apps",
+   "scenario": "A credit union in Mandeville uses AI to estimate loan risk from income, repayment history and existing debts.",
+   "question": "How should the final lending decision be made?",
+   "options": [
+    "Using the AI estimate alone, with no oversight from any staff",
+    "Using only the applicant's photograph and home address",
+    "Using a random choice to avoid bias",
+    "Using the AI estimate plus policy, regulation and human review"
+   ],
+   "answer": 3,
+   "explanation": "Credit scoring produces a risk estimate, but the notes say final lending decisions involve institutional policy, regulations and human review."
+  },
+  {
+   "id": "ai-123",
+   "topic": "apps",
+   "scenario": "A student builds a trading model that predicts the next day's stock prices on the Jamaica Stock Exchange with good accuracy on past data, and plans to invest his savings.",
+   "question": "Which caution from the course applies?",
+   "options": [
+    "Past data always predicts future share prices exactly",
+    "Prediction does not guarantee profit because markets are uncertain",
+    "Trading models never use historical data",
+    "Markets are fully observable and completely deterministic"
+   ],
+   "answer": 1,
+   "explanation": "The notes stress that algorithmic trading predictions do not guarantee profit, since markets are influenced by many uncertain variables."
+  },
+  {
+   "id": "ai-124",
+   "topic": "apps",
+   "scenario": "A motorist submits an insurance claim with photos and a scanned form. An AI system pulls out the claim amount, date, vehicle details and damage description and passes them for review.",
+   "question": "Which AI task is being performed?",
+   "options": [
+    "Reinforcement learning for robot control",
+    "Information extraction from documents",
+    "Unsupervised clustering of drivers",
+    "Speech synthesis for customer calls"
+   ],
+   "answer": 1,
+   "explanation": "AI in insurance extracts key fields from claim documents and images so the claim can be forwarded for appropriate review."
+  },
+  {
+   "id": "ai-125",
+   "topic": "apps",
+   "scenario": "A bank receives thousands of scanned loan application forms. It wants the name, income, employer and loan amount moved into a database automatically.",
+   "question": "Which pipeline matches the course notes?",
+   "options": [
+    "Database, then speech recognition, then robot arm, then printer",
+    "Reinforcement learning, then clustering, then face detection, then an email to the customer",
+    "Character recognition, then text extraction, then language processing, then database",
+    "Text-to-speech, then route planning, then segmentation, then storage"
+   ],
+   "answer": 2,
+   "explanation": "Document processing uses optical character recognition to turn images into text, then natural language processing to extract the required fields into a structured database."
+  },
+  {
+   "id": "ai-126",
+   "topic": "apps",
+   "scenario": "A customer types into a bank chatbot: what is my account balance? Before replying, the system confirms who the customer is.",
+   "question": "Why must the chatbot authenticate the customer first?",
+   "options": [
+    "Authentication makes the language model learn much faster over time",
+    "The chatbot cannot read any typed text without authentication first",
+    "Authentication is needed to calculate interest rates",
+    "Only authorised account information should be retrieved and shown"
+   ],
+   "answer": 3,
+   "explanation": "The notes describe the flow as process the request, authenticate the customer, retrieve authorised account information and respond, protecting sensitive financial data."
+  },
+  {
+   "id": "ai-127",
+   "topic": "apps",
+   "scenario": "Factory One has a robot that repeats move, pick, move, place exactly the same way all day. Factory Two has a robot that uses a camera to find each box and adjusts its grip when boxes arrive at different angles.",
+   "question": "What makes the robot in Factory Two an AI-enabled robot?",
+   "options": [
+    "It repeats the same fixed sequence much faster than before",
+    "It has a bigger motor and a longer arm than the other robot",
+    "It never needs any sensors at all",
+    "It perceives its environment and adapts its actions"
+   ],
+   "answer": 3,
+   "explanation": "Traditional robots follow fixed programs. AI-enabled robots sense the environment, interpret it and adapt their actions."
+  },
+  {
+   "id": "ai-128",
+   "topic": "apps",
+   "scenario": "A bottling plant in Kingston photographs every bottle on the line. A model labels each one as normal or defective, and defective bottles are pushed aside for human inspection.",
+   "question": "Which AI technology is central to this application?",
+   "options": [
+    "Natural language processing for chat",
+    "Computer vision for automated inspection",
+    "Speech recognition for commands",
+    "Generative AI for marketing copy"
+   ],
+   "answer": 1,
+   "explanation": "Defect detection uses camera images and a computer vision model to separate normal products from defective ones."
+  },
+  {
+   "id": "ai-129",
+   "topic": "apps",
+   "scenario": "A sugar factory motor normally vibrates at about two to two and a half units. Over a week the readings rise to three, then three point seven, then four point four.",
+   "question": "What should a predictive maintenance system do?",
+   "options": [
+    "Ignore the readings until the motor completely fails",
+    "Shut down the whole factory permanently as a precaution",
+    "Identify the abnormal trend and trigger an inspection",
+    "Reduce the sensor sampling to save storage"
+   ],
+   "answer": 2,
+   "explanation": "Predictive maintenance learns normal operating patterns and warns when sensor data drifts away from them, before a breakdown occurs."
+  },
+  {
+   "id": "ai-130",
+   "topic": "apps",
+   "scenario": "A manufacturer installs a robot that works on the same bench as human staff. It detects people nearby, senses force and picks components safely beside them.",
+   "question": "What type of robot is this?",
+   "options": [
+    "A collaborative robot, or cobot",
+    "A fixed industrial welding robot",
+    "An autonomous delivery drone",
+    "A rule-based spam filter"
+   ],
+   "answer": 0,
+   "explanation": "Collaborative robots are designed to work near people, using AI for human detection, object recognition and force sensing."
+  },
+  {
+   "id": "ai-131",
+   "topic": "apps",
+   "scenario": "A warehouse robot in Portmore must work out where it is on the floor plan, choose a route to a shelf, and steer around a pallet left in an aisle.",
+   "question": "Which three capabilities are being described?",
+   "options": [
+    "Segmentation, translation and summarisation",
+    "Clustering, labelling and text generation",
+    "Localisation, path planning and obstacle avoidance",
+    "Encryption, compression and authentication"
+   ],
+   "answer": 2,
+   "explanation": "Autonomous warehouse robots combine a map and sensor data for localisation, then path planning and obstacle avoidance to navigate."
+  },
+  {
+   "id": "ai-132",
+   "topic": "apps",
+   "scenario": "A robot arm is learning to reach a target. Each time it reaches the target it receives a positive reward, and each collision gives a negative reward. Over many episodes its actions improve.",
+   "question": "Which type of learning is this?",
+   "options": [
+    "Supervised classification",
+    "Reinforcement learning",
+    "Unsupervised clustering",
+    "Rule-based expert reasoning"
+   ],
+   "answer": 1,
+   "explanation": "Reinforcement learning improves actions through interaction, using rewards and penalties to learn a policy."
+  },
+  {
+   "id": "ai-133",
+   "topic": "apps",
+   "scenario": "A navigation app in Kingston compares Route A, ten kilometres with heavy traffic, and Route B, fourteen kilometres with light traffic, and recommends Route B.",
+   "question": "Why does the app recommend the longer route?",
+   "options": [
+    "It predicts Route B will take less travel time",
+    "It always chooses the longest available route",
+    "It ignores traffic and uses only distance",
+    "It prefers routes with more traffic lights"
+   ],
+   "answer": 0,
+   "explanation": "Intelligent navigation predicts travel time using traffic data, so a longer road with less traffic can be faster."
+  },
+  {
+   "id": "ai-134",
+   "topic": "apps",
+   "scenario": "The Kingston traffic authority wants to predict evening congestion on Washington Boulevard to adjust signal timing.",
+   "question": "Which set of data sources best supports this prediction?",
+   "options": [
+    "Hospital X-rays, patient records and laboratory test results",
+    "Student grades, attendance and quiz scores",
+    "GPS data, traffic cameras, road sensors and past traffic",
+    "Bank statements, loan application forms and credit history"
+   ],
+   "answer": 2,
+   "explanation": "Traffic prediction combines real-time and historical transport data such as GPS traces, cameras, sensors and weather."
+  },
+  {
+   "id": "ai-135",
+   "topic": "apps",
+   "scenario": "A self-driving car combines camera images, LiDAR, radar, GPS and motion sensor readings into one picture of the road before deciding how to steer.",
+   "question": "What is this combining step called?",
+   "options": [
+    "Data deletion",
+    "Text summarisation",
+    "Sensor fusion",
+    "Credit scoring"
+   ],
+   "answer": 2,
+   "explanation": "Sensor fusion combines several sensors into a single understanding of the environment, which then feeds object detection and path planning."
+  },
+  {
+   "id": "ai-136",
+   "topic": "apps",
+   "scenario": "A dash camera on a JUTC bus detects a pedestrian stepping into the road, estimates the distance, assesses the risk and triggers a braking warning.",
+   "question": "Which AI field handles detecting the pedestrian in the image?",
+   "options": [
+    "Computer vision",
+    "Natural language processing",
+    "Knowledge graphs",
+    "Generative text models"
+   ],
+   "answer": 0,
+   "explanation": "Computer vision detects objects such as pedestrians, vehicles and traffic lights in images, which then feeds risk assessment and vehicle response."
+  },
+  {
+   "id": "ai-137",
+   "topic": "apps",
+   "scenario": "An airline servicing flights at Sangster International combines aircraft sensor data with past maintenance records to estimate which parts are likely to fail soon.",
+   "question": "Which AI application is this?",
+   "options": [
+    "Predictive maintenance in aviation",
+    "Baggage face recognition",
+    "Passenger chatbot translation",
+    "Fraud detection on tickets"
+   ],
+   "answer": 0,
+   "explanation": "Aviation predictive maintenance uses sensor and historical maintenance data in a model to predict failure risk and plan maintenance."
+  },
+  {
+   "id": "ai-138",
+   "topic": "apps",
+   "scenario": "An online learning platform shows a student's scores: regression eighty-five percent, classification eighty-two percent, clustering seventy-eight percent and neural networks forty-eight percent.",
+   "question": "What should a personalised learning system do next?",
+   "options": [
+    "Move the student straight on to the final course exam",
+    "Recommend extra practice on neural networks",
+    "Remove neural networks from the course",
+    "Repeat regression because it was the first topic taught"
+   ],
+   "answer": 1,
+   "explanation": "Personalised learning identifies weak areas from performance data and recommends targeted material, here neural networks."
+  },
+  {
+   "id": "ai-139",
+   "topic": "apps",
+   "scenario": "An intelligent tutoring system notices that a student has answered five basic recursion questions correctly in a row.",
+   "question": "What is the system most likely to do?",
+   "options": [
+    "Return the student to the most basic questions",
+    "Move the student on to intermediate questions",
+    "Lock the student out of the course",
+    "Show the same five questions again"
+   ],
+   "answer": 1,
+   "explanation": "Intelligent tutoring systems adjust difficulty to performance, moving up after success and back to foundations after repeated mistakes."
+  },
+  {
+   "id": "ai-140",
+   "topic": "apps",
+   "scenario": "A lecturer's learning analytics dashboard shows that seventy percent of the class got the recursion questions wrong.",
+   "question": "What is the most appropriate use of this insight?",
+   "options": [
+    "The lecturer adds an extra explanation or lab on recursion",
+    "The system automatically fails every student",
+    "The recursion questions are deleted from the exam",
+    "The lecturer is replaced by an AI tutor"
+   ],
+   "answer": 0,
+   "explanation": "Learning analytics supports the teacher by highlighting common difficulties, so the teacher can respond, rather than replacing the teacher."
+  },
+  {
+   "id": "ai-141",
+   "topic": "apps",
+   "scenario": "A coding course runs each student's Python submission against test cases, compares the output and returns feedback. Essays on AI ethics are also submitted.",
+   "question": "Which statement reflects the course guidance on automated assessment?",
+   "options": [
+    "Automate everything, including high-stakes essay marking",
+    "Never use test cases for any of the programming assignments",
+    "Only humans may run students' code",
+    "Automate objective checks, but keep human review for subjective work"
+   ],
+   "answer": 3,
+   "explanation": "AI works well for objective tasks such as test-case checking, but the notes say high-stakes or subjective assessment still needs human review."
+  },
+  {
+   "id": "ai-142",
+   "topic": "apps",
+   "scenario": "A college builds a model that predicts which first-year students may struggle, using attendance, quiz results and assignment marks.",
+   "question": "What should the purpose of this prediction be?",
+   "options": [
+    "Publicly labelling students as likely failures",
+    "Early support and intervention for those students",
+    "Removing students before they start classes",
+    "Raising tuition for students at risk"
+   ],
+   "answer": 1,
+   "explanation": "The notes say student performance prediction should support early intervention, not simply label students."
+  },
+  {
+   "id": "ai-143",
+   "topic": "apps",
+   "scenario": "A user says to her phone: set a reminder for five PM. The phone converts the speech to text, works out what she wants, and creates the reminder.",
+   "question": "What is the correct order of processing?",
+   "options": [
+    "Natural language processing, then speech recognition, then action",
+    "Action first, then speech recognition, then the intent detection step",
+    "Text-to-speech, then face recognition, then action",
+    "Speech recognition, then language processing for intent, then action"
+   ],
+   "answer": 3,
+   "explanation": "A voice assistant first turns audio into text with speech recognition, then uses natural language processing to detect the intent, then performs the task."
+  },
+  {
+   "id": "ai-144",
+   "topic": "apps",
+   "scenario": "System One checks whether there is any face in a photo at a hotel entrance. System Two checks whose face it is against a list of registered guests.",
+   "question": "Which statement is correct?",
+   "options": [
+    "System One does face recognition and System Two does face detection",
+    "Both systems perform face detection only",
+    "Both systems perform speech recognition",
+    "System One does face detection and System Two does face recognition"
+   ],
+   "answer": 3,
+   "explanation": "Face detection asks: is there a face in this image? Face recognition asks: whose face is this?"
+  },
+  {
+   "id": "ai-145",
+   "topic": "apps",
+   "scenario": "An email service examines the sender, subject, message text, links and attachments of each incoming email and moves suspicious ones to a separate folder.",
+   "question": "Which AI concept best describes this task?",
+   "options": [
+    "Generation of new email content",
+    "Classification into spam or not spam",
+    "Optimisation of delivery routes",
+    "Segmentation of image pixels"
+   ],
+   "answer": 1,
+   "explanation": "Spam detection is a classic classification task that extracts features from an email and assigns it to a category."
+  },
+  {
+   "id": "ai-146",
+   "topic": "apps",
+   "scenario": "A music app notices that a listener in Kingston streams dancehall and reggae every evening, and suggests new dancehall releases on her home screen.",
+   "question": "Which AI application is this?",
+   "options": [
+    "A fraud detection system",
+    "A speech synthesis system",
+    "A recommendation system",
+    "An expert medical system"
+   ],
+   "answer": 2,
+   "explanation": "Recommendation systems learn from user behaviour and history to predict and suggest content the user is likely to enjoy."
+  },
+  {
+   "id": "ai-147",
+   "topic": "apps",
+   "scenario": "A robot vacuum in a Portmore apartment senses obstacles, estimates its position, builds a map, plans a route, cleans each area and returns to its charger.",
+   "question": "Which pipeline matches the course notes?",
+   "options": [
+    "Speech, translation, summary, email, printing and filing",
+    "Data entry, credit check, loan approval, payment and receipt",
+    "Camera, face recognition, password entry, unlock and logging",
+    "Sensors, perception, mapping, path planning, movement and feedback"
+   ],
+   "answer": 3,
+   "explanation": "The notes describe the robot vacuum as sensing, perceiving the environment, mapping, path planning, moving and using feedback."
+  },
+  {
+   "id": "ai-148",
+   "topic": "apps",
+   "scenario": "A teacher in Ocho Rios uses a generative AI tool to produce a lesson explanation and ten practice questions on search algorithms.",
+   "question": "What should the teacher do before using the material in class?",
+   "options": [
+    "Review the generated content for accuracy and suitability",
+    "Use it immediately because AI output is always correct",
+    "Delete it because AI cannot write questions",
+    "Send it to students without reading it"
+   ],
+   "answer": 0,
+   "explanation": "Generative AI can create educational content quickly, but the notes say teachers should still review it, since it can contain errors."
+  },
+  {
+   "id": "ai-149",
+   "topic": "apps",
+   "scenario": "A tourist tells an AI assistant: I have three days in Jamaica, I love beaches and nature, and I have a medium budget. The assistant returns a three-day itinerary.",
+   "question": "Which combination of AI technologies is most likely involved?",
+   "options": [
+    "Computer vision, robotics and predictive maintenance",
+    "Reinforcement learning, sensor fusion and LiDAR",
+    "Optical character recognition, credit scoring and fraud detection",
+    "Natural language processing, a recommendation system and generative AI"
+   ],
+   "answer": 3,
+   "explanation": "Natural language processing understands the request, a recommender chooses activities and generative AI writes the itinerary."
+  },
+  {
+   "id": "ai-150",
+   "topic": "apps",
+   "scenario": "The same tourism assistant recommends a waterfall tour that actually closed last year.",
+   "question": "What risk does this illustrate, and who makes the final decision?",
+   "options": [
+    "Perfect accuracy, and the AI decides for the tourist",
+    "Data encryption, and the hotel decides",
+    "Outdated or hallucinated information, and the tourist decides",
+    "Sensor failure, and the police decide"
+   ],
+   "answer": 2,
+   "explanation": "The notes warn that tourism recommendations may be incorrect, outdated or hallucinated and should be checked. The tourist remains the final decision maker."
+  },
+  {
+   "id": "ai-151",
+   "topic": "apps",
+   "scenario": "A farmer in Saint Elizabeth takes a smartphone photo of spotted leaves on her pepper plants, and an app suggests a possible disease.",
+   "question": "Which AI technology is analysing the photo?",
+   "options": [
+    "Natural language processing",
+    "Speech recognition",
+    "Algorithmic trading",
+    "Computer vision"
+   ],
+   "answer": 3,
+   "explanation": "The notes on Jamaican agriculture say a smartphone photograph can be analysed by computer vision to identify possible crop diseases."
+  },
+  {
+   "id": "ai-152",
+   "topic": "apps",
+   "scenario": "The Jamaica Public Service company uses past electricity use, weather and time of day to estimate how much power the island will need tomorrow evening.",
+   "question": "Which application concept is this?",
+   "options": [
+    "Generation of brand new images from a typed prompt",
+    "Prediction of a future value from historical data",
+    "Detection of faces in a photograph taken at night",
+    "Recommendation of songs to listeners"
+   ],
+   "answer": 1,
+   "explanation": "Energy demand forecasting predicts a future value using historical demand, weather and time data."
+  },
+  {
+   "id": "ai-153",
+   "topic": "apps",
+   "scenario": "A trucking firm uses AI to choose the order of deliveries across the island that uses the least fuel while meeting every customer's time window.",
+   "question": "Which AI application concept does this represent?",
+   "options": [
+    "Classification, assigning each input to one fixed category",
+    "Optimisation, searching for a better solution among alternatives",
+    "Generation, creating brand new text, images or audio",
+    "Detection, finding an object in an image"
+   ],
+   "answer": 1,
+   "explanation": "Optimisation searches among many alternatives for an efficient solution, such as the best transport route."
+  },
+  {
+   "id": "ai-154",
+   "topic": "apps",
+   "scenario": "A hospital trained its skin-condition model mostly on images from light-skinned patients. In a Jamaican clinic, the model performs poorly on darker skin.",
+   "question": "Which limitation of AI does this best illustrate?",
+   "options": [
+    "Explainability, because the model is far too simple to trust",
+    "Automation, because the model works too quickly for the staff",
+    "Bias from training data that does not represent the population",
+    "Personalisation, because the model is too specific"
+   ],
+   "answer": 2,
+   "explanation": "When training data does not represent the target population, the model can produce biased results for groups it rarely saw."
+  },
+  {
+   "id": "ai-155",
+   "topic": "apps",
+   "scenario": "A school feeds a performance model with attendance records full of missing days, typing mistakes and duplicate students. The predictions are poor.",
+   "question": "Which principle explains the result?",
+   "options": [
+    "Garbage in, garbage out",
+    "More features always fix bad data",
+    "Deep learning never needs clean data",
+    "Bias only affects image models"
+   ],
+   "answer": 0,
+   "explanation": "AI depends on data quality. Poor-quality training data leads to poor predictions."
+  },
+  {
+   "id": "ai-156",
+   "topic": "apps",
+   "scenario": "A loan applicant is refused by an AI system and asks the bank why. The deep learning model cannot easily show which factors led to the refusal.",
+   "question": "Which challenge does this represent?",
+   "options": [
+    "Continuous operation of the system",
+    "Speed of processing large datasets",
+    "Explainability in a high-impact decision",
+    "Personalisation of the user interface"
+   ],
+   "answer": 2,
+   "explanation": "Some deep learning models are hard to interpret, and in high-impact areas such as lending, users may need to understand why a decision was made."
+  },
+  {
+   "id": "ai-157",
+   "topic": "apps",
+   "scenario": "A startup in Kingston wants to build an AI system to detect potholes from road photos. The founder suggests choosing a neural network on day one.",
+   "question": "According to the AI application development cycle, what should come first?",
+   "options": [
+    "Deploying the model to the public first",
+    "Monitoring the performance over time",
+    "Identifying the problem clearly",
+    "Retraining the model on new data"
+   ],
+   "answer": 2,
+   "explanation": "The development cycle begins with identifying the problem, then collecting and cleaning data, before selecting and training a model."
+  },
+  {
+   "id": "ai-158",
+   "topic": "apps",
+   "scenario": "A pothole detection model has been deployed for six months, and accuracy is slowly dropping as new road surfaces appear in the photos.",
+   "question": "Which stages of the development cycle address this?",
+   "options": [
+    "Identifying the problem, then deleting the data",
+    "Collecting data, then skipping validation",
+    "Selecting features, then stopping deployment",
+    "Monitoring, then updating or retraining the model"
+   ],
+   "answer": 3,
+   "explanation": "After deployment, the cycle continues with monitoring performance and updating or retraining the model when it drifts."
+  },
+  {
+   "id": "ai-159",
+   "topic": "apps",
+   "scenario": "A lecturer points out that computer vision is used for MRI analysis in hospitals, robot vision in factories, road detection in self-driving cars and face unlock on phones.",
+   "question": "What key idea is the lecturer illustrating?",
+   "options": [
+    "Each domain needs a completely unrelated technology",
+    "Computer vision only works in healthcare",
+    "Face unlock does not use any AI technique",
+    "One AI technique can be applied across many different domains"
+   ],
+   "answer": 3,
+   "explanation": "The notes stress that the same AI technology appears in very different fields, which is why AI is a collection of techniques rather than one application."
+  },
+  {
+   "id": "ai-160",
+   "topic": "apps",
+   "scenario": "A student's morning involves unlocking her phone with her face, asking a voice assistant for a reminder, checking a navigation app and paying her bus fare digitally.",
+   "question": "Which AI technology is most associated with the digital payment step?",
+   "options": [
+    "Speech recognition to understand the fare amount",
+    "Anomaly detection to monitor for suspicious transactions",
+    "Computer vision to read the bus timetable",
+    "Generative AI to write a payment poem"
+   ],
+   "answer": 1,
+   "explanation": "In the notes' daily scenario, the payment step is linked to machine learning anomaly detection that watches for suspicious behaviour."
+  }
+ ]
+}

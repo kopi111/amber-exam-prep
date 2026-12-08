@@ -1,0 +1,1213 @@
+{
+  "subjectId": "ethics",
+  "topics": [
+    {
+      "topicId": "foundations",
+      "points": [
+        {
+          "kind": "definition",
+          "term": "AI ethics",
+          "text": "The study of what AI systems should do, beyond what they technically can do.",
+          "code": "",
+          "source": "AI Law and Ethics Module"
+        },
+        {
+          "kind": "definition",
+          "term": "Ethics",
+          "text": "Principles that help us decide what we SHOULD do. Built on values; not always legally enforceable.",
+          "code": "",
+          "source": "AI Law and Ethics Module"
+        },
+        {
+          "kind": "definition",
+          "term": "Law",
+          "text": "Rules created and enforced by legitimate authorities that say what people and organisations MUST or must not do. Legally enforceable.",
+          "code": "",
+          "source": "AI Law and Ethics Module"
+        },
+        {
+          "kind": "definition",
+          "term": "Responsible AI",
+          "text": "Designing, developing, deploying and using AI in ways that reduce harm, respect rights, promote fairness and keep human accountability. It is the practical implementation that combines ethics, governance, risk management and technical controls.",
+          "code": "",
+          "source": "AI Law and Ethics Module"
+        },
+        {
+          "kind": "definition",
+          "term": "Utilitarianism",
+          "text": "Judges an action by its consequences: the right choice produces the greatest good for the greatest number.",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "definition",
+          "term": "Deontology",
+          "text": "Duty-based ethics: some actions are right or wrong in themselves (keep promises, do not deceive), whatever the consequences.",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "definition",
+          "term": "Virtue ethics",
+          "text": "Asks what a person of good character (integrity, honesty, courage) would do. The course uses it to ask what an ethical engineer does when told to launch a biased system now and fix it later.",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "definition",
+          "term": "Care ethics",
+          "text": "Focuses on relationships and responsibility to people affected, especially the vulnerable and those with no voice in the decision.",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "definition",
+          "term": "Rights-based ethics",
+          "text": "Holds that people have rights (privacy, dignity, fair treatment, an explanation) that must not be overridden just because doing so benefits others.",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "definition",
+          "term": "Justice / fairness ethics",
+          "text": "Asks whether benefits and burdens are shared fairly between groups. It explains why a model can be accurate overall yet still unfair to one group.",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "definition",
+          "term": "Fairness (principle)",
+          "text": "Treating people equitably, not favouring or disadvantaging groups without justification. Technically: outputs should not systematically differ across groups in ways unrelated to the task.",
+          "code": "",
+          "source": "AI Law and Ethics Module"
+        },
+        {
+          "kind": "definition",
+          "term": "Non-discrimination",
+          "text": "Not treating people worse because of a protected characteristic, either directly or through a correlated proxy variable.",
+          "code": "",
+          "source": "AI Law and Ethics Module"
+        },
+        {
+          "kind": "definition",
+          "term": "Safety",
+          "text": "An AI system should not put people at physical, financial or psychological risk; test realistic and edge-case conditions with fail-safes before deployment.",
+          "code": "",
+          "source": "AI Law and Ethics Module"
+        },
+        {
+          "kind": "definition",
+          "term": "Inclusiveness",
+          "text": "Designing AI so it works well for the full range of real users, not just the majority or easiest-to-serve group.",
+          "code": "",
+          "source": "AI Law and Ethics Module"
+        },
+        {
+          "kind": "key fact",
+          "term": "Why AI needs ethics",
+          "text": "AI makes decisions about real people at a speed and scale no human process can, and can get them systematically wrong without anyone noticing until harm has happened.",
+          "code": "",
+          "source": "AI Law and Ethics Module"
+        },
+        {
+          "kind": "key fact",
+          "term": "Why AI needs law",
+          "text": "Ethics alone has no enforcement mechanism. Law is what happens when society decides a 'should' is important enough to become a 'must'.",
+          "code": "",
+          "source": "AI Law and Ethics Module"
+        },
+        {
+          "kind": "key fact",
+          "term": "The five course questions",
+          "text": "CAN WE? = technical feasibility. MAY WE? = legal permission. SHOULD WE? = ethical reasoning. HOW DO WE? = responsible engineering. WHO ANSWERS? = accountability.",
+          "code": "",
+          "source": "AI Law and Ethics Module"
+        },
+        {
+          "kind": "key fact",
+          "term": "The 8 load-bearing principles",
+          "text": "Fairness, Non-discrimination, Transparency, Explainability, Accountability, Privacy, Safety and Inclusiveness get full treatment out of 18 responsible-AI principles.",
+          "code": "",
+          "source": "AI Law and Ethics Module"
+        },
+        {
+          "kind": "key fact",
+          "term": "The other 10 principles",
+          "text": "Human oversight, Data protection, Security, Reliability, Robustness, Accessibility, Sustainability, Human dignity, Beneficence and Non-maleficence.",
+          "code": "",
+          "source": "AI Law and Ethics Module"
+        },
+        {
+          "kind": "key fact",
+          "term": "Jamaica Data Protection Act 2020",
+          "text": "Fully enforceable since December 2023. Needs a lawful basis for processing; a breach must be reported to the Office of the Information Commissioner (OIC) within 72 hours; failing to report is a criminal offence (up to 7 years).",
+          "code": "",
+          "source": "AI Law and Ethics Module"
+        },
+        {
+          "kind": "key fact",
+          "term": "Jamaica: no AI-specific statute",
+          "text": "Jamaica has no standalone AI law. The National AI Task Force (set up August 2023) produced National AI Policy Recommendations (public February 2025), which are recommendations, not binding law. Existing laws apply to AI.",
+          "code": "",
+          "source": "AI Law and Ethics Module"
+        },
+        {
+          "kind": "key fact",
+          "term": "Jamaica's binding laws today",
+          "text": "Data Protection Act 2020, Cybercrimes Act 2015 (unauthorised computer access) and Electronic Transactions Act 2006, amended 2023 (recognises electronic signatures and records).",
+          "code": "",
+          "source": "AI Law and Ethics Module"
+        },
+        {
+          "kind": "key fact",
+          "term": "AI law is a combination",
+          "text": "There is no single 'AI law'. AI law = existing laws (data protection, IP, consumer, contract, employment, negligence, anti-discrimination, etc.) + AI-specific regulation + standards + policies + contracts + professional responsibilities.",
+          "code": "",
+          "source": "AI Law and Ethics Module"
+        },
+        {
+          "kind": "key fact",
+          "term": "UNESCO Recommendation (2021)",
+          "text": "The first global standard-setting instrument on AI ethics, adopted 2021. Centres human rights and dignity, fairness, transparency, accountability, oversight and privacy. Not binding law; Jamaica's policy work draws on it.",
+          "code": "",
+          "source": "AI Law and Ethics Module"
+        },
+        {
+          "kind": "key fact",
+          "term": "NIST AI RMF 1.0",
+          "text": "Voluntary US framework (January 2023) with four functions: GOVERN (risk culture), MAP (context and risks before building), MEASURE (track risks incl. subgroup bias), MANAGE (treat and monitor risks). No penalty for not adopting it.",
+          "code": "",
+          "source": "AI Law and Ethics Module"
+        },
+        {
+          "kind": "key fact",
+          "term": "EU AI Act risk tiers",
+          "text": "Regulation (EU) 2024/1689, the first comprehensive AI-specific law, in force August 2024. Tiers: Unacceptable (banned) > High risk (strict obligations) > Limited/transparency risk (disclosure, e.g. label chatbots and deepfakes) > Minimal risk.",
+          "code": "",
+          "source": "AI Law and Ethics Module"
+        },
+        {
+          "kind": "key fact",
+          "term": "EU AI Act timeline",
+          "text": "Prohibitions and AI-literacy duties apply from February 2025; general-purpose AI model duties from August 2025; most remaining high-risk duties delayed to December 2027. Credit scoring is a high-risk use.",
+          "code": "",
+          "source": "Accountability and Transparency in AI"
+        },
+        {
+          "kind": "key fact",
+          "term": "GDPR Article 22 and UK 22A-22D",
+          "text": "GDPR Art. 22: right not to be subject to a decision based solely on automated processing with legal or similarly significant effects. UK Arts 22A-22D (from 5 Feb 2026) allow it more widely but only with transparency, human review and a right to contest.",
+          "code": "",
+          "source": "Accountability and Transparency in AI"
+        },
+        {
+          "kind": "key fact",
+          "term": "Legal vs ethical classification",
+          "text": "A = legal and ethical; B = legal but potentially unethical; C = potentially illegal and unethical; D = unclear, needs investigation. Secretly using customer conversations to train a model is likely C.",
+          "code": "",
+          "source": "AI Law and Ethics Module"
+        },
+        {
+          "kind": "compare",
+          "term": "Ethics vs law vs responsible AI",
+          "text": "Ethics asks 'What should we do?'; law asks 'What must we do?'; responsible AI asks 'How should we build and use AI responsibly?' (the practical implementation).",
+          "code": "",
+          "source": "AI Law and Ethics Module"
+        },
+        {
+          "kind": "compare",
+          "term": "Legal but unethical vs ethical but illegal",
+          "text": "Legal but unethical: quietly collecting far more data than needed when the privacy policy technically allows it. Ethical but legally risky: a researcher accessing a system without permission to responsibly disclose a dangerous flaw.",
+          "code": "",
+          "source": "AI Law and Ethics Module"
+        },
+        {
+          "kind": "compare",
+          "term": "Beneficence vs non-maleficence",
+          "text": "Beneficence = actively aim to do good (an AI tutor that truly improves learning). Non-maleficence = avoid harm as a baseline (refuse to deploy a system with a known unresolved safety issue).",
+          "code": "",
+          "source": "AI Law and Ethics Module"
+        },
+        {
+          "kind": "watch out",
+          "term": "Can we is not should we",
+          "text": "Answering only 'Can we build it?' is how most AI harm happens. A system can be technically successful and still ethically harmful.",
+          "code": "",
+          "source": "AI Law and Ethics Module"
+        },
+        {
+          "kind": "watch out",
+          "term": "No AI law does not mean unregulated",
+          "text": "Until AI-specific law exists, AI in Jamaica is governed by existing law (data protection, cybercrimes, consumer protection, sector rules). AI is not a 'free zone'.",
+          "code": "",
+          "source": "AI Law and Ethics Module"
+        },
+        {
+          "kind": "watch out",
+          "term": "Ethical lenses can disagree",
+          "text": "Two theories can reach different verdicts on the same decision, and each misses something (e.g. utilitarianism can sacrifice a small group for the majority).",
+          "code": "",
+          "source": "Accountability and Transparency in AI"
+        }
+      ]
+    },
+    {
+      "topicId": "bias",
+      "points": [
+        {
+          "kind": "definition",
+          "term": "Bias (in AI)",
+          "text": "A systematic tendency for a system's outputs to favour or disadvantage particular individuals or groups in a way that is not justified by the actual task.",
+          "code": "",
+          "source": "Unit 3 - Bias, Fairness and Inclusion"
+        },
+        {
+          "kind": "definition",
+          "term": "Fairness",
+          "text": "A system treating people equitably, though 'equitably' can be defined in several incompatible ways.",
+          "code": "",
+          "source": "Unit 3 - Bias, Fairness and Inclusion"
+        },
+        {
+          "kind": "definition",
+          "term": "Inclusion",
+          "text": "Designing systems that work well for the full range of real users, not just the majority or the easiest-to-serve group.",
+          "code": "",
+          "source": "Unit 3 - Bias, Fairness and Inclusion"
+        },
+        {
+          "kind": "definition",
+          "term": "Historical bias",
+          "text": "Past decisions in the data reflect past unfairness, e.g. a hiring model trained on a decade of data from a company that rarely promoted women.",
+          "code": "",
+          "source": "AI Law and Ethics Student Workbook"
+        },
+        {
+          "kind": "definition",
+          "term": "Representation bias",
+          "text": "Certain groups are missing or minimal in the training data, e.g. facial recognition trained mostly on one skin tone.",
+          "code": "",
+          "source": "AI Law and Ethics Student Workbook"
+        },
+        {
+          "kind": "definition",
+          "term": "Sampling bias",
+          "text": "Some groups are over- or under-sampled during data collection.",
+          "code": "",
+          "source": "AI Law and Ethics Module"
+        },
+        {
+          "kind": "definition",
+          "term": "Measurement bias",
+          "text": "The way an outcome is measured or labelled is itself flawed, e.g. a health algorithm using healthcare cost as a stand-in for health need.",
+          "code": "",
+          "source": "AI Law and Ethics Student Workbook"
+        },
+        {
+          "kind": "definition",
+          "term": "Dataset bias",
+          "text": "The data itself does not represent the real population.",
+          "code": "",
+          "source": "AI Law and Ethics Module"
+        },
+        {
+          "kind": "definition",
+          "term": "Algorithmic bias",
+          "text": "The model amplifies patterns present in the data.",
+          "code": "",
+          "source": "AI Law and Ethics Module"
+        },
+        {
+          "kind": "definition",
+          "term": "Automation bias",
+          "text": "Humans over-trust AI output just because it came from a computer, e.g. a loan officer approving every AI recommendation without reading the file.",
+          "code": "",
+          "source": "AI Law and Ethics Student Workbook"
+        },
+        {
+          "kind": "definition",
+          "term": "Confirmation bias",
+          "text": "Developers unconsciously favour data or results that match their expectations.",
+          "code": "",
+          "source": "AI Law and Ethics Module"
+        },
+        {
+          "kind": "definition",
+          "term": "Proxy variable",
+          "text": "A feature that is not itself a protected characteristic but correlates strongly with one, e.g. postal code standing in for race or income, nationality standing in for race.",
+          "code": "",
+          "source": "Unit 3 - Bias, Fairness and Inclusion"
+        },
+        {
+          "kind": "definition",
+          "term": "Feedback loop",
+          "text": "The system's own past decisions become tomorrow's training data, e.g. more patrols lead to more arrests, which 'confirm' the area is high-risk.",
+          "code": "",
+          "source": "Unit 3 - Bias, Fairness and Inclusion"
+        },
+        {
+          "kind": "definition",
+          "term": "Equal accuracy",
+          "text": "Fairness metric: the model is right the same proportion of the time for each group.",
+          "code": "",
+          "source": "Unit 3 - Bias, Fairness and Inclusion"
+        },
+        {
+          "kind": "definition",
+          "term": "Equal false-positive rate",
+          "text": "Fairness metric: each group is wrongly flagged at the same rate. Matters where being wrongly investigated is itself a harm.",
+          "code": "",
+          "source": "Unit 3 - Bias, Fairness and Inclusion"
+        },
+        {
+          "kind": "definition",
+          "term": "Equal opportunity",
+          "text": "Fairness metric: among people who genuinely deserve a positive outcome (e.g. would repay), each group receives it at the same rate.",
+          "code": "",
+          "source": "Unit 3 - Bias, Fairness and Inclusion"
+        },
+        {
+          "kind": "key fact",
+          "term": "Six ways bias enters",
+          "text": "Historical data, proxy variables, labelling decisions, feedback loops, underrepresentation, and the definition of success (the metric chosen is not neutral). None needs anyone to be malicious.",
+          "code": "",
+          "source": "Unit 3 - Bias, Fairness and Inclusion"
+        },
+        {
+          "kind": "key fact",
+          "term": "The bias causal chain",
+          "text": "Bad data -> bad patterns -> bad predictions -> potentially unfair outcomes. AI need not be intentionally discriminatory to discriminate.",
+          "code": "",
+          "source": "AI Law and Ethics Module"
+        },
+        {
+          "kind": "key fact",
+          "term": "Fairness definitions conflict",
+          "text": "When base rates differ between groups, it is mathematically impossible in most real cases to satisfy all three fairness definitions at once. Choosing one is an ethical and legal choice, not a technical detail.",
+          "code": "",
+          "source": "Unit 3 - Bias, Fairness and Inclusion"
+        },
+        {
+          "kind": "key fact",
+          "term": "How developers reduce bias",
+          "text": "Better, diverse data collection; regular data audits; bias testing before deployment; performance broken down by demographic group; human review of high-stakes outputs; continuous monitoring after deployment.",
+          "code": "",
+          "source": "AI Law and Ethics Module"
+        },
+        {
+          "kind": "key fact",
+          "term": "Every mitigation has limits",
+          "text": "Remove protected fields, diversify data, fairness constraints, human review, explainability tools, diverse teams and independent audits all have real limitations. Use several together and be honest about remaining gaps.",
+          "code": "",
+          "source": "Unit 3 - Bias, Fairness and Inclusion"
+        },
+        {
+          "kind": "key fact",
+          "term": "UK law is effects-based",
+          "text": "Under the Equality Act 2010 an organisation can be liable for a discriminatory outcome even if nobody intended it and the protected characteristic was never an input.",
+          "code": "",
+          "source": "Unit 3 - Bias, Fairness and Inclusion"
+        },
+        {
+          "kind": "key fact",
+          "term": "Public Sector Equality Duty (s.149)",
+          "text": "Public bodies must actively consider whether a policy or system could have a discriminatory effect. South Wales Police failed this in Bridges.",
+          "code": "",
+          "source": "Unit 3 - Bias, Fairness and Inclusion"
+        },
+        {
+          "kind": "key fact",
+          "term": "Bridges v South Wales Police (2020)",
+          "text": "Live facial recognition held unlawful: too much police discretion under Article 8 ECHR, and the PSED was not met because police did not investigate bias risk or even know the training dataset.",
+          "code": "",
+          "source": "Unit 3 - Bias, Fairness and Inclusion"
+        },
+        {
+          "kind": "key fact",
+          "term": "Home Office visa streaming tool",
+          "text": "Rated visa applications red/amber/green using nationality. Challenged by JCWI and Foxglove in 2020; the Home Office scrapped it before a full hearing, the UK's first successful challenge to a government algorithm.",
+          "code": "",
+          "source": "Unit 3 - Bias, Fairness and Inclusion"
+        },
+        {
+          "kind": "key fact",
+          "term": "DWP benefit fraud algorithm",
+          "text": "A 2024 internal fairness analysis found disparities across age, disability, marital status and nationality. DWP relied on a human reviewing each flagged case; critics say that does not fix who gets selected.",
+          "code": "",
+          "source": "Unit 3 - Bias, Fairness and Inclusion"
+        },
+        {
+          "kind": "key fact",
+          "term": "Real cases of AI bias",
+          "text": "Amazon recruiting tool downgraded resumes with 'women's'. COMPAS flagged Black defendants high-risk more often. Gender Shades: worse face recognition for darker-skinned women. Obermeyer (2019): cost used as proxy for health need.",
+          "code": "",
+          "source": "AI Law and Ethics Module"
+        },
+        {
+          "kind": "compare",
+          "term": "Direct vs indirect discrimination",
+          "text": "Direct: the protected characteristic itself is used. Indirect (proxy): a correlated feature such as postal code produces the same effect.",
+          "code": "",
+          "source": "AI Law and Ethics Module"
+        },
+        {
+          "kind": "compare",
+          "term": "Bias mitigation vs inclusion",
+          "text": "Mitigation removes harm; inclusion is the positive goal of building for everyone from the start. Inclusion asks 'who have we built this for?' at the start, not 'who did we exclude?' after launch.",
+          "code": "",
+          "source": "Unit 3 - Bias, Fairness and Inclusion"
+        },
+        {
+          "kind": "compare",
+          "term": "Remove protected fields vs diversify data",
+          "text": "Removing protected fields is simple, but proxies smuggle the information back. Diversifying data fixes coverage but is slow, costly and does not fix biased labels.",
+          "code": "",
+          "source": "Unit 3 - Bias, Fairness and Inclusion"
+        },
+        {
+          "kind": "watch out",
+          "term": "Accurate but still unfair",
+          "text": "A model can have similar accuracy for each group (86% vs 88%) yet very different approval rates (49% vs 71%). Equal accuracy does not mean equal outcomes.",
+          "code": "",
+          "source": "Accountability and Transparency in AI"
+        },
+        {
+          "kind": "watch out",
+          "term": "Removing the protected field is not enough",
+          "text": "Do not assume a model is fair because it does not use a protected characteristic; check for proxy variables.",
+          "code": "",
+          "source": "AI Law and Ethics Module"
+        },
+        {
+          "kind": "watch out",
+          "term": "Overall accuracy hides subgroup gaps",
+          "text": "High aggregate accuracy can hide serious disparities for a subgroup (Gender Shades). Always test performance per group.",
+          "code": "",
+          "source": "AI Law and Ethics Module"
+        },
+        {
+          "kind": "watch out",
+          "term": "Human review does not remove selection bias",
+          "text": "A human checking every flagged case does not fix bias in who gets flagged in the first place, and reviewers carry their own bias.",
+          "code": "",
+          "source": "Unit 3 - Bias, Fairness and Inclusion"
+        },
+        {
+          "kind": "watch out",
+          "term": "Not investigating is itself a failure",
+          "text": "In Bridges, failing to investigate the risk of bias was part of what made deployment unlawful; proof of actual bias was not required.",
+          "code": "",
+          "source": "Unit 3 - Bias, Fairness and Inclusion"
+        }
+      ]
+    },
+    {
+      "topicId": "privacy",
+      "points": [
+        {
+          "kind": "definition",
+          "term": "Privacy",
+          "text": "A person's reasonable control over information about themselves and how it is collected, used, shared and disclosed. It is not simply 'keeping secrets'.",
+          "code": "",
+          "source": "Privacy and Data Protection Booklet"
+        },
+        {
+          "kind": "definition",
+          "term": "Data protection",
+          "text": "The legal, organisational and technical approach to handling personal data responsibly: collection, use, access, storage, sharing, security, retention and disposal.",
+          "code": "",
+          "source": "Privacy and Data Protection Booklet"
+        },
+        {
+          "kind": "definition",
+          "term": "Personal data",
+          "text": "Any information that relates to an identified or identifiable living person, e.g. name, ID number, address, account number, location or online identifier.",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "definition",
+          "term": "Sensitive (special-category) data",
+          "text": "Personal data needing extra protection because misuse causes serious harm, typically health, genetic or biometric data, race or ethnicity, religion, political opinions, sex life and criminal records.",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "definition",
+          "term": "Lawfulness and fairness",
+          "text": "Processing needs an appropriate legal and fair basis and must not unfairly disadvantage people. Do not secretly collect information just because technology allows it.",
+          "code": "",
+          "source": "Privacy and Data Protection Booklet"
+        },
+        {
+          "kind": "definition",
+          "term": "Transparency (data)",
+          "text": "People receive meaningful information about what happens to their data: what the AI collects, why, who receives it, and their rights or choices.",
+          "code": "",
+          "source": "Privacy and Data Protection Booklet"
+        },
+        {
+          "kind": "definition",
+          "term": "Purpose limitation",
+          "text": "Use data only for defined, legitimate purposes. An email collected for course registration should not automatically become an advertising list.",
+          "code": "",
+          "source": "Privacy and Data Protection Booklet"
+        },
+        {
+          "kind": "definition",
+          "term": "Data minimisation",
+          "text": "Collect and use only what is necessary. An attendance AI does not need a student's financial records.",
+          "code": "",
+          "source": "Privacy and Data Protection Booklet"
+        },
+        {
+          "kind": "definition",
+          "term": "Accuracy (data)",
+          "text": "Personal data must be accurate and up to date; a wrong qualification in a recruitment dataset can produce an unfair result.",
+          "code": "",
+          "source": "Privacy and Data Protection Booklet"
+        },
+        {
+          "kind": "definition",
+          "term": "Storage limitation",
+          "text": "Keep data only as long as justified, e.g. do not keep every chatbot conversation forever without a reason.",
+          "code": "",
+          "source": "Privacy and Data Protection Booklet"
+        },
+        {
+          "kind": "definition",
+          "term": "Security (data)",
+          "text": "Appropriate technical and organisational safeguards: authentication, authorisation, encryption, logging, backups and monitoring.",
+          "code": "",
+          "source": "Privacy and Data Protection Booklet"
+        },
+        {
+          "kind": "definition",
+          "term": "Accountability (data)",
+          "text": "Organisations must be able to DEMONSTRATE responsible data handling by documenting decisions, controls, assessments, policies and responsibilities.",
+          "code": "",
+          "source": "Privacy and Data Protection Booklet"
+        },
+        {
+          "kind": "definition",
+          "term": "Consent",
+          "text": "A person's freely given, specific, informed and clear agreement to processing. It must be as easy to withdraw as to give, and is only one of several lawful bases.",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "definition",
+          "term": "Data subject rights",
+          "text": "Typical rights: to be informed, to access their data, to correct it, to object or stop processing, to erasure in some cases, and not to be subject to solely automated decisions with significant effects.",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "definition",
+          "term": "Privacy by design / by default",
+          "text": "By design: build privacy into the system from the start, not bolt it on later. By default: the most privacy-protective settings apply automatically without the user acting.",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "definition",
+          "term": "Data breach",
+          "text": "A security incident leading to personal data being lost, destroyed, altered, disclosed or accessed without authorisation, e.g. a misconfigured cloud folder exposing loan records.",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "key fact",
+          "term": "Developer rule",
+          "text": "Collect what you need, protect what you collect, explain what you do, retain only what is justified.",
+          "code": "",
+          "source": "Privacy and Data Protection Booklet"
+        },
+        {
+          "kind": "key fact",
+          "term": "Why privacy matters to AI",
+          "text": "The data AI depends on creates risk if collected unnecessarily, used for an unexpected purpose, exposed to unauthorised people, kept too long, or processed without safeguards.",
+          "code": "",
+          "source": "Privacy and Data Protection Booklet"
+        },
+        {
+          "kind": "key fact",
+          "term": "The AI data pipeline",
+          "text": "Collect -> Prepare -> Train -> Develop -> Deploy -> Infer -> Monitor/Store. Ask privacy questions at every stage, e.g. could the model memorise or reveal sensitive data?",
+          "code": "",
+          "source": "Privacy and Data Protection Booklet"
+        },
+        {
+          "kind": "key fact",
+          "term": "10 detective questions",
+          "text": "What data is collected? Why is it needed? What is unnecessary? What could go wrong? Who should have access? How is it protected? How long is it kept? What are users told? Which principle applies? What would you change?",
+          "code": "",
+          "source": "Privacy and Data Protection Booklet"
+        },
+        {
+          "kind": "key fact",
+          "term": "Ask 'why?' five times",
+          "text": "Why is the data needed, what decision does it support, is there a less intrusive alternative, and what would happen if it were not collected?",
+          "code": "",
+          "source": "Privacy and Data Protection Booklet"
+        },
+        {
+          "kind": "key fact",
+          "term": "DPA applies to AI",
+          "text": "Jamaica's Data Protection Act 2020 governs personal data whether or not AI is involved: lawful basis needed, breach reported to the OIC within 72 hours.",
+          "code": "",
+          "source": "AI Law and Ethics Module"
+        },
+        {
+          "kind": "key fact",
+          "term": "Typical controls for sensitive AI",
+          "text": "Encryption, strong authentication, role-based access, audit logs, secure APIs, data minimisation, retention controls, and human oversight for high-risk decisions (e.g. a healthcare assistant).",
+          "code": "",
+          "source": "Privacy and Data Protection Booklet"
+        },
+        {
+          "kind": "key fact",
+          "term": "Recruitment AI retention",
+          "text": "Unsuccessful applicants' data should follow a documented retention schedule, not be kept indefinitely; applicants should be told AI is used.",
+          "code": "",
+          "source": "Privacy and Data Protection Booklet"
+        },
+        {
+          "kind": "key fact",
+          "term": "Removing identifiers before training",
+          "text": "The sample report removed name, national ID and exact address before training and kept postal code only at district level to reduce, not eliminate, its identifying power.",
+          "code": "",
+          "source": "Sample AI Engineering Report"
+        },
+        {
+          "kind": "compare",
+          "term": "Privacy vs data protection vs cybersecurity",
+          "text": "Privacy: 'Should we collect or use this?' Data protection: 'How do we manage it responsibly?' (lifecycle, governance, compliance). Cybersecurity: 'How do we protect systems from threats?' (confidentiality, integrity, availability).",
+          "code": "",
+          "source": "Privacy and Data Protection Booklet"
+        },
+        {
+          "kind": "compare",
+          "term": "Anonymisation vs pseudonymisation",
+          "text": "Anonymised data can no longer identify a person by any reasonable means, so it is no longer personal data. Pseudonymised data replaces identifiers with codes but can be re-linked with a key, so it is still personal data.",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "compare",
+          "term": "Privacy vs personalisation",
+          "text": "Dilemma: how much data can be used for personalisation before it becomes surveillance? Weigh with minimisation and proportionality.",
+          "code": "",
+          "source": "AI Law and Ethics Module"
+        },
+        {
+          "kind": "watch out",
+          "term": "Hidden reuse of data",
+          "text": "Using members' chat conversations to retrain a model when the notice only said 'service improvement' breaks purpose limitation and transparency; likely potentially illegal and unethical (C).",
+          "code": "",
+          "source": "Accountability and Transparency in AI"
+        },
+        {
+          "kind": "watch out",
+          "term": "Late breach reporting",
+          "text": "A breach found on 20 July but reported on 1 September (about six weeks) misses the DPA's 72-hour duty.",
+          "code": "",
+          "source": "Accountability and Transparency in AI"
+        },
+        {
+          "kind": "watch out",
+          "term": "Do not collect 'just in case'",
+          "text": "Do not collect data because it is technically available or might be useful later.",
+          "code": "",
+          "source": "AI Law and Ethics Module"
+        },
+        {
+          "kind": "watch out",
+          "term": "Public chatbots and confidential data",
+          "text": "Do not paste confidential customer information into a public AI chatbot without checking your organisation allows it.",
+          "code": "",
+          "source": "AI Law and Ethics Module"
+        },
+        {
+          "kind": "watch out",
+          "term": "Inferred data is still sensitive",
+          "text": "AI can infer sensitive facts, e.g. a fitness app inferring pregnancy from step counts and using it for ads without clear consent.",
+          "code": "",
+          "source": "AI Law and Ethics Module"
+        }
+      ]
+    },
+    {
+      "topicId": "accountability",
+      "points": [
+        {
+          "kind": "definition",
+          "term": "Accountability",
+          "text": "A real person or organisation, not the algorithm, answers when something goes wrong. Technically: documentation, audit trails and named ownership across the AI lifecycle.",
+          "code": "",
+          "source": "AI Law and Ethics Module"
+        },
+        {
+          "kind": "definition",
+          "term": "Transparency",
+          "text": "Being open about how an AI system works and what it is used for; people receive meaningful information about what is happening to their data and to decisions about them.",
+          "code": "",
+          "source": "Accountability and Transparency in AI"
+        },
+        {
+          "kind": "definition",
+          "term": "Explainability",
+          "text": "Being able to say, in terms a person understands, why a particular decision was reached.",
+          "code": "",
+          "source": "Accountability and Transparency in AI"
+        },
+        {
+          "kind": "definition",
+          "term": "Human-in-the-loop",
+          "text": "A human must actively approve before the AI's action takes effect, e.g. a loan officer signs off every AI-recommended rejection.",
+          "code": "",
+          "source": "AI Law and Ethics Module"
+        },
+        {
+          "kind": "definition",
+          "term": "Human-on-the-loop",
+          "text": "The AI acts automatically; a human monitors and can intervene, e.g. small loans auto-approved while a supervisor reviews a sample and can pause it.",
+          "code": "",
+          "source": "AI Law and Ethics Module"
+        },
+        {
+          "kind": "definition",
+          "term": "Human-in-command",
+          "text": "A human keeps overall authority to override, disable or redesign the system, e.g. leadership can suspend the whole loan-scoring system.",
+          "code": "",
+          "source": "AI Law and Ethics Module"
+        },
+        {
+          "kind": "definition",
+          "term": "Automation bias",
+          "text": "Over-trusting an AI recommendation, such as approving every one without reading the file.",
+          "code": "",
+          "source": "Accountability and Transparency in AI"
+        },
+        {
+          "kind": "definition",
+          "term": "Model card",
+          "text": "A short standardised document describing what a model does and does not do: purpose, training data and limitations.",
+          "code": "",
+          "source": "Sample AI Engineering Report"
+        },
+        {
+          "kind": "definition",
+          "term": "Audit trail",
+          "text": "A time-stamped record of who did what and when (inputs, outputs, reviews, changes), so decisions can be traced and checked later.",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "key fact",
+          "term": "The accountability chain",
+          "text": "Seven roles: Data Provider -> Developer -> AI Engineer -> Model Provider -> Organisation/Deployer -> Human Operator -> End User. Spreading responsibility is what lets 'the algorithm did it' become an excuse.",
+          "code": "",
+          "source": "Accountability and Transparency in AI"
+        },
+        {
+          "kind": "key fact",
+          "term": "Accountability questions",
+          "text": "Who designed it? Who selected the data? Who tested it? Who approved deployment? Who monitors it now? Who responds when something goes wrong?",
+          "code": "",
+          "source": "AI Law and Ethics Module"
+        },
+        {
+          "kind": "key fact",
+          "term": "Accountability on paper",
+          "text": "Documentation, audit trails, model cards, datasheets for data, testing records, risk assessments, human oversight logs, incident reporting processes and governance policies.",
+          "code": "",
+          "source": "AI Law and Ethics Module"
+        },
+        {
+          "kind": "key fact",
+          "term": "Named owner for every system",
+          "text": "Assign a specific accountable owner to every deployed AI system. A financial institution's Data Protection Officer, not the vendor, answers to Jamaica's OIC for its data handling.",
+          "code": "",
+          "source": "AI Law and Ethics Module"
+        },
+        {
+          "kind": "key fact",
+          "term": "Contracts do not remove ethics",
+          "text": "A vendor clause accepting 'no liability for lending decisions' may shift legal risk, but the deploying organisation keeps responsibility to its customers.",
+          "code": "",
+          "source": "Accountability and Transparency in AI"
+        },
+        {
+          "kind": "key fact",
+          "term": "Transparency in practice",
+          "text": "Tell people when they are interacting with or being assessed by AI; publish a model card. Ignoring this erodes trust and can breach data protection transparency duties.",
+          "code": "",
+          "source": "AI Law and Ethics Module"
+        },
+        {
+          "kind": "key fact",
+          "term": "Why explainability matters",
+          "text": "Without it people cannot contest a decision, and errors or bias can go unnoticed. Prefer interpretable models for high-stakes decisions.",
+          "code": "",
+          "source": "AI Law and Ethics Module"
+        },
+        {
+          "kind": "key fact",
+          "term": "Choosing a model for explainability",
+          "text": "The sample report chose gradient-boosted trees (XGBoost) over a deep neural network so each feature's contribution could be shown to loan officers, applicants or regulators.",
+          "code": "",
+          "source": "Sample AI Engineering Report"
+        },
+        {
+          "kind": "key fact",
+          "term": "A good decline letter",
+          "text": "States that AI was used and a human reviewed the decision, gives the main reasons in plain language, explains how to ask for human review or contest, names who to contact, and avoids jargon.",
+          "code": "",
+          "source": "Accountability and Transparency in AI"
+        },
+        {
+          "kind": "key fact",
+          "term": "Rubber-stamp numbers",
+          "text": "Reviews averaging 40 seconds with 97% of AI declines confirmed unchanged point to automation bias, not genuine human-in-the-loop oversight.",
+          "code": "",
+          "source": "Accountability and Transparency in AI"
+        },
+        {
+          "kind": "key fact",
+          "term": "COMPAS: advisory only",
+          "text": "In State v. Loomis (2016) courts allowed the COMPAS risk tool only as advisory, not determinative.",
+          "code": "",
+          "source": "AI Law and Ethics Module"
+        },
+        {
+          "kind": "key fact",
+          "term": "Documentation supports accountability",
+          "text": "Documented procedures can be reviewed and audited, and every document should have an owner who keeps it current.",
+          "code": "",
+          "source": "Technical Writing Handout"
+        },
+        {
+          "kind": "compare",
+          "term": "Accountability vs transparency",
+          "text": "Accountability asks 'Who must answer when the AI causes harm?' Transparency asks 'What were people told, and could they understand it?'",
+          "code": "",
+          "source": "Accountability and Transparency in AI"
+        },
+        {
+          "kind": "compare",
+          "term": "Transparency vs explainability",
+          "text": "Transparency is openness about the system overall (that AI is used, its purpose, data, logic). Explainability is the reason for ONE specific decision (which factors drove this loan refusal).",
+          "code": "",
+          "source": "AI Law and Ethics Module"
+        },
+        {
+          "kind": "compare",
+          "term": "Ethical responsibility vs legal liability",
+          "text": "These often differ: a junior employee may carry real ethical responsibility but little legal liability, which usually sits with the organisation.",
+          "code": "",
+          "source": "Accountability and Transparency in AI"
+        },
+        {
+          "kind": "compare",
+          "term": "In vs on vs in command",
+          "text": "In-the-loop: human approves BEFORE it takes effect. On-the-loop: AI acts, human monitors and can step in. In-command: human can override or switch off the whole system.",
+          "code": "",
+          "source": "AI Law and Ethics Module"
+        },
+        {
+          "kind": "watch out",
+          "term": "'The algorithm decided' is not an answer",
+          "text": "Humans chose to build, buy and deploy the system. 'The vendor built it' or 'the AI did it' must never end the accountability conversation.",
+          "code": "",
+          "source": "AI Law and Ethics Module"
+        },
+        {
+          "kind": "watch out",
+          "term": "Oversight in name only",
+          "text": "A human-in-the-loop step that is not genuinely exercised gives the appearance of oversight without the substance (automation bias).",
+          "code": "",
+          "source": "AI Law and Ethics Module"
+        },
+        {
+          "kind": "watch out",
+          "term": "'Too complex to explain'",
+          "text": "Not an acceptable final answer for a high-stakes decision.",
+          "code": "",
+          "source": "AI Law and Ethics Module"
+        },
+        {
+          "kind": "watch out",
+          "term": "Hidden automated decisions",
+          "text": "Do not hide automated decision-making behind a generic 'processing' notice, or claim decisions are '100% objective' with 'no human bias'.",
+          "code": "",
+          "source": "AI Law and Ethics Module"
+        },
+        {
+          "kind": "watch out",
+          "term": "Passive voice hides responsibility",
+          "text": "In technical writing, passive voice can hide who is responsible; use active voice.",
+          "code": "",
+          "source": "Technical Writing Handout"
+        },
+        {
+          "kind": "watch out",
+          "term": "Over-relying on one human monitor",
+          "text": "The 2018 Uber self-driving fatality showed a single, inattentive safety operator is weak oversight; responsibility was shared with the classification failure.",
+          "code": "",
+          "source": "AI Law and Ethics Module"
+        }
+      ]
+    },
+    {
+      "topicId": "responsible",
+      "points": [
+        {
+          "kind": "definition",
+          "term": "STOP-CHECK-THINK-TEST-DECIDE-MONITOR",
+          "text": "The course's ethical decision framework. STOP: what are we about to do? CHECK: which laws, policies, rules apply? THINK: who benefits, who is harmed?",
+          "code": "",
+          "source": "AI Law and Ethics Module"
+        },
+        {
+          "kind": "definition",
+          "term": "TEST, DECIDE, MONITOR",
+          "text": "TEST: does it work fairly, safely, reliably, incl. per subgroup? DECIDE: is deployment justified, with what safeguards? MONITOR: what happens after deployment, with a named owner?",
+          "code": "",
+          "source": "AI Law and Ethics Module"
+        },
+        {
+          "kind": "definition",
+          "term": "Responsible AI Impact Assessment",
+          "text": "Evaluates one real AI system: purpose, stakeholders, data, ethical risks, legal issues, bias, privacy, security, human oversight, accountability, harms, mitigation and recommendations. Mirrors the engineering report structure.",
+          "code": "",
+          "source": "AI Law and Ethics Module"
+        },
+        {
+          "kind": "definition",
+          "term": "Risk assessment table",
+          "text": "Lists each risk with its Likelihood, Impact and Mitigation.",
+          "code": "",
+          "source": "AI Law and Ethics Student Workbook"
+        },
+        {
+          "kind": "definition",
+          "term": "Technical writing",
+          "text": "Explaining a process, product or system clearly enough that a reader can understand or use it without asking follow-up questions.",
+          "code": "",
+          "source": "Technical Writing Handout"
+        },
+        {
+          "kind": "formula",
+          "term": "Risk level",
+          "text": "Risk = Likelihood x Impact. High-likelihood, high-impact risks are treated first.",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "key fact",
+          "term": "Report sections in order",
+          "text": "1 Executive Summary, 2 Introduction, 3 System Overview, 4 Data Description, 5 Methodology, 6 Results, 7 Bias/Fairness/Ethics, 8 Discussion, 9 Limitations, 10 Conclusions, 11 Recommendations, 12 References, 13 Appendices.",
+          "code": "",
+          "source": "AI Engineering Report Template"
+        },
+        {
+          "kind": "key fact",
+          "term": "Executive Summary",
+          "text": "The most-read part, often the only part a senior manager reads. Stands alone: problem, what was done, what was found, recommendation. Written LAST although it appears first.",
+          "code": "",
+          "source": "AI Engineering Report Template"
+        },
+        {
+          "kind": "key fact",
+          "term": "Introduction",
+          "text": "Purpose (what question the report answers and what decision it supports), Scope (what it covers and deliberately does not) and Background.",
+          "code": "",
+          "source": "AI Engineering Report Template"
+        },
+        {
+          "kind": "key fact",
+          "term": "System Overview",
+          "text": "Plain-language picture of what the system does and where it fits in the business process, including where a human stays involved. Often the only section non-technical readers read.",
+          "code": "",
+          "source": "AI Engineering Report Template"
+        },
+        {
+          "kind": "key fact",
+          "term": "Data Description",
+          "text": "AI-specific section: data sources, features used and data preparation (cleaning, anonymising, privacy steps). Where readers look for root causes of problems in Results and Bias sections.",
+          "code": "",
+          "source": "AI Engineering Report Template"
+        },
+        {
+          "kind": "key fact",
+          "term": "Methodology",
+          "text": "Model architecture, training process and evaluation approach, detailed enough for an expert to assess and in principle repeat. Makes the report verifiable rather than just a claim.",
+          "code": "",
+          "source": "AI Engineering Report Template"
+        },
+        {
+          "kind": "key fact",
+          "term": "Results",
+          "text": "Report findings with actual numbers, compared to a baseline and broken down by subgroup. Results are reported, NOT interpreted.",
+          "code": "",
+          "source": "AI Engineering Report Template"
+        },
+        {
+          "kind": "key fact",
+          "term": "Bias, Fairness and Ethics section",
+          "text": "Separates a modern AI report from a traditional one: did subgroup results show disparities, what caused them, and which fairness metrics (equal accuracy, equal false-positive rate, equal opportunity) were met.",
+          "code": "",
+          "source": "AI Engineering Report Template"
+        },
+        {
+          "kind": "key fact",
+          "term": "Discussion",
+          "text": "Interprets the numbers and fairness findings in plain language and answers 'so what?', comparing with expectations, prior versions or benchmarks.",
+          "code": "",
+          "source": "AI Engineering Report Template"
+        },
+        {
+          "kind": "key fact",
+          "term": "Limitations",
+          "text": "Every report has them; list at least 3-4. A report with no stated limitations should make a careful reader MORE suspicious.",
+          "code": "",
+          "source": "AI Engineering Report Template"
+        },
+        {
+          "kind": "key fact",
+          "term": "Conclusions",
+          "text": "Answer the exact question posed in the Purpose (2.1), directly and without hedging.",
+          "code": "",
+          "source": "AI Engineering Report Template"
+        },
+        {
+          "kind": "key fact",
+          "term": "Recommendations",
+          "text": "Turn the report into a decision tool. Each must be specific, with an owner (a role, not a person's name) and a target date.",
+          "code": "",
+          "source": "AI Engineering Report Template"
+        },
+        {
+          "kind": "key fact",
+          "term": "References and Appendices",
+          "text": "References make claims traceable; auditors often check them first. Appendices hold raw tables, code, logs, glossary, model card; nothing there should be required to understand the conclusions.",
+          "code": "",
+          "source": "AI Engineering Report Template"
+        },
+        {
+          "kind": "key fact",
+          "term": "Sound training process",
+          "text": "The sample split 41,200 labelled records 70/15/15 into train/validation/test, tuned only on validation, and did not touch the test set until final evaluation.",
+          "code": "",
+          "source": "Sample AI Engineering Report"
+        },
+        {
+          "kind": "key fact",
+          "term": "Conditional deployment",
+          "text": "The sample report recommended a limited single-region pilot, removing postal-code indicators, equal-opportunity testing, a 3-month fairness re-audit, and human review of all Declines.",
+          "code": "",
+          "source": "Sample AI Engineering Report"
+        },
+        {
+          "kind": "key fact",
+          "term": "Ethics board verdicts",
+          "text": "Deploy immediately, modify first, or investigate further. The reasoning is what is assessed.",
+          "code": "",
+          "source": "AI Law and Ethics Module"
+        },
+        {
+          "kind": "key fact",
+          "term": "Responsible AI DOs",
+          "text": "Test before deployment, check training data for bias, protect personal data, document decisions, keep human oversight, explain limits honestly, monitor after deployment, report problems promptly, design for accessibility.",
+          "code": "",
+          "source": "AI Law and Ethics Module"
+        },
+        {
+          "kind": "key fact",
+          "term": "Advantages of responsible AI",
+          "text": "More trust, fewer harmful outcomes, less discrimination, better data protection and quality, protection from legal and reputational risk, and problems found before deployment rather than after.",
+          "code": "",
+          "source": "AI Law and Ethics Module"
+        },
+        {
+          "kind": "key fact",
+          "term": "Challenges of responsible AI",
+          "text": "Extra time, compliance cost, specialist staff, more documentation, slower deployment, hard-to-explain models, privacy vs data needs, disagreement on 'fairness', regulatory uncertainty and differing laws.",
+          "code": "",
+          "source": "AI Law and Ethics Module"
+        },
+        {
+          "kind": "key fact",
+          "term": "Technical writing blueprint",
+          "text": "Plan (purpose and audience) -> Research (verify with an expert) -> Draft -> Review and test -> Revise -> Publish and maintain (assign an owner).",
+          "code": "",
+          "source": "Technical Writing Handout"
+        },
+        {
+          "kind": "key fact",
+          "term": "Technical writing do's",
+          "text": "Know your audience, plain direct language, numbered steps, define acronyms on first use, consistent terms, one instruction per sentence, test on someone unfamiliar.",
+          "code": "",
+          "source": "Technical Writing Handout"
+        },
+        {
+          "kind": "compare",
+          "term": "Results vs Discussion",
+          "text": "Results state what was found (numbers, tables). Discussion interprets what it means. Mixing them is the 2nd most common weakness in early-career reports.",
+          "code": "",
+          "source": "AI Engineering Report Template"
+        },
+        {
+          "kind": "compare",
+          "term": "Common report weaknesses",
+          "text": "No. 1: vague methodology ('we trained a model and tested it'). No. 2: mixing results with interpretation.",
+          "code": "",
+          "source": "Sample AI Engineering Report"
+        },
+        {
+          "kind": "compare",
+          "term": "Conclusions vs Recommendations",
+          "text": "Conclusions answer the Purpose question. Recommendations say what to do next, with an owner and target date.",
+          "code": "",
+          "source": "AI Engineering Report Template"
+        },
+        {
+          "kind": "watch out",
+          "term": "Responsible AI is not a guarantee",
+          "text": "It manages and reduces risk; it does not guarantee a system will never fail.",
+          "code": "",
+          "source": "AI Law and Ethics Module"
+        },
+        {
+          "kind": "watch out",
+          "term": "'Fix it in version 2'",
+          "text": "Launching on time with a known bias puts schedule before people. Act on known disparities before launch (delay, escalate or limit).",
+          "code": "",
+          "source": "Unit 3 - Bias, Fairness and Inclusion"
+        },
+        {
+          "kind": "watch out",
+          "term": "Responsible AI DON'Ts",
+          "text": "Do not assume AI is always correct, hide known limits, upload confidential data to unapproved tools, let AI make high-impact decisions without genuine oversight, or deploy without testing.",
+          "code": "",
+          "source": "AI Law and Ethics Module"
+        },
+        {
+          "kind": "watch out",
+          "term": "Lab results are not enough",
+          "text": "Test using realistic scenarios and edge cases, not just clean lab data, and keep monitoring after deployment.",
+          "code": "",
+          "source": "AI Law and Ethics Module"
+        },
+        {
+          "kind": "watch out",
+          "term": "Vague writing",
+          "text": "Avoid vague words ('soon', 'a lot', 'user friendly'), stale documents, and writing to impress instead of inform.",
+          "code": "",
+          "source": "Technical Writing Handout"
+        }
+      ]
+    }
+  ]
+}

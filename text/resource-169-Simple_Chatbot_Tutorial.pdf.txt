@@ -1,0 +1,638 @@
+                          HANDS-ON LAB
+
+
+
+
+                          Build a Simple
+                          Local AI Chatbot
+School                    Step-by-step with Python + LM Studio / Ollama +
+Amber National AI Lab     Qwen
+                          From your first prompt to a working conversation loop —
+Lecturer / Presenter
+                          while understanding what happens behind the code.
+Mr. Solomon Jones
+
+Course
+
+Associates Degree in
+Artificial Intelligence         YOU             →        PYTHON            →   LOCAL API   →   QWEN
+
+
+
+
+                          Amber National AI Lab • AI Engineering Foundations
+                                                                                                                         LAB ROADMAP
+
+
+
+                                                                                                                                      02
+What You Will Build
+
+By the end of this lab, you will have a chatbot running on your own computer.
+
+
+                  Connect Python                                            Prompt Qwen
+   01                                                                  02
+                  Send requests from a Python program to a local            Give the model instructions and receive
+                  AI server.                                                generated text.
+
+
+
+
+                  Create a Loop                                             Understand the Stack
+   03                                                                  04
+                  Keep the conversation running until the user              Know which part is Python, runtime, API, model
+                  types exit.                                               and hardware.
+
+
+
+
+Amber National AI Lab • Associates Degree in Artificial Intelligence                                            Learn • Build • Understand
+                                                                                                                                             BIG PICTURE
+
+
+
+                                                                                                                                                        03
+Before We Code: Know the Architecture
+
+
+        Student                                      Python                 Local API                LM Studio /                        Qwen
+      types a question              →              sends request       →   OpenAI-compatible   →       Ollama
+                                                                                                      runs inference     →       generates response
+
+
+
+
+               KEY IDEA             The Python package is the messenger. The local runtime is the server.
+                                    Qwen is the model that generates the response.
+                                    The same application pattern can work with LM Studio or Ollama by changing the local endpoint and
+                                    model name.
+
+
+
+
+Amber National AI Lab • Associates Degree in Artificial Intelligence                                                              Learn • Build • Understand
+                                                                                                                   SETUP
+
+
+
+                                                                                                                       04
+Step 1 — Prepare Your Computer
+
+  • Python 3 installed and available from the
+  terminal.                                                            Recommended beginner workflow
+  • LM Studio OR Ollama installed and running.
+                                                                        1. Download runtime
+  • A small Qwen model downloaded that fits your
+  RAM.                                                                  2. Download Qwen model
+
+  • Internet is needed for downloads; inference can
+                                                                        3. Start local server
+  run locally afterward.
+                                                                        4. Test model in chat
+
+
+                                                                        5. Connect Python
+
+
+
+
+Amber National AI Lab • Associates Degree in Artificial Intelligence                             Learn • Build • Understand
+                                                                                                          LM STUDIO OR OLLAMA
+
+
+
+                                                                                                                                05
+Step 2 — Choose Your Local Runtime
+
+
+         LM Studio                                                     Ollama
+         GUI-first. Great for beginners because you                    CLI/API-first. Great for seeing how the same
+         can see models, server state and settings.                    application can use another runtime.
+
+
+
+         Local API endpoint                                            Local API endpoint
+
+
+             http://localhost:1234/v1                                     http://localhost:11434/v1
+
+
+
+
+                     For the class lab, standardize on one runtime so everyone can troubleshoot together.
+
+
+
+Amber National AI Lab • Associates Degree in Artificial Intelligence                                      Learn • Build • Understand
+                                                                                                                                                MODEL
+
+
+
+                                                                                                                                                     06
+Step 3 — Download and Load Qwen
+
+
+       What are you                                                    In your runtime
+       downloading?
+       A packaged set of model                                         • Search for/download a Qwen instruct model appropriate for
+       weights + configuration that                                    your hardware.
+       your runtime can load for                                       • Load/start the model.
+       inference.
+                                                                       • Copy the exact model identifier shown by the runtime.
+       Qwen = model family                                             • Test one question before connecting Python.
+       Q4_K_M = quantization variant
+       LM Studio/Ollama = runtime
+                                                                       Do not guess the model name in Python — use the exact
+                                                                       identifier exposed by your runtime.
+
+
+
+
+Amber National AI Lab • Associates Degree in Artificial Intelligence                                                           Learn • Build • Understand
+                                                                                                                                         LOCAL API
+
+
+
+                                                                                                                                                  07
+Step 4 — Start the Local AI Server
+
+  Your chatbot needs an address where Python can send requests.
+
+
+
+        LM Studio                                                                           Ollama
+        Developer → Start Server                                                            Ollama service provides its local API
+
+
+             http://localhost:1234/v1                                                         http://localhost:11434/v1
+
+
+
+
+   localhost = this computer                                   /v1 = OpenAI-compatible API path used by our Python client
+
+
+
+
+Amber National AI Lab • Associates Degree in Artificial Intelligence                                                        Learn • Build • Understand
+                                                                                                                                         PYTHON
+
+
+
+                                                                                                                                                08
+Step 5 — Create Your Python Project
+
+   Create a folder such as:                                            Open a terminal in the folder and install the client
+                                                                       library:
+       local-ai-chatbot/
+       └── chatbot.py                                                    pip install openai
+
+
+
+
+        Importa            Installing the openai Python package does NOT mean the chatbot must use
+        nt:                OpenAI's cloud. We will point the client to our local server.
+
+
+
+
+Amber National AI Lab • Associates Degree in Artificial Intelligence                                                      Learn • Build • Understand
+                                                                                                                      FIRST CODE
+
+
+
+                                                                                                                                09
+Step 6 — Connect Python to the Local Server
+
+       LM Studio version
+                                                                       What each line means
+       from openai import OpenAI
+
+       client = OpenAI(                                                • OpenAI = client library
+           base_url="http://localhost:1234/v1",
+                                                                       • base_url = where requests go
+           api_key="lm-studio"
+       )                                                               • localhost = your computer
+                                                                       • api_key = placeholder for local use
+
+
+
+
+   Using Ollama? Change the base URL to http://localhost:11434/v1 and use a placeholder key such as ollama.
+
+
+
+
+Amber National AI Lab • Associates Degree in Artificial Intelligence                                      Learn • Build • Understand
+                                                                                                               REQUEST
+
+
+
+                                                                                                                      10
+Step 7 — Send Your First Prompt
+
+      response = client.chat.completions.create(
+          model="YOUR-MODEL-NAME",                                     Three things to notice
+          messages=[
+              {
+                  "role": "user",                                      • model: exact local model ID
+                  "content": "Explain a Python while loop."
+              }                                                        • messages: conversation sent
+          ]                                                            to AI
+      )
+                                                                       • content: your actual prompt
+      print(response.choices[0].message.content)
+
+
+
+
+                                                                       Run it.
+                                                                       If you receive generated text,
+                                                                       Python → runtime → Qwen is
+                                                                       working.
+
+
+
+
+Amber National AI Lab • Associates Degree in Artificial Intelligence                            Learn • Build • Understand
+                                                                                                                               UNDER THE HOOD
+
+
+
+                                                                                                                                                11
+What Happened When You Pressed Enter?
+
+
+      Prompt                →             Tokenize               →     Inference   →   Generate Tokens   →   Decode   →         Response
+
+
+
+
+                            Convenience hides complexity — but the complexity still exists.
+                     Your runtime handled tokenization, model loading and inference so your Python code could stay simple.
+
+
+
+
+Amber National AI Lab • Associates Degree in Artificial Intelligence                                                      Learn • Build • Understand
+                                                                                                             INPUT
+
+
+
+                                                                                                                 12
+Step 8 — Let the User Type a Question
+
+       question = input("You: ")
+                                                                       Now the program is
+       response = client.chat.completions.create(
+           model="YOUR-MODEL-NAME",                                    interactive.
+           messages=[
+               {"role": "user", "content": question}                   input()   collects the
+           ]                                                                     student's
+       )
+                                                                                 question.
+       answer = response.choices[0].message.content                    print()   displays the
+       print("\nAI:", answer)                                                    model's answer.
+
+
+
+
+Amber National AI Lab • Associates Degree in Artificial Intelligence                       Learn • Build • Understand
+                                                                                                                   LOOP
+
+
+
+                                                                                                                      13
+Step 9 — Keep the Chatbot Running
+
+      while True:
+          question = input("You: ")                                    Python you already know
+              if question.lower() == "exit":
+                  print("AI: Goodbye!")                                • while True → repeat
+                  break
+                                                                       • input() → ask
+              response = client.chat.completions.create(
+                  model="YOUR-MODEL-NAME",
+                                                                       • if → check condition
+                  messages=[                                           • break → stop loop
+                      {"role": "user", "content": question}
+                  ]                                                    • print() → display
+              )
+
+              answer = response.choices[0].message.content
+              print("\nAI:", answer)
+              print()
+                                                                       AI engineering is being built
+                                                                       on ordinary Python
+                                                                       fundamentals.
+
+
+
+
+Amber National AI Lab • Associates Degree in Artificial Intelligence                            Learn • Build • Understand
+                                                                                            WORKING VERSION
+
+
+
+                                                                                                              14
+Step 10 — Your Complete Chatbot 1.0
+      from openai import OpenAI
+                                                                       Success checklist
+      client = OpenAI(
+          base_url="http://localhost:1234/v1",
+          api_key="lm-studio"                                          • Runtime running
+      )
+                                                                       • Qwen loaded
+      print("=== MY LOCAL AI CHATBOT ===")                             • Correct base URL
+      print("Type 'exit' to quit.\n")
+                                                                       • Exact model name
+      while True:
+          question = input("You: ")                                    • openai installed
+                                                                       • Questions answered
+             if question.lower() == "exit":
+                 print("AI: Goodbye!")                                 • exit stops program
+                 break
+
+             response = client.chat.completions.create(
+                 model="YOUR-MODEL-NAME",
+                 messages=[{"role": "user", "content": question}]
+             )
+
+             answer = response.choices[0].message.content
+             print("\nAI:", answer)
+             print()
+Amber National AI Lab • Associates Degree in Artificial Intelligence                    Learn • Build • Understand
+                                                                                                       SYSTEM PROMPT
+
+
+
+                                                                                                                      15
+Step 11 — Give the Chatbot a Role
+
+       messages=[
+           {                                                           Why this matters
+               "role": "system",
+               "content": (
+                   "You are a patient AI tutor. "                      The system message establishes
+                   "Explain concepts using simple language "           behavior and boundaries for the
+                   "and short examples."
+               )                                                       conversation.
+           },
+           {
+               "role": "user",
+               "content": question
+                                                                       Same         Different
+           }                                                           model.       instructions.
+       ]                                                               Different experience.
+
+
+
+
+Amber National AI Lab • Associates Degree in Artificial Intelligence                            Learn • Build • Understand
+                                                                                                      CHAT HISTORY
+
+
+
+                                                                                                                   16
+Upgrade — Give the Chatbot Conversation Memory
+      messages = [
+          {                                                            What changed?
+              "role": "system",
+              "content": "You are a helpful AI tutor."
+          }                                                            Instead of sending only the
+      ]                                                                newest question, Python
+                                                                       keeps a list of earlier user
+      while True:
+          question = input("You: ")                                    and assistant messages.
+
+             if question.lower() == "exit":
+                 break
+                                                                       That history becomes
+             messages.append(                                          part of the model's
+                 {"role": "user", "content": question}                 context.
+             )
+
+             response = client.chat.completions.create(                More history → more
+                 model="YOUR-MODEL-NAME",                              context tokens → more
+                 messages=messages                                     work.
+             )
+
+             answer = response.choices[0].message.content
+             messages.append(
+                 {"role": "assistant", "content": answer}
+             )
+Amber National AI Lab • Associates Degree in Artificial Intelligence                         Learn • Build • Understand
+                                                                                                            APPLICATION
+
+
+
+                                                                                                                        17
+Turn It Into an AI Study Buddy
+
+       system_prompt = '''
+       You are an AI Study Buddy.                                      Same chatbot engine.
+       Ask one question at a time.
+       Wait for the student's answer.                                  New purpose.
+       Tell them whether the answer is correct.
+       If wrong, explain the mistake simply.
+       Then ask the next question.                                     You have moved from a general
+                                                                       chatbot to a task-specific AI
+       Topics:
+       - Python variables                                              application simply by changing
+       - if / elif / else                                              its instructions.
+       - for loops
+       - while loops
+       - range()
+       '''                                                             Prompting is part of application
+                                                                       design.
+
+
+
+
+Amber National AI Lab • Associates Degree in Artificial Intelligence                              Learn • Build • Understand
+                                                                                                               ARCHITECTURE LESSON
+
+
+
+                                                                                                                                      18
+Same Python Pattern. Different Runtime.
+
+       LM Studio                                                            Ollama
+
+       client = OpenAI(                                                     client = OpenAI(
+           base_url="http://localhost:1234/v1",                                 base_url="http://localhost:11434/v1",
+           api_key="lm-studio"                                                  api_key="ollama"
+       )                                                                    )
+
+
+
+
+                          The application talks to an interface. The runtime behind that interface
+                                                                   can change.
+                                    This is why API compatibility and abstraction matter in software engineering.
+
+
+
+
+Amber National AI Lab • Associates Degree in Artificial Intelligence                                            Learn • Build • Understand
+                                                                                                                                                  DEBUGGING
+
+
+
+                                                                                                                                                             19
+Troubleshooting: If It Does Not Work
+      SYMPTOM                                LIKELY CAUSE                                       WHAT TO CHECK
+
+
+                                             Local server is not running or the URL is wrong.   Start the server; verify port and /v1 path.
+      Connection
+      refused
+
+
+                                             Python model name does not match runtime.          Copy the exact model identifier.
+      Model not found
+
+
+
+                                             Model too large, CPU-only, long prompt/context.    Use smaller quantization/model; reduce context;
+      Slow response                                                                             offload to GPU.
+
+
+
+                                             Model/context exceeds available RAM/VRAM.          Use a smaller model or quantization; reduce
+      Out of memory                                                                             context.
+
+
+
+
+Amber National AI Lab • Associates Degree in Artificial Intelligence                                                                   Learn • Build • Understand
+                                                                                                                                                RESPONSIBLE ENGINEERING
+
+
+
+                                                                                                                                                                          20
+Good Habits From Day One
+
+          Keep it local when privacy                                   Local inference can keep prompts on your device, but your overall app still needs
+                                                                       secure design.
+          matters
+
+
+
+          Do not hard-code real secrets                                Our local placeholder key is fine for this lab; production credentials belong in
+                                                                       environment variables.
+
+
+
+
+          Control what the model can do                                A chatbot that only generates text is safer than one with unrestricted file/system
+                                                                       access.
+
+
+
+
+          Verify important answers                                     Generative AI can be confidently wrong. Students and developers remain
+                                                                       responsible for validation.
+
+
+
+
+Amber National AI Lab • Associates Degree in Artificial Intelligence                                                                                Learn • Build • Understand
+                                                                                                                 PAUSE & DISCUSS
+
+
+
+                                                                                                                                 21
+Knowledge Check
+
+                What is the AI model in our chatbot?                       What job does LM Studio or Ollama
+       1                                                               2   perform?
+
+
+
+
+                Why does installing the openai package not                 What does localhost mean?
+       3        force us to use OpenAI's cloud?
+                                                                       4
+
+
+
+                What does the while loop add to our                        Why does conversation memory increase
+       5        chatbot?
+                                                                       6   context?
+
+
+
+
+Amber National AI Lab • Associates Degree in Artificial Intelligence                                       Learn • Build • Understand
+                                                                                                                                      RECAP
+
+
+
+                                                                                                                                          22
+Your Chatbot: The Complete System Map
+
+
+     YOU                               PYTHON                          API           RUNTIME          QWEN              RESPONSE
+                          →                                    →                 →                →             →
+     prompt                               app logic                    request        inference       weights             tokens → text
+
+
+
+
+                                                              You did not just build a chatbot.
+                      You connected application logic, an API, an inference runtime, a local model and your computer's
+                                                   hardware into one working AI system.
+
+
+
+
+Amber National AI Lab • Associates Degree in Artificial Intelligence                                                Learn • Build • Understand
+                                                                                                                    VERSION ROADMAP
+
+
+
+                                                                                                                                       23
+Where Do We Go Next?
+
+
+              1.0                                         2.0                   3.0                4.0                  5.0
+
+
+
+         Simple                                  Structured                  Adaptive          RAG Study         AI + Tools
+        Chatbot                     →                AI                →   Study Buddy     →     Buddy       →
+
+       Conversation                                JSON results             Personalized       Your course         Files, APIs,
+                                                                             questions         documents           databases
+
+
+
+
+             Each version keeps the same foundation and adds one new AI engineering concept.
+
+
+
+
+Amber National AI Lab • Associates Degree in Artificial Intelligence                                             Learn • Build • Understand
+                                              Your challenge
+ LAB COMPLETE
+
+
+                                              Change the system prompt and
+
+From AI User
+                                              transform the same chatbot into:
+
+
+to AI Builder
+                                              • a Python tutor
+                                              • an AI revision coach
+                                              • a quiz master
+You now understand the path from a typed      • a Discrete Maths helper
+question to local model inference — and you
+have the Python code to make it happen.
+
+                                              Build it. Test it. Explain how it works.
+

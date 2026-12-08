@@ -1,0 +1,2593 @@
+UNIT 1
+
+1.1 Welcome and Course Framing
+
+Artificial Intelligence (AI) has become one of the most influential
+technologies in modern Computer Science. It is used in smartphones,
+search engines, healthcare, banking, education, manufacturing,
+transportation, entertainment, cybersecurity, and many other areas.
+
+Students may already be using AI several times a day without explicitly
+recognising it. When a smartphone unlocks using facial recognition, a
+video platform recommends a particular video, an online store suggests a
+product, or a chatbot generates an answer, AI may be operating behind
+the application.
+
+The purpose of this unit is to establish the fundamental concepts of
+Artificial Intelligence before studying more advanced topics such as
+Machine Learning, Deep Learning, Natural Language Processing, Computer
+Vision, Generative AI, and Intelligent Agents.
+
+1.0 Unit Overview
+
+Artificial Intelligence (AI) is one of the most important areas of
+modern Computer Science. In recent years, AI has moved from research
+laboratories into everyday applications. Students encounter AI when
+using smartphones, search engines, social media, online shopping
+platforms, digital banking, navigation applications, recommendation
+systems, healthcare applications and Generative AI tools.
+
+Artificial Intelligence is not a single algorithm or software package.
+It is a broad field involving computer science, mathematics, statistics,
+data science, engineering, cognitive science and other disciplines.
+
+The fundamental objective of AI is to develop computational systems that
+can perform tasks associated with human intelligence, such as:
+
+-   Learning
+
+-   Reasoning
+
+-   Problem solving
+
+-   Perception
+
+-   Language understanding
+
+-   Prediction
+
+-   Decision making
+
+-   Planning
+
+-   Content generation
+
+Before studying advanced AI techniques, students need to understand what
+AI means, how AI developed historically, how it differs from human
+intelligence, where it is used, and what its limitations are.
+
+1.1 Learning Objectives
+
+After completing this unit, students should be able to:
+
+1.  Define Artificial Intelligence.
+
+2.  Explain the meaning of intelligence in the context of computing.
+
+3.  Describe the characteristics of AI.
+
+4.  Explain the scope and major branches of AI.
+
+5.  Explain the relationship between AI, Machine Learning and Deep
+    Learning.
+
+6.  Describe the historical development of AI.
+
+7.  Explain the contribution of Alan Turing.
+
+8.  Explain the Turing Test.
+
+9.  Explain the importance of the Dartmouth Conference.
+
+10. Describe symbolic AI and expert systems.
+
+11. Explain the concept of AI winters.
+
+12. Explain the transition from rule-based AI to Machine Learning.
+
+13. Explain the emergence of Deep Learning.
+
+14. Explain Generative AI.
+
+15. Compare AI with human intelligence.
+
+16. Distinguish Narrow AI from Artificial General Intelligence.
+
+17. Distinguish AI from traditional programming.
+
+18. Distinguish AI from automation.
+
+19. Identify real-world applications of AI.
+
+20. Discuss the advantages, limitations and ethical challenges of AI.
+
+1.2 Introduction to Artificial Intelligence
+
+Imagine a computer that can recognise your face.
+
+You look at your smartphone.
+
+The camera captures your face.
+
+The system analyses the image.
+
+It compares the detected facial characteristics with a previously
+enrolled representation.
+
+If the system determines that the face matches, the phone is unlocked.
+
+The computer has performed a task that traditionally required human
+visual intelligence: recognising a person from their face.
+
+Now consider another example.
+
+You search for:
+
+“Best restaurants near me”
+
+A search system does not simply look for the exact words. Modern search
+systems can analyse the meaning of the query, location, previous
+interactions and other contextual information to provide relevant
+results.
+
+These examples illustrate the basic idea behind Artificial Intelligence.
+
+Artificial Intelligence attempts to enable machines and software systems
+to perform tasks that require intelligent behaviour.
+
+1.3 Meaning of Artificial Intelligence
+
+The term Artificial Intelligence consists of two words.
+
+Artificial
+
+Artificial means something that is created or produced by humans rather
+than occurring naturally.
+
+Intelligence
+
+Intelligence refers to the ability to:
+
+-   Learn
+
+-   Understand
+
+-   Reason
+
+-   Solve problems
+
+-   Adapt
+
+-   Make decisions
+
+-   Use knowledge
+
+Therefore:
+
+Artificial Intelligence is the field of Computer Science concerned with
+developing systems that can perform tasks associated with human
+intelligence.
+
+Figure 1.1: Basic Concept of Artificial Intelligence
+
+[]
+
+[]
+
+[]
+
+[]
+
+Figure 1.1. Basic conceptual representation of an Artificial
+Intelligence system.
+
+A simplified AI process can be represented as:
+
+Input/Data
+
+↓
+
+Processing and Analysis
+
+↓
+
+AI Model / Reasoning
+
+↓
+
+Prediction / Decision
+
+↓
+
+Output / Action
+
+Example 1: Face Recognition
+
+Input: Photograph of a person
+
+↓
+
+AI processing: Analyse facial characteristics
+
+↓
+
+Model: Compare learned patterns
+
+↓
+
+Output: “Person recognised”
+
+Example 2: Spam Detection
+
+Input: Email
+
+↓
+
+AI processing: Analyse words, sender information and patterns
+
+↓
+
+Model: Classify the email
+
+↓
+
+Output: Spam / Not Spam
+
+Example 3: Medical Diagnosis
+
+Input: Patient symptoms, test results and medical images
+
+↓
+
+AI model: Analyse patterns
+
+↓
+
+Output: Possible diagnosis
+
+Exam Point
+
+Artificial Intelligence is a branch of Computer Science that develops
+computational systems capable of performing tasks that normally require
+human intelligence.
+
+1.4 What Does “Intelligence” Mean in AI?
+
+Human intelligence is a broad concept.
+
+A human being can:
+
+-   Learn from experience.
+
+-   Recognise objects.
+
+-   Understand language.
+
+-   Remember information.
+
+-   Solve unfamiliar problems.
+
+-   Understand social situations.
+
+-   Make decisions.
+
+-   Adapt to changing circumstances.
+
+-   Use common sense.
+
+-   Learn from relatively few examples.
+
+AI researchers attempt to reproduce some of these capabilities
+computationally.
+
+However, this does not mean that an AI system is a human brain inside a
+computer.
+
+AI systems usually perform specific computational tasks using:
+
+-   Algorithms
+
+-   Data
+
+-   Mathematical models
+
+-   Knowledge
+
+-   Computational resources
+
+Example
+
+A child may see only a few pictures of a dog and later recognise a dog
+in a completely different environment.
+
+An image classification model may require thousands or millions of
+training examples to learn similar visual patterns.
+
+This demonstrates an important difference between human and machine
+learning.
+
+Remember
+
+AI imitates or reproduces selected aspects of intelligent behaviour; it
+does not necessarily reproduce the complete nature of human
+intelligence.
+
+1.5 Why Do We Need Artificial Intelligence?
+
+Modern society generates enormous amounts of data.
+
+Examples include:
+
+-   Social media posts
+
+-   Medical records
+
+-   Banking transactions
+
+-   Industrial sensor readings
+
+-   Satellite images
+
+-   CCTV footage
+
+-   Online purchases
+
+-   Search queries
+
+-   Educational records
+
+Humans cannot manually examine all this information efficiently.
+
+AI can assist by processing large datasets and identifying useful
+patterns.
+
+Example: Banking
+
+Suppose a bank processes 10 million transactions per day.
+
+A human employee cannot manually examine every transaction.
+
+An AI system can analyse:
+
+-   Transaction amount
+
+-   Transaction location
+
+-   Time
+
+-   Previous transaction behaviour
+
+-   Device information
+
+-   Frequency of transactions
+
+The system may identify unusual behaviour and flag a transaction for
+further investigation.
+
+Example: Manufacturing
+
+A factory machine may produce thousands of sensor readings every minute.
+
+AI can analyse these readings and identify abnormal patterns before a
+major failure occurs.
+
+Example: Healthcare
+
+An AI model can analyse thousands of medical images to identify patterns
+associated with a disease.
+
+Therefore, AI is particularly valuable when:
+
+The amount, speed or complexity of information exceeds what humans can
+efficiently process manually.
+
+1.6 Characteristics of Artificial Intelligence
+
+Artificial Intelligence systems may demonstrate several characteristics
+associated with intelligent behaviour.
+
+1.6.1 Learning
+
+Learning is the ability to improve performance using information or
+experience.
+
+In Machine Learning, a model learns patterns from training data.
+
+Example
+
+Suppose we want to develop a system that identifies whether an email is
+spam.
+
+We provide the system with many examples:
+
+  -----------------------------------------------------------------------
+  Email                                                  Label
+  ------------------------------------------------------ ----------------
+  “Congratulations! You won a prize.”                    Spam
+
+  “Meeting scheduled for 10 AM.”                         Not Spam
+
+  “Claim your reward immediately.”                       Spam
+
+  “Assignment submission deadline.”                      Not Spam
+  -----------------------------------------------------------------------
+
+The learning algorithm identifies patterns associated with spam.
+
+When a new email arrives, the trained model predicts whether it is spam.
+
+Exam Point
+
+Machine Learning provides one of the major mechanisms through which
+modern AI systems learn patterns from data.
+
+1.6.2 Reasoning
+
+Reasoning involves using available information to reach a conclusion.
+
+Example
+
+Suppose:
+
+-   Machine temperature is increasing.
+
+-   Vibration level is increasing.
+
+-   Motor current is abnormal.
+
+An AI-based maintenance system may reason that:
+
+“The machine may be developing a mechanical fault.”
+
+The system combines several pieces of information to produce a
+conclusion.
+
+1.6.3 Problem Solving
+
+AI can search for solutions to complex problems.
+
+Example: Route Planning
+
+Suppose a delivery vehicle must visit several locations.
+
+Possible routes may be:
+
+-   Route A
+
+-   Route B
+
+-   Route C
+
+-   Route D
+
+An intelligent system can evaluate factors such as:
+
+-   Distance
+
+-   Traffic
+
+-   Travel time
+
+-   Fuel consumption
+
+and select an appropriate route.
+
+Example: Chess
+
+A chess-playing system evaluates possible moves and predicts their
+consequences.
+
+1.6.4 Perception
+
+Perception refers to the ability to interpret information received from
+the environment.
+
+Sources may include:
+
+-   Cameras
+
+-   Microphones
+
+-   Sensors
+
+-   Radar
+
+-   LiDAR
+
+-   Medical imaging devices
+
+Example: Autonomous Vehicle
+
+A vehicle may use cameras to detect:
+
+-   Pedestrians
+
+-   Vehicles
+
+-   Traffic signs
+
+-   Road markings
+
+The AI system interprets this visual information to support driving
+decisions.
+
+1.6.5 Natural Language Understanding
+
+Humans communicate using language.
+
+AI systems can process:
+
+-   Text
+
+-   Speech
+
+-   Questions
+
+-   Commands
+
+-   Documents
+
+Examples
+
+-   Chatbots
+
+-   Translation systems
+
+-   Voice assistants
+
+-   Text summarisation
+
+-   Question-answering systems
+
+If a student asks:
+
+“Explain Machine Learning in simple terms.”
+
+An AI language system can analyse the sentence and generate a suitable
+response.
+
+1.6.6 Prediction
+
+Prediction involves estimating an unknown or future outcome.
+
+Example: Weather
+
+Historical weather information can be analysed to estimate future
+weather conditions.
+
+Example: Predictive Maintenance
+
+Sensor data can be analysed to estimate the probability of equipment
+failure.
+
+Example: Education
+
+Student performance data may be used to identify students who may
+require additional academic support.
+
+1.6.7 Decision Making
+
+AI can support decisions using available information.
+
+Example
+
+A fraud detection system may produce:
+
+Transaction Risk = High
+
+The bank can then decide whether additional verification is required.
+
+Important:
+
+AI can support decision-making, but the final decision may still require
+human judgement, especially in high-risk applications.
+
+1.7 Scope of Artificial Intelligence
+
+AI is a broad field consisting of many subfields.
+
+[]
+
+[]
+
+[][]
+
+Figure 1.2. Major areas that contribute to the field of Artificial
+Intelligence.
+
+Important areas include:
+
+1.  Machine Learning
+
+2.  Deep Learning
+
+3.  Natural Language Processing
+
+4.  Computer Vision
+
+5.  Robotics
+
+6.  Expert Systems
+
+7.  Reinforcement Learning
+
+8.  Knowledge Representation
+
+9.  Planning and Reasoning
+
+10. Generative AI
+
+1.8 Machine Learning
+
+Machine Learning (ML) is a major subfield of AI.
+
+Traditional software is generally programmed using explicit
+instructions.
+
+Machine Learning instead allows algorithms to learn patterns from
+examples.
+
+Traditional Programming
+
+Rules + Input → Output
+
+Machine Learning
+
+Training Data + Learning Algorithm → Model
+
+Then:
+
+New Input + Trained Model → Prediction
+
+Example: House Price Prediction
+
+Suppose we have historical information:
+
+  ------------------------------------------------------------------------
+  Area               Bedrooms            Location         Price
+  ------------------ ------------------- ---------------- ----------------
+  1000 sq.ft         2                   City A           ₹40 lakh
+
+  1500 sq.ft         3                   City A           ₹60 lakh
+
+  2000 sq.ft         4                   City A           ₹80 lakh
+  ------------------------------------------------------------------------
+
+A Machine Learning model can learn the relationship between house
+characteristics and price.
+
+For a new house, the model predicts its approximate price.
+
+Exam Point
+
+Machine Learning enables computers to learn patterns from data and use
+the learned patterns to make predictions or decisions.
+
+1.9 Deep Learning
+
+Deep Learning is a specialised area of Machine Learning.
+
+It uses artificial neural networks with multiple layers.
+
+Figure 1.3: AI–ML–DL Relationship
+
+[]
+
+[]
+
+[]
+
+[]
+
+Figure 1.3. Hierarchical relationship between Artificial Intelligence,
+Machine Learning and Deep Learning. / Figure 1.3. Relationship between
+Artificial Intelligence, Machine Learning and Deep Learning.
+
+The relationship is:
+
+AI → Machine Learning → Deep Learning
+
+Example: Face Recognition
+
+A deep learning model can learn visual patterns such as:
+
+-   Edges
+
+-   Shapes
+
+-   Facial structures
+
+-   Eye positions
+
+-   Nose and mouth characteristics
+
+and combine these patterns to recognise faces.
+
+Deep Learning has become particularly important in:
+
+-   Computer Vision
+
+-   Speech Recognition
+
+-   NLP
+
+-   Medical Imaging
+
+-   Autonomous Systems
+
+1.10 Natural Language Processing
+
+Natural Language Processing (NLP) focuses on interaction between
+computers and human language.
+
+Human languages include:
+
+-   English
+
+-   Tamil
+
+-   Hindi
+
+-   Malayalam
+
+-   Telugu
+
+-   French
+
+-   German
+
+-   Japanese
+
+-   and many others.
+
+Applications of NLP
+
+1. Machine Translation
+
+Tamil → English
+
+2. Sentiment Analysis
+
+A system can classify a review as:
+
+Positive / Negative / Neutral
+
+3. Chatbots
+
+A chatbot can answer user questions.
+
+4. Text Summarisation
+
+A long document can be converted into a shorter summary.
+
+5. Speech Recognition
+
+Spoken language can be converted into text.
+
+Example
+
+Input:
+
+“The product quality is excellent.”
+
+NLP-based sentiment analysis:
+
+Sentiment → Positive
+
+Exam Point
+
+NLP enables computers to process, analyse and generate human language.
+
+1.11 Computer Vision
+
+Computer Vision enables machines to analyse images and video.
+
+Example: Quality Inspection
+
+Consider a manufacturing factory producing metal components.
+
+A camera captures an image of every component.
+
+AI analyses the image and identifies:
+
+-   Scratches
+
+-   Cracks
+
+-   Surface defects
+
+-   Incorrect dimensions
+
+-   Missing components
+
+The system can classify the product as:
+
+Good / Defective
+
+Other applications
+
+-   Face recognition
+
+-   Medical imaging
+
+-   Object detection
+
+-   Autonomous driving
+
+-   Security systems
+
+-   Agricultural crop monitoring
+
+1.12 Robotics
+
+Robotics combines:
+
+-   Artificial Intelligence
+
+-   Mechanical engineering
+
+-   Electronics
+
+-   Sensors
+
+-   Control systems
+
+-   Computing
+
+A robot can sense its environment, process information and perform
+physical actions.
+
+Example: Industrial Robot
+
+A manufacturing robot may:
+
+1.  Detect an object.
+
+2.  Identify its position.
+
+3.  Calculate how to reach it.
+
+4.  Move its robotic arm.
+
+5.  Pick the object.
+
+6.  Place it in another location.
+
+AI can make robots more adaptive and intelligent.
+
+1.7 Artificial Intelligence in Everyday Life
+
+Students interact with AI regularly.
+
+Figure 1.4: AI Applications in Everyday Life
+
+[]
+
+[]
+
+[]
+
+6
+
+Figure 1.4. Examples of Artificial Intelligence applications encountered
+in everyday life.
+
+Search Engines
+
+AI can help understand search queries and rank relevant results.
+
+Recommendation Systems
+
+AI analyses user behaviour to recommend:
+
+-   Videos
+
+-   Movies
+
+-   Music
+
+-   Products
+
+-   News
+
+Smartphones
+
+AI is used in:
+
+-   Face unlock
+
+-   Camera enhancement
+
+-   Voice assistants
+
+-   Predictive text
+
+-   Photo organisation
+
+Banking
+
+AI can support:
+
+-   Fraud detection
+
+-   Risk assessment
+
+-   Transaction monitoring
+
+-   Customer support
+
+Healthcare
+
+AI applications include:
+
+-   Disease prediction
+
+-   Medical image analysis
+
+-   Patient monitoring
+
+-   Clinical decision support
+
+Transportation
+
+AI is used for:
+
+-   Traffic prediction
+
+-   Route optimisation
+
+-   Driver assistance
+
+-   Autonomous vehicles
+
+Education
+
+AI can support:
+
+-   Personalised learning
+
+-   Intelligent tutoring
+
+-   Automated assessment
+
+-   Student performance analysis
+
+Exam Point: AI is already integrated into many everyday applications,
+including search, recommendation, banking, healthcare, transportation
+and education.
+
+1.13 Reinforcement Learning
+
+Reinforcement Learning (RL) is a learning approach in which an agent
+interacts with an environment.
+
+The agent performs an action and receives:
+
+-   Reward, or
+
+-   Penalty
+
+The objective is to learn actions that maximise long-term reward.
+
+[]
+
+Figure 1.4: Reinforcement Learning Concept
+
+Figure 1.4. Basic interaction between an agent and its environment in
+reinforcement learning.
+
+Example: Robot Navigation
+
+A robot is placed in a building.
+
+If it moves toward the correct destination:
+
+Reward
+
+If it hits an obstacle:
+
+Penalty
+
+Over many interactions, the robot learns better navigation behaviour.
+
+1.14 Expert Systems
+
+Expert systems attempt to reproduce the decision-making knowledge of a
+human expert.
+
+Example: Medical Expert System
+
+Suppose a system contains rules:
+
+IF fever + cough + positive test
+THEN recommend medical evaluation for infection.
+
+The system uses its knowledge base and inference mechanism to derive a
+conclusion.
+
+[]
+
+Figure 1.5: Expert System Architecture
+
+[]
+
+Figure 1.5. Basic architecture of an expert system.
+
+Main components:
+
+Knowledge Base
+
+Contains domain-specific facts and rules.
+
+Inference Engine
+
+Applies rules to available facts.
+
+User Interface
+
+Allows users to communicate with the system.
+
+1.15 Generative AI
+
+Generative AI refers to AI systems that can generate new content.
+
+Examples include:
+
+-   Text generation
+
+-   Image generation
+
+-   Music generation
+
+-   Video generation
+
+-   Code generation
+
+Example
+
+Input:
+
+“Write a short explanation of Artificial Intelligence for first-year
+students.”
+
+Output:
+
+The AI generates an appropriate explanatory response.
+
+Example: Image Generation
+
+Input:
+
+“Generate an image showing an intelligent robot working in a smart
+factory.”
+
+Output:
+
+A newly generated image.
+
+[]
+
+Figure 1.6: Generative AI
+
+[]
+
+Figure 1.6. Generative AI can generate different forms of digital
+content from user inputs or prompts.
+
+Exam Point
+
+Generative AI focuses on producing new content rather than only
+classifying or predicting existing data.
+
+1.16 Relationship Between Different AI Areas
+
+Consider an autonomous vehicle.
+
+It may use:
+
+Computer Vision
+
+to identify vehicles and pedestrians.
+
+↓
+
+Machine Learning
+
+to identify patterns.
+
+↓
+
+Deep Learning
+
+to process complex sensor and image data.
+
+↓
+
+NLP
+
+to understand voice commands.
+
+↓
+
+Reinforcement Learning
+
+to learn suitable actions.
+
+↓
+
+Planning
+
+to select a route.
+
+This example demonstrates that a real-world AI system may combine
+several AI technologies.
+
+1.17 AI in Everyday Life
+
+AI has become part of ordinary daily activities.
+
+[]
+
+Figure 1.7: AI Around Us
+
+Figure 1.7. Examples of AI applications encountered in everyday life.
+
+Example 1: YouTube or Video Recommendations
+
+A video platform may analyse:
+
+-   Videos watched
+
+-   Watch duration
+
+-   Likes
+
+-   Searches
+
+-   Skipped videos
+
+The system uses these patterns to recommend videos.
+
+Important idea
+
+The recommendation is not necessarily random.
+
+It is based on a model of user behaviour.
+
+Example 2: Google Maps and Navigation
+
+Navigation applications can use information such as:
+
+-   Road network
+
+-   Historical traffic
+
+-   Current traffic
+
+-   Distance
+
+-   Estimated travel time
+
+AI-based techniques can help estimate traffic conditions and recommend
+routes.
+
+Example 3: Online Shopping
+
+An e-commerce platform may recommend:
+
+“Customers who purchased this product also purchased…”
+
+The recommendation system analyses patterns among users and products.
+
+Example 4: Smartphone Face Unlock
+
+A camera captures a user's face.
+
+The system extracts relevant characteristics and compares them with
+stored information.
+
+If the similarity is sufficiently high, access is granted.
+
+Example 5: Email Spam Detection
+
+An email system analyses characteristics of incoming messages.
+
+It may identify:
+
+-   Suspicious words
+
+-   Sender behaviour
+
+-   Links
+
+-   Message patterns
+
+and classify the message.
+
+Example 6: Banking Fraud Detection
+
+An AI system can analyse transaction behaviour.
+
+Suppose a customer normally performs transactions in one region.
+
+Suddenly:
+
+-   A large transaction occurs.
+
+-   It happens from an unusual location.
+
+-   Several transactions occur within a short period.
+
+The system may identify the behaviour as suspicious.
+
+Example 7: Healthcare
+
+AI can analyse medical images to support doctors.
+
+For example:
+
+X-ray → Image Processing → AI Model → Abnormality Prediction → Doctor
+Review
+
+AI is therefore used as a decision-support technology rather than
+automatically replacing medical professionals.
+
+Example 8: Education
+
+An intelligent learning platform can analyse student performance.
+
+Suppose a student repeatedly makes mistakes in:
+
+-   Probability
+
+-   Statistics
+
+The system can recommend additional exercises related to those topics.
+
+This is an example of personalised learning.
+
+1.18 History of Artificial Intelligence
+
+The history of AI is important because modern AI developed through
+several different approaches.
+
+[]
+
+Figure 1.8: Historical Evolution of AI
+
+[]
+
+Figure 1.8. Major milestones in the evolution of Artificial
+Intelligence.
+
+1.19 Foundations: 1940s–1950s
+
+The development of electronic computing created the technological
+foundation for AI.
+
+Researchers began asking:
+
+Can machines perform tasks that normally require intelligence?
+
+This led to research involving:
+
+-   Logic
+
+-   Mathematics
+
+-   Computing
+
+-   Problem solving
+
+-   Machine reasoning
+
+1.20 Alan Turing and the Turing Test
+
+Alan Turing was an influential mathematician and computer scientist.
+
+In 1950, he published:
+
+“Computing Machinery and Intelligence.”
+
+He discussed the question:
+
+“Can machines think?”
+
+Instead of attempting to define “thinking” directly, Turing proposed an
+experimental approach based on communication.
+
+[]
+
+Figure 1.9: Turing Test
+
+Figure 1.9. Simplified representation of the Turing Test.
+
+Example
+
+Imagine a judge communicating through text with two participants.
+
+One is human.
+
+The other is a machine.
+
+If the judge cannot reliably determine which participant is the machine
+based on the conversation, the machine demonstrates behaviour associated
+with the test.
+
+Important limitation
+
+A machine producing convincing conversation does not necessarily mean
+that it:
+
+-   Understands the world like humans.
+
+-   Has consciousness.
+
+-   Has emotions.
+
+-   Has self-awareness.
+
+Exam Point
+
+The Turing Test is an important historical concept for evaluating
+whether machine behaviour can appear sufficiently human-like in
+conversation.
+
+1.21 Dartmouth Conference – 1956
+
+The Dartmouth Summer Research Project on Artificial Intelligence took
+place in 1956.
+
+It is widely considered a landmark event in the development of AI as a
+formal academic research field.
+
+Researchers explored whether aspects of human intelligence could be
+represented computationally.
+
+Why students should remember 1956
+
+1956 → Dartmouth → AI as a formal research field
+
+Exam Point
+
+The Dartmouth Conference of 1956 is a major milestone in the formal
+development of Artificial Intelligence.
+
+1.22 Symbolic AI
+
+Early AI systems relied heavily on symbols, rules and logical reasoning.
+
+Basic idea
+
+Facts + Rules + Logic → Conclusion
+
+Example
+
+Facts:
+
+-   Ravi has fever.
+
+-   Ravi has cough.
+
+Rule:
+
+IF fever AND cough
+THEN possible respiratory infection.
+
+The system applies the rule.
+
+Strength
+
+Symbolic systems are relatively understandable because the rules can be
+inspected.
+
+Weakness
+
+Real-world situations are much more complex than a fixed collection of
+rules.
+
+For example, determining whether a person is ill may require hundreds of
+variables and uncertainty.
+
+1.23 Expert Systems
+
+Expert systems became particularly important during the 1970s and 1980s.
+
+They attempted to capture the knowledge of human experts.
+
+Example
+
+A maintenance expert system might contain:
+
+IF
+
+-   Vibration is high
+
+-   Temperature is increasing
+
+THEN
+
+-   Check bearing condition.
+
+Another rule might be:
+
+IF
+
+-   Motor current is high
+
+-   Motor temperature is high
+
+THEN
+
+-   Inspect motor overload.
+
+The system applies these rules to available information.
+
+Limitation
+
+The major problem is the knowledge acquisition bottleneck.
+
+A human expert may know thousands of rules, but converting all that
+knowledge into a formal rule base can be difficult.
+
+1.24 AI Winters
+
+AI has experienced periods of reduced enthusiasm known as AI winters.
+
+Why did they happen?
+
+Researchers sometimes made predictions that could not be achieved with
+the available technology.
+
+Problems included:
+
+-   Limited computing power
+
+-   Limited memory
+
+-   Insufficient data
+
+-   Difficult real-world environments
+
+-   High research costs
+
+Lesson from AI winters
+
+AI development requires a combination of:
+
+Good Algorithms + Data + Computing Power + Infrastructure + Realistic
+Expectations
+
+1.25 Rise of Machine Learning
+
+Machine Learning represented an important change.
+
+Instead of manually defining every possible rule, researchers developed
+algorithms that could learn relationships from examples.
+
+Example: Handwritten Digit Recognition
+
+Suppose a computer needs to recognise handwritten numbers.
+
+A programmer could attempt to write rules for every possible shape of
+the number “7”.
+
+This would be extremely difficult.
+
+Instead, Machine Learning can use many examples:
+
+Training Images
+
+↓
+
+Learning Algorithm
+
+↓
+
+Trained Model
+
+↓
+
+New Handwritten Digit
+
+↓
+
+Prediction = 7
+
+This approach is much more flexible.
+
+1.26 Deep Learning Revolution
+
+Deep Learning introduced powerful neural-network-based approaches.
+
+Example: Image Recognition
+
+A deep neural network may learn hierarchical features.
+
+First layers:
+
+Edges
+
+↓
+
+Intermediate layers:
+
+Shapes
+
+↓
+
+Higher layers:
+
+Objects
+
+↓
+
+Final layer:
+
+Object Class
+
+For example:
+
+Pixels → Edges → Shapes → Facial Features → Face Identity
+
+This hierarchical learning capability has contributed to major advances
+in computer vision.
+
+1.27 Modern Generative AI
+
+Modern AI has expanded from recognising and predicting information to
+generating new content.
+
+Example
+
+Traditional classification:
+
+Image → Cat
+
+Generative AI:
+
+Prompt → “Generate an image of a cat sitting in a laboratory.” → New
+image
+
+Similarly:
+
+Prompt → Text
+
+Prompt → Code
+
+Prompt → Audio
+
+Prompt → Video
+
+This has created new opportunities in:
+
+-   Education
+
+-   Software development
+
+-   Content creation
+
+-   Research
+
+-   Design
+
+-   Media
+
+It also creates challenges involving:
+
+-   Hallucinations
+
+-   Copyright
+
+-   Misinformation
+
+-   Bias
+
+-   Privacy
+
+-   Responsible use
+
+1.28 AI Evolution Summary
+
+  -----------------------------------------------------------------------
+  Era                         Main Approach
+  --------------------------- -------------------------------------------
+  Early AI                    Logic and symbolic reasoning
+
+  Expert systems              Rules and domain knowledge
+
+  Machine Learning            Learning patterns from data
+
+  Deep Learning               Multi-layer neural networks
+
+  Generative AI               Generation of new content
+  -----------------------------------------------------------------------
+
+Memory Formula
+
+Rules → Knowledge → Data → Deep Models → Generative Models
+
+1.29 AI and Human Intelligence
+
+Human intelligence is broad, flexible and influenced by:
+
+-   Biology
+
+-   Experience
+
+-   Emotions
+
+-   Culture
+
+-   Social interaction
+
+-   Memory
+
+-   Learning
+
+AI systems are computational and usually developed for particular
+objectives.
+
+[]
+
+Figure 1.10: AI and Human Intelligence
+
+[]
+
+Figure 1.10. Conceptual comparison between human intelligence and
+artificial intelligence.
+
+1.30 Detailed Comparison
+
+  -------------------------------------------------------------------------
+  Feature          Human Intelligence    Artificial Intelligence
+  ---------------- --------------------- ----------------------------------
+  Origin           Biological            Artificial/computational
+
+  Learning         Experience and        Data and training
+                   observation           
+
+  Emotions         Present               Not inherently present
+
+  Common sense     Broad                 Often limited
+
+  Adaptability     Highly flexible       Often task-dependent
+
+  Processing       Relatively slower     Extremely fast for computational
+                                         tasks
+
+  Memory           Limited and selective Can store/process large datasets
+
+  Creativity       Broad and contextual  Generated from learned patterns
+
+  Generalisation   Strong                Often limited
+
+  Social           Strong                Limited or model-dependent
+  understanding                          
+
+  Moral judgement  Human values and      Depends on system design and human
+                   experience            oversight
+  -------------------------------------------------------------------------
+
+Example
+
+A human teacher can walk into a classroom and immediately notice:
+
+-   Students are tired.
+
+-   Some students are confused.
+
+-   Some students are not participating.
+
+-   The class is too warm.
+
+-   The lesson needs to be slowed down.
+
+A conventional AI system may analyse student performance data, but it
+does not automatically possess the same rich contextual awareness.
+
+1.31 Where AI Can Be Better Than Humans
+
+AI can outperform humans in specific tasks.
+
+Example 1: Large-Scale Calculation
+
+A computer can perform millions of calculations quickly.
+
+Example 2: Large Dataset Analysis
+
+AI can process millions of records.
+
+Example 3: Repetitive Inspection
+
+An AI vision system can inspect thousands of products consistently.
+
+Example 4: Game Search
+
+AI systems can analyse huge numbers of possible moves in games such as
+chess.
+
+Important Point
+
+Being better than humans at a particular task does not mean that an AI
+system possesses general human intelligence.
+
+1.32 Where Humans Are Generally Better
+
+Humans are generally strong at:
+
+-   Common sense
+
+-   Social understanding
+
+-   Emotional interpretation
+
+-   Generalisation from limited examples
+
+-   Adapting to unfamiliar situations
+
+-   Moral reasoning
+
+-   Physical interaction with the real world
+
+Example
+
+A child may see an unfamiliar object and immediately understand:
+
+“This object is probably used for holding something.”
+
+An AI model may not automatically understand the object's purpose
+without sufficient relevant information.
+
+1.33 Narrow AI
+
+Narrow AI is designed for a specific task.
+
+Examples:
+
+-   Face recognition
+
+-   Spam detection
+
+-   Recommendation systems
+
+-   Medical image classification
+
+-   Speech recognition
+
+Example
+
+A chess AI can play chess very well.
+
+But that does not mean it can automatically:
+
+-   Cook food
+
+-   Teach history
+
+-   Diagnose a disease
+
+-   Repair an engine
+
+unless separately designed for those tasks.
+
+Exam Point
+
+Narrow AI is designed to perform a specific task or limited set of
+tasks.
+
+1.34 Artificial General Intelligence
+
+Artificial General Intelligence (AGI) refers to a hypothetical AI system
+capable of performing a broad range of intellectual tasks with a level
+of flexibility comparable to human intelligence.
+
+An AGI system would theoretically be capable of:
+
+-   Learning new tasks
+
+-   Transferring knowledge
+
+-   Reasoning across domains
+
+-   Adapting to unfamiliar problems
+
+Important distinction
+
+Narrow AI
+
+→ Specific task
+
+AGI
+
+→ Broad general intelligence
+
+1.35 AI vs Traditional Programming
+
+Traditional Programming
+
+The programmer explicitly defines rules.
+
+Input + Program → Output
+
+Example
+
+A program may calculate electricity charges using predefined tariff
+rules.
+
+Machine Learning
+
+The system learns a relationship from examples.
+
+Data + Learning Algorithm → Model
+
+Example
+
+Instead of explicitly programming every rule for predicting electricity
+demand, a model can learn patterns from:
+
+-   Previous consumption
+
+-   Weather
+
+-   Time
+
+-   Holidays
+
+-   Population
+
+-   Industrial activity
+
+and predict future demand.
+
+Figure 1.11: Traditional Programming and Machine Learning
+
+[]
+
+Figure 1.11. Difference between explicit rule-based programming and
+data-driven Machine Learning.
+
+1.36 AI vs Automation
+
+Automation means that a system performs a task automatically according
+to predefined instructions.
+
+Example
+
+A washing machine:
+
+Timer = 30 minutes → Stop
+
+This is automation.
+
+Now consider a smart washing machine that analyses:
+
+-   Load size
+
+-   Water condition
+
+-   Fabric type
+
+-   Energy consumption
+
+and automatically adjusts the washing cycle.
+
+This may involve intelligent decision-making.
+
+Figure 1.12: Automation vs AI
+
+[]
+
+Figure 1.12. Conceptual difference between conventional automation and
+AI-based intelligent systems.
+
+Exam Point
+
+Automation follows predefined processes, whereas AI may use learning,
+pattern recognition, prediction and decision-making.
+
+1.37 AI Applications in Healthcare
+
+AI has significant potential in healthcare.
+
+Medical Image Analysis
+
+AI can analyse:
+
+-   X-rays
+
+-   CT scans
+
+-   MRI images
+
+-   Ultrasound images
+
+to identify patterns associated with diseases.
+
+Disease Prediction
+
+AI can analyse:
+
+-   Age
+
+-   Symptoms
+
+-   Medical history
+
+-   Laboratory results
+
+-   Lifestyle factors
+
+to estimate disease risk.
+
+Drug Discovery
+
+AI can assist researchers in identifying promising compounds.
+
+Patient Monitoring
+
+AI can analyse continuous sensor data to detect abnormal conditions.
+
+Important limitation
+
+AI should not automatically replace medical professionals.
+
+In high-risk applications, human expertise and clinical validation
+remain essential.
+
+1.38 AI Applications in Manufacturing
+
+Manufacturing is one of the major areas for industrial AI.
+
+Predictive Maintenance
+
+Sensors collect:
+
+-   Vibration
+
+-   Temperature
+
+-   Pressure
+
+-   Current
+
+-   Speed
+
+AI analyses the data.
+
+If an abnormal pattern is detected:
+
+Possible equipment failure
+
+This allows maintenance to be planned before catastrophic failure.
+
+Quality Inspection
+
+Cameras capture product images.
+
+AI identifies:
+
+-   Cracks
+
+-   Scratches
+
+-   Surface defects
+
+-   Incorrect assembly
+
+Production Optimisation
+
+AI can help optimise:
+
+-   Production schedules
+
+-   Energy consumption
+
+-   Resource allocation
+
+-   Machine utilisation
+
+1.39 AI Applications in Banking
+
+Banks process huge numbers of transactions.
+
+AI can support:
+
+Fraud Detection
+
+Identify unusual transactions.
+
+Credit Risk
+
+Estimate the likelihood that a borrower may fail to repay.
+
+Customer Service
+
+Chatbots can answer common questions.
+
+Risk Monitoring
+
+AI can identify unusual financial behaviour.
+
+1.40 AI Applications in Agriculture
+
+AI can support precision agriculture.
+
+Applications
+
+-   Crop disease detection
+
+-   Yield prediction
+
+-   Soil analysis
+
+-   Irrigation optimisation
+
+-   Weed detection
+
+-   Agricultural robotics
+
+Example
+
+A drone captures images of a field.
+
+Drone Image → Computer Vision → Crop Analysis → Disease Detection
+
+Farmers can then target affected areas instead of treating the entire
+field.
+
+1.41 AI Applications in Education
+
+AI can support teachers and students.
+
+Personalised Learning
+
+A learning platform can identify areas where a student needs
+improvement.
+
+Intelligent Tutoring
+
+An AI tutor can provide explanations and practice questions.
+
+Automated Assessment
+
+AI can assist in evaluating certain types of answers.
+
+Student Performance Prediction
+
+Historical academic data can be used to identify students who may
+require additional support.
+
+Important Point
+
+AI should support teachers rather than eliminate the role of teachers.
+
+1.42 AI Applications in Transportation
+
+AI can support:
+
+-   Traffic prediction
+
+-   Route planning
+
+-   Autonomous driving
+
+-   Driver assistance
+
+-   Fleet management
+
+-   Traffic signal optimisation
+
+Example
+
+A smart traffic system can analyse:
+
+-   Vehicle count
+
+-   Waiting time
+
+-   Road congestion
+
+-   Time of day
+
+and adjust traffic signal timing.
+
+1.43 Advantages of AI
+
+1. Automation
+
+AI can reduce repetitive human effort.
+
+2. Speed
+
+AI can process large quantities of information rapidly.
+
+3. Accuracy
+
+AI can achieve high accuracy in well-defined tasks when trained and
+validated appropriately.
+
+4. Pattern Detection
+
+AI can discover complex patterns.
+
+5. Prediction
+
+AI can estimate future outcomes.
+
+6. Personalisation
+
+AI can provide customised recommendations.
+
+7. Continuous Operation
+
+AI systems can operate continuously.
+
+8. Decision Support
+
+AI can provide useful information to human decision-makers.
+
+1.44 Limitations of AI
+
+AI is powerful but not perfect.
+
+1. Data Dependency
+
+AI models depend heavily on data quality.
+
+Poor data → Poor model performance
+
+2. Bias
+
+If training data contains systematic bias, the model may reproduce that
+bias.
+
+3. Lack of Common Sense
+
+AI can produce incorrect conclusions in unfamiliar situations.
+
+4. Explainability
+
+Some advanced models are difficult to interpret.
+
+5. Privacy
+
+AI applications may process personal or sensitive information.
+
+6. Security
+
+AI models may be vulnerable to manipulation or attacks.
+
+7. Computational Cost
+
+Large AI models can require significant computing resources.
+
+8. Hallucination and Incorrect Output
+
+Generative AI systems can sometimes produce plausible but incorrect
+information.
+
+9. Dependence on Human Design
+
+AI systems are created, trained, evaluated and deployed by humans.
+
+Therefore:
+
+AI is not automatically objective simply because it is computer-based.
+
+1.45 Ethical Issues in AI
+
+AI introduces important ethical questions.
+
+Fairness
+
+Does the AI treat different groups fairly?
+
+Privacy
+
+Is personal information being collected and used appropriately?
+
+Transparency
+
+Can users understand why an AI system produced a particular decision?
+
+Accountability
+
+Who is responsible when an AI system causes harm?
+
+Safety
+
+Can the system operate reliably in critical environments?
+
+Misuse
+
+Can AI technology be used for harmful purposes?
+
+Example
+
+If an AI system is used to evaluate loan applications, its decisions
+should be checked for unfair bias.
+
+1.46 General AI System Architecture
+
+Figure 1.13: General AI Workflow
+
+[]
+
+Figure 1.13. General workflow of an AI-based system.
+
+A typical AI workflow can be represented as:
+
+Environment
+
+↓
+
+Data Collection
+
+↓
+
+Data Preprocessing
+
+↓
+
+Feature/Representation Processing
+
+↓
+
+AI/ML Model
+
+↓
+
+Prediction
+
+↓
+
+Decision
+
+↓
+
+Action
+
+↓
+
+Feedback
+
+Example: Predictive Maintenance
+
+Machine
+
+↓
+
+Sensors
+
+↓
+
+Temperature/Vibration/Current
+
+↓
+
+Data Processing
+
+↓
+
+AI Model
+
+↓
+
+Fault Prediction
+
+↓
+
+Maintenance Decision
+
+This example connects the fundamental AI concepts to industrial
+applications.
+
+1.47 AI as an Interdisciplinary Field
+
+AI combines knowledge from several disciplines.
+
+Computer Science
+
+Provides:
+
+-   Algorithms
+
+-   Programming
+
+-   Data structures
+
+-   Computing systems
+
+Mathematics
+
+Provides:
+
+-   Linear algebra
+
+-   Probability
+
+-   Statistics
+
+-   Optimisation
+
+Electrical and Electronics Engineering
+
+Provides:
+
+-   Sensors
+
+-   Embedded systems
+
+-   Signal processing
+
+-   Robotics
+
+Psychology and Cognitive Science
+
+Provide insights into:
+
+-   Human learning
+
+-   Perception
+
+-   Decision-making
+
+Linguistics
+
+Supports:
+
+-   Natural Language Processing
+
+-   Speech technologies
+
+Domain Sciences
+
+AI is also applied to:
+
+-   Medicine
+
+-   Agriculture
+
+-   Finance
+
+-   Manufacturing
+
+-   Education
+
+Therefore:
+
+AI is inherently interdisciplinary.
+
+1.48 Case Study: AI in a Smart Factory
+
+Consider a factory producing automobile components.
+
+Each machine contains sensors.
+
+Sensors continuously measure:
+
+-   Temperature
+
+-   Vibration
+
+-   Pressure
+
+-   Motor current
+
+-   Speed
+
+Step 1 – Data Collection
+
+Sensors collect machine information.
+
+Step 2 – Data Processing
+
+Noise and incorrect readings are removed.
+
+Step 3 – AI Analysis
+
+An AI model analyses patterns.
+
+Step 4 – Prediction
+
+The model predicts:
+
+“Bearing failure probability is high.”
+
+Step 5 – Decision
+
+The maintenance team receives an alert.
+
+Step 6 – Action
+
+Maintenance is scheduled.
+
+Result
+
+The factory may reduce:
+
+-   Unexpected downtime
+
+-   Repair costs
+
+-   Production losses
+
+This is an example of AI-enabled predictive maintenance.
+
+1.49 Case Study: AI-Based Medical Image Analysis
+
+Suppose a hospital uses AI to assist in analysing chest X-rays.
+
+Input
+
+Chest X-ray image.
+
+Processing
+
+The image is converted into a suitable computational representation.
+
+AI Model
+
+A trained deep learning model analyses visual patterns.
+
+Output
+
+The system may identify an abnormality that requires further
+examination.
+
+Human Expert
+
+A doctor reviews the AI result together with other clinical information.
+
+Important lesson
+
+The AI system provides decision support, not necessarily an independent
+final medical diagnosis.
+
+1.50 Case Study: AI Recommendation System
+
+Consider an online video platform.
+
+The system records:
+
+-   Videos watched
+
+-   Watch duration
+
+-   Likes
+
+-   Searches
+
+-   Skipped videos
+
+-   Subscriptions
+
+The recommendation model identifies patterns.
+
+For example:
+
+A student frequently watches:
+
+-   Python tutorials
+
+-   Machine Learning lectures
+
+-   AI project videos
+
+The system may recommend:
+
+“Introduction to Deep Learning”
+
+This demonstrates how AI can provide personalised recommendations.
+
+1.51 Common Misconceptions About AI
+
+Misconception 1
+
+“AI and robots are the same.”
+
+Incorrect.
+
+Robotics is one application area that can use AI, but AI can exist
+entirely as software.
+
+Misconception 2
+
+“Every automatic system is AI.”
+
+Incorrect.
+
+A timer-based system can be automated without using AI.
+
+Misconception 3
+
+“Machine Learning and AI are the same.”
+
+Incorrect.
+
+Machine Learning is a subset of AI.
+
+Misconception 4
+
+“Deep Learning and Machine Learning are completely separate.”
+
+Incorrect.
+
+Deep Learning is a specialised area within Machine Learning.
+
+Misconception 5
+
+“AI always gives the correct answer.”
+
+Incorrect.
+
+AI can make mistakes because of:
+
+-   Poor data
+
+-   Bias
+
+-   Model limitations
+
+-   Unfamiliar inputs
+
+-   Incorrect assumptions
+
+Misconception 6
+
+“AI thinks exactly like a human.”
+
+Incorrect.
+
+AI processes information computationally and does not automatically
+possess human consciousness or emotions.
+
+1.52 Important Terminology
+
+  -----------------------------------------------------------------------
+  Term                    Explanation
+  ----------------------- -----------------------------------------------
+  AI                      Broad field concerned with machine intelligence
+
+  Machine Learning        Learning patterns from data
+
+  Deep Learning           ML using multi-layer neural networks
+
+  Algorithm               Step-by-step computational procedure
+
+  Dataset                 Collection of data
+
+  Training Data           Data used to train a model
+
+  Model                   Learned representation used for
+                          prediction/decision
+
+  Prediction              Estimated output
+
+  Classification          Assigning data to categories
+
+  Regression              Predicting numerical values
+
+  NLP                     Processing human language
+
+  Computer Vision         Processing visual information
+
+  Robotics                Intelligent physical systems
+
+  Expert System           Rule/knowledge-based intelligent system
+
+  Reinforcement Learning  Learning through rewards and penalties
+
+  Generative AI           AI that creates new content
+
+  Narrow AI               Task-specific AI
+
+  AGI                     Hypothetical broad/general AI
+
+  Bias                    Systematic distortion that may lead to unfair
+                          results
+
+  AI Ethics               Responsible principles for AI development and
+                          use
+  -----------------------------------------------------------------------

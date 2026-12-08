@@ -1,0 +1,2758 @@
+######## [resource-84] PY-U1_Basic Python Program Structure_ 13.08.26 PY-U1_Basic Python Program Structure_ 13.08.26.docx
+PYTHON PROGRAMMING
+Learning Resources Material – 2
+Introduction to Programming and Basic Python Program Structure
+1. Let's Start with Programming
+Imagine you want to tell a friend how to prepare a simple Jamaican breakfast. You cannot simply say, “Make breakfast.” You would need to give clear instructions such as getting the ingredients, preparing them, cooking them, and serving them.
+A computer works in much the same way. A computer needs clear instructions to perform a task.
+Programming is the process of writing instructions that tell a computer what to do. These instructions are written using a programming language.
+Some programming languages are Python, C, C++, Java, and JavaScript. In this course, we will learn Python.
+2. What is Python?
+Python is a high-level programming language used to solve problems and develop different types of applications. Python is popular because it is relatively easy to read and write.
+print("Welcome to Python")
+Output:Welcome to Python
+Print – identifier ( Var/ data type)
+The instruction is easy to understand even for someone who is seeing Python for the first time.
+3. Where is Python Used? - Application - HTML, DHTML, XML,DXML,Javascript- Blue java, now Python, VB- GUI- CS2/3/P.Pg
+Web development
+Data analysis
+Artificial intelligence
+Machine learning
+Automation
+Scientific applications
+Game development
+Education
+Database applications
+4. Why Learn Python?
+Python provides a relatively simple starting point for students who are new to programming. Its syntax is readable, and many useful tasks can be solved with relatively few lines of code.
+Python allows us to concentrate on solving the problem instead of spending too much time dealing with complicated syntax.
+5. Your First Python Program
+print("Hello, Jamaica!")
+Output:Hello, Jamaica!
+print("Welcome to Python Programming")
+Output:Welcome to Python Programming
+print("My name is David")print("I am learning Python")print("I enjoy programming")
+Output:My name is DavidI am learning PythonI enjoy programming
+Python executes the instructions one after another. This is the sequence of execution.
+6. What is print()
+print() is a Python function used to display information on the screen.
+print("Good morning")
+print(25)
+print(10 + 5)
+Output of the third example:15
+The print() function can display text, numbers, variables, and the results of calculations.
+7. Understanding Input, Processing and Output
+INPUT ↓PROCESSING ↓OUTPUT
+Input is information given to the program. Processing is the work performed by the program. Output is the result produced by the program.
+For example, if a student buys three items from a shop, the three prices are the input, adding the prices is the processing, and the total amount is the output.
+8. Variables – Giving a Name to Information
+When a program needs to remember information, we use variables. A variable can be thought of as a labelled container where a value is kept.
+name = "Andre"age = 19
+Here, name stores the text “Andre” and age stores the number 19.
+9. Displaying Variables
+name = "Andre"age = 19print(name)print(age)
+Output:Andre19
+print("Name:", name)print("Age:", age)
+Output:Name: AndreAge: 19
+10. Getting Information from the User
+If we do not know the student's name before the program starts, we can ask the student to enter it. Python provides the input() function for this purpose.
+name = input("Enter your name: ")print("Welcome", name)
+Sample Run:Enter your name: ShaniceWelcome Shanice
+11. How input() Works
+USER ↓Types information ↓input() ↓Variable ↓Program
+The program waits for the user to type something. The entered value is then stored in the variable.
+12. Getting Numbers from the User
+Information entered using input() is normally received as text. If we want to work with a whole number, we commonly use int(). For decimal numbers, we commonly use float().
+age = int(input("Enter your age: "))height = float(input("Enter your height: "))
+Remember: int() is commonly used for whole numbers, while float() is commonly used for decimal numbers.
+13. First Interactive Program
+name = input("Enter your name: ")age = int(input("Enter your age: "))parish = input("Enter your parish: ")print()print("----- Student Information -----")print("Name:", name)print("Age:", age)
+Sample Run:Enter your name: ShaniceEnter your age: 19Enter your parish: St. Andrew----- Student Information -----Name: ShaniceAge: 19Parish: St. Andrew
+14. Basic Arithmetic in Python
+Operator
+Meaning
+Example
++
+Addition
+10 + 5
+-
+Subtraction
+10 - 5
+*
+Multiplication
+10 * 5
+/
+Division
+10 / 5
+a = 20b = 10print("Addition:", a + b)print("Subtraction:", a - b)print("Multiplication:", a * b)print("Division:", a / b)
+Output:Addition: 30Subtraction: 10Multiplication: 200Division: 2.0
+15. Sample Program – Calculate Total Cost
+A student visits a shop and buys three items. The program calculates the total cost.
+price1 = float(input("Enter price of item 1: "))price2 = float(input("Enter price of item 2: "))price3 = float(input("Enter price of item 3: "))total = price1 + price2 + price3print("Total cost = $", total)
+Sample Run:Enter price of item 1: 250Enter price of item 2: 175Enter price of item 3: 300Total cost = $ 725.0
+16. Sample Program – Student Marks
+python_mark = float(input("Enter Python mark: "))math_mark = float(input("Enter Mathematics mark: "))english_mark = float(input("Enter English mark: "))total = python_mark + math_mark + english_markaverage = total / 3print("Total marks:", total)print("Average:", average)
+Sample Run:Enter Python mark: 80Enter Mathematics mark: 75Enter English mark: 85Total marks: 240.0Average: 80.0
+17. Sample Program – School Garden
+Imagine a school has a rectangular garden and students want to calculate its area.
+length = float(input("Enter garden length in metres: "))width = float(input("Enter garden width in metres: "))area = length * widthprint("Garden area =", area, "square metres")
+Sample Run:Enter garden length in metres: 12Enter garden width in metres: 8Garden area = 96.0 square metres
+18. Sample Program – Area of a Triangle
+base = float(input("Enter base in metres: "))height = float(input("Enter height in metres: "))area = 0.5 * base * heightprint("Area =", area, "square metres")
+Sample Run:Enter base in metres: 10Enter height in metres: 6Area = 30.0 square metres
+19. Comments in Python
+Comments are notes written in a program for people reading the code. Python uses # for a comment.
+# Calculate the area of a school gardenlength = 12width = 8area = length * widthprint("Area =", area)
+Python ignores comments when executing the program. Comments help explain the purpose of code and make programs easier to understand.
+20. Indentation in Python
+Indentation means leaving spaces at the beginning of a line. Python uses indentation to identify blocks of code.
+age = 19if age >= 18: print("You are an adult")
+The spaces before print() tell Python that the statement belongs to the if block.
+Incorrect indentation:
+age = 19if age >= 18:print("You are an adult")
+This produces an indentation error. Indentation is part of Python's program structure.
+21. How to Think Before Writing a Program
+Do not immediately start typing code when you receive a programming problem. First ask three questions:
+What information do I need? This is the input.
+What do I need to do with that information? This is the processing.
+What result should I show? This is the output.
+PROBLEM ↓INPUT ↓PROCESSING ↓OUTPUT
+22. Building a Program Step by Step
+Problem: A small Jamaican shop wants to calculate the total cost of two products.
+Input: Price of Product 1 and Price of Product 2.
+Processing: Total = Price 1 + Price 2.
+Output: Total cost.
+price1 = float(input("Enter price of first product: "))price2 = float(input("Enter price of second product: "))total = price1 + price2print("Total cost = $", total)
+Sample Run:Enter price of first product: 450Enter price of second product: 275Total cost = $ 725.0
+23. Complete Example – Student Report
+name = input("Enter student name: ")python_mark = float(input("Enter Python mark: "))math_mark = float(input("Enter Mathematics mark: "))english_mark = float(input("Enter English mark: "))total = python_mark + math_mark + english_markaverage = total / 3print()print("----- STUDENT REPORT -----")print("Name:", name)print("Total Marks:", total)print("Average:", average)
+Sample Run:Enter student name: AndreEnter Python mark: 85Enter Mathematics mark: 78Enter English mark: 82----- STUDENT REPORT -----Name: AndreTotal Marks: 245.0Average: 81.66666666666667
+24. Common Beginner Mistakes
+Mistake 1 – Forgetting quotation marks
+print(Hello)
+Correct:
+print("Hello")
+Mistake 2 – Spaces in variable names
+student name = "Andre"
+Correct:
+student_name = "Andre"
+Mistake 3 – Forgetting numerical conversion
+age = int(input("Enter age: "))
+Mistake 4 – Incorrect indentation
+if age >= 18: print("Adult")
+25. Classroom Activities
+Activity 1 – Student Profile
+Write a program that asks for your name, age, college, and subject. Display the information neatly.
+Activity 2 – Two-Number Calculator
+Ask the user to enter two numbers and display their addition, subtraction, multiplication, and division.
+Activity 3 – School Garden
+Write a program to calculate the area of a rectangular school garden.
+Activity 4 – Student Average
+Write a program that accepts marks for three subjects and calculates the average.
+26. Mini Challenge – Jamaican Shop Bill
+A small shop needs a simple program to calculate a customer's bill. The customer buys bread, milk, and juice. Ask for the price of each item and display the total.
+bread = float(input("Enter price of bread: "))milk = float(input("Enter price of milk: "))juice = float(input("Enter price of juice: "))total = bread + milk + juiceprint("Total bill = $", total)
+Try writing your own version before looking at the solution.
+27. Quick Self-Check
+1. What is programming?
+2. What is Python?
+3. What does print() do?
+4. What does input() do?
+5. What is a variable?
+6. Why do we use int()?
+7. When would you use float()?
+8. Which symbol is used for a comment?
+9. Why is indentation important?
+10. What are the three basic stages of a simple program?
+28. Key Points to Remember
+Python is a programming language used to give instructions to a computer.
+A variable is a name used to store information.
+print() is used to display information.
+input() is used to receive information from the user.
+int() is commonly used to convert input to a whole number.
+float() is commonly used to convert input to a decimal number.
+A comment begins with #.
+Python uses indentation to organise blocks of code.
+A simple program can often be understood as Input → Processing → Output.
+29. Lesson Summary
+In this lesson, you started your journey into Python programming. You learned that programming is about giving clear instructions to a computer. You explored Python and wrote your first Python program using print().
+You then learned how to store information in variables, get information from users using input(), convert numerical input using int() and float(), perform calculations, add comments, and understand Python indentation.
+Most importantly, remember that good programmers do not begin by typing code. They first understand the problem, identify the input, decide what processing is needed, and determine the expected output.
+PROBLEM ↓INPUT ↓PROCESSING ↓OUTPUT
+######## [resource-83] PY-U1_Introduction_to_Programming_11.08.26 & 13.08.26 PY-U1_Introduction_to_Programming_11.08.26.docx
+PY-U1: INTRODUCTION TO PROGRAMMING
+Course Material • Theory + Laboratory
+Figure: Programming problem-solving cycle
+1. Programming:
+Programming is the process of creating instructions that a computer can follow to perform a task or solve a problem. A programmer first thinks about what should happen, determines the information required, designs the steps and then writes those steps in a programming language.
+1.1 Example
+Suppose a college needs to calculate the average mark of every student. A human can perform the calculation manually, but this becomes time-consuming when hundreds or thousands of students are involved. A program can repeat the calculation quickly and consistently.
+1.2 What a program does
+Stage
+Question
+Example
+Input
+What data is available?
+Three student marks
+Processing ( ALGO)
+What must be done?
+Add marks and divide by 3
+Output (EXE)
+What should be produced?
+Average mark
+Figure: Major Python application areas
+2. Programs and Programming Languages
+A program is a set of instructions. A programming language provides the rules for expressing those instructions. The computer ultimately needs instructions in a form its execution environment can process.
+2.1 High-level languages
+High-level languages are designed to make programming more practical for humans. Python is one example. A high-level statement can express a useful operation without requiring the programmer to manually write individual binary instructions.
+2.2 Why students learn Python
+Python syntax is comparatively readable.
+It supports many programming styles and application areas.
+It has extensive built-in and third-party libraries.
+It is useful in education, data work, automation, web development and AI.
+Students can start with small programs and later build substantial applications.
+Figure: From Python statement to result
+Figure: Common beginner Python data types
+3. Python: First Concepts
+Python is a high-level, general-purpose programming language. The official Python tutorial presents it as an easy-to-learn and powerful language, and the current Python documentation provides tutorials, language references and library documentation.
+3.1 First program: displaying text
+print("Hello, Jamaica!")
+Output:
+Hello, Jamaica!
+The print() function displays the value supplied to it. Text such as Hello, Jamaica! is written as a string and is enclosed in quotation marks.
+3.2 Printing several lines
+print("Welcome to Python Programming")print("This is my first program")print("I am ready to learn")
+Output:
+Welcome to Python ProgrammingThis is my first programI am ready to learn
+3.3 Printing numbers
+print(10)print(25)print(10 + 25)
+Output:
+102535
+Notice the difference: quoted text is treated as text, while numbers can participate directly in arithmetic expressions.
+3.4 Printing multiple values
+name = "Andre"age = 20print("Name:", name)print("Age:", age)
+Output:
+Name: AndreAge: 20
+4. Input, Processing and Output – More Programs
+The IPO model is one of the most useful beginner tools because it forces students to identify what enters the program, what the program does, and what the user should receive.
+4.1 Example: Add two numbers
+Problem: Read two numbers and display their sum.
+Analysis:
+IPO
+Details
+Input
+Two numbers
+Processing
+Add the numbers
+Output
+Sum
+Decl ----- FLOAT 15.1 / 15.0 (15)
+Decl – integer 15
+Int / float / string
+DOB – DDMMYYYY
+GUI – date format
+a = 15.1b = 25total = a + bprint("Total:", total)
+Output:
+Total: 40
+4.2 Example: Rectangle area
+Problem: Calculate the area of a rectangle.
+length = 12width = 5area = length * widthprint("Area:", area)
+Output:
+Area: 60
+4.3 Example: Celsius to Fahrenheit
+celsius = 30fahrenheit = (celsius * 9/5) + 32print("Temperature:", fahrenheit, "F")
+Output:
+Temperature: 86.0 F
+4.4 Example: Simple shopping total
+item1 = 25item2 = 40item3 = 15total = item1 + item2 + item3print("Total cost:", total)
+Output:
+Total cost: 80
+5. Algorithms – Detailed Practice
+An algorithm is a planned sequence of steps. Students should learn to write the steps in a logical order before translating them into Python.
+5.1 Algorithm: Rectangle area
+Start.
+Read the length.
+Read the width.
+Calculate area = length × width.
+Display the area.
+Stop.
+5.2 Algorithm: Student average
+Start.
+Read three marks.
+Add the three marks.
+Divide the total by 3.
+Display the average.
+Stop.
+5.3 Algorithm: Shopping total
+Start.
+Read the prices of three items.
+Add the prices.
+Display the total.
+Stop.
+5.4 Algorithm-to-code example
+Algorithm idea: read two numbers → add them → display the result.
+first = 10second = 20sum_value = first + secondprint("Sum:", sum_value)
+The Python code is an implementation of the algorithm. The algorithm remains understandable even if the implementation language changes.
+6. Flowcharts – Detailed Learning
+A flowchart gives a visual view of the algorithm. It is especially useful when students need to see sequence, input/output and decisions.
+6.1 Student average flowchart
+The flowchart begins with START, receives three marks, performs the calculation, displays the average and ends. The arrows show the direction in which the solution proceeds.
+6.2 Flowchart activity
+Ask students to draw a flowchart for:
+Calculating the area of a rectangle.
+Calculating the total cost of three items.
+Converting Celsius to Fahrenheit.
+Displaying a student's name and course.
+7. Pseudocode –
+Pseudocode sits between ordinary language and program code. It should be clear enough that another person can understand the solution, but it does not need to obey Python syntax.
+7.1 Addition
+A=5
+B=7
+C=a+b
+Print c
+START INPUT first(dt) 5 INPUT second(dt) 7 sum ← first + second OUTPUT sumEND
+7.2 Rectangle area
+START INPUT length INPUT width area ← length × width OUTPUT areaEND
+7.3 Student average
+START INPUT mark1 INPUT mark2 INPUT mark3 average ← (mark1 + mark2 + mark3) / 3 OUTPUT averageEND
+7.4 Pseudocode challenge
+Write pseudocode for calculating a student's total and average from four subject marks.
+8. Beginner Python Programs
+Program 1 – Welcome message
+print("Welcome to Python Programming!")
+What it demonstrates: Displays a simple welcome message.
+Expected output:
+Welcome to Python Programming!
+Program 2 – Student profile
+name = "Janelle"programme = "Computer Science"country = "Jamaica"print("Name:", name)print("Programme:", programme)print("Country:", country)
+What it demonstrates: Stores simple values and displays them.
+Expected output:
+Name: JanelleProgramme: Computer ScienceCountry: Jamaica
+Program 3 – Add two numbers
+a = 35b = 45print("Sum:", a + b)
+What it demonstrates: Adds two numeric values.
+Expected output:
+Sum: 80
+Program 4 – Subtract two numbers
+a = 80b = 25print("Difference:", a - b)
+What it demonstrates: Subtracts the second value from the first.
+Expected output:
+Difference: 55
+Program 5 – Multiplication
+price = 120quantity = 4total = price * quantityprint("Total:", total)
+What it demonstrates: Calculates the total cost from price and quantity.
+Expected output:
+Total: 480
+Program 6 – Average of three marks
+m1 = 70m2 = 80m3 = 90average = (m1 + m2 + m3) / 3print("Average:", average)
+What it demonstrates: Calculates the arithmetic mean.
+Expected output:
+Average: 80.0
+Program 7 – Rectangle area and perimeter
+length = 10width = 6area = length * widthperimeter = 2 * (length + width)print("Area:", area)print("Perimeter:", perimeter)
+What it demonstrates: Calculates two related measurements.
+Expected output:
+Area: 60Perimeter: 32
+Program 8 – Circle area
+radius = 7pi = 3.14159area = pi * radius * radiusprint("Area:", area)
+What it demonstrates: Uses the formula πr².
+Expected output:
+Area: 153.93791
+Program 9 – Celsius conversion
+celsius = 25fahrenheit = (celsius * 9/5) + 32print("Fahrenheit:", fahrenheit)
+What it demonstrates: Converts a temperature.
+Expected output:
+Fahrenheit: 77.0
+Program 10 – Simple discount
+price = 1000discount = 10discount_amount = price * discount / 100final_price = price - discount_amountprint("Discount:", discount_amount)print("Final price:", final_price)
+What it demonstrates: Calculates a percentage discount.
+Expected output:
+Discount: 100.0Final price: 900.0
+Program 11 – Sports score total
+score1 = 45score2 = 32score3 = 51total = score1 + score2 + score3average = total / 3print("Total score:", total)print("Average score:", average)
+What it demonstrates: Calculates total and average scores.
+Expected output:
+Total score: 128Average score: 42.666666666666664
+Program 12 – Simple currency-style calculation
+price_jmd = 1500quantity = 3total_jmd = price_jmd * quantityprint("Total: JMD", total_jmd)
+What it demonstrates: Demonstrates a Jamaican-dollar context without requiring currency conversion.
+Expected output:
+Total: JMD 4500
+9. Programs Using Keyboard Input
+Once students understand fixed values, they can make programs interactive using input(). The input() function reads a line of user input and returns it as text; numeric input therefore normally needs conversion such as int() or float() before arithmetic is performed.
+9.1 Read a name
+name = input("Enter your name: ")print("Welcome,", name)
+Example interaction:
+Enter your name: AndreWelcome, Andre
+9.2 Read an integer
+age = int(input("Enter your age: "))print("Age:", age)
+9.3 Add two numbers from the user
+a = float(input("Enter first number: "))b = float(input("Enter second number: "))total = a + bprint("Total:", total)
+9.4 Student average with input
+m1 = float(input("Enter mark 1: "))m2 = float(input("Enter mark 2: "))m3 = float(input("Enter mark 3: "))average = (m1 + m2 + m3) / 3print("Average:", average)
+9.5 Rectangle area with input
+length = float(input("Enter length: "))width = float(input("Enter width: "))area = length * widthprint("Area:", area)
+10. Output Formatting – Beginner Friendly
+Clear output is important because a program should communicate its result to a human user. Python's print() function can display multiple values, and formatted string literals (f-strings) provide a convenient way to place values inside text.
+10.1 Multiple values
+name = "Andre"mark = 85print("Student:", name, "Mark:", mark)
+10.2 f-string
+name = "Andre"mark = 85print(f"Student: {name}")print(f"Mark: {mark}")
+Example output:
+Student: AndreMark: 85
+10.3 A neat student report
+name = "Andre"math = 78python = 88networking = 82average = (math + python + networking) / 3print("----- STUDENT REPORT -----")print(f"Name: {name}")print(f"Mathematics: {math}")print(f"Python: {python}")print(f"Networking: {networking}")print(f"Average: {average:.2f}")
+Expected output:
+----- STUDENT REPORT -----Name: AndreMathematics: 78Python: 88Networking: 82Average: 82.67
+11. Laboratory Programme - Sample
+Lab
+Topic
+Core task
+Extension
+Lab 1
+Hello World and Welcome
+Write 3 different print() statements.
+Change the message and run it again.
+Lab 2
+Personal Introduction
+Display name, course, country, sport and career goal.
+Format the output neatly.
+Lab 3
+Simple Calculator
+Read two numbers and display sum, difference and product.
+Add division.
+Lab 4
+Student Average
+Read three marks and calculate the average.
+Display the average to two decimal places.
+Lab 5
+Rectangle Calculator
+Read length and width; calculate area and perimeter.
+Display both results.
+Lab 6
+Temperature Converter
+Read Celsius and convert to Fahrenheit.
+Try several temperatures.
+Lab 7
+Shopping Bill
+Read price and quantity for three items; calculate the total.
+Add a discount calculation.
+Lab 8
+Sports Statistics
+Read three scores; calculate total and average.
+Display the results as a small report.
+Lab 9
+Student Profile
+Read name, ID, programme and age.
+Produce a formatted student profile.
+Lab 10
+Problem-to-Code Task
+Given a problem, identify IPO, write algorithm, pseudocode and Python code.
+Explain the solution to a partner.
+Laboratory reporting format
+Experiment / Lab number
+Title
+Aim
+Problem statement
+Input
+Processing
+Output
+Algorithm
+Pseudocode or flowchart
+Python program
+Expected output
+Actual output
+Testing
+12. Challenge Programs
+Challenge 1 – Simple Bill
+Write a program that reads the prices of three items and displays the total.
+Challenge 2 – Average and Difference
+Read three marks, calculate the average, and display how far the highest mark is above the lowest mark.
+Challenge 3 – Travel Cost
+Read distance travelled and cost per kilometre and calculate the total travel cost.
+Challenge 4 – Event Budget
+Read the cost of venue, food and transport and calculate the total budget.
+Challenge 5 – Sports Team
+Read the scores of five players and calculate the team total and average.
+Challenge 6 – Electricity-style Calculation
+Read units consumed and a cost per unit and calculate the estimated bill.
+Challenge 7 – Salary Calculation
+Read basic salary and allowance and calculate gross salary.
+Challenge 8 – JMD Shopping Program
+Read three JMD prices and quantities and produce a neatly formatted receipt.
+13. Common Errors in the First Programs
+Error
+Example
+Correction
+Missing quotes
+print(Hello)
+print("Hello")
+Wrong function name
+Print("Hello")
+print("Hello")
+Missing parenthesis
+print("Hello"
+print("Hello")
+Arithmetic on text
+a = input(...); print(a + 5)
+Convert numeric input using int() or float().
+Confusing = and == in later topics
+x == 5 used for assignment
+Use = for assignment; comparison will be covered later.
+Not checking the output
+Program runs but result is wrong
+Use known values and verify the calculation.
+Debugging habit
+should learn to read the error message, identify the line involved, check spelling and punctuation, and test the smallest part of the program that may contain the problem. Python documentation distinguishes syntax errors from exceptions; students will study these more formally later in the course.
+14. Review Questions
+Short-answer
+Define a computer program.
+Explain programming in your own words.
+What is a programming language?
+Name three levels/types of programming language discussed in this module.
+What is Python?
+List five applications of Python.
+Explain the IPO model.
+What is an algorithm?
+List four characteristics of an algorithm.
+What is a flowchart?
+Name four common flowchart symbols.
+What is pseudocode?
+Why should programmers design a solution before coding?
+What is the purpose of print()?
+Why is int() or float() often used with input() for numbers?
+Practical questions
+Write an algorithm and Python program to calculate the area of a rectangle.
+Write pseudocode and Python code to calculate the average of three marks.
+Draw a flowchart and write Python code to calculate the total cost of three items.
+Write a program that reads a student's name and three marks and displays a formatted report.
+Write a program that reads Celsius and displays Fahrenheit.
+15. End-of-Session Assessment
+Which is the best description of an algorithm?
+A. A hardware device
+B. A sequence of steps for solving a problem
+C. A type of database
+D. A screen layout
+Correct answer: B
+Which of the following is a high-level language?
+A. Binary
+B. Machine code
+C. Python
+D. CPU instruction
+Correct answer: C
+Which flowchart symbol is normally used for a process?
+A. Rectangle
+B. Diamond
+C. Oval
+D. Arrow
+Correct answer: A
+Which function is used to display output?
+A. input()
+B. print()
+C. read()
+D. show()
+Correct answer: B
+What does input() return by default?
+A. A string
+B. An integer
+C. A float
+D. A list
+Correct answer: A
+Which expression calculates the average of three marks?
+A. m1+m2+m3*3
+B. (m1+m2+m3)/3
+C. m1+m2+m3/3
+D. (m1*m2*m3)/3
+Correct answer: B
+Mini practical test
+Create a Student Information and Marks program. The program should read the student's name and three marks, calculate the average, and display a neat report. Before coding, submit the IPO analysis and algorithm.
+16. Large Sample-Program Bank for PY-U1
+The following program bank is intentionally extensive. It gives the instructor enough short programs for live demonstrations, guided practice, pair programming, laboratory work and homework. The programs progress from very simple output statements to interactive calculations and introductory problem-solving tasks. Python's official tutorial documents interactive execution and script execution, as well as input/output and control-flow constructs. citeturn0search0turn0search8
+Program 16.1 – Hello World
+Problem: Display the traditional first-program message.
+Program:
+print("Hello, World!")
+Sample output:
+Hello, World!
+Program 16.2 – Welcome to the Course
+Problem: Display a welcome message for students.
+Program:
+print("Welcome to Python Programming")print("Let us learn by solving problems!")
+Sample output:
+Welcome to Python ProgrammingLet us learn by solving problems!
+Program 16.3 – Personal Introduction
+Problem: Display a student's basic information.
+Program:
+name = "Daniel"age = 20programme = "Computer Science"print("Name:", name)print("Age:", age)print("Programme:", programme)
+Sample output:
+Name: DanielAge: 20Programme: Computer Science
+Program 16.4 – Simple Arithmetic
+Problem: Perform the four basic arithmetic operations.
+Program:
+a = 20b = 5print("Addition:", a + b)print("Subtraction:", a - b)print("Multiplication:", a * b)print("Division:", a / b)
+Sample output:
+Addition: 25Subtraction: 15Multiplication: 100Division: 4.0
+Program 16.5 – Quotient and Remainder
+Problem: Find the quotient and remainder of a division.
+Program:
+number = 29divisor = 5print("Quotient:", number // divisor)print("Remainder:", number % divisor)
+Sample output:
+Quotient: 5Remainder: 4
+Program 16.6 – Power Calculation
+Problem: Calculate a number raised to a power.
+Program:
+base = 4power = 3result = base ** powerprint("Result:", result)
+Sample output:
+Result: 64
+What students learn: Exponentiation.
+Program 16.7 – Rectangle Area
+Problem: Calculate the area of a rectangle.
+Program:
+length = 12width = 8area = length * widthprint("Area:", area)
+Sample output:
+Area: 96
+.
+Program 16.8 – Rectangle Perimeter
+Problem: Calculate the perimeter of a rectangle.
+Program:
+length = 12width = 8perimeter = 2 * (length + width)print("Perimeter:", perimeter)
+Sample output:
+Perimeter: 40
+Program 16.9 – Square Area
+Problem: Calculate the area of a square.
+Program:
+side = 9area = side * sideprint("Area:", area)
+Sample output:
+Area: 81
+What students learn: Using multiplication.
+Program 16.10 – Triangle Area
+Problem: Calculate the area of a triangle.
+Program:
+base = 10height = 6area = 0.5 * base * heightprint("Triangle area:", area)
+Sample output:
+Triangle area: 30.0
+What students learn: Decimal arithmetic.
+Program 16.11 – Circle Area
+Problem: Calculate the area of a circle.
+Program:
+radius = 7pi = 3.14159area = pi * radius ** 2print("Circle area:", area)
+Sample output:
+Circle area: 153.93791
+What students learn: Constants and powers.
+Program 16.12 – Simple Interest
+Problem: Calculate simple interest.
+Program:
+principal = 5000rate = 6time = 2interest = (principal * rate * time) / 100amount = principal + interestprint("Interest:", interest)print("Amount:", amount)
+Sample output:
+Interest: 600.0Amount: 5600.0
+What students learn: Applying a mathematical formula.
+Program 16.13 – Average of Three Marks
+Problem: Calculate a student's average.
+Program:
+mark1 = 70mark2 = 80mark3 = 90average = (mark1 + mark2 + mark3) / 3print("Average:", average)
+Sample output:
+Average: 80.0
+What students learn: Aggregating values.
+Program 16.14 – Total and Average of Five Scores
+Problem: Calculate total and average scores.
+Program:
+s1 = 60s2 = 75s3 = 80s4 = 65s5 = 90total = s1 + s2 + s3 + s4 + s5average = total / 5print("Total:", total)print("Average:", average)
+Sample output:
+Total: 370Average: 74.0
+What students learn: Longer arithmetic expressions.
+Program 16.15 – Celsius to Fahrenheit
+Problem: Convert Celsius temperature to Fahrenheit.
+Program:
+celsius = 30fahrenheit = (celsius * 9 / 5) + 32print("Fahrenheit:", fahrenheit)
+Sample output:
+Fahrenheit: 86.0
+What students learn: Unit conversion.
+Program 16.16 – Kilometres to Miles
+Problem: Convert kilometres to miles using an approximate factor.
+Program:
+kilometres = 10miles = kilometres * 0.621371print("Miles:", miles)
+Sample output:
+Miles: 6.21371
+What students learn: Real-world conversion.
+Program 16.17 – Minutes to Hours
+Problem: Convert total minutes into hours and remaining minutes.
+Program:
+minutes = 135hours = minutes // 60remaining = minutes % 60print("Hours:", hours)print("Remaining minutes:", remaining)
+Sample output:
+Hours: 2Remaining minutes: 15
+What students learn: Integer division and remainder.
+Program 16.18 – Shopping Total
+Problem: Calculate the total cost of three items.
+Program:
+item1 = 120item2 = 250item3 = 80total = item1 + item2 + item3print("Total cost:", total)
+Sample output:
+Total cost: 450
+What students learn: Combining several values.
+Program 16.19 – Shopping Discount
+Problem: Calculate a percentage discount.
+Program:
+price = 2000discount_rate = 10discount = price * discount_rate / 100final_price = price - discountprint("Discount:", discount)print("Final price:", final_price)
+Sample output:
+Discount: 200.0Final price: 1800.0
+What students learn: Percentage calculation.
+Program 16.20 – Sales Tax Style Calculation
+Problem: Calculate a final amount after adding a tax rate.
+Program:
+price = 1500tax_rate = 15tax = price * tax_rate / 100total = price + taxprint("Tax:", tax)print("Total:", total)
+Sample output:
+Tax: 225.0Total: 1725.0
+What students learn: Percentage addition.
+Program 16.21 – Sports Score
+Problem: Calculate total and average for a player's three scores.
+Program:
+score1 = 45score2 = 60score3 = 55total = score1 + score2 + score3average = total / 3print("Total score:", total)print("Average score:", average)
+Sample output:
+Total score: 160Average score: 53.333333333333336
+Program 16.22 – Jamaican Dollar Shopping Example
+Problem: Calculate the total cost of items priced in JMD.
+Program:
+bread = 250juice = 400snack = 150total = bread + juice + snackprint("Total: JMD", total)
+Sample output:
+Total: JMD 800
+Program 16.23 – Weekly Expense Total
+Problem: Calculate weekly expenses.
+Program:
+transport = 1200food = 1800internet = 700other = 500total = transport + food + internet + otherprint("Weekly expense:", total)
+Sample output:
+Weekly expense: 4200
+What students learn: Simple budgeting.
+Program 16.24 – Monthly Savings
+Problem: Calculate savings after expenses.
+Program:
+income = 50000expenses = 36500savings = income - expensesprint("Savings:", savings)
+Sample output:
+Savings: 13500
+Program 16.25 – Salary with Allowance
+Problem: Calculate gross salary.
+Program:
+basic_salary = 45000allowance = 7500gross_salary = basic_salary + allowanceprint("Gross salary:", gross_salary)
+Sample output:
+Gross salary: 52500
+What students learn: Combining monetary values.
+Program 16.26 – Age Next Year
+Problem: Calculate age next year.
+Program:
+age = 20next_year = age + 1print("Next year age:", next_year)
+Sample output:
+Next year age: 21
+What students learn: Simple variable update.
+Program 16.27 – Birth Year Approximation
+Problem: Calculate birth year from age and current year.
+Program:
+current_year = 2026age = 20birth_year = current_year - ageprint("Approximate birth year:", birth_year)
+Sample output:
+Approximate birth year: 2006
+.
+Program 16.28 – Keyboard Name Input
+Problem: Read and display a student's name.
+Program:
+name = input("Enter your name: ")print("Welcome,", name)
+Sample output:
+Enter your name: DanielWelcome, Daniel
+Program 16.29 – Integer Input
+Problem: Read an integer from the keyboard.
+Program:
+age = int(input("Enter your age: "))print("Your age is", age)
+Sample output:
+Enter your age: 21Your age is 21
+Program 16.30 – Decimal Input
+Problem: Read a decimal value.
+Program:
+height = float(input("Enter your height in metres: "))print("Height:", height)
+Sample output:
+Enter your height in metres: 1.75Height: 1.75
+Program 16.31 – Add User Numbers
+Problem: Read two numbers and add them.
+Program:
+a = float(input("Enter first number: "))b = float(input("Enter second number: "))print("Sum:", a + b)
+Sample output:
+Enter first number: 12Enter second number: 8Sum: 20.0
+Program 16.32 – User Rectangle Calculator
+Problem: Read length and width and calculate area.
+Program:
+length = float(input("Enter length: "))width = float(input("Enter width: "))area = length * widthprint("Area:", area)
+Sample output:
+Enter length: 10Enter width: 5Area: 50.0
+Program 16.33 – User Student Average
+Problem: Read three marks and calculate the average.
+Program:
+m1 = float(input("Enter mark 1: "))m2 = float(input("Enter mark 2: "))m3 = float(input("Enter mark 3: "))average = (m1 + m2 + m3) / 3print("Average:", average)
+Sample output:
+Enter mark 1: 70Enter mark 2: 80Enter mark 3: 90Average: 80.0
+Program 16.34 – Formatted Student Report
+Problem: Create a readable report.
+Program:
+name = input("Name: ")mark1 = float(input("Python mark: "))mark2 = float(input("Database mark: "))average = (mark1 + mark2) / 2print("\n--- STUDENT REPORT ---")print(f"Name: {name}")print(f"Python: {mark1:.2f}")print(f"Database: {mark2:.2f}")print(f"Average: {average:.2f}")
+Sample output:
+--- STUDENT REPORT ---Name: DanielPython: 82.00Database: 78.00Average: 80.00
+Program 16.35 – Simple Calculator
+Problem: Read two numbers and display several operations.
+Program:
+a = float(input("First number: "))b = float(input("Second number: "))print("Addition:", a + b)print("Subtraction:", a - b)print("Multiplication:", a * b)print("Division:", a / b)
+Sample output:
+First number: 20Second number: 4Addition: 24.0Subtraction: 16.0Multiplication: 80.0Division: 5.0
+Program 16.36 – Swap Two Values
+Problem: Exchange the values of two variables.
+Program:
+a = 10b = 20print("Before:", a, b)a, b = b, aprint("After:", a, b)
+Sample output:
+Before: 10 20After: 20 10
+Program 16.37 – Minutes from Hours
+Problem: Convert hours and minutes into total minutes.
+Program:
+hours = 2minutes = 30total_minutes = hours * 60 + minutesprint("Total minutes:", total_minutes)
+Sample output:
+Total minutes: 150
+Program 16.38 – Total Seconds
+Problem: Convert hours, minutes and seconds into seconds.
+Program:
+hours = 1minutes = 20seconds = 15total = hours * 3600 + minutes * 60 + secondsprint("Total seconds:", total)
+Sample output:
+Total seconds: 4815
+Program 16.39 – Data-Type Demonstration
+Problem: Show common basic data values.
+Program:
+name = "Alicia"age = 21height = 1.68student = Trueprint(name)print(age)print(height)print(student)
+Sample output:
+Alicia211.68True
+Program 17640 – Type Inspection
+Problem: Display the type of stored values.
+Program:
+name = "Alicia"age = 21height = 1.68print(type(name))print(type(age))print(type(height))
+Sample output:
+<class 'str'><class 'int'><class 'float'>
+Program 16.41 – String Concatenation
+Problem: Join two pieces of text.
+Program:
+first_name = "Alicia"last_name = "Brown"full_name = first_name + " " + last_nameprint(full_name)
+Sample output:
+Alicia Brown
+Program 16.42 – String Repetition
+Problem: Repeat a string.
+Program:
+word = "Python "print(word * 3)
+Sample output:
+Python Python Python
+Program 16.43 – String Length
+Problem: Find the number of characters.
+Program:
+course = "Python"print("Length:", len(course))
+Sample output:
+Length: 6
+Program 16.44 – Upper and Lower Case
+Problem: Change the presentation of text.
+Program:
+name = "Daniel"print(name.upper())print(name.lower())
+Sample output:
+DANIELdaniel
+Program 16.45 – Rounded Average
+Problem: Display an average to two decimal places.
+Program:
+average = 82.6666667print(f"Average: {average:.2f}")
+Sample output:
+Average: 82.67
+Program 16.46 – Receipt Generator
+Problem: Create a small receipt.
+Program:
+item1 = 250item2 = 450item3 = 300total = item1 + item2 + item3print("------ RECEIPT ------")print(f"Item 1: JMD {item1}")print(f"Item 2: JMD {item2}")print(f"Item 3: JMD {item3}")print(f"TOTAL: JMD {total}")
+Sample output:
+------ RECEIPT ------Item 1: JMD 250Item 2: JMD 450Item 3: JMD 300TOTAL: JMD 1000
+Program 16.47 – Travel Cost
+Problem: Calculate estimated travel cost.
+Program:
+distance = float(input("Distance in km: "))cost_per_km = float(input("Cost per km: "))total = distance * cost_per_kmprint(f"Estimated travel cost: {total:.2f}")
+Sample output:
+Distance in km: 25Cost per km: 40Estimated travel cost: 1000.00
+Program 16.48 – Event Budget
+Problem: Calculate an event budget.
+Program:
+venue = float(input("Venue cost: "))food = float(input("Food cost: "))transport = float(input("Transport cost: "))total = venue + food + transportprint(f"Total event budget: {total:.2f}")
+Sample output:
+Venue cost: 10000Food cost: 15000Transport cost: 5000Total event budget: 30000.00
+Program 16.49 – Study Hours
+Problem: Calculate weekly study hours.
+Program:
+hours1 = 2hours2 = 3hours3 = 4hours4 = 2hours5 = 3total = hours1 + hours2 + hours3 + hours4 + hours5print("Weekly study hours:", total)
+Sample output:
+Weekly study hours: 14
+Program 16.50 – Problem-to-Code Mini Project
+Problem: Create a complete small program from an IPO description.
+Program:
+# Inputname = input("Student name: ")m1 = float(input("Mark 1: "))m2 = float(input("Mark 2: "))m3 = float(input("Mark 3: "))# Processingtotal = m1 + m2 + m3average = total / 3# Outputprint("\n--- RESULT ---")print(f"Student: {name}")print(f"Total: {total:.2f}")print(f"Average: {average:.2f}")
+Sample output:
+Student name: AliciaMark 1: 75Mark 2: 82Mark 3: 88--- RESULT ---Student: AliciaTotal: 245.00Average: 81.67
+######## [resource-85] PY-U1_Input and output operations_13.08.26 PY-U1_Input and output operations_13.08.26.docx
+PYTHON PROGRAMMING
+STUDY MATERIAL – 2
+Simple Input and Output Operations
+1. Introduction
+A computer program needs information to work with and a way to show the result. In a simple Python program,
+INPUT ↓PYTHON PROGRAM ↓OUTPUT ↓USER
+Input is information given to the program. The Python program works with that information. Output is the information or result shown by the program.
+2. What is Input?
+Input means giving information to a computer program. A program may ask for a name, age, school, mark, or number.
+In Python, we commonly use input() to get information from the user.
+name = input("Enter your name: ")
+The program waits for the user to type an answer. The answer is stored in the variable name.
+3. Simple Input Example
+name = input("Enter your name: ")
+Sample run:Enter your name: Andre
+If the user enters Andre, Python stores that information in the variable name.
+4. What is Output?
+Output means displaying information or a result on the screen. In Python, we use print() to display output.
+print("Hello")
+Output:Hello
+The print() function can display text, numbers, variables, and simple calculation results.
+5. Simple Input and Output Together
+name = input("Enter your name: ")print("Hello", name)
+Sample run:Enter your name: ShaniceHello Shanice
+This is one of the simplest interactive Python programs. The user gives input and the program displays output.
+6. Displaying Messages
+print("Welcome to Python")print("I am learning programming")print("Python is interesting")
+Output:Welcome to PythonI am learning programmingPython is interesting
+7. Displaying Numbers
+print(25)
+Output:25
+print(10 + 15)
+Output:25
+Python can display numbers and the results of simple calculations.
+7. Using Variables
+A variable is a name used to store information.
+name = "Andre"age = 20print(name)print(age)
+Output:Andre20
+The variable name stores the student's name, while age stores the student's age.
+8. Taking a Number as Input
+When we want a whole number, we can use int() with input().
+age = int(input("Enter your age: "))print("Your age is", age)
+Sample run:Enter your age: 20Your age is 20
+For this first lesson, remember that int() is commonly used when the user needs to enter a whole number.
+9. Simple Addition Program
+num1 = int(input("Enter first number: "))num2 = int(input("Enter second number: "))total = num1 + num2print("Total =", total)
+Sample run:Enter first number: 20Enter second number: 30Total = 50
+The program receives two numbers, adds them, stores the result in total, and displays the result.
+10. Simple Multiplication Program
+number = int(input("Enter a number: "))answer = number * 5print("Answer =", answer)
+Sample run:Enter a number: 6Answer = 30
+11. Simple Student Marks Program
+name = input("Enter your name: ")mark = int(input("Enter your mark: "))print("Student:", name)print("Mark:", mark)
+Sample run:Enter your name: ShaniceEnter your mark: 85Student: ShaniceMark: 85
+12. Simple Jamaican Shop Example
+A customer buys an item from a shop. The program asks for the item name and price and then displays them.
+item = input("Enter item name: ")price = int(input("Enter price: "))print("Item:", item)print("Price: $", price)
+Sample run:Enter item name: BreadEnter price: 250Item: BreadPrice: $ 250
+13. Simple Total Price Program
+price1 = int(input("Enter first price: "))price2 = int(input("Enter second price: "))total = price1 + price2print("Total price = $", total)
+Sample run:Enter first price: 200Enter second price: 300Total price = $ 500
+Comment line
+/
+/*
+*/
+//
+//
+#
+14. Simple Program – Area of a Rectangle
+A school wants to calculate the area of a rectangular garden.
+Formula: Area = Length × Width
+length = int(input("Enter length: "))width = int(input("Enter width: "))area = length * widthprint("Area =", area)
+Sample run:Enter length: 10Enter width: 5Area = 50
+15. Understanding the Program
+The program above can be understood in three simple steps:
+INPUTLength and WidthPROCESSINGLength × WidthOUTPUTArea
+This Input → Processing → Output pattern will be used throughout the Python course.
+16. Common Beginner Mistakes
+Mistake 1 – Forgetting quotation marks
+print(Hello)
+Correct:
+print("Hello")
+Mistake 2 – Forgetting int() for a simple number calculation
+For a whole-number calculation, use int(input(...)).
+num1 = int(input("Enter first number: "))num2 = int(input("Enter second number: "))
+Mistake 3 – Confusing the variable name with the value
+A variable is the name used to store information. For example:
+name = input("Enter your name: ")
+Here, name is the variable and the user's answer is the value stored in it.
+17. Classroom Practice Activities
+Activity 1 – My Name
+Write a program that asks for your name and displays: Welcome, [name].
+Activity 2 – Add Two Numbers
+Ask the user for two whole numbers and display their total.
+Activity 3 – My Mark
+Ask for a student's name and mark. Display both.
+Activity 4 – Shop Item
+Ask for an item name and its price. Display both.
+18. Mini Lab Challenge
+Write a simple program for a student buying two items from a local shop. Ask for the name and price of each item, then display the total price.
+Plan the solution first:
+INPUT Item 1 name and price Item 2 name and pricePROCESSING Add the two pricesOUTPUT Total price
+One possible solution:
+item1 = input("Enter first item: ")price1 = int(input("Enter first price: "))item2 = input("Enter second item: ")price2 = int(input("Enter second price: "))total = price1 + price2print("Total price = $", total)
+22. Quick Self-Check
+1. Which function is used to get input from the user?
+2. Which function is used to display output?
+3. What is a variable?
+4. Why do we use int()?
+5. Write a Python statement to ask for a student's name.
+6. Write a Python statement to display Welcome to Python.
+7. What is the difference between input and output?
+######## [resource-91] PY-U2_Variables and Data Type PY-U2_String and Indexing 3.docx
+PYTHON PROGRAMMING
+STUDY MATERIAL – 5
+Strings – Creation, Indexing and Basic Operations
+1. Introduction
+In programming, we often need to work with text. Examples include a student's name, school name, parish, subject, message, or address. In Python, text is called a string.
+name = "Shanice"
+Here, "Shanice" is a string.
+2. What is a String?
+A string is a sequence of characters. Characters can include letters, numbers, spaces, and symbols.
+"Jamaica""Python""Shanice""12345""Good morning!"
+Even "12345" is a string because it is written inside quotation marks.
+3. Creating a String
+Strings can be created using single or double quotation marks.
+name = "Kemar"name = 'Kemar'
+Both forms are valid in Python.
+4. Simple String Program
+name = "Janelle"print(name)
+Output:Janelle
+5. Creating Different Strings
+student_name = "Andre"subject = "Python Programming"parish = "St. Andrew"school = "Kingston High School"print(student_name)print(subject)print(parish)print(school)
+6. Strings Can Contain Spaces
+first_name = "Aaliyah"full_name = "Aaliyah Brown"
+A string can contain one word or many words. Spaces are also characters.
+7. Strings Can Contain Numbers
+student_id = "20260125"age = 19
+student_id is a string, while age is an integer. A number inside quotation marks is treated as text.
+8. Checking the String Data Type
+name = "Dwayne"print(type(name))
+Output:<class 'str'>
+str means string.
+9. Getting String Input
+name = input("Enter your name: ")print("Welcome", name)
+Sample run:Enter your name: ShaniceWelcome Shanice
+The input() function normally returns text, so the value received is a string.
+10. Jamaican Student Example
+name = input("Enter your name: ")parish = input("Enter your parish: ")print("Student:", name)print("Parish:", parish)
+Sample run:Enter your name: KemarEnter your parish: ManchesterStudent: KemarParish: Manchester
+11. What is String Indexing?
+A string is made up of individual characters. Each character has a position called an index.
+Python starts counting from 0.
+word = "JAMAICA"Character: J A M A I C A = 7Index: 0 1 2 3 4 5 6 = 0 to 6
+Important rule: Python string indexing starts at 0, not 1.
+12. Accessing the First Character
+word = "Jamaica"print(word[0])
+Output:J
+13. Accessing Other Characters
+word = "Jamaica"print(word[0])print(word[1])print(word[2])print(word[3])
+Output:Jama
+14. Understanding Index Positions
+name = "Shanice"Character: S h a n i c eIndex: 0 1 2 3 4 5 6
+For example, name[0] gives S and name[3] gives n.
+15. Negative Indexing
+Python also allows us to count from the end of a string.
+word = "JAMAICA"Character: J A M A I C APositive: 0 1 2 3 4 5 6
+Negative: -7 -6 -5 -4 -3 -2 -1
+The last character has index -1.
+16. Accessing the Last Character
+word = "Jamaica"print(word[-1])
+Output:a
+17. More Negative Indexing
+name = "Shanice"print(name[-1])print(name[-2])print(name[-3])
+Output:eci
+18. String Length – len()
+The len() function tells us how many characters are in a string.
+name = "Shanice"print(len(name))
+Output:7
+19. Spaces Also Count
+message = "Good morning"print(len(message))
+Output:12
+The space between Good and morning is also counted as a character.
+20. String Concatenation
+Concatenation means joining strings together. Python uses + to join strings.
+first_name = "Janelle"last_name = "Brown"full_name = first_name + " " + last_nameprint(full_name)
+Output:Janelle Brown
+21. Another Concatenation Example
+first_name = "Kemar"parish = "Manchester"message = "My name is " + first_name + " and I live in " + parishprint(message)
+Output:My name is Kemar and I live in Manchester
+22. String Repetition
+The * operator can repeat a string.
+word = "Python "print(word * 3)
+Output:Python Python Python
+symbol = "*"print(symbol * 10)
+Output:**********
+23. Comparing Strings
+name1 = "Andre"name2 = "Andre"print(name1 == name2)
+Output:True
+The == operator checks whether two values are equal.
+24. String Membership – in
+The in operator checks whether a character or word occurs inside a string.
+name = "Shanice"print("a" in name)
+Output:True
+word = "Jamaica"print("z" in word)
+Output:False
+25. Basic String Operations
+Operation
+Example
+Purpose
+Indexing
+name[0]
+Gets a character
+Length
+len(name)
+Counts characters
+Concatenation
+"Hi " + name
+Joins strings
+Repetition
+"Hi " * 3
+Repeats a string
+Membership
+"a" in name
+Checks whether text exists
+26. Jamaican Student Profile Example
+name = "Aaliyah"age = 19parish = "St. Catherine"course = "Python Programming"print("Name:", name)print("Age:", age)print("Parish:", parish)print("Course:", course)
+Output:Name: AaliyahAge: 19Parish: St. CatherineCourse: Python Programming
+27. Finding Characters in a Student's Name
+name = "Ricardo"print("First character:", name[0])print("Last character:", name[-1])print("Number of characters:", len(name))
+Output:First character: RLast character: oNumber of characters: 7
+28. User Input and Indexing
+name = input("Enter your name: ")print("First letter:", name[0])print("Last letter:", name[-1])
+Sample run:Enter your name: TyreseFirst letter: TLast letter: e
+The user should enter at least one character because the program accesses the first and last characters.
+29. String Indexing Example – Jamaica
+country = "Jamaica"print("First letter:", country[0])print("Third letter:", country[2])print("Last letter:", country[-1])
+Output:First letter: JThird letter: mLast letter: a
+30. Strings are Immutable
+Python strings cannot be changed one character at a time using indexing.
+name = "Janelle"# This is not allowed:# name[0] = "K"
+Instead, create a new string or assign a new value to the variable.
+name = "Janelle"name = "Kanelle"print(name)
+Output:Kanelle
+31. Classroom Activity 1 – My Name
+Store your name in a variable. Display the name, first character, last character, and number of characters.
+name = "Danielle"print("Name:", name)print("First character:", name[0])print("Last character:", name[-1])print("Length:", len(name))
+32. Classroom Activity 2 – Student Profile
+Ask the user for a name, parish, and favourite subject. Display the information.
+name = input("Enter your name: ")parish = input("Enter your parish: ")subject = input("Enter your favourite subject: ")print("Name:", name)print("Parish:", parish)print("Favourite Subject:", subject)
+33. Classroom Activity 3 – First and Last Character
+Ask the user for a word. Display its first character, last character, and length.
+word = input("Enter a word: ")print("First character:", word[0])print("Last character:", word[-1])print("Length:", len(word))
+34. Mini Lab Challenge – Student Name
+Create a program for Andre that stores his full name and displays his full name, first character, last character, and number of characters.
+name = "Andre Williams"print("Full Name:", name)print("First Character:", name[0])print("Last Character:", name[-1])print("Number of Characters:", len(name))
+######## [resource-92] PY-U2_Variables and Numeric Data Type 2 PY-U2_Variables and Numeric Data Type 2.docx
+PYTHON PROGRAMMING
+STUDY MATERIAL – 4
+Numeric Data Types – int and float
+1. Introduction
+Computers work with many kinds of information.
+we focus only on numbers. Numbers appear in everyday situations: a student may be 18 years old, score 85 marks, pay 750 dollars, or have an average of 82.5.
+Python provides different numeric data types. int for whole numbers and float for decimal numbers.
+2. What is Numeric Data?
+Numeric data is information represented using numbers.
+185010075.5250.75
+Python needs to know what kind of number it is working with. For example, age = 18 stores a whole number, while average = 82.5 stores a decimal number.
+3. Integer – int
+An integer is a whole number. It does not contain a decimal point.
+age = 18students = 35mark = 85year = 2026
+All four values above are integers.
+age = 19print("Age:", age)
+Output:Age: 19
+4. More Integer Examples
+students = 40books = 12marks = 85days = 7print(students)print(books)print(marks)print(days)
+Output:4012857
+5. Float – float
+A float is a number that contains a decimal point.
+height = 1.75price = 250.50average = 82.5distance = 5.5
+Floats are useful for prices, measurements, heights, distances, and averages.
+price = 250.50print("Price:", price)
+Output:Price: 250.5
+Python may display 250.50 as 250.5. Both represent the same numerical value.
+6. int vs float
+Type
+Meaning
+Example
+int
+Whole number
+20
+float
+Decimal number
+20.5
+age = 20 # intheight = 1.75 # float
+7. Checking Numeric Data Types
+age = 18height = 1.65print(type(age))print(type(height))
+Output:<class 'int'><class 'float'>
+8. Positive and Negative Numbers
+Integers and floats can be positive or negative.
+temperature = 30cold_temperature = -5profit = 250.50loss = -75.25
+The values 30 and -5 are integers. The values 250.50 and -75.25 are floats.
+9. Basic Arithmetic Operators
+Operator
+Meaning
+Example
+Result
++
+Addition
+10 + 5
+15
+-
+Subtraction
+10 - 5
+5
+*
+Multiplication
+10 * 5
+50
+/
+Division
+10 / 5
+2.0
+10. Addition
+number1 = 20number2 = 30total = number1 + number2print("Total:", total)
+Output:Total: 50
+11. Subtraction
+money = 1000spent = 350remaining = money - spentprint("Remaining:", remaining)
+Output:Remaining: 650
+12. Multiplication
+price = 200quantity = 3total = price * quantityprint("Total:", total)
+Output:Total: 600
+13. Division
+total_marks = 240subjects = 3average = total_marks / subjectsprint("Average:", average)
+Output:Average: 80.0
+The / operator can produce a decimal result.
+14. Jamaican Student Example – Marks
+Suppose Shanice receives marks in three subjects.
+python_mark = 85math_mark = 78english_mark = 82total = python_mark + math_mark + english_markprint("Total Marks:", total)
+Output:Total Marks: 245
+15. Calculating a Student Average
+python_mark = 85math_mark = 78english_mark = 82total = python_mark + math_mark + english_markaverage = total / 3print("Total:", total)print("Average:", average)
+Output:Total: 245Average: 81.66666666666667
+The long decimal result is normal. At this stage, students only need to understand that division can produce a float.
+16. Jamaican Shop Example
+Kemar buys three items from a shop.
+bread = 250juice = 200snack = 150total = bread + juice + snackprint("Total Cost:", total)
+Output:Total Cost: 600
+17. Using float for Prices
+bread = 250.50juice = 200.75total = bread + juiceprint("Total:", total)
+Output:Total: 451.25
+18. Getting an Integer from the User
+Use int() when the user needs to enter a whole number.
+age = int(input("Enter your age: "))print("Your age is:", age)
+Sample run:Enter your age: 19Your age is: 19
+19. Getting a Float from the User
+Use float() when the user needs to enter a decimal number.
+height = float(input("Enter your height: "))print("Your height is:", height)
+Sample run:Enter your height: 1.72Your height is: 1.72
+20. Remember int() and float()
+int() → Whole numberfloat() → Decimal number
+age = int(input("Enter your age: "))height = float(input("Enter your height: "))
+21. Simple Program – Rectangle Area
+Formula: Area = Length × Width
+length = int(input("Enter length: "))width = int(input("Enter width: "))area = length * widthprint("Area:", area)
+Sample run:Enter length: 10Enter width: 5Area: 50
+22. Simple Program – Decimal Measurements
+length = float(input("Enter length: "))width = float(input("Enter width: "))area = length * widthprint("Area:", area)
+Sample run:Enter length: 5.5Enter width: 2.5Area: 13.75
+23. Integer and Float in One Program
+age = 19height = 1.65print("Age:", age)print("Height:", height)print(type(age))print(type(height))
+Output:Age: 19Height: 1.65<class 'int'><class 'float'>
+24. Simple Flow of Numeric Input
+USER ↓ENTERS NUMBER ↓input() ↓int() or float() ↓VARIABLE ↓CALCULATION ↓print() ↓OUTPUT
+25. Classroom Activity 1 – Add Two Numbers
+number1 = int(input("Enter first number: "))number2 = int(input("Enter second number: "))total = number1 + number2print("Total:", total)
+26. Classroom Activity 2 – Shopping Total
+Ask for the price of an item and its quantity. Calculate the total cost.
+price = float(input("Enter price: "))quantity = int(input("Enter quantity: "))total = price * quantityprint("Total Cost:", total)
+Sample run:Enter price: 250.50Enter quantity: 2Total Cost: 501.0
+27. Classroom Activity 3 – Student Average
+Ask the student for three marks and calculate the average.
+mark1 = int(input("Enter first mark: "))mark2 = int(input("Enter second mark: "))mark3 = int(input("Enter third mark: "))average = (mark1 + mark2 + mark3) / 3print("Average:", average)
+28. Mini Lab Challenge – Student Marks
+Create a program for Tyrese. Store his age, Python mark, Mathematics mark, and English mark. Calculate the total and average.
+name = "Tyrese"age = 19python_mark = 85math_mark = 76english_mark = 82total = python_mark + math_mark + english_markaverage = total / 3print("Student:", name)print("Age:", age)print("Total Marks:", total)print("Average:", average)
+umber operations.
+######## [book-90] PY-U3_-_Decision_Structures
+PY-U3_-_Decision_Structures
+Site:
+Amber Heart Coding Academy
+Course:
+Associates Degree in Artificial Intelligence (2026-2027)
+Book:
+PY-U3_-_Decision_Structures
+Printed by:
+Dwayne Aitken
+Date:
+Wednesday, 2 December 2026, 8:12 AM
+Description
+Unit 3 - Decision Structures
+Table of contents1. Cover Page and TContents2. Chapter 13. Chapter 24. Chapter 35. Chapter 46. Chapter 57. Cha
+pter 68. Chapter 79. Chapter 8, 9, 1010. Chapter 11, 1211. Chapter 1312. Chapter 1413. Chapter 1514. Closing
+1. Cover Page and TContents
+AIL1002 · Programming I (Python)
+UNIT 3: DECISION STRUCTURES
+Conditional Statements, Nested Conditions, Logical Operators & Program Control
+Python + Discrete Mathematics From Boolean Logic to Working Programs
+Welcome to Unit 3
+Programs do not always need to execute every instruction in the same order. A useful program must be able to make decisions.
+For example, a program may need to determine whether a student passed, whether a person is old enough to vote, whether a customer qualifies for a discount, or whether a user is allowed to access a system.
+In this unit, you will learn how Python uses if, elif, else, nested conditions, and logical operators to make decisions. You will also connect these programming concepts to Discrete Mathematics, particularly propositions, Boolean values, truth tables, conjunction, disjunction, and negation.
+Learning Outcomes
+By the end of this unit, you should be able to:
+Explain what a conditional statement is.
+Use comparison operators to create Boolean expressions.
+Write Python programs using if, elif, and else.
+Construct nested if statements.
+Explain the difference between nested conditions and combined conditions.
+Use and, or, and not in Python.
+Construct and interpret Boolean truth tables.
+Relate Python logical operators to Discrete Mathematics.
+Use Boolean expressions inside if statements.
+Explain program control, selection, and execution flow.
+Develop Python programs that make decisions based on user input.
+Chapter Map
+Chapter
+Topic
+Main Focus
+1
+Introduction to Decision Structures
+Making decisions in programs
+2
+Boolean Expressions
+True, False and comparisons
+3
+The if Statement
+One-way decisions
+4
+if...else
+Two-way decisions
+5
+elif and Multiple Decisions
+Multiple alternatives
+6
+Nested Conditions
+Decisions inside decisions
+7
+Logical Operators
+and, or, not
+8
+AND and Conjunction
+p ∧ q and Python and
+9
+OR and Disjunction
+p ∨ q and Python or
+10
+NOT and Negation
+¬p and Python not
+11
+Truth Tables and Python
+Logic to code
+12
+Combining Logical Operators
+AND, OR and parentheses
+13
+Nested if vs Logical Operators
+Comparing approaches
+14
+Program Control and Execution Flow
+Sequence, selection and flow
+15
+From Discrete Mathematics to Python
+Applying Boolean logic
+2. Chapter 1
+CHAPTER 1: Introduction to Decision Structures
+1.1 What is a Decision Structure?
+A decision structure allows a program to determine what action should be performed based on a condition.
+In everyday life, people make decisions based on conditions:
+If it is raining, take an umbrella.
+If the traffic light is red, stop.
+If the student's mark is 50 or higher, the student passes.
+Python can perform the same type of decision-making.
+Basic idea: IF condition is True → perform an
+action OTHERWISE → perform another action
+1.2 Why Are Decisions Important?
+Without decision structures, a program would simply execute every instruction in sequence.
+Decision structures make programs more intelligent because the program can respond differently depending on the information it receives.
+Example
+age = 20
+if age >= 18:
+print("You are an adult.")
+Remember: The condition produces either True or False. Python uses that Boolean result to determine which instructions should execute.
+3. Chapter 2
+CHAPTER 2: Boolean Expressions
+2.1 What is a Boolean Expression?
+A Boolean expression is an expression that produces one of two values:
+True or False
+For example:
+age = 20
+print(age >= 18)
+Output:
+True
+2.2 Comparison Operators
+Operator
+Meaning
+Example
+==
+Equal to
+age ==
+18
+!=
+Not equal to
+age !=
+18
+>
+Greater than
+age >
+18
+<
+Less than
+age <
+18
+>=
+Greater than or equal
+age >=
+18
+<=
+Less than or equal
+age <=
+18
+2.3 Boolean Values and Discrete Mathematics
+In Discrete Mathematics, propositions are statements that can be either True or False.
+Python represents these values as:
+True
+False
+Therefore, a Python comparison can be treated as a proposition.
+For example:
+p = age >= 18
+Here p represents the proposition:
+p: The student is 18 or older.
+4. Chapter 3
+CHAPTER 3: The if Statement
+3.1 The Basic if Structure
+The if statement is the simplest decision structure in Python.
+if condition:
+statement
+Notice the colon : after the condition and the indentation of the statement.
+Example: Positive Number
+number = float(input("Enter a number: "))
+if number > 0:
+print("The number is positive.")
+How It Works
+The user enters a number.
+Python evaluates number > 0.
+If the result is True, the message is displayed.
+If the result is False, Python skips the indented statement.
+Key point: An if statement does not require an else.
+5. Chapter 4
+CHAPTER 4: if...else
+4.1 Two-Way Decisions
+An if...else structure allows a program to choose between two alternatives.
+if condition:
+# True block
+else:
+# False block
+Example: Adult or Child
+age = int(input("Enter your age: "))
+if age >= 18:
+print("You are an Adult.")
+else:
+print("You are a child.")
+Decision Flow
+age >= 18? ↓ True → You are an Adult. False → You are a child.
+6. Chapter 5
+CHAPTER 5: elif and Multiple Decisions
+5.1 Why Use elif?
+Sometimes a program needs to choose between more than two possibilities. Python uses elif to check additional conditions.
+Example: Grade Classification
+mark = float(input("Enter your mark: "))
+if mark >= 80:
+print("Grade A")
+elif mark >= 70:
+print("Grade B")
+elif mark >= 60:
+print("Grade C")
+elif mark >= 50:
+print("Grade D")
+else:
+print("Grade F")
+How Python Evaluates elif
+Suppose the user enters:
+75
+Python checks:
+Condition
+Result
+75 >= 80
+False
+75 >= 70
+True
+Python prints Grade B and stops checking the remaining conditions.
+Important: Only one block in an if...elif...else chain is executed.
+7. Chapter 6
+CHAPTER 6: Nested Conditions
+Example: Student Exam Result
+A nested condition can be used when a second decision should only be made after the first condition is true. In this example, the program first checks whether a student has passed. If the student has passed, it then checks whether the student earned a distinction.
+mark = float(input("Enter your mark: "))
+if mark >= 50:
+if mark >= 75:
+print("Excellent! You earned a Distinction.")
+else:
+print("Pass. You successfully completed the course.")
+else:
+print("Fail. You need to improve your mark.")
+How the Nested Condition Works
+The program first checks whether the student's mark is at least 50. If this condition is true, the program makes a second decision to determine whether the student achieved a mark of at least 75.
+Is mark >= 50? ↓ TRUE → Check whether mark >= 75 If TRUE → Excellent! Distinction If FALSE → Pass FALSE → Fail
+Example Outputs
+Example 1:
+Enter your mark: 82
+Excellent! You earned a Distinction.
+Example 2:
+Enter your mark: 65
+Pass. You successfully completed the course.
+Example 3:
+Enter your mark: 42
+Fail. You need to improve your mark.
+8. Chapter 7
+CHAPTER 7: Logical Operators
+7.1 Combining Conditions
+Logical operators allow us to combine Boolean expressions.
+Python
+Mathematics
+Meaning
+and
+p ∧ q
+AND
+or
+p ∨ q
+OR
+not
+¬p
+NOT
+Why Are Logical Operators Important?
+Real-world decisions often involve more than one condition.
+For example:
+A person can drive if they are at least 18 and have a driver's licence.
+Both conditions must be satisfied.
+9. Chapter 8, 9, 10
+CHAPTER 8: AND and Conjunction
+8.1 The AND Operator
+Python uses the keyword and to represent logical AND.
+In Discrete Mathematics:
+p ∧ q
+The result is True only when both p and q are True.
+Truth Table
+p
+q
+p ∧ q
+T
+T
+T
+T
+F
+F
+F
+T
+F
+F
+F
+F
+Python Example
+p = True
+q = True
+print(p and q)
+Output:
+True
+Real-World Example
+age = 20
+has_license = True
+p = age >= 18
+q = has_license
+if p and q:
+print("You can drive.")
+else:
+print("You cannot drive.")
+Mathematics → Python: p ∧ q → p and q
+CHAPTER 9: OR and Disjunction
+9.1 The OR Operator
+Python uses or to represent logical OR.
+In Discrete Mathematics:
+p ∨ q
+The result is True when at least one condition is True.
+Truth Table
+p
+q
+p ∨ q
+T
+T
+T
+T
+F
+T
+F
+T
+T
+F
+F
+F
+Example
+A student can enter a facility if they have an ID card OR a passport.
+has_id = True
+has_passport = False
+p = has_id
+q = has_passport
+if p or q:
+print("Entry allowed.")
+else:
+print("Entry denied.")
+Mathematics → Python: p ∨ q → p or q
+CHAPTER 10: NOT and Negation
+10.1 The NOT Operator
+The Python keyword not reverses a Boolean value.
+In Discrete Mathematics:
+¬p
+Truth Table
+p
+¬p
+T
+F
+F
+T
+Python Example
+p = True
+print("p:", p)
+print("not p:", not p)
+Output:
+p: True
+not p: False
+Example: Restricted Area
+is_banned = input("Are you banned? (yes/no): ").lower()
+if is_banned == "yes":
+p = True
+else:
+p = False
+allowed = not p
+print("Banned:", p)
+print("Allowed to enter:", allowed)
+if allowed:
+print("Entry allowed.")
+else:
+print("Entry denied.")
+Mathematics → Python: ¬p → not p
+10. Chapter 11, 12
+CHAPTER 11: Truth Tables and Python
+11.1 From a Truth Table to a Program
+A truth table describes every possible combination of Boolean values. Python evaluates the Boolean expression using actual values supplied during program execution.
+AND Example
+Let:
+p: Student is 18 or older
+q: Student has a driver's licence
+The proposition is:
+p ∧ q
+p
+q
+p ∧ q
+Decision
+T
+T
+T
+Can drive
+T
+F
+F
+Cannot drive
+F
+T
+F
+Cannot drive
+F
+F
+F
+Cannot drive
+Python Implementation
+if p and q:
+print("Can drive.")
+else:
+print("Cannot drive.")
+Important connection: The truth table describes all possible logical outcomes, while the Python program evaluates one actual combination at a time.
+CHAPTER 12: Combining Logical Operators
+12.1 Using More Than One Operator
+Python allows logical operators to be combined to create more complex decisions.
+For example:
+(p ∧ q) ∨ r
+In Python:
+(p and q) or r
+Example
+A student qualifies for a programme if they are at least 18 and have a passing mark, or they have special approval.
+Define:
+p: Age is 18 or older
+q: Mark is 50 or higher
+r: Special approval exists
+age = int(input("Enter age: "))
+mark = float(input("Enter mark: "))
+special_approval = input("Special approval? (yes/no): ").lower()
+p = age >= 18
+q = mark >= 50
+if special_approval == "yes":
+r = True
+else:
+r = False
+eligible = (p and q) or r
+print("p:", p)
+print("q:", q)
+print("r:", r)
+print("Eligible:", eligible)
+The mathematical expression is:
+(p ∧ q) ∨ r
+The Python expression is:
+(p and q) or r
+Tip: Use parentheses when combining multiple logical operators. They make the intended logic easier to read and understand.
+11. Chapter 13
+CHAPTER 13: Nested if vs Logical Operators
+13.1 Two Ways to Solve a Problem
+The same decision can sometimes be implemented using nested if statements or logical operators.
+Nested Approach
+if age >= 18:
+if has_license:
+print("You can drive.")
+else:
+print("You cannot drive.")
+else:
+print("You cannot drive.")
+Logical Operator Approach
+if age >= 18 and has_license:
+print("You can drive.")
+else:
+print("You cannot drive.")
+Comparison
+Nested if
+Logical Operator
+if inside another if
+Conditions combined
+More indentation
+Less indentation
+Useful for dependent decisions
+Useful for straightforward Boolean conditions
+Can become deeply nested
+Usually more compact
+Important: Nested if statements and logical operators are not identical programming structures, but they can sometimes represent the same logical decision.
+12. Chapter 14
+CHAPTER 14: Program Control and Execution Flow
+14.1 What is Program Control?
+Program control refers to controlling the order in which instructions are executed.
+By default, Python executes instructions from top to bottom.
+Three Major Forms of Program Control
+Type
+Purpose
+Python
+Sequence
+Execute instructions in order
+Normal statements
+Selection
+Choose between alternatives
+if, elif, else
+Iteration
+Repeat instructions
+for, while
+Sequence
+name = input("Enter your name: ")
+age = int(input("Enter your age: "))
+print("Name:", name)
+print("Age:", age)
+The instructions execute from top to bottom.
+Selection
+age = int(input("Enter your age: "))
+if age >= 18:
+print("Adult")
+else:
+print("Minor")
+Iteration
+Repetition will be studied in more detail in a later unit.
+for number in range(1, 4):
+print(number)
+Important: Program control is the broader concept. Decision structures are mainly part of selection.
+13. Chapter 15
+CHAPTER 15: From Discrete Mathematics to Python
+15.1 The Big Connection
+One of the most important ideas in this unit is that the logical concepts studied in Discrete Mathematics can be implemented directly in Python.
+Discrete Mathematics
+Python
+Meaning
+p
+p
+Proposition
+q
+q
+Proposition
+p ∧ q
+p and q
+AND
+p ∨ q
+p or q
+OR
+¬p
+not p
+NOT
+T
+True
+True
+F
+False
+False
+15.2 Complete Example
+Consider the following problem:
+A person can drive if they are at least 18 years old AND they have a driver's licence.
+Define:
+p = Person is 18 or older q = Person has a driver's licence
+Mathematical expression:
+p ∧ q
+Python expression:
+p and q
+Python decision:
+if p and q:
+print("You can drive.")
+else:
+print("You cannot drive.")
+15.3 Complete User-Input Program
+age = int(input("Enter your age: "))
+license_answer = input(
+"Do you have a driver's licence? (yes/no): "
+).lower()
+if license_answer == "yes":
+has_license = True
+else:
+has_license = False
+p = age >= 18
+q = has_license
+eligible = p and q
+print()
+print("p:", p)
+print("q:", q)
+print("p AND q:", eligible)
+if eligible:
+print("You can drive.")
+else:
+print("You cannot drive.")
+15.4 What Did We Just Do?
+Collected information from the user.
+Converted the information into useful data.
+Created Boolean propositions.
+Combined the propositions using and.
+Displayed the Boolean result.
+Used the Boolean result to control program execution.
+The Big Idea
+Discrete Mathematics provides the logic.
+Python provides a way to implement that logic.
+A Boolean expression such as p and q can be evaluated by itself or placed inside an if statement to control what the program does next.
+14. Closing
+UNIT 3 SUMMARY
+Decision structures allow Python programs to make decisions based on conditions. The most important structures covered in this unit are if, elif, and else.
+Concept
+Python
+Discrete Mathematics
+Boolean True
+True
+T
+Boolean False
+False
+F
+AND
+p and q
+p ∧ q
+OR
+p or q
+p ∨ q
+NOT
+not p
+¬p
+Selection
+if / elif / else
+Logical decision
+Nested decision
+Nested if
+Dependent propositions
+Key Terms
+Boolean
+A value that is either True or False.
+Condition
+An expression evaluated as True or False.
+Conditional Statement
+A statement that allows a program to make a decision.
+Nested Condition
+An if statement placed inside another if statement.
+Logical Operator
+An operator used to combine or reverse Boolean conditions.
+Truth Table
+A table showing the possible Boolean combinations and results.
+Selection
+A program-control structure used to choose between alternatives.
+Program Control
+The mechanisms used to control the order in which instructions execute.
+Self-Check Questions
+What is a Boolean expression?
+What are the two possible Boolean values?
+What is the difference between if and if...else?
+When should elif be used?
+What is a nested condition?
+What does the Python and operator represent in Discrete Mathematics?
+When does p and q produce True?
+When does p or q produce False?
+What does not p do?
+What is the difference between a nested if and and?
+What is selection in program control?
+How does a truth table relate to a Python Boolean expression?
+What does p ∧ q mean?
+What does p ∨ q mean?
+What does ¬p mean?
+Final Takeaway
+Think logically → Write the condition → Evaluate True/False → Control the program.
+Discrete Mathematics helps you understand the logic behind the decision. Python allows you to turn that logic into a working program.
+######## [resource-104] PY-U2 Variables and Data Types Cont 4 PY-U2 Variables and Data Types Cont 4.docx
+Basic Variable Assignment & Console Output
+1. Print greeting: Assign a name string and print a greeting.
+name = "Jones"
+print("Hello", name)
+2. Multi-variable assignment: Assign three variables on separate lines and print them.
+x = 10
+y = 20
+z = 30
+print(x, y, z)
+3. Single-line multi-assignment: Assign distinct values to multiple variables simultaneously.
+a, b, c = 1, 2.5, "Data"
+print(a, b, c)
+4. Chained assignment: Initialize multiple variables to the exact same value.
+p = 100
+q = 100
+r = 100
+print(p, q, r)
+5. Simple data swap: Swap values of two variables using temporary placeholder.
+m = 5
+n = 10
+temp = m
+m = n
+n = temp
+print(m, n)
+6. Buffer
+7. Dynamic reassignment: Change a variable from holding an integer to holding text.
+val = 42
+val = "Forty-Two"
+print(val)
+8. Variable concatenation: Join two string variables using addition operators.
+part1 = "Py"
+part2 = "thon"
+print(part1 + part2)
+9. Numeric data mutation: Reassign an existing counter variable by adding a value to it.
+count = 5
+count = count + 1
+print(count)
+10. Inline math printing: Combine numeric evaluations directly inside an output function.
+radius = 7
+print("Area approximate:", 3.14 * radius * radius)
+[1, 2, 3, 4, 5]
+2. Standard Numbers (Integers & Floats)
+11. Addition: Compute and output the sum of two integers.
+num1 = 15
+num2 = 25
+print(num1 + num2)
+12. Floating subtraction: Subtract two floating-point numbers.
+price = 99.99
+discount = 15.50
+print(price - discount)
+13. Multiplicative area: Find the area of a standard rectangle.
+length = 12.5
+width = 4.0
+print(length * width)
+14. True float division: Divide integers to yield an exact floating-point result.
+total = 10
+parts = 4
+print(total / parts)
+15. Floor division: Divide variables to drop remainder fractional components.
+total = 10
+parts = 4
+print(total // parts)
+16. Modulo calculation: Determine the absolute remainder using percentage markers.
+dividend = 17
+divisor = 5
+print(dividend % divisor)
+17. Exponential powers: Raise a base integer to a targeted power.
+base = 2
+exponent = 5
+print(base ** exponent)
+18. Average calculation: Compute the arithmetic mean of three float scores.
+s1, s2, s3 = 85.5, 90.0, 88.5
+print((s1 + s2 + s3) / 3)
+19. Negative operations: Process basic arithmetic containing signed negative digits.
+neg = -50
+pos = 20
+print(neg + pos)
+20. Absolute values: Extract absolute numeric values regardless of signs.
+val = -10.5
+print(abs(val))
+[1, 2, 3, 4, 5]
+3. Strings Manipulation
+21. Single quotes: Initialize text variables utilizing structural single quotes.
+msg = 'Hello'
+print(msg)
+22. Double quotes: Initialize strings containing internal explicit punctuation marks.
+msg = " 's power"
+print(msg)
+23. Multiline blocks: Use triple quotes to assign paragraphs containing breaks.
+multi = """Line 1
+Line 2"""
+print(multi)
+24. String measurement: Evaluate total length metrics of given string content.
+text = "Data Science"
+print(len(text))
+25. Structural string index: Isolate and print the initial starting character.
+word = "Alpha"
+print(word[0])
+26. Negative index lookup: Reference text data starting from tail components backwards.
+word = "Alpha"
+print(word[-1])
+27. Slicing substring: Extract precise targeted subsets from structural string text.
+phrase = "Programming"
+print(phrase[0:4])
+28. Text replication: Duplicate text strings via mathematical multiplier symbols.
+echo = "Go! "
+print(echo * 3)
+29. Capital casing conversion: Update existing variables into full capitalized format.
+low = "hello world"
+print(low.upper())
+30. Lowercasing normalization: Downcase values to standardize comparison checks.
+high = "KEYWORDS"
+print(high.lower())
+31. Stripping whitespaces: Clean leading or trailing structural empty spacing.
+spaced = " clean me "
+print(spaced.strip())
+32. Character replacement: Exchange targeted substring sequences for alternatives.
+base = "I like Java"
+print(base.replace("Java", " "))
+33. Checking substrings: Evaluate if specific keywords exist within strings.
+sentence = "Data engineering with "
+print(" " in sentence)
+34. Splitting lists: Disassemble single strings into isolated textual parts.
+csv = "apple,banana,cherry"
+print(csv.split(","))
+35. Joining lists: Connect string arrays back into isolated composite variables.
+items = ["A", "B", "C"]
+print("-".join(items))
+[1, 2, 3, 4, 5]
+4. Booleans & Logic
+36. Raw values: Directly instantiate logical binary data variables.
+is_active = True
+is_open = False
+print(is_active, is_open)
+37. Numeric equations: Assign outcome booleans directly via numerical comparisons.
+result = (10 > 5)
+print(result)
+38. Value equalities: Verify if target values match exactly.
+match = (20 == 25)
+print(match)
+39. Inequalities verification: Check instances where items should not equal each other.
+diff = (15 != 30)
+print(diff)
+40. Logical conjunction: Combine statements using absolute AND requirements.
+check = (5 > 2) and (10 < 15)
+print(check)
+41. Logical disjunction: Evaluate multiple criteria through relative OR structures.
+check = (5 > 10) or (10 < 15)
+print(check)
+42. Value inversion: Reverse validation booleans using standard NOT prefixes.
+flag = True
+print(not flag)
+43. Empty sequence logic: Confirm that blank strings calculate as false assertions.
+empty_str = ""
+print(bool(empty_str))
+44. Populated structural data: Confirm filled components pass as active confirmations.
+valid_str = "Text"
+print(bool(valid_str))
+45. Numerical zero evaluation: Check integer zero evaluations against logical boundaries.
+zero_val = 0
+print(bool(zero_val))
+[1, 2]
+5. Type Checking & Conversion (Casting)
+46. Type identification: Reveal class labels using type interrogations.
+item = 100
+print(type(item))
+47. Inspecting float structures: Validate type tracking on standard floating entries.
+item = 55.6
+print(type(item))
+48. Verifying text classifications: Isolate data class signatures for literal inputs.
+item = "Hello"
+print(type(item))
+49. Reading boolean statuses: Check explicit structural definitions for system flags.
+item = False
+print(type(item))
+50. String-to-int casting: Parse valid string numeric variables into true mathematical items.
+str_num = "123"
+print(int(str_num) + 7)
+51. Int-to-string conversion: Transform integers back into text formatting.
+age = 25
+print("Age is " + str(age))
+52. Float conversion: Upgrade isolated digits to precise decimal properties.
+whole = 5
+print(float(whole))
+53. Float-to-integer truncating: Drop float decimal components entirely via integer casts.
+dec = 9.99
+print(int(dec))
+54. Direct object typing check: Execute structural identification assessments natively.
+val = "Check"
+print(isinstance(val, str))
+55. Direct numeric validation: Programmatically verify numeric types using direct criteria.
+val = 45.2
+print(isinstance(val, (int, float)))
+[1, 2, 3, 4, 5]
+6. Lists (Mutable Sequences)
+56. Array instantiation: Instantiate item lists containing shared properties.
+nums = [1, 2, 3, 4]
+print(nums)
+57. Polymorphic data storage: Group diverse mixed structures into general single indices.
+mixed = [1, "Two", 3.0, True]
+print(mixed)
+58. Indexed lookup verification: Fetch specific entries from inside arrays using index offsets.
+items = ["Red", "Green", "Blue"]
+print(items[1])
+59. Modifying values: Rewrite localized parameters dynamically across existing indexes.
+colors = ["Red", "Green", "Blue"]
+colors[0] = "Yellow"
+print(colors)
+60. List size tracking: Query overall item counts safely within arrays.
+tasks = ["Task1", "Task2"]
+print(len(tasks))
+61. List item addition: Append extra object items onto the tail end of your list.
+basket = ["apple"]
+basket.append("orange")
+print(basket)
+62. Specific array injection: Insert elements exactly at designated target index positions.
+items = [1, 3, 4]
+items.insert(1, 2)
+print(items)
+63. Component removal: Delete known explicit matches directly from storage structures.
+items = ["A", "B", "C"]
+items.remove("B")
+print(items)
+64. Index popping: Erase and extract specific targets using absolute index positions.
+items = [10, 20, 30]
+popped = items.pop(1)
+print(items, popped)
+65. Array sorting: Organize target numerical configurations progressively.
+vals = [4, 1, 3, 2]
+vals.sort()
+print(vals)
+[1, 2, 3]
+7. Tuples (Immutable Sequences)
+66. Tuple instantiation: Construct unchangeable structural lists using parenthetical markers.
+point = (4, 5)
+print(point)
+67. Element data tracking: Extract properties inside static tuple assignments safely.
+info = ("Alice", 25, "Engineer")
+print(info[0])
+68. Checking lengths: Review total elements packaged in static configurations.
+data = (10, 20, 30, 40)
+print(len(data))
+69. Structural unpacking: Separate grouped structures out into individual distinct variables.
+coords = (12, 45)
+x, y = coords
+print(x, y)
+70. Single-element tuple: Declare individual items safely as tuples by adding structural trailing commas.
+single = (42,)
+print(type(single))
+71. Value occurrences: Count how many times an item appears inside a tuple.
+vals = (1, 2, 3, 2, 2)
+print(vals.count(2))
+72. Find item index: Identify the first index location of a specific value.
+vals = ("A", "B", "C")
+print(vals.index("B"))
+73. Verification checks: Check if an item exists within a tuple framework.
+setup = ("admin", "user", "guest")
+print("admin" in setup)
+74. Tuple concatenation: Combine multiple independent tuples into a single new tuple.
+t1 = (1, 2)
+t2 = (3, 4)
+print(t1 + t2)
+75. Type conversion casting: Create static immutable tuples from mutable lists.
+lst = [10, 20]
+print(tuple(lst))
+[1, 2, 3, 4, 5]
+8. Dictionaries (Key-Value Pairs)
+76. Dictionary declaration: Build structured data stores using standard key-value assignments.
+user = {"name": "Bob", "age": 30}
+print(user)
+77. Accessing dictionary values: Retrieve values by providing their unique lookup keys.
+car = {"brand": "Ford", "year": 2020}
+print(car["brand"])
+78. Updating properties: Modify values linked to an existing dictionary key.
+profile = {"user": "admin", "status": "pending"}
+profile["status"] = "active"
+print(profile)
+79. Adding key-value pairs: Insert brand-new key-value fields into an active dictionary.
+store = {"item": "book"}
+store["price"] = 12.99
+print(store)
+80. Key verification: Check if a specific search key exists within your dictionary.
+data = {"id": 101, "dept": "HR"}
+print("id" in data)
+81. Safe value fetching: Use the get() method to look up keys safely without risking system crashes.
+data = {"a": 1}
+print(data.get("b", "Not Found"))
+82. Removing key-value pairs: Delete designated records entirely from dictionaries using their keys.
+bag = {"item": "pen", "color": "blue"}
+del bag["color"]
+print(bag)
+83. Extracting all keys: Retrieve a list-like collection of all keys present in the dictionary.
+info = {"x": 10, "y": 20}
+print(list(info.keys()))
+84. Extracting all values: Isolate and extract just the values from a dictionary.
+info = {"x": 10, "y": 20}
+print(list(info.values()))
+85. Extracting key-value pairs: Convert dictionary entries into a sequence of accessible item tuples.
+info = {"a": 1, "b": 2}
+print(list(info.items()))
+[1, 2, 3, 4, 5]
+9. Sets (Unique Collections)
+86. Set initialization: Initialize collections that automatically enforce unique element entries.
+unique_nums = {1, 2, 3, 3, 4}
+print(unique_nums)
+87. Adding set elements: Insert new elements safely into an existing unique set.
+items = {"alpha", "beta"}
+items.add("gamma")
+print(items)
+88. Removing set elements: Delete specific items from a set sequence.
+items = {10, 20, 30}
+items.remove(20)
+print(items)
+89. Set intersection: Find overlapping elements shared across two distinct sets.
+s1 = {1, 2, 3}
+s2 = {2, 3, 4}
+print(s1.intersection(s2))
+90. Set union: Combine multiple sets together while automatically dropping duplicate entries.
+s1 = {1, 2}
+s2 = {3, 4}
+print(s1.union(s2))
+91. Set difference: Isolate elements that exist in your primary set but not in the secondary set.
+s1 = {1, 2, 3}
+s2 = {3, 4}
+print(s1.difference(s2))
+92. Deduplicating lists: Pass array elements through set conversions to instantly strip out all duplicate values.
+dups = [1, 2, 2, 3, 3, 3]
+print(list(set(dups)))
+[1, 2, 3, 4, 5]
+10. Intermediate Expressions & Formatting
+93. String interpolation (f-strings): Inject live variables cleanly straight into output string blocks.
+user = "Dan"
+score = 95
+print(f"User {user} scored {score} points.")
+94. Legacy format method: Format outputs using positional placeholder substitutions.
+print("Item: {} costs {}".format("Apple", 0.99))
+95. Decimal rounding limits: Limit float value strings to two decimal places.
+pi_val = 3.14159265
+print(f"Pi rounded: {pi_val:.2f}")
+96. Multi-line backslash strings: Use standard backslashes to split long statement strings across lines.
+long_str = "This is a very " \
+"long line."
+print(long_str)
+97. Type explicit ranges: Generate sequentially indexed ranges of integers automatically.
+seq = range(0, 5)
+print(list(seq))
+98. Explicit complex declaration: Work with scientific imaginary calculations using complex variables.
+comp = 3 + 5j
+print(comp.real, comp.imag)
+99. Empty value initialization: Initialize variables to a clean, empty state using NoneType markers.
+empty_slot = None
+print(empty_slot)
+100. Complex mixed nesting: Nest data structures by housing multiple key dictionaries inside a single list.
+matrix_data = [{"id": 1, "tags": ["admin"]}, {"id": 2, "tags": ["user"]}]
+print(matrix_data[0]["tags"][0])
+######## [book-93] AIL1002 - Unit 3: Decision Structures & Python Programming
+AIL1002 - Unit 3: Decision Structures & Python Programming
+Site:
+Amber Heart Coding Academy
+Course:
+Associates Degree in Artificial Intelligence (2026-2027)
+Book:
+AIL1002 - Unit 3: Decision Structures & Python Programming
+Printed by:
+Dwayne Aitken
+Date:
+Wednesday, 2 December 2026, 8:12 AM
+Table of contents1. 1: The Big Picture — Designing the Smart Classroom Alert System2. 2: Displaying Clear Output — print(), f-strings, and \n2.1. 2B: Variables, Assignment, and Data Types3. 3: Comparison Operators — Turning Numbers Into Yes/No Answers4. 4: The if Statement — Your First Alert5. 5: if...else — Two Possible Outcomes6. 6: if...elif...else — Multiple Risk Tiers7. 7: Nested if Statements — Checking Inside a Decision8. 8: Logical Operators (and, or, not) — Combining Conditions9. 9A: Building the Complete Smart Classroom Alert System9.1. 9B: Testing and Presenting the Smart Classroom Alert System10. 10: Choosing the Right Decision Str
+ucture: From Problem to Python
+1. 1: The Big Picture — Designing the Smart Classroom Alert System
+AIL1002 · Unit 3: Decision Structures
+The Big Picture: Designing the Smart Classroom Alert System
+IPO MODEL PROGRAM PLANNING DECISION STRUCTURES
+Many computer systems need to make decisions based on information they receive. A fraud detection system may decide whether a transaction looks suspicious. A health-monitoring system may decide whether a patient's reading requires attention. A recommendation system may decide which items are most suitable for a user.
+In this unit, you will build a small decision-making program of your own: a Smart Classroom Alert System. The system will examine a student's attendance percentage and average grade, compare those values with a set of rules, and classify the student as CRITICAL, WARNING, or SAFE.
+Learning Objectives
+By the end of this unit, you should be able to:
+use comparison operators to compare values in Python;
+write decisions using if, if...else, and if...elif...else;
+combine conditions using the logical operators and, or, and not;
+use nested if statements when one decision depends on another;
+trace decision structures and predict the output produced by a program;
+apply decision structures to classify students as CRITICAL, WARNING, or SAFE.
+Why This Matters for AI
+Before an AI system can make useful predictions, we first need to understand how computers represent and evaluate decisions. In many real-world systems, values are compared against conditions so that the program can choose an appropriate action.
+Later in your AI studies, you will work with models that learn patterns from data instead of relying only on rules written by a programmer. However, the ability to understand conditions, comparisons, and classifications remains important. Decision structures give you a strong foundation for reasoning about how a system moves from input data to a decision.
+AI CONNECTION
+The Smart Classroom Alert System is a rule-based program rather than a machine-learning model. We are using it to practise the logical thinking that will later help you understand classification and other AI techniques.
+Think in IPO First
+Before writing code, it helps to describe the problem using the IPO model: Input, Processing, and Output. This allows us to decide what information the program needs, what decisions it must make, and what result it should produce.
+IPO Stage
+Smart Classroom Alert System
+Input
+Student name, attendance percentage, and average grade
+Processing
+Compare attendance and grade against the alert rules
+Output
+CRITICAL, WARNING, or SAFE
+The decision structures you learn in this unit will mainly control the Processing stage. Python will examine the input values, test different conditions, and decide which output should be produced.
+Our Class Roster
+We will use the same five students throughout this unit. Keeping the data consistent will allow you to focus on how each new Python concept improves the alert system.
+Student
+Attendance %
+Average Grade
+Aaliyah Brown
+58
+49
+Marcus Reid
+91
+74
+Kimberly Chen
+67
+55
+Devon Grant
+88
+62
+Sasha Williams
+73
+58
+How the Alert System Will Decide
+Before we write any Python, we need to define the rules that the system must follow. These rules will remain the same throughout the unit.
+CRITICAL
+A student is classified as CRITICAL if attendance is below 60% or the average grade is below 50.
+WARNING
+A student is classified as WARNING if they are not already CRITICAL and either attendance is below 75% or the average grade is below 60.
+SAFE
+A student is classified as SAFE when attendance is at least 75% and the average grade is at least 60.
+Why the Order of the Rules Matters
+Some students may satisfy more than one condition. For example, a student with very low attendance could meet the CRITICAL rule while also being below the broader WARNING threshold.
+That means our program cannot simply ask whether a student's attendance is below 75% and immediately label them WARNING. It must first determine whether the student meets the more serious CRITICAL rule.
+IMPORTANT
+The order in which conditions are checked can change the result of a program. Later, if...elif...else will help us organise these rules correctly.
+WHY IT MATTERS
+Notice that we defined the inputs, thresholds, and classifications before writing a single line of Python. This is an important programming habit: understand the problem first, define the rules clearly, and then translate those rules into code.
+Student Challenge: Before You Code
+Before moving on to Python, test your understanding of the rules manually. Using the class roster above, decide whether each student should be classified as CRITICAL, WARNING, or SAFE.
+Student
+Your Classification
+Aaliyah Brown
+Marcus Reid
+Kimberly Chen
+Devon Grant
+Sasha Williams
+THINK ABOUT IT
+Which rule should the program check first: CRITICAL, WARNING, or SAFE? Explain why the order matters using one student from the roster as your example.
+Where We Go Next
+We now know what information our Smart Classroom Alert System will receive, what rules it must apply, and what classifications it should produce.
+Before we teach our program how to make decisions, we need to make sure it can present information clearly. In the next chapter, you will learn how to format Python output so that student names, attendance, grades, and messages can be displayed in a clean and readable way. These formatting skills will later help us present the results produced by the Smart Classroom Alert System.
+2. 2: Displaying Clear Output — print(), f-strings, and \n
+AIL1002 · Unit 3: Decision Structures
+Displaying Clear Output: print(), f-strings, and \n
+print() F-STRINGS NUMBER FORMATTING \n
+In the previous chapter, we planned what the Smart Classroom Alert System needs to do. Eventually, the program will classify students as CRITICAL, WARNING, or SAFE.
+Before we teach Python how to make those decisions, we first need to make sure the program can display student information clearly. In this chapter, you will learn how to use print(), f-strings, number formatting, and the newline character \n to create readable student reports.
+Displaying Text with print()
+Let's begin with the simplest task: displaying a message on the screen. Python uses the print() function to show text and other values. Our alert system can use it to display headings, student information, and eventually the student's alert classification.
+print("SMART CLASSROOM ALERT SYSTEM")
+print("Student Report")
+Output:
+SMART CLASSROOM ALERT SYSTEM
+Student Report
+Python executes the program from top to bottom. The first print() displays the system heading, and the second print() displays the words Student Report.
+Notice that the two messages appear on separate lines. By default, each print() call finishes by moving the cursor to the next line.
+STUDENT CHALLENGE
+Write two print() statements of your own. The first should display SMART CLASSROOM SYSTEM, and the second should display Attendance Report.
+Using f-strings to Insert Student Data
+Printing fixed text is useful, but our program also needs to display values stored in variables. For example, we want the same report format to work for Aaliyah, Marcus, Kimberly, Devon, and Sasha without rewriting the entire sentence each time.
+An f-string allows us to insert the value of a variable directly into text. We place the letter f before the opening quotation mark and place variable names inside curly braces { }.
+name = "Aaliyah Brown"
+attendance = 58
+grade = 49
+print(f"{name} has {attendance}% attendance and an average grade of {grade}.")
+Output:
+Aaliyah Brown has 58% attendance and an average grade of 49.
+Python first stores Aaliyah's information in the variables name, attendance, and grade. When the f-string is printed, Python replaces each set of curly braces with the value stored in that variable.
+Therefore, {name} becomes Aaliyah Brown, {attendance} becomes 58, and {grade} becomes 49.
+NOTICE THE %
+The variable attendance contains the number 58. The percentage sign in {attendance}% is ordinary text that we added to the f-string. It is not stored inside the variable.
+STUDENT CHALLENGE
+Create variables for Marcus Reid, whose attendance is 91 and average grade is 74. Then use one f-string to print the sentence: Marcus Reid has 91% attendance and an average grade of 74.
+Common Mistake: Forgetting the f
+The letter f is what tells Python to replace expressions inside curly braces with their values. If you forget it, Python treats the braces as ordinary text.
+name = "Aaliyah Brown"
+print("{name}")
+print(f"{name}")
+Output:
+{name}
+Aaliyah Brown
+The first statement has no f, so Python prints the characters {name} exactly as they appear. The second statement is an f-string, so Python replaces {name} with the value stored in the variable.
+COMMON MISTAKE
+If your program prints something such as {name} instead of the student's actual name, check whether you forgot to place f before the opening quotation mark.
+STUDENT CHALLENGE
+Create a variable called student containing Kimberly Chen. First print "Student: {student}" without using an f-string. Then add the f and run the program again. Compare the two outputs.
+Formatting Numbers Clearly
+Sometimes we want numbers to appear in a consistent format. For example, an attendance system might display percentages and grades with one decimal place, even when the original value is a whole number.
+Inside an f-string, :.1f tells Python to display a number using one digit after the decimal point.
+attendance = 58
+grade = 49
+print(f"Attendance: {attendance:.1f}%")
+print(f"Average Grade: {grade:.1f}")
+Output:
+Attendance: 58.0%
+Average Grade: 49.0
+The values stored in the variables have not changed. Python is only changing how those values are displayed. The attendance variable still contains 58, but {attendance:.1f} displays it as 58.0.
+This kind of formatting becomes useful when programs display measurements, percentages, averages, probabilities, model scores, prices, and other numerical results.
+STUDENT CHALLENGE
+Using Devon Grant's attendance of 88 and grade of 62, display both values with one decimal place. Your attendance output should include the percentage sign.
+Using \n to Start a New Line
+We can use several print() statements to create several lines of output, but sometimes we want one string to contain multiple lines. Python gives us the newline escape sequence \n for this purpose.
+When Python encounters \n inside a string, it moves to the next line before continuing to display the rest of the text.
+print("STUDENT REPORT\nName: Aaliyah Brown")
+Output:
+STUDENT REPORT
+Name: Aaliyah Brown
+Even though the message was written inside one pair of quotation marks, Python displayed it on two lines. The \n told Python to start a new line before displaying Name: Aaliyah Brown.
+COMMON MISTAKE
+The newline sequence is \n using a backslash. Writing /n with a forward slash will not create a new line.
+STUDENT CHALLENGE
+Write one print() statement that displays SMART CLASSROOM on the first line and Student Information on the second line. Use \n to create the line break.
+Putting It All Together: A Student Report
+We now know how to display text, insert variable values using an f-string, and control where new lines appear. Let's combine those ideas to create a simple report for Aaliyah Brown.
+This report does not make an alert decision yet. Its purpose is to present the student's information clearly so that we have a useful foundation for the decision-making code we will add later.
+name = "Aaliyah Brown"
+attendance = 58
+grade = 49
+print(f"\nSTUDENT REPORT\nName: {name}\nAttendance: {attendance}%\nGrade: {grade}\n")
+Output:
+STUDENT REPORT
+Name: Aaliyah Brown
+Attendance: 58%
+Grade: 49
+Several things are happening in this one statement. The f makes the string an f-string, allowing Python to replace {name}, {attendance}, and {grade} with their stored values.
+Each \n creates a new line. The first \n creates a blank line before the heading, while the later newline characters separate the student's name, attendance, and grade into an easy-to-read report.
+STUDENT CHALLENGE
+Create the same report for Marcus Reid using:
+Attendance: 91Average Grade: 74
+Store the values in variables and use one f-string containing \n to produce the report. Your output should have the same structure as Aaliyah's report.
+Where We Go Next
+Our program can now display student information in a clear and readable format. The next step is to make that information useful. To decide whether a student is CRITICAL, WARNING, or SAFE, Python must be able to compare the attendance and grade values with our alert thresholds.
+In the next chapter, we will learn about comparison operators and use them to ask questions such as whether attendance is below 60, whether a grade is below 50, or whether a value meets one of our required thresholds.
+2.1. 2B: Variables, Assignment, and Data Types
+AIL1002 · Unit 3: Decision Structures
+Variables, Assignment, and Data Types
+VARIABLES ASSIGNMENT DATA TYPES LITERALS
+In the previous chapter, we used variables such as name, attendance, and grade to create student reports. Before we start comparing those values and making decisions with them, it is important to understand what a variable actually is and how Python works with the values stored under those names.
+Variables are one of the most important ideas in programming because they let us give useful names to information. Instead of writing Aaliyah's attendance value everywhere in the program, we can store it once using a name such as attendance and then use that name whenever we need the value.
+A Variable as a Labelled Cubbyhole
+For now, think of a variable as a labelled cubbyhole. The label gives the value a name that our program can use later.
+Imagine that Python has a cubbyhole labelled:
+attendance
+58
+The label is the variable name, and the value currently associated with it is 58.
+In Python, we create that relationship using the assignment operator =.
+attendance = 58
+print(attendance)
+Output:
+58
+The line attendance = 58 tells Python to associate the value 58 with the variable name attendance. When we later use attendance, Python retrieves the value associated with that name.
+STUDENT CHALLENGE
+Create a variable called grade and assign it the value 49. Then use print() to display the value stored in grade.
+Assignment and Reassignment
+A variable's value can change while a program is running. When we assign a new value to the same variable name, the program uses that new value from that point onward.
+Let's start with Aaliyah's attendance value of 58, print it, then assign a new value of 73 to the same variable.
+attendance = 58
+print(attendance)
+attendance = 73
+print(attendance)
+Output:
+58
+73
+The first assignment gives attendance the value 58. Later, the line attendance = 73 assigns a new value to the same variable name. From that point forward, attendance refers to 73.
+VISUALISING REASSIGNMENT
+At first:
+attendance
+58
+After attendance = 73:
+attendance
+73
+IMPORTANT
+In Python, = means assignment. It does not mean that two things are permanently equal in the mathematical sense. It means: assign the value on the right to the variable name on the left.
+STUDENT CHALLENGE
+Create a variable called average_grade and assign it the value 55. Print it. Then reassign average_grade to 62 and print it again. Predict the two outputs before running your code.
+Rules for Naming Variables
+Variable names should describe the information they contain. Python also has rules that determine which names are valid.
+Rule
+Example
+Names may contain letters, digits, and underscores.
+student_1
+A name cannot begin with a digit.
+1student is invalid
+Variable names cannot contain spaces.
+average grade is invalid
+Avoid hyphens in variable names.
+average-grade is not a valid variable name
+Python keywords cannot be used as variable names.
+if, else, and for cannot be variable names
+Variable names are case-sensitive.
+grade and Grade are different names
+A good Python naming style is called snake_case. Words are written in lowercase and separated with underscores.
+student_name = "Aaliyah Brown"
+average_grade = 49
+attendance_percentage = 58
+These names immediately tell another programmer what each value represents. Compare that with names such as x, g, and a. Short names may work, but they are much harder to understand.
+GOOD PROGRAMMING HABIT
+Use meaningful variable names whenever possible. A name such as average_grade makes your code easier to read, debug, and maintain than a name such as x.
+STUDENT CHALLENGE
+Decide which of the following could be valid Python variable names:
+student_name, 2students, average_grade, student grade, Grade, if.
+For each invalid name, explain which naming rule it breaks.
+What Is a Literal?
+A literal is a value written directly into your Python code. We have already used many literals without calling them by name.
+name = "Aaliyah Brown"
+attendance = 58
+average_grade = 49.0
+at_risk = True
+In this example:
+"Aaliyah Brown" is a string literal;
+58 is an integer literal;
+49.0 is a floating-point literal;
+True is a Boolean literal.
+The variable name and the value are different things. In attendance = 58, attendance is the variable name, while 58 is the literal value being assigned.
+STUDENT CHALLENGE
+In the statement student_name = "Marcus Reid", identify the variable name, the assignment operator, and the literal value.
+The Four Data Types We Need
+Every value in Python has a data type. A data type tells Python what kind of value it is working with and what operations make sense for that value.
+For our Smart Classroom Alert System, four basic data types are especially important.
+Python Type
+Meaning
+Example
+str
+Text
+"Aaliyah Brown"
+int
+Whole number
+58
+float
+Number containing a decimal point
+58.5
+bool
+Logical value: True or False
+True
+Strings: Text Values
+A string is text. In Python, string literals are placed inside quotation marks.
+student_name = "Aaliyah Brown"
+print(student_name)
+Output:
+Aaliyah Brown
+The quotation marks tell Python that "Aaliyah Brown" is text. The quotation marks are part of the Python code, but they are not included in the printed output.
+COMMON MISTAKE
+Writing student_name = Aaliyah Brown without quotation marks does not create a string. Python will try to interpret the words as names in the program. Text values must be enclosed in quotation marks.
+STUDENT CHALLENGE
+Create a variable called student_name containing "Kimberly Chen". Print the variable and make sure the name is stored as a string literal.
+Integers: Whole Numbers
+An int, short for integer, represents a whole number with no decimal point. Attendance percentages and grades can be stored as integers when the values are whole numbers.
+attendance = 91
+grade = 74
+print(attendance)
+print(grade)
+Output:
+91
+74
+Both values are whole numbers, so Python treats them as integers.
+STUDENT CHALLENGE
+Create integer variables for Sasha Williams using attendance 73 and grade 58. Print both values.
+Floats: Decimal Numbers
+A float, short for floating-point number, is commonly used for values that contain a decimal point. In everyday mathematics, you may think of these as decimal or real-number values.
+A future classroom system might calculate an average that is not a whole number, such as 58.5.
+average_grade = 58.5
+print(average_grade)
+Output:
+58.5
+Because the value contains a decimal point, Python treats it as a float.
+STUDENT CHALLENGE
+Create a variable called attendance_average with the value 73.5. Print the value and identify its Python data type.
+Booleans: True or False
+A bool, short for Boolean, represents one of only two values: True or False.
+Boolean values are especially important in decision-making programs because they represent whether something is true or not.
+attendance_warning = True
+academic_warning = False
+print(attendance_warning)
+print(academic_warning)
+Output:
+True
+False
+Notice that True and False do not use quotation marks. They are special Boolean values built into Python, not strings.
+LOOKING AHEAD
+For now, we are assigning Boolean values directly. In the next chapter, you will see one of the main ways Python produces True and False automatically: by comparing values.
+STUDENT CHALLENGE
+Create a Boolean variable called needs_review and assign it True. Print the variable. Then change the value to False and print it again.
+Checking a Value's Type with type()
+Python provides the built-in type() function so that we can ask what data type a value has. Let's check all four types using Smart Classroom data.
+name = "Aaliyah Brown"
+attendance = 58
+average_grade = 49.0
+at_risk = True
+print(type(name))
+print(type(attendance))
+print(type(average_grade))
+print(type(at_risk))
+Output:
+<class 'str'>
+<class 'int'>
+<class 'float'>
+<class 'bool'>
+Python reports each value's type. You will notice the word class in the output. We do not need to explore classes yet. For now, focus on the type names at the end: str, int, float, and bool.
+STUDENT CHALLENGE
+Create four variables of your own: one string, one integer, one float, and one Boolean. Use type() to confirm the data type of each value.
+Putting It Together: A Student Record
+Let's combine everything we have learned by creating a small set of variables for Sasha Williams. Each variable has a meaningful name, each value is a literal, and each value has a Python data type.
+student_name = "Sasha Williams"
+attendance = 73
+average_grade = 58.0
+attendance_warning = True
+print(f"Student: {student_name}")
+print(f"Attendance: {attendance}%")
+print(f"Average Grade: {average_grade}")
+print(f"Attendance Warning: {attendance_warning}")
+Output:
+Student: Sasha Williams
+Attendance: 73%
+Average Grade: 58.0
+Attendance Warning: True
+Here, student_name contains a string, attendance contains an integer, average_grade contains a float, and attendance_warning contains a Boolean value.
+The important idea is that a variable has a name, the name refers to a value, and that value has a data type.
+READ THE CODE
+In attendance = 73: attendance is the variable name, = is the assignment operator, 73 is the literal value, and 73 has the data type int.
+STUDENT CHALLENGE
+Create variables for Marcus Reid using the class data:
+Name: Marcus ReidAttendance: 91Average Grade: 74
+Use meaningful variable names, print each value, and use type() to identify the data type of each variable.
+Where We Go Next
+We now understand how Python gives names to values, how assignment and reassignment work, and how values can have different data types such as str, int, float, and bool.
+The next step is to ask questions about those stored values. In the next chapter, we will use comparison operators to compare attendance and grades with our alert thresholds. Those comparisons will produce the Boolean values True and False that our decision structures will later use.
+3. 3: Comparison Operators — Turning Numbers Into Yes/No Answers
+AIL1002 · Unit 3: Decision Structures
+Comparison Operators: Turning Numbers Into Yes/No Answers
+COMPARISON OPERATORS BOOLEAN VALUES
+In the previous chapter, we learned how to display student information clearly. Now we need Python to ask questions about those values. For example: Is attendance below 75%? or Is the grade at least 60?
+Python answers comparison questions with one of two Boolean values: True or False. These answers will become the foundation for the decision structures we build next.
+What Is a Comparison?
+Let's begin with one simple question about Aaliyah Brown's attendance. Her attendance is 58. We want Python to check whether that value is below the general attendance threshold of 75.
+attendance = 58
+print(attendance < 75)
+Output:
+True
+Python reads the expression attendance < 75 as: "Is attendance less than 75?"
+Because Aaliyah's attendance is 58, the comparison becomes 58 < 75. That statement is correct, so Python produces the Boolean value True.
+BOOLEAN VALUES
+A Boolean value can only be True or False. In Python, both words begin with capital letters. Later, decision structures will use these Boolean results to decide which instructions should run.
+STUDENT CHALLENGE
+Marcus Reid has attendance of 91. Before running the code, predict whether attendance < 75 will produce True or False. Then write and run the Python code to test your prediction.
+The Six Comparison Operators
+Python provides six main comparison operators. Each one asks a slightly different question and always produces either True or False.
+Operator
+Meaning
+Example with attendance = 58
+<
+Less than
+attendance < 75 → True
+>
+Greater than
+attendance > 75 → False
+<=
+Less than or equal to
+attendance <= 58 → True
+>=
+Greater than or equal to
+attendance >= 75 → False
+==
+Equal to
+attendance == 58 → True
+!=
+Not equal to
+attendance != 75 → True
+The symbols <= and >= are especially useful when a boundary value should be included. For example, grade >= 60 means a grade of 60 itself passes the test, along with any value greater than 60.
+Comparing Grade Values
+Comparison operators are not limited to attendance. We can use the same operators to ask questions about grades. Aaliyah's average grade is 49, so let's compare that value with two important thresholds from our alert system.
+grade = 49
+print(grade < 50)
+print(grade >= 60)
+Output:
+True
+False
+The first comparison asks whether 49 is below 50. That is true, so Python prints True.
+The second comparison asks whether 49 is at least 60. It is not, so Python prints False. The same number can therefore produce different Boolean results depending on the question being asked.
+STUDENT CHALLENGE
+Devon Grant has an average grade of 62. Write two comparisons: one that checks whether his grade is below 60, and another that checks whether his grade is greater than or equal to 60. Predict both outputs before running the program.
+Storing a Comparison Result
+A comparison does not have to be printed immediately. Python can evaluate the comparison first and store the resulting Boolean value inside a variable. This becomes useful when our program needs to remember whether a particular risk condition is true.
+attendance = 58
+attendance_risk = attendance < 75
+print(attendance_risk)
+Output:
+True
+Python evaluates the right side first. It checks 58 < 75, which produces True. That Boolean value is then stored inside the variable attendance_risk.
+The variable attendance_risk therefore does not contain 58 or 75. It contains the Boolean value True.
+STUDENT CHALLENGE
+Kimberly Chen has an average grade of 55. Create a variable called academic_risk that stores the result of checking whether her grade is below 60. Then print academic_risk.
+Connecting Comparisons to Our Alert Rules
+Our final Smart Classroom Alert System will use several comparisons together. We are not combining them yet, but we can already test the individual questions that make up the CRITICAL rule.
+Remember: a student is CRITICAL if attendance is below 60 or the grade is below 50. For Aaliyah Brown, we can test those two questions separately.
+attendance = 58
+grade = 49
+print(attendance < 60)
+print(grade < 50)
+Output:
+True
+True
+Both comparisons are true for Aaliyah. Her attendance is below 60 and her grade is below 50. At this point, however, Python is still answering each question separately.
+BUILDING TOWARD THE ALERT SYSTEM
+Later, logical operators such as or and and will allow us to combine several comparison questions into one larger condition. For now, focus on making sure each individual comparison asks the correct question.
+STUDENT CHALLENGE
+Sasha Williams has attendance of 73 and a grade of 58. Write four separate comparisons that check: attendance below 60, grade below 50, attendance below 75, and grade below 60. Predict the four Boolean results before running your code.
+Common Mistake: = Is Not the Same as ==
+One of the most common beginner mistakes in Python is confusing = with ==. They may look similar, but they perform completely different jobs.
+The single equals sign = is used for assignment. It stores a value in a variable.
+attendance = 75
+print(attendance)
+Output:
+75
+Here, = stores the number 75 inside attendance.
+The double equals sign == is a comparison operator. It asks whether two values are equal.
+print(attendance == 75)
+Output:
+True
+This time, Python is not changing the value. It is asking: "Is attendance equal to 75?" Because the stored value is 75, the answer is True.
+COMMON MISTAKE
+Remember the difference: = means store a value, while == means compare two values.
+STUDENT CHALLENGE
+Create a variable called grade and assign it the value 60. Then write one comparison that checks whether the grade is equal to 60. Make sure you use the correct equals operator in each line.
+Writing Comparisons Clearly
+Python allows some comparisons to be written in more than one way. For example, both of the following expressions are valid:
+60 <= grade
+grade >= 60
+Both ask whether the grade is at least 60. For beginners, however, grade >= 60 is usually easier to read because the variable appears first. It reads naturally as: "grade is greater than or equal to 60."
+GOOD PROGRAMMING HABIT
+When several versions of an expression are valid, prefer the one that is easiest for another programmer to read and understand.
+STUDENT CHALLENGE
+Write a clear comparison that checks whether an attendance value is at least 75. Then write another that checks whether a grade is below 50.
+Where We Go Next
+We can now ask Python questions about attendance and grades, and Python can answer those questions with True or False. But our Smart Classroom Alert System still needs to act on those answers.
+In the next chapter, we will introduce the if statement. An if statement allows Python to run a block of code only when a comparison is True. This is the first step toward making the alert system respond differently to different student data.
+4. 4: The if Statement — Your First Alert
+AIL1002 · Unit 3: Decision Structures
+The if Statement: Your First Alert
+IF STATEMENT INDENTATION
+In the previous chapter, we learned how Python compares values and produces Tr

@@ -1,0 +1,1434 @@
+AI ENGINEERING FOUNDATIONS
+
+
+
+
+Common Terms and Concepts
+Used in AI Engineering
+
+Understanding What Happens Behind the Prompt
+
+
+School: Amber National AI Lab
+Lecturer/Presenter: Mr. Solomon Jones
+Course: Associates Degree in Artificial Intelligence
+
+
+AMBER NATIONAL AI LAB                                  01
+WELCOME
+
+
+
+From AI user to AI engineer
+
+Using AI                You type a question and read an answer.
+
+
+
+
+Building with AI        You connect a model to Python, data and application rules.
+
+
+
+
+Understanding AI        You can explain the software and computation behind that
+                        answer.
+
+
+
+
+AMBER NATIONAL AI LAB                                                                02
+WELCOME
+
+
+
+The vocabulary describes one system
+
+Input                   Prompt, tokens, tokenization and context describe what
+                        reaches the model.
+
+
+Learned system          Architecture, parameters, weights and quantization describe
+                        the model and its representation.
+
+
+Execution               Runtime, inference, CPU, GPU, RAM and VRAM describe how it
+                        runs.
+
+
+Output                  Generated tokens become a response. Generative AI
+                        produces new content.
+
+
+
+AMBER NATIONAL AI LAB                                                             03
+SYSTEM MAP
+
+
+
+The big picture: a text generation pipeline
+
+
+  User                    Prompt                   Tokenization              Input
+                                                                             tokens
+
+
+
+
+  Response                Generated                Inference                 Model
+                          tokens                                             weights
+
+
+
+Input travels across the top row. Generation returns along the bottom row.
+
+AMBER NATIONAL AI LAB                                                                  04
+DEFINITION AND EXPLANATION
+
+
+
+What exactly is a model?
+
+TECHNICAL DEFINITION                                ANALOGY
+
+
+A trained model is a computational system whose     A trained musician uses
+architecture and learned parameters map inputs to   learned patterns to create a
+                                                    performance.
+predictions or generated outputs.
+                                                    EXAMPLE
+
+IN PLAIN ENGLISH                                    Qwen3 4B can generate
+                                                    explanations when a
+It is the learned system that turns your            compatible runtime runs it.
+input into a predicted result.                      WHY IT MATTERS
+
+                                                    Separate the learned model
+                                                    from the app that loads and
+                                                    runs it.
+
+
+
+AMBER NATIONAL AI LAB                                                              05
+MODELS
+
+
+
+The identity of a model
+
+Term                    Meaning                              Qwen example
+
+
+
+Family                  Related models developed under a     Qwen
+                        shared name
+
+Architecture            Network structure and operations     Transformer-based Qwen3 architecture
+
+
+
+Version / variant       A particular release or adaptation   Original Qwen3 4B
+
+
+
+Parameter count         Number of learned numerical values   Approximately 4 billion
+
+
+
+
+AMBER NATIONAL AI LAB                                                                          06
+MODELS
+
+
+
+Model, file and runtime are different layers
+
+Item                    What it describes
+
+
+Qwen                    An AI model family with specific trained models
+
+
+Weights                 Learned numerical values used by the model
+
+
+GGUF                    A binary model file format with tensors and metadata
+
+
+Q4_K_M                  A quantization preset for representing model weights
+
+
+LM Studio / Ollama      Software platforms for loading, managing and running models
+
+
+
+
+AMBER NATIONAL AI LAB                                                                 07
+DEFINITION AND EXPLANATION
+
+
+
+Learned numerical parameters
+
+TECHNICAL DEFINITION                               ANALOGY
+
+
+Parameters are numerical values in a model that    Training tunes many dials.
+training adjusts to reduce an objective or loss.   Inference uses the tuned
+                                                   positions.
+Inference uses the resulting values.
+                                                   EXAMPLE
+
+IN PLAIN ENGLISH                                   A language model’s weight
+                                                   matrices contain billions of
+They are adjustable numbers that                   parameters.
+become the model’s learned settings.               WHY IT MATTERS
+
+                                                   Parameter count affects
+                                                   resources, but it does not
+                                                   alone establish quality.
+
+
+
+AMBER NATIONAL AI LAB                                                             08
+PARAMETERS
+
+
+
+What 3B, 7B, 14B and 70B mean
+
+Label                             Approximate learned parameter count
+
+
+3B                                3 billion
+
+
+7B                                7 billion
+
+
+14B                               14 billion
+
+
+70B                               70 billion
+
+
+Bigger is not always              Architecture, training, task and representation affect results
+better
+
+A bigger instrument collection does not guarantee a better performance.
+
+AMBER NATIONAL AI LAB                                                                              09
+PARAMETERS
+
+
+
+Why parameter count is only part of the story
+
+
+Learning                Training data, training method and fine-tuning affect what a
+                        model can do.
+
+
+Design                  Architecture and context support influence which tasks it
+                        handles well.
+
+
+Representation          Quantization can change output quality and memory
+                        requirements.
+
+
+Deployment              Hardware and runtime determine practical speed and
+                        feasibility.
+
+
+
+AMBER NATIONAL AI LAB                                                                  10
+DEFINITION AND EXPLANATION
+
+
+
+Model weights
+
+TECHNICAL DEFINITION                               ANALOGY
+
+
+Weights are learned numerical values, usually      A recipe’s adjusted proportions
+arranged in tensors, that influence how a neural   influence the final dish.
+network transforms inputs and predicts outputs.
+                                                   EXAMPLE
+
+IN PLAIN ENGLISH                                   A downloaded Qwen package
+                                                   contains weight data and
+They are the numbers the model learned             supporting information.
+during training.                                   WHY IT MATTERS
+
+                                                   Weights encode learned
+                                                   patterns. They are not a literal
+                                                   database of sentences.
+
+
+
+AMBER NATIONAL AI LAB                                                           11
+SYSTEM MAP
+
+
+
+Where the weights live
+
+  SSD / HDD storage                                            Persistent files hold model weights and
+                                                               supporting data.
+
+
+
+  RAM and runtime buffers                                      The operating system and runtime load or map
+                                                               model data.
+
+
+
+  Optional GPU memory                                          Compatible GPU work may use VRAM or
+                                                               shared/unified memory.
+
+
+
+  Inference                                                    Compute uses weights, context cache and
+                                                               temporary working data.
+
+
+A 4 GB model file does not imply exactly 4 GB of application RAM use.
+
+AMBER NATIONAL AI LAB                                                                                     12
+DEFINITION AND EXPLANATION
+
+
+
+Quantization
+
+TECHNICAL DEFINITION                                   ANALOGY
+
+
+Quantization maps numerical values to a                A ruler with fewer markings
+representation with fewer levels or lower precision,   cannot represent every fine
+                                                       measurement.
+often reducing model weight storage and memory
+use.                                                   EXAMPLE
+
+IN PLAIN ENGLISH                                       A model can use mostly 4-bit
+                                                       weights instead of 16-bit
+It stores learned numbers using a smaller              floating-point weights.
+set of possible values.                                WHY IT MATTERS
+
+                                                       Local AI can fit smaller
+                                                       representations into limited
+                                                       memory, with possible quality
+                                                       loss.
+
+
+AMBER NATIONAL AI LAB                                                                13
+QUANTIZATION
+
+
+
+A numerical intuition for reduced precision
+
+
+  Detailed values                                                    Coarser values
+  0.1274 0.5386                0.9142                                0.1 0.5 0.9
+
+
+
+
+Fewer representable levels                                          Some information changes
+
+
+The model still has a structure and learned patterns. The stored numerical
+representation changes.
+
+Rounding is an analogy. Real quantization uses defined encodings, not arbitrary decimal trimming.
+
+AMBER NATIONAL AI LAB                                                                               14
+DEFINITION AND EXPLANATION
+
+
+
+What is Q4_K_M?
+
+TECHNICAL DEFINITION                                    ANALOGY
+
+
+Q4_K_M is a llama.cpp quantization preset that uses     The same recording can have
+mainly Q4_K weights and higher precision for selected   different storage settings.
+tensors. It describes a representation, not a model
+family.                                                 EXAMPLE
+
+IN PLAIN ENGLISH                                        Qwen3 4B’s default Ollama
+                                                        package uses Q4_K_M.
+It is one way to store a model’s learned
+numbers with a balance of size and                      WHY IT MATTERS
+quality.
+                                                        Read the model name and its
+                                                        quantization separately when
+                                                        selecting a download.
+
+
+
+AMBER NATIONAL AI LAB                                                               15
+QUANTIZATION
+
+
+
+Decoding Q4, K and M
+
+Part                        Technical meaning                           In plain English
+
+
+
+Q4                          Primarily 4-bit quantized weight codes      A smaller set of levels for many weights
+
+
+
+K                           K-quant block/super-block scheme            Groups of weights share scaling
+                                                                        information
+
+M                           Medium mixed-precision preset               Selected tensors receive extra precision
+
+
+
+Whole preset                A mixture, with encoding overhead           Every weight does not use exactly 4 bits
+
+
+
+M does not mean million parameters. K is not kilobytes in this label.
+
+AMBER NATIONAL AI LAB                                                                                        16
+QUANTIZATION
+
+
+
+Quantization tradeoffs for the same model
+
+Representation             Storage / memory tendency                          Quality and practical implications
+
+
+FP16                       Largest in this comparison                         Higher weight precision, higher resource
+                                                                              needs
+
+Q8                         Lower than FP16                                    Usually small loss, still relatively large
+
+
+Q6 / Q5                    Intermediate                                       Often a useful quality/size compromise
+
+
+Q4                         Smaller                                            Popular local choice, task quality may
+                                                                              change
+
+Lower-bit                  Usually smaller still                              Greater quality risk, kernel support
+                                                                              matters
+
+Speed can improve if less data moves through memory or a model fits the GPU. Unpacking, kernel efficiency and transfer overhead
+can reverse that outcome. Lower-bit is not always faster.
+AMBER NATIONAL AI LAB                                                                                                      17
+QUANTIZATION
+
+
+
+A theoretical weight-storage calculation
+
+Ideal storage for 4 billion weights (GB)                                                4 billion × bits ÷ 8
+        8
+
+
+
+                                                                                        The calculation shows why
+                                                                                        precision matters.
+
+                         4                                                              Actual formats add
+                                 3                                                      overhead and may mix
+                                             2.5
+                                                           2                            tensor types.
+                                                                         1
+                                                                                        This is not a RAM estimate
+      16 bit            8 bit   6 bit        5 bit        4 bit        2 bit
+                                                                                        or a benchmark.
+
+
+
+Calculated idealisation using decimal GB. Excludes all representation overhead and runtime memory.
+
+AMBER NATIONAL AI LAB                                                                                            18
+KNOWLEDGE CHECK
+
+
+
+Knowledge check: model or representation?
+
+01            Which describes a model family: Qwen, GGUF or Q4_K_M?
+
+
+
+02            Does a 4 GB model file guarantee exactly 4 GB of RAM use?
+
+
+
+03            Why might lower-bit quantization be useful on a laptop?
+
+
+
+
+AMBER NATIONAL AI LAB                                                     19
+DEFINITION AND EXPLANATION
+
+
+
+Tokenization
+
+TECHNICAL DEFINITION                                    ANALOGY
+
+
+Tokenization converts text into a sequence of units     A barcode labels a piece so the
+from a tokenizer’s vocabulary, usually represented as   system can identify it.
+integer token IDs for model input.
+                                                        EXAMPLE
+
+IN PLAIN ENGLISH                                        A token may be a word, a word
+                                                        fragment, punctuation or a
+The software breaks text into pieces and                whitespace-related sequence.
+gives each piece a number.                              WHY IT MATTERS
+
+                                                        Token counts affect context
+                                                        use and processing. One token
+                                                        is not always one word.
+
+
+
+AMBER NATIONAL AI LAB                                                              20
+TOKENIZATION
+
+
+
+Text becomes pieces, then IDs
+
+“I love artificial intelligence!”
+Illustrative token pieces
+
+  I                         love   art   ificial   intelligence   !
+
+
+
+
+  101                   220        341   502       640            17
+
+Illustrative IDs, not actual Qwen IDs
+
+
+Another tokenizer can split the same sentence differently.
+
+
+AMBER NATIONAL AI LAB                                                  21
+DEFINITION AND EXPLANATION
+
+
+
+Context and the context window
+
+TECHNICAL DEFINITION                                   ANALOGY
+
+
+Context is information available to the model for a    A desk can hold only a limited
+request. The context window bounds how many            number of pages at once.
+tokens it can process within its supported sequence.
+                                                       EXAMPLE
+
+IN PLAIN ENGLISH                                       System instructions,
+                                                       conversation history,
+It is the material the model has on its                documents and the question
+                                                       all consume tokens.
+working desk right now.                                WHY IT MATTERS
+
+                                                       Reserve space for generation
+                                                       and use relevant material
+                                                       rather than unnecessary detail.
+
+
+
+AMBER NATIONAL AI LAB                                                             22
+CONTEXT
+
+
+
+What occupies the model’s working desk?
+
+Illustrative sequence budget: 4,096 tokens
+
+
+
+
+System instructions 300 tokens                               Conversation history 1000 tokens
+
+Retrieved documents 1300 tokens                              Current question 496 tokens
+
+Output reserve 1000 tokens
+
+
+3,096 input tokens + up to 1,000 generated tokens. Template overhead must also fit.
+
+AMBER NATIONAL AI LAB                                                                           23
+CONTEXT
+
+
+
+More context adds work, memory and noise
+
+Memory                  The runtime often stores a KV cache that grows with
+                        sequence length.
+
+
+Processing              Longer prompts increase prefill work. Attention and cache
+                        access also depend on model design.
+
+
+Relevance               Unrelated or conflicting material can make the useful
+                        information harder to use.
+
+
+Limits                  A large supported window does not guarantee accurate use
+                        of everything inside it.
+
+
+
+AMBER NATIONAL AI LAB                                                               24
+DEFINITION AND EXPLANATION
+
+
+
+Generative AI
+
+TECHNICAL DEFINITION                                 ANALOGY
+
+
+Generative AI produces new content by modelling      A composer creates a new
+patterns learned from data, often conditioned on a   piece using learned musical
+                                                     patterns.
+prompt or other input.
+                                                     EXAMPLE
+
+IN PLAIN ENGLISH                                     Your Qwen Study Buddy
+                                                     generates a new explanation
+It creates an output, such as text, code,            of a Python loop.
+an image or audio.                                   WHY IT MATTERS
+
+                                                     Generation can be useful and
+                                                     still incorrect. Applications
+                                                     must validate output.
+
+
+
+AMBER NATIONAL AI LAB                                                              25
+GENERATIVE AI
+
+
+
+Predicting a label and generating content
+
+Use                        Example                                            Output
+
+
+Classification             Is this message spam?                              A category or probability
+
+
+Prediction                 How many units might sell?                         A numeric forecast
+
+
+Text / code                Explain a loop or draft Python                     New text or source code
+generation
+
+Image / video              Create a visual from a description                 New image frames
+generation
+
+Audio / structured         Create speech, music or JSON                       A sequence or structured content
+generation
+
+Qwen in the text-only example generates text, code and structured text. Do not assume the same local Qwen variant generates
+images, music and videos. Those require suitable models and pipelines.
+AMBER NATIONAL AI LAB                                                                                                     26
+DEFINITION AND EXPLANATION
+
+
+
+A prompt
+
+TECHNICAL DEFINITION                                    ANALOGY
+
+
+A prompt is input that conditions a model’s response,   A clear assignment helps a
+including task instructions, questions, examples or     student know what to produce.
+other supplied material.
+                                                        EXAMPLE
+
+IN PLAIN ENGLISH                                        Ask for a while-loop
+                                                        explanation suitable for a
+It tells the model what you want and                    beginner who knows variables.
+what information matters.                               WHY IT MATTERS
+
+                                                        Clarity improves the chance of
+                                                        useful output. Longer wording
+                                                        alone does not guarantee
+                                                        quality.
+
+
+AMBER NATIONAL AI LAB                                                              27
+PROMPTING
+
+
+
+A useful structure for a prompt
+
+Element                           Student-facing example
+
+
+Role                              You are a patient introductory Python tutor.
+
+
+Task                              Explain how while loops work.
+
+
+Context                           I know variables and if statements, but not functions.
+
+
+Constraints                       Use simple language and one short example.
+
+
+Output format                     Ask one question. Wait for my attempt before giving its answer.
+
+
+Clear + relevant + sufficient context matters more than unnecessary words.
+
+AMBER NATIONAL AI LAB                                                                               28
+PROMPTING
+
+
+
+Weak prompt and a stronger prompt
+
+Weak prompt                         Stronger prompt
+
+“Teach me Python.”                  “You are a patient Python tutor. Explain
+                                    while loops to a first-year AI student who
+The topic is broad.                 knows variables and if statements, but
+The learner’s level is unknown.     not functions. Use simple language and
+The output format is unspecified.   one short example. Ask one question
+                                    and wait for my attempt before
+                                    answering it.”
+
+
+
+
+AMBER NATIONAL AI LAB                                                     29
+SYSTEM MAP
+
+
+
+Prompt processing and token generation
+
+  Request arrives                                             Load and queue time may occur before
+                                                              computation starts.
+
+
+
+  Prefill                                                     The runtime processes input tokens and builds
+                                                              useful intermediate state.
+
+
+
+  First generated token                                       This marks the end of time to first token for a
+                                                              streaming request.
+
+
+
+  Decode                                                      The model generates subsequent tokens,
+                                                              commonly one step at a time.
+
+
+A one-sentence response generally finishes sooner than a 3,000-word report.
+
+AMBER NATIONAL AI LAB                                                                                           30
+PERFORMANCE
+
+
+
+What determines response speed?
+
+Input and output        Prompt tokens, context, requested output length and thinking
+                        tokens affect work.
+
+
+Model                   Architecture, parameter count, quantization and kernel
+representation          support affect computation.
+
+
+Hardware                CPU/GPU compute, RAM/VRAM capacity and bandwidth
+                        influence feasibility and throughput.
+
+
+Runtime and load        Offloading, caching, software settings and concurrent users
+                        affect timing.
+
+
+
+AMBER NATIONAL AI LAB                                                                 31
+DEFINITION AND EXPLANATION
+
+
+
+Inference
+
+TECHNICAL DEFINITION                                  ANALOGY
+
+
+Inference uses a model’s learned parameters to        Training resembles studying.
+process inputs and produce predictions or generated   Inference resembles applying
+                                                      that learning in a test.
+outputs.
+                                                      EXAMPLE
+
+IN PLAIN ENGLISH                                      Qwen generates an
+                                                      explanation after your Python
+It is the model applying what it learned              app sends a prompt.
+during training.                                      WHY IT MATTERS
+
+                                                      A conversation normally
+                                                      changes context, not the
+                                                      stored trained weights.
+
+
+
+AMBER NATIONAL AI LAB                                                            32
+INFERENCE
+
+
+
+Training and inference
+
+Training                                    Inference
+
+Adjusts parameters using data and an        Uses trained values to process a new
+optimisation objective.                     input.
+
+Produces learned weight values.             Produces a prediction or generated
+                                            response.
+Fine-tuning is a further training process
+for selected tasks or behaviour.            Conversation history can shape the
+                                            current answer while weights remain
+                                            unchanged.
+
+
+
+
+AMBER NATIONAL AI LAB                                                              33
+KNOWLEDGE CHECK
+
+
+
+Knowledge check: input and execution
+
+01            Does one token always equal one word?
+
+
+
+02            What might change if a prompt grows from 100 to 10,000
+              tokens?
+
+03            Does chatting with Qwen normally retrain its weights?
+
+
+
+
+AMBER NATIONAL AI LAB                                                  34
+INFERENCE INFRASTRUCTURE
+
+
+
+The laptop and enterprise use the same layers
+
+STUDENT LAPTOP                ENTERPRISE
+
+
+  Python application           Business applications
+
+
+  Localhost API                Secure internal AI API
+
+
+  LM Studio / Ollama           Managed inference servers
+
+
+  Qwen model                   Approved models
+
+
+  Laptop CPU/GPU + memory      GPU/CPU infrastructure
+
+
+
+AMBER NATIONAL AI LAB                                      35
+INFERENCE INFRASTRUCTURE
+
+
+
+The infrastructure required to run a model
+
+Component                  Role in the system
+
+
+CPU + RAM                  General compute and host memory for weights, cache and software
+
+
+GPU + VRAM                 Supported parallel acceleration and device memory
+
+
+Storage                    Persistent model artifacts and application files
+
+
+Operating system +         Memory management, drivers and inference execution
+runtime
+
+Model files + API server   Trained artifacts and the interface applications call
+
+
+
+
+AMBER NATIONAL AI LAB                                                                        36
+HARDWARE
+
+
+
+CPU and GPU have different strengths
+
+CPU                                       GPU
+
+A flexible general-purpose processor.     A processor designed for large amounts
+                                          of parallel work.
+Handles application logic, control flow
+and supported model inference.            Can accelerate suitable neural-network
+                                          operations through supported kernels.
+CPU-only local inference remains useful
+when no supported GPU is available.       Memory capacity, bandwidth and
+                                          software support determine what it can
+                                          run.
+
+
+
+
+AMBER NATIONAL AI LAB                                                         37
+DEFINITION AND EXPLANATION
+
+
+
+GPU offloading
+
+TECHNICAL DEFINITION                               ANALOGY
+
+
+GPU offloading assigns supported model layers or   A workshop sends suitable
+operations and associated data to GPU execution    repetitive work to a specialised
+                                                   team.
+rather than leaving all work on the CPU.
+                                                   EXAMPLE
+
+IN PLAIN ENGLISH                                   A local runtime may place
+                                                   some layers on GPU and keep
+It asks the GPU to do some or most of the          others on CPU.
+model’s computation.                               WHY IT MATTERS
+
+                                                   Offloading can accelerate
+                                                   inference, but VRAM, transfers
+                                                   and runtime support matter.
+
+
+
+AMBER NATIONAL AI LAB                                                          38
+GPU OFFLOADING
+
+
+
+Partial and full layer offloading
+
+PARTIAL OFFLOAD                                    FULL LAYER OFFLOAD
+
+
+  Layer group 1         GPU                         Layer group 1   GPU
+
+  Layer group 2         GPU                         Layer group 2   GPU
+
+  Layer group 3         GPU                         Layer group 3   GPU
+
+  Layer group 4         CPU                         Layer group 4   GPU
+
+  Layer group 5         CPU                         Layer group 5   GPU
+
+  Layer group 6         CPU                         Layer group 6   GPU
+
+
+When VRAM is insufficient, use a supported split, a smaller model or a smaller context.
+
+AMBER NATIONAL AI LAB                                                                     39
+DEFINITION AND EXPLANATION
+
+
+
+Time to first token and tokens per second
+
+TECHNICAL DEFINITION                                   ANALOGY
+
+
+TTFT measures request-to-first-token latency. Decode   The delay before a tap starts
+TPS measures how many generated tokens the             flowing differs from the flow
+                                                       rate.
+system emits per second during generation.
+                                                       EXAMPLE
+
+IN PLAIN ENGLISH                                       A cold model can take time to
+                                                       load, then produce text quickly.
+TTFT is how long you wait for the first
+piece. TPS is how quickly the rest arrives.            WHY IT MATTERS
+
+                                                       Measure both responsiveness
+                                                       and completion time, using the
+                                                       same workload.
+
+
+
+AMBER NATIONAL AI LAB                                                              40
+ILLUSTRATIVE PERFORMANCE
+
+
+
+Why 5, 20 and 60 tokens per second feel different
+
+Generation-only time for 200 tokens (seconds)                                          ILLUSTRATIVE
+
+
+
+                40                                                                     Slow: visible waiting
+
+                                                                                       Moderate: useful
+                                                                                       interaction
+
+                                                                                       Fast: fluid short
+                                      10
+                                                                                       replies
+                                                                3.3
+                                                                                       “Good enough” depends on
+           5 tokens/sec          20 tokens/sec             60 tokens/sec
+                                                                                       the task and user
+                                                                                       expectations. Measure your
+                                                                                       own workload.
+Calculated from assumed rates. Excludes TTFT and other delays. Tokens are not words.
+
+AMBER NATIONAL AI LAB                                                                                          41
+HARDWARE EXPECTATIONS
+
+
+
+Classroom hardware: capacity and expectations
+
+Representative            Small quantized models                             Medium quantized models
+scenario
+
+8 GB RAM, CPU only        Start small and keep context short                 Often constrained by memory/headroom
+
+
+16 GB RAM, CPU            More headroom, speed varies                        Some fit, generation may be slow
+only
+
+32 GB RAM, modern         Capacity improves, test latency                    More may fit, bandwidth still matters
+CPU
+
+16/32 GB RAM +            Potential acceleration if supported                Depends on VRAM and offload split
+entry/mid GPU
+
+32+ GB RAM +              Often more responsive if well matched              GPU memory and context remain limits
+stronger GPU
+
+Illustrative scenarios, not benchmarks. Speed also depends on bandwidth, VRAM, context and runtime. Leave memory for the OS.
+
+AMBER NATIONAL AI LAB                                                                                                     42
+SYSTEM MAP
+
+
+
+Compatibility requires the exact combination
+
+
+  Model and architecture                                        A particular trained model needs supported
+                                                                model operations.
+
+
+
+  File and encoding                                             GGUF stores tensors and metadata. Q4_K_M
+                                                                selects weight representation.
+
+
+
+  Runtime and backend                                           The engine must support the architecture,
+                                                                encoding and target hardware.
+
+
+
+  Inference                                                     Compatible artifacts, tokenizer and settings
+                                                                work together to generate output.
+
+
+A .gguf extension alone does not guarantee that a runtime can run the file.
+
+AMBER NATIONAL AI LAB                                                                                          43
+SYSTEM MAP
+
+
+
+What happens when Ollama downloads a
+model?
+  Identify the package                                         Resolve the requested model tag and manifest.
+
+
+
+
+  Download artifacts                                           Retrieve the required model data and
+                                                               supporting assets.
+
+
+
+  Store locally                                                Save weight data, metadata and configuration.
+
+
+
+
+  Make available                                               The runtime can now locate the downloaded
+                                                               model for later inference.
+
+
+Example: ollama pull qwen3:4b. Downloading obtains artifacts. It does not train the model.
+
+AMBER NATIONAL AI LAB                                                                                      44
+THE MACHINERY BEHIND THE COMMAND
+
+
+
+One command. A lot happening underneath.
+
+   STUDENT TYPES:          ollama run qwen3:4b
+
+THE COMPUTER HANDLES
+
+
+
+  Locate                Read             Load/map            Allocate             Prepare
+  model                 metadata         weights             memory               runtime
+
+
+
+
+  Display               Decode IDs       Generate            Run                  Tokenize
+  response                               tokens              inference            prompt
+
+
+The model predicts tokens repeatedly. The runtime turns them into visible text.
+AMBER NATIONAL AI LAB                                                                        45
+SYSTEM MAP
+
+
+
+Convenience manages tokenization for you
+
+  Input text                                                   The student types: “Explain while loops.”
+
+
+
+
+  Tokenizer and token IDs                                      The runtime converts text into the model’s input
+                                                               representation.
+
+
+
+  Model inference                                              Weights produce next-token probabilities. Select
+                                                               a token, add it to context and repeat.
+
+
+
+  Decoder and response                                         The output IDs become readable text again.
+
+
+
+“Convenience should support understanding — not replace it.”
+
+AMBER NATIONAL AI LAB                                                                                        46
+KNOWLEDGE CHECK
+
+
+
+Knowledge check: the hidden machinery
+
+01            Does ollama pull train a model?
+
+
+
+02            Does Ollama eliminate tokenization or manage it for us?
+
+
+
+03            Why might the same Qwen model run at different speeds on
+              two laptops?
+
+
+
+
+AMBER NATIONAL AI LAB                                                    47
+STUDY BUDDY SYSTEM MAP
+
+
+
+Your Study Buddy connects the whole vocabulary
+
+
+  Student prompt                                Prompting and Generative AI
+
+
+  Python + compatible API                       Application logic and request
+
+
+  LM Studio or Ollama                           Runtime and model management
+
+
+  Tokenizer + context                           Tokens, IDs and sequence budget
+
+
+  Qwen + CPU/GPU                                Weights, parameters, quantization, offloading
+
+
+  Generated response                            Output tokens decode, then return to Python
+
+
+The response travels back through the service to the Python application.
+AMBER NATIONAL AI LAB                                                                           48
+COMMON CONFUSIONS
+
+
+
+Do not mix these up: model and software
+
+Term                    What it is                               What it is not
+
+Qwen                    Model family / specific trained models   The runtime software
+
+Weights                 Learned numerical values                 A literal database of source sentences
+
+Parameters              Adjustable learned model values          A quality score
+
+GGUF                    Model file format                        A guarantee of model capability
+
+Q4_K_M                  Weight quantization preset               The model family
+
+Ollama / LM Studio      Model-serving software platforms         Qwen itself
+
+
+
+
+AMBER NATIONAL AI LAB                                                                                 49
+COMMON CONFUSIONS
+
+
+
+Do not mix these up: input and execution
+
+Term                    What it is                               What it is not
+
+
+Token                   A model vocabulary unit                  Always one complete word
+
+
+Context                 Information available for the request    Unlimited permanent memory
+
+
+Prompt                  Input that guides a response             A guarantee of factual accuracy
+
+
+Inference               Using learned values to produce output   Retraining on every conversation
+
+
+GPU offloading          Assigning supported work to a GPU        Proof that every operation uses GPU
+
+
+
+
+AMBER NATIONAL AI LAB                                                                                  50
+MYTH AND REALITY
+
+
+
+Myth and reality: models
+
+Myth                    Reality
+
+
+
+One token equals one    A token can be a word, fragment, punctuation or another sequence
+word
+
+Bigger always means     Architecture, training, task and representation also matter
+better
+
+Local means GPU         Local inference can use CPU, GPU or a supported combination
+
+
+
+Ollama is the model     Ollama manages and runs models such as Qwen
+
+
+
+
+AMBER NATIONAL AI LAB                                                                      51
+MYTH AND REALITY
+
+
+
+Myth and reality: prompts and precision
+
+Myth                         Reality
+
+
+
+Q4_K_M is an AI model        It describes a quantized representation preset
+
+
+
+Lower-bit is always faster   Hardware, kernels and data transfers can change the result
+
+
+
+More prompt text is          Clear, relevant and sufficient context matters
+always better
+
+A conversation always        Ordinary inference changes context while weights stay fixed
+teaches new weights
+
+
+
+
+AMBER NATIONAL AI LAB                                                                      52
+KNOWLEDGE CHECK
+
+
+
+Final knowledge check
+
+01            Explain the journey from a typed prompt to the first visible
+              token.
+
+02            Which terms describe the model, its representation and its
+              runtime?
+
+03            How would you investigate a Study Buddy that responds too
+              slowly?
+
+
+
+
+AMBER NATIONAL AI LAB                                                        53
+SYSTEM MAP
+
+
+
+The final system map
+
+  Prompt, tokenization and                                     Instructions become tokens. The sequence
+                                                               provides available information.
+  context
+
+
+  Weights and parameters                                       The trained model uses learned values in a
+                                                               chosen numerical representation.
+
+
+
+  Inference on CPU/GPU                                         The runtime executes supported computation
+                                                               and manages memory.
+
+
+
+  Generated tokens and                                         Token generation repeats, then decoding returns
+                                                               text to the application.
+  response
+
+Quantization affects representation. GPU offloading affects where suitable computation runs.
+
+AMBER NATIONAL AI LAB                                                                                       54
+RECAP
+
+
+
+The vocabulary in one view
+
+Term                       Meaning
+
+Model / weights /          Learned system / learned values / adjustable numerical values
+parameters
+Quantization               Reduced numerical precision or representation for stored values
+
+Tokenization / context     Text into tokens / information available for the request
+
+Prompt / inference         Input and instructions / using trained parameters
+
+GPU offloading / runtime   GPU-assigned work / software that executes inference
+
+Generative AI              AI that produces new content based on learned patterns
+
+
+
+
+AMBER NATIONAL AI LAB                                                                        55
+CLOSING
+
+
+
+You are beginning to understand how AI works
+
+
+Identify                You can distinguish a model, its weights, its file and its
+                        runtime.
+
+
+
+Explain                 You can connect prompts, tokens, context and inference.
+
+
+
+
+Investigate             You can reason about memory, speed, quantization and
+                        offloading.
+
+
+
+
+AMBER NATIONAL AI LAB                                                                56
+REFERENCES
+
+
+
+Official references for further reading
+
+Ollama and LM           docs.ollama.com
+Studio                  lmstudio.ai/docs
+
+
+
+GGUF and                github.com/ggml-org/ggml/blob/master/docs/gguf.md
+quantization            github.com/ggml-org/llama.cpp/wiki/Tensor-Encoding-
+                        Schemes
+
+
+Tokens and              huggingface.co/docs/transformers/main_classes/tokenizer
+generation              huggingface.co/docs/transformers/main/llm_tutorial
+
+
+
+
+AMBER NATIONAL AI LAB                                                             57
+

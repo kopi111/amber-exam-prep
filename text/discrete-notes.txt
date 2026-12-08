@@ -1,0 +1,271 @@
+######## [resource-124] set theory set theory notes.docx
+Sets → Set Notation → Ways of Representing Sets → Types of Sets → Universal Set & Cardinality → Break → Set Operations → Venn Diagrams → Real-Life Applications → Python → Practice → Recap
+Online Python Compiler (Interpreter) - Programiz
+LECTURE: SETS, SET NOTATION, SET OPERATIONS AND VENN DIAGRAMS
+1. Learning Objectives
+At the end of this lecture, students should be able to:
+Explain what a set is.
+Identify elements of a set.
+Use set notation correctly.
+Represent sets using:
+Roster form
+Set-builder form
+Descriptive form
+Identify different types of sets.
+Find the cardinality of a set.
+Understand the universal set.
+Perform:
+Union
+Intersection
+Difference
+Complement
+Interpret set operations using Venn diagrams.
+Implement basic set operations using Python.
+Apply set theory to real-world computer science problems.
+2. Introduction to Sets
+2.1 What is a Set?
+A set is a well-defined collection of distinct objects.
+The objects inside a set are called elements or members of the set.
+For example, suppose we have five fruits:
+Apple, Mango, Banana, Orange and Grapes.
+We can group them together as a set:
+F={Apple,Mango,Banana,Orange,Grapes}
+Here:
+F is the name of the set.
+Apple is an element.
+Mango is an element.
+Banana is an element.
+Orange is an element.
+Grapes is an element.
+A set is generally represented using curly brackets { }.
+Python Programs for Understanding Sets
+Program 1: Create and Display a Set
+Question:Write a Python program to create a set of five fruits and display the set.
+# Create a set containing five fruits
+fruits = {"Apple", "Mango", "Banana", "Orange", "Grapes"}
+# Display the set
+print(fruits)
+Output:
+{'Apple', 'Mango', 'Banana', 'Orange', 'Grapes'}
+Explanation:The curly brackets { } are used to create a set. Each fruit represents an element of the set.
+Program 2: Create a Set of Numbers
+Question:Write a Python program to create a set containing numbers from 1 to 5 and display its elements.
+# Create a set of numbers
+numbers = {1, 2, 3, 4, 5}
+# Display the set
+print(numbers)
+# Display the number of elements
+print(len(numbers))
+Output:
+{1, 2, 3, 4, 5}
+5
+Explanation:len() returns the number of elements present in the set.
+Program 3: Set Removes Duplicate Elements
+Question:Write a Python program to demonstrate that duplicate elements are automatically removed from a set.
+# Create a set containing duplicate numbers
+numbers = {1, 2, 2, 3, 3, 4, 4}
+# Display the set
+print(numbers)
+# Display the number of unique elements
+print(len(numbers))
+Output:
+{1, 2, 3, 4}
+4
+Explanation:A set stores only distinct elements. Therefore, repeated values such as 2, 3, and 4 are stored only once.
+Important characteristics
+A set has two important properties:
+1. Elements are distinct
+If an element occurs more than once, we write it only once.
+For example:
+A={1,2,2,3,3,4} is equivalent to: A={1,2,3,4}
+Program 1: Remove Duplicate Numbers
+Question:Write a Python program to remove duplicate numbers using a set.
+# Create a list containing duplicate numbers
+numbers = [10, 20, 20, 30, 30, 40]
+# Convert the list into a set
+unique_numbers = set(numbers)
+# Display the unique values
+print(unique_numbers)
+Output:
+{10, 20, 30, 40}
+Explanation:Converting a list into a set automatically removes duplicate values.
+Program 2: Remove Duplicate Student Names
+Question:Write a Python program to remove duplicate student names from a list.
+# Create a list with duplicate student names
+students = ["Anu", "Ravi", "Anu", "Priya", "Ravi"]
+# Convert the list into a set
+unique_students = set(students)
+# Display unique student names
+print(unique_students)
+Output:
+{'Anu', 'Ravi', 'Priya'}
+Explanation:The set keeps only one occurrence of each student's name.
+Program 3: Find Unique Subjects
+Question:Write a Python program to find the unique subjects from a list.
+# Create a list containing repeated subjects
+subjects = ["Python", "AI", "Python", "DBMS", "AI"]
+# Convert the list into a set
+unique_subjects = set(subjects)
+# Display unique subjects
+print(unique_subjects)
+Output:
+{'Python', 'AI', 'DBMS'}
+Explanation:Repeated subjects are automatically eliminated.
+2. Order does not matter
+A={1,2,3}and B={3,1,2} represent the same set. Therefore: A=B
+(... Python comparison programs: {1,2,3}=={3,1,2} True; student sets equal True; {10,20,30}=={10,20,40} False ...)
+3. Real-Life Understanding of Sets
+Where do we group similar objects in real life? Students in a class, Books in a library, Employees in a company, Products in a shop, Patients in a hospital, Songs in a playlist, Customers using an application. All these can be represented as sets.
+Example 1: Students S={Anu,Ravi,Priya,Kumar,Meena}
+Example 2: Programming Languages P={Python,Java,C++,R}
+Example 3: Fruits F={Apple,Mango,Banana,Orange}
+Example 4: Days D={Monday,...,Sunday}
+Example 5: AI Techniques A={Machine Learning,Deep Learning,NLP,Computer Vision}
+(... Python programs creating these sets; len() counts unique elements ...)
+4. Python Program – Creating a Set
+Python sets do not maintain duplicate elements, support union, intersection and difference, and allow membership checking.
+Important Teaching Point: my_set = {} creates an empty dictionary, not an empty set. For an empty set, always use my_set = set()
+6. Set Notation
+A={10,20,30,40,50}. 10∈A means 10 belongs to A. 60∉A means 60 does not belong to A.
+7. Important Set Symbols
+{} Set A={1,2,3}; ∈ Belongs to 2∈A; ∉ Does not belong 5∉A; ∅ Empty set A=∅; U Universal set U={1,…,10}; n(A) cardinality; ∪ Union A∪B; ∩ Intersection A∩B; A' or A^c Complement; A−B Difference
+8. Five Examples – Set Membership: A={2,4,6,8,10}: 4∈A yes; 7∉A; 10∈A; 1∉A; 6∈A.
+9. Python – Membership Testing: x in A corresponds to x∈A.
+10. Ways of Representing a Set: Roster form, Set-builder form, Descriptive form
+11. Roster Form: list all elements inside curly brackets, e.g. A={1,2,3,4,5}. Also called roster notation or tabular form; convenient when the set is finite and small.
+Examples: A={1,2,3,4,5} natural numbers less than 6; B={2,4,6,8} even numbers less than 10; V={a,e,i,o,u}; D={Saturday,Sunday}; P={2,3,5,7,11} first five primes.
+12. Rules of Roster Form: use curly brackets; separate with commas; do not repeat elements (A={1,2,2,3} better A={1,2,3}); order does not matter {1,2,3}={3,2,1}.
+(... sections 13-17: many repeated Python programs on roster form, duplicates removed, order does not matter, membership with in, practice questions ...)
+14. Set-Builder Form
+General form: A={x∣condition}. The vertical bar | is read "such that"; colon may also be used. A={x ∣ x is even} = {2,4,6,8,...}. The domain of x matters. T = {0,1,2,3,4,5,6,7}
+15. Examples: A={x∣x is an even natural number}; B={x∣x is odd and x<10}; C={x∈N∣1≤x≤5}; multiples of 5: A={x∈N ∣x=5*n, n∈N} = {5,10,15,...}; E={x∈Z∣−2≤x<3} = {−2,−1,0,1,2}
+16-17. Converting Set-Builder to Roster: A={x∈N∣x<6} -> {1,2,3,4,5}; {x∈N∣x<5} -> {1,2,3,4}; even and x<10 -> {2,4,6,8}; odd and x<10 -> {1,3,5,7,9}; {x∈N∣x≤4} -> {1,2,3,4}; {x∈Z∣−2≤x≤2} -> {−2,−1,0,1,2}
+18. Python – Set comprehension {expression for item in sequence if condition}, e.g. {x for x in range(1, 11) if x % 2 == 0} -> {2,4,6,8,10}. range(1,6) gives 1..5 (upper limit not included). Multiples of 5 {5*x for x in range(1,6)} -> {5,10,15,20,25}. Squares {1,4,9,16,25}. Marks {45,67,89,32,76,90,55}: >=60 -> {67,76,89,90}; <50 -> {32,45}; 50..80 -> {55,67,76}. Cubes {1,8,27,64,125}.
+"Set-builder notation describes a set using a rule, while Python set comprehension implements a similar rule using code."
+19. Types of Sets: Empty set, Singleton set, Finite set, Infinite set, Equal sets, Universal set
+20. Empty Set: contains no elements, written ∅ or {}. Set of months having 32 days: A=∅, |A|=0. Other examples: natural numbers between 2 and 3; odd numbers divisible by 2; positive integers less than 0; triangles having four sides.
+21. Python – Empty Set: A = set() (not {} which is a dictionary); len(A) is 0; an empty set is False in a Boolean context.
+20.3 Empty set using a condition: A={x∈N∣x<0} = ∅. Odd numbers divisible by 2 -> set().
+Program 3 – Numbers between 2 and 3: {x for x in numbers if 2 < x < 3} -> set(); no natural number strictly between 2 and 3.
+20.4 Empty Set vs Set Containing Zero: A=∅ and B={0} are different. |∅|=0 but |{0}|=1. 0 in set() is False; 0 in {0} is True.
+22. Singleton Set: a set containing exactly one element, e.g. A={5}, |A|=1. Examples {10} {Apple} {Python} {0} {100}.
+23. Finite Set: a limited number of elements, e.g. A={1,2,3,4,5} has five elements. Examples {1,2,3}, {a,b,c,d}, {Monday, Tuesday}, {Red,Green,Blue}, {10,20,30,40}.
+24. Infinite Set: an unlimited number of elements, e.g. N={1,2,3,4,5,…}; the dots indicate the sequence continues. Examples: Natural numbers N={1,2,3,...}; Whole numbers W={0,1,2,3,...}; Integers Z={…,−3,−2,−1,0,1,2,3,…}; Even E={2,4,6,...}; Odd O={1,3,5,...}. Python can only show a finite portion (range/loop); a while True loop is an infinite process, not an infinite Python set.
+25. Equal Sets: two sets are equal if they contain exactly the same elements. A={1,2,3}, B={3,2,1}, A=B; order does not matter. {a,b,c}={c,b,a}; {Apple,Mango}={Mango,Apple}. {10,20,30} != {10,20,40}.
+26. Universal Set: contains all elements being considered in a particular problem, written U. U={1,...,10}; A={2,4,6,8,10} is a subset of U. Examples: all students in a class; all employees in a company; all books in a library; all customers of an online store; days of the week (7); digits 0-9 (10).
+28. Cardinality: the number of elements in a set, written |A| (also n(A)). A={10,20,30,40}, |A|=4. |{1,2,3}|=3; |{a,e,i,o,u}|=5; |∅|=0; days of week 7; |{2,4,6,8,10}|=5. Python len(). Duplicates counted once: {1,2,2,3,3,4,4,5} has cardinality 5. Input "10 20 20 30 40 40" -> cardinality 4.
+Easy formula: Cardinality of Set = Number of Distinct Elements.
+29. Set Operations: Union, Intersection, Difference, Complement. Memory trick: Union = OR; Intersection = AND; Difference = BUT NOT; Complement = NOT.
+30. UNION: contains all elements that belong to A, B, or both. A∪B read "A union B". A={1,2,3,4}, B={3,4,5,6}: A∪B={1,2,3,4,5,6} (3 and 4 written once).
+31. Examples: {1,2,3}∪{3,4,5}={1,2,3,4,5}; {Apple,Mango}∪{Banana,Orange}; {2,4,6}∪{4,6,8}={2,4,6,8}; P={Anu,Ravi,Meena}, J={Ravi,Priya,Meena}: P∪J={Anu,Ravi,Meena,Priya}; Cricket {A,B,C,D} ∪ Football {C,D,E,F} = {A,B,C,D,E,F}.
+32. Real-life meaning: students who study Python OR Java, including both. Used in student management, database queries, customer analysis, search systems, recommendation systems.
+33. Python union: A | B or A.union(B). Cricket {Arun,Bala,Chitra,Deepa} | Football {Chitra,Deepa,Ezhil,Fathima} -> 6 unique players. Common elements included only once; original sets unchanged.
+34. INTERSECTION: elements common to both sets, A∩B, think AND. {1,2,3,4}∩{3,4,5,6}={3,4}; {2,4,6,8}∩{4,8,10}={4,8}; {Apple,Mango,Banana}∩{Banana,Orange,Mango}={Mango,Banana}; P∩J={Ravi,Meena}; C∩F={C,D}.
+36. If Anu knows only Python, she does NOT belong to the intersection; she must belong to both sets.
+37. Python: A & B or A.intersection(B). Players in both sports {Chitra,Deepa}: 2. If no common elements, intersection is empty: {1,2,3}∩{4,5,6}=∅ (set()).
+38. DIFFERENCE: A−B contains elements in A but not in B; think A BUT NOT B. A={1,2,3,4,5}, B={4,5,6,7}: A−B={1,2,3}, B−A={6,7}. A−B≠B−A. {2,4,6,8}−{4,8}={2,6}. P−J={Anu}. C−F={A,B}.
+40. Difference is directional: A={1,2,3}, B={3,4,5}: A−B={1,2}, B−A={4,5}. Python A - B or A.difference(B). Cricket but not Football = {Arun, Bala}: 2.
+{10,20,30,40,50}.difference({30,40,60,70}) = {10,20,50}.
+47. Difference with no common elements: {1,2,3}−{4,5,6}={1,2,3}. 48. Identical sets: A−B=∅.
+49. Union and intersection are symmetric (A∪B=B∪A, A∩B=B∩A) but difference is not generally symmetric (A−B≠B−A).
+42. COMPLEMENT: the complement of A contains all elements of the universal set U that are not in A. Symbol A^c or A′. A′=U−A. Think NOT A.
+43. U={1,...,10}: A={2,4,6,8,10} -> A^c={1,3,5,7,9}; A={1,2,3} -> {4,...,10}; A={5} -> {1,2,3,4,6,7,8,9,10}; ∅^c=U; U^c=∅.
+44. Real-life: U=all students, A=students who submitted an assignment, A^c=students who did not submit. Also employees who did not attend training, customers who did not purchase, etc.
+45. Python has no complement operator because it depends on U: use U - A or U.difference(A).
+48. Properties: U^c=∅; ∅^c=U; A∪A^c=U; A∩A^c=∅.
+47. VENN DIAGRAMS: visual representation of sets. Two-set regions: A only, A and B (overlap, A∩B), B only, neither. Union: shade both complete circles. Intersection: only overlap. Difference A−B: part of A outside B (A ONLY). Complement: everything inside U but outside A.
+Venn worked examples: Class A {Anu,Ravi,Meena} ∪ Class B {Ravi,Priya,Kumar} = 5 students. Even∪Odd 1..10 = {1,...,10}. Three-set union A∪B∪C. Intersection of three sets {1..5},{3..7},{4,5,7,8,9} -> {4,5}. Assignment 1 ∩ Assignment 2 = {Ravi,Meena,Divya}: 3. Maths but not Physics {Anu,Kiran,Divya}. Class of 10 students, 5 submitted -> 5 did not submit.
+53. Real-Life Venn: 50 students; 30 like Python, 25 like Java, 10 like both. Python only 30−10=20; Java only 25−10=15; Both 10; At least one 20+10+15=45; Neither 50−45=5.
+54. Union formula: |A∪B|=|A|+|B|−|A∩B|; subtract the intersection because common elements are counted twice. 30+25−10=45.
+55. Five Venn problems: class of 40, 25 cricket, 20 football, 10 both -> at least one 35, neither 5 (cricket only 15, football only 10). 50 students, 30 Python, 25 Java, 15 both -> 40, neither 10. 100 customers, 60 A, 50 B, 30 both -> 80, neither 20. 80 students, 45 Android, 40 iOS, 20 both -> 65, neither 15. 70 employees, 40 AI training, 35 Python training, 20 both -> 55, neither 15.
+Easy memory: Union -> add both sets minus common; Neither -> total minus at least one.
+56-57. Three-set Venn: central region A∩B∩C = belonging to all three sets (e.g. students who know all three languages). Uses: skill analysis, recruitment, course selection, customer segmentation, data mining.
+58-63. Applications: course selection (python | ai at least one; python & ai both; python - ai only Python); online shopping (mobile/laptop); social media (instagram/youtube); databases (union = records from either group, intersection = common records, difference = in A but not B); AI healthcare (diabetes ∩ hypertension = both conditions).
+64. Set Laws: Commutative A∪B=B∪A, A∩B=B∩A. Identity A∪∅=A, A∩U=A. Domination A∪U=U, A∩∅=∅. Complement A∪A^c=U, A∩A^c=∅.
+65. De Morgan's Laws: (A∪B)^c=A^c∩B^c i.e. NOT (A OR B) = NOT A AND NOT B; (A∩B)^c=A^c∪B^c i.e. NOT (A AND B) = NOT A OR NOT B.
+Properties: Closure (set operation -> set result). Commutative also for symmetric difference AΔB=BΔA ({1,2,3}Δ{3,4,5}={1,2,4,5}). Associative (A∪B)∪C=A∪(B∪C), (A∩B)∩C=A∩(B∩C) (change grouping, same answer). Distributive A∪(B∩C)=(A∪B)∩(A∪C); A∩(B∪C)=(A∩B)∪(A∩C). Identity A∪∅=A, A∩U=A, AΔ∅=A. Complement A∪A′=U, A∩A′=∅ (U={1..6}, A={1,2,3}, A′={4,5,6}). Absorption A∪(A∩B)=A, A∩(A∪B)=A.
+67. Common mistakes: confusing union and intersection (intersection = common); assuming A−B=B−A; forgetting the universal set for complement; repeating elements; confusing ∅ and {0} (|∅|=0, |{0}|=1).
+68. Classroom activity: A={1,2,3,4,5}, B={4,5,6,7,8}, U={1..10}: find A∪B, A∩B, A−B, B−A, A^c.
+70. Exam-oriented questions: define a set; 4∈A?, 5∈A? for A={2,4,6,8,10}; even naturals <10 in roster and set-builder; A={1,2,3,4}, B={3,4,5,6} union/intersection/difference; 50 students Venn.
+71. Oral quiz: {} brackets; ∈ belongs to; ∉ does not belong; union = OR; intersection = AND; difference = first set but not second; complement = outside the set but inside U; cardinality = number of elements.
+74. Four most important ideas: A∪B = A OR B; A∩B = A AND B; A−B = A BUT NOT B; A^c = NOT A. Python: A | B, A & B, A - B, U - A.
+
+
+######## [resource-213] Relations and Functions – Beginner Real-World Examples (Relations_and_Functions_Beginner_Real_World_Examples.docx)
+RELATIONS AND FUNCTIONS — Detailed Lecturer Notes with Worked Examples and AI/Data-Structure Connections
+Learning Objectives: meaning of a relation; represent relations using ordered pairs, matrices and graphs; identify reflexive, symmetric and transitive relations; meaning of a function; distinguish domain, codomain and range; differentiate a relation from a function; connect relations with graphs and AI knowledge representation; connect functions with machine-learning input-output mappings.
+PART I — RELATIONS
+1. Introduction: A relation describes a connection between objects (students-courses, customers-products, patients-diseases, cities-roads, web pages-hyperlinks). If A and B are sets, a relation from A to B identifies which elements of A are connected to which elements of B.
+A relation R from A to B is a subset of the Cartesian product A×B: R⊆A×B. A×B={(a,b)∣a∈A, b∈B} contains all possible ordered pairs. The relation selects the pairs that satisfy a condition.
+1.1 Example: A={1,2,3,4}, B={2,4,6,8}, "B is twice A": R={(1,2),(2,4),(3,6)} — three connections.
+Class visual: A={1,2,3}, B={6,7,8}, no condition: R={(1,6),(1,7),(2,7),...}. R={(ANN,LAPTOP),(ANN,TAB),(ELSA,TAB),(NICHOLAS,PHONE),(NICHOLAS,TAB)}.
+1.2 Student-course relation: S={S1,S2,S3}, C={AI,ML,DBMS}; S1 studies AI and ML, S2 AI, S3 DBMS: R={(S1,AI),(S1,ML),(S2,AI),(S3,DBMS)}. (S1,AI) means student S1 studies AI.
+1.3 AI connection: knowledge systems store triples (Student1,studies,AI), (Patient1,hasDisease,Diabetes), (Car1,belongsTo,Vehicle), (Chennai,locatedIn,TamilNadu) — the basis of knowledge graphs. Relation -> Graph Edge -> AI Knowledge. Stored as an edge list of tuples.
+Examples: enrolments [("Anu","Python"),("Anu","AI"),("Ravi","Python")] — one domain element can map to multiple codomain elements; purchases R⊆Customers×Products [("Kavi","Book"),("Kavi","Pen"),("Mala","Bag")]; teachers-subjects (Priya: Maths, Science; Arun: English); people-cities (Kumar Chennai, Divya Salem, Ravi Chennai); patients-doctors.
+2. Ordered Pairs: (a,b); first and second elements have different positions, so (a,b)≠(b,a) in general. (Student,AI) differs from (AI,Student). R={(A,B),(B,C),(C,D)}: A related to B, B to C, C to D; the order gives the direction.
+2.2 Knowledge-graph triple (Subject, Relation, Object): (John, worksAt, ABCCompany). Examples: ("Bus 12","Central Station"); ("Mala","Laptop"); ("Ravi","Accounts"); ("HomePage","ContactPage") is a directed edge.
+3. Representing Relations: ordered-pair, matrix, graph.
+3.1 R={(1,1),(1,2),(2,3),(3,3)} on A={1,2,3}.
+3.2 Relation matrix M_R rows [1,1,0],[0,0,1],[0,0,1]; 1 means the relationship exists, 0 means it does not.
+3.3 Graph: elements become nodes, relationships become edges (1 has self-loop and arrow to 2; 2->3; 3 self-loop). Connected to graph search, knowledge graphs, social networks, recommendation systems, semantic networks.
+3.4 Document links matrix M = [1,1,0],[0,1,1],[0,0,1]: M[1,2]=1 means D1 linked to D2; M[3,1]=0, M[2,2]=1, M[3,2]=0. Relation -> Matrix -> AI Graph Data (adjacency matrix).
+Examples: edge list [("A","B"),("A","C"),("B","C")]; 2x2 Boolean matrix [[1,1],[0,1]]; adjacency list {"A":["B","C"],"B":["C"],"C":[]}; roads Town A->Town B->Town C; Doc1 links to [Doc2, Doc3].
+4. Reflexive Relation: R on A is reflexive if every element is related to itself: for all a in A, (a,a)∈R. For A={1,2,3}, must contain (1,1),(2,2),(3,3); additional pairs may be present. R={(1,1),(2,2),(3,3),(1,2),(2,3)} is reflexive.
+4.1 Visually: a self-loop around every element.
+4.3 Non-reflexive: R={(1,1),(2,2),(1,2)} on {1,2,3} — (3,3) missing, so not reflexive. To prove not reflexive, one missing self-pair is enough.
+4.4 AI: image similarity matrix S=[[1,0.8,0.3],[0.8,1,0.5],[0.3,0.5,1]]; diagonal S11=S22=S33=1 = each image similar to itself. Reflexive relationships occur in similarity systems, graph self-loops, object identity, clustering, document comparison. Examples: each person/file/number/product/student paired with itself.
+5. Symmetric Relation: (a,b)∈R ⇒ (b,a)∈R — whenever a relationship exists, the reverse must also exist. Alice FriendOf Bob => Bob FriendOf Alice.
+5.2 R={(1,2),(2,1),(2,3),(3,2)} on {1,2,3} is symmetric. 5.3 R={(1,2),(2,3)} not symmetric since (2,1) absent.
+5.4 Similarity(I1,I2)=0.85 => Similarity(I2,I1)=0.85; S12=S21; matrix equals its transpose (S=S^T) so it is symmetric. Uses: clustering, recommendation, image retrieval, document similarity, nearest-neighbour. Examples: mutual friendship (undirected edge); two-way road Park<->School; mutual study partners Mina/Jo; paired devices; document similarity.
+6. Transitive Relation: (a,b)∈R and (b,c)∈R ⇒ (a,c)∈R. a->b, b->c, there should be a->c. A relation is transitive only when every two consecutive arrows are accompanied by the direct arrow. Self-loops alone do not establish transitivity. Must hold for all combinations, not just one example.
+6.2 A={1,2,3}, R={(1,2),(2,3),(1,3)} is transitive. 6.3 R={(1,2),(2,3)} is not transitive because (1,3) is missing.
+6.4 Ontology: (BrainCancer,isA,Cancer), (Cancer,isA,Disease) => infer (BrainCancer,isA,Disease). Uses: ontology reasoning, expert systems, medical knowledge graphs, semantic search, question answering. Examples: course prerequisites (Python -> ... -> Machine Learning); ancestry (Rani ancestor of Kavi); road reachability (A can reach C); category hierarchy (Poodle is an Animal); task dependency (Design connected to Test).
+7. Comparison: Reflexive — is every object related to itself? (aRa). Symmetric — does the reverse exist? (aRb ⇒ bRa). Transitive — does the relationship continue through a chain? (aRb, bRc ⇒ aRc), e.g. Dog -> Animal -> Living Thing. One-way follows (social media) are not symmetric, unlike mutual friendships.
+PART II — FUNCTIONS
+8. A function is a special type of relation. Most important rule: each input must have exactly one output. f: A→B means f maps each element of A to exactly one element of B. Visual: 1->A, 2->B, 3->B is a function (every input has exactly one arrow; two inputs may share an output).
+Examples: total(price) = price + 50 (200 -> 250); minutes(hours) = hours*60 (2 -> 120); square(number) (4 -> 16); same input always gives one output; ML models map feature inputs to predictions.
+9. Domain: the collection of all input values. For f:A→B, Domain=A. A={1,2,3,4} means the function accepts 1,2,3,4 as inputs. In AI the domain may be images, text documents, sensor measurements, patients, customer records, feature vectors. f: Images→Classes; Images={I1,I2,I3,I4} is the domain. (House areas 800, 1200, 1500 sq ft as inputs to a rent function.)
+10. Codomain: the set of possible outputs; for f:A→B, Codomain=B. f:Images→{Cat,Dog,Bird}: the codomain contains all classes the model is designed to output. Disease classifier {Normal,Pneumonia,COVID}: COVID belongs to the codomain even if no COVID case occurs in the data. Other codomains: ['Pass','Fail']; ticket categories ['Billing','Login','Delivery'].
+11. Range: the collection of outputs actually produced by the function. Range⊆Codomain; the range may be smaller than the codomain. Codomain {Cat,Dog,Bird,Horse}, model sees only cats and dogs: Range={Cat,Dog}. f(I1)=Cat, f(I2)=Dog, f(I3)=Cat, f(I4)=Dog with codomain {Cat,Dog,Bird}: Range={Cat,Dog}.
+12. Complete example: A={1,2,3,4} (domain), B={2,4,6,8,10} (codomain), f(x)=2x. f(1)=2, f(2)=4, f(3)=6, f(4)=8. Range={2,4,6,8}. 10 is in the codomain but not in the range. Other: Domain [1,2,3], Codomain [2,4,6,8], Range [2,4,6]; marks [80,45,70] -> Pass/Fail.
+13. Function vs General Relation: in a general relation an input can be connected to several outputs; in a function every valid input must have exactly one output. R={(1,A),(1,B),(2,C)} is NOT a function (1 has two outputs). f={(1,A),(2,B),(3,B)} IS a function — it is valid for two inputs to have the same output. (Python check: count how many times "Anu" appears among (student, grade) pairs; exactly one means function-like.)
+14. Classification function: X={I1,I2,I3,I4}, Y={Cat,Dog,Bird}; f(I1)=Cat, f(I2)=Dog, f(I3)=Cat, f(I4)=Bird; domain {I1..I4}, codomain {Cat,Dog,Bird}, range {Cat,Dog,Bird}. Stored as a dictionary.
+15. Regression function: feature vector x=[1500 area, 3 bedrooms, 5 location code, 10 age] -> f(x)=8000000 (predicted price 80 lakh). f: FeatureVectors→Price.
+16. Student performance: f(S1)=Pass (95 attendance, 85 mark), f(S2)=Pass, f(S3)=At Risk, f(S4)=At Risk. f: StudentFeatures→Performance.
+17. Recommendation relation: (User1,MovieA),(User1,MovieB),(User2,MovieA),(User3,MovieC) is NOT a function from users to movies because User1 maps to two movies; it is a relation. Represented as a bipartite graph (users and movies); used in collaborative filtering.
+18. Social network: R={(Alice,Bob),(Bob,Alice),(Alice,Carol),(Carol,Alice)} is symmetric (friendship); an undirected graph. Uses: friend recommendations, community detection, link prediction. Alice has 2 connections.
+19. Search graph: R={(A,B),(A,C),(B,D),(C,E)} stored as adjacency list. BFS from A: A, B, C, D, E. DFS: A→B→D→C→E. A can reach C in two steps via graph lookups.
+20. Knowledge graph: (BrainTumor,isA,Disease), (Disease,affects,Brain) stored as triples; reasoning traverses relationships. (Chennai connected to Tamil Nadu connected to India.)
+21. Similarity relation on documents: S = [[1,0.90,0.20],[0.90,1,0.30],[0.20,0.30,1]]. Diagonal 1,1,1 shows self-similarity (reflexive behaviour); S12=S21 etc., S=S^T, so symmetric (mirrored across main diagonal).
+22. Relation and function together: Patient hasSymptom Fever / Cough, hasDisease Pneumonia are relations (knowledge graph); f(PatientFeatures)=DiseasePrediction is a function (ML model). Machines-sensor readings is a relation; machine -> alert status is a function.
+23. Relation -> Data Structure -> AI: Student–Course: bipartite graph (educational recommendation); User–Product: bipartite graph (recommendation); Person–Person: graph (social network); Image–Image: matrix (similarity); Disease–Disease: knowledge graph (medical reasoning); Node–Node: adjacency list (BFS/DFS).
+24. Function -> Input/Output -> AI Prediction: f(Image) -> Class (computer vision); f(Text) -> Sentiment (NLP); f(x) features -> Price (regression); f(Student) -> Result; f(Sensor) -> Fault class (predictive maintenance). state(temp) returns "Hot" if temp >= 30 else "Cool".
+25. Relation vs Function: relation = connection; function = mapping. Input can have multiple outputs? relation Yes, function No. Every input must have an output? relation not necessarily, function Yes. Exactly one output per input? relation not required, function required. Both have graph representations. Relation example User–Product (graph/matrix); function example Image–Class (dictionary/model). MOST IMPORTANT RULE: Every function is a relation, but every relation is not a function.
+Python: seat = {"Anu": "A1", "Ravi": "A2"} is a function (dictionary, unique outputs); interests [("U1","Music"),("U1","Sports")] is a relation; records [("Photo1","Cat"),("Photo1","Dog")] — multiple labels for the same input, not a function.
+26. Common mistakes: (1) thinking repeated output makes it not a function — f(1)=A and f(2)=A is valid; the problem is only f(1)=A and f(1)=B. (2) confusing codomain and range — codomain {A,B,C,D}, actual outputs {A,B}: range={A,B}. (3) confusing symmetry (aRb ⇒ bRa, checks reverse) and transitivity (aRb, bRc ⇒ aRc, checks chain).
+27. AI mapping: relation = connection between AI entities; ordered pair = relationship record; reflexive = entity related to itself; symmetric = mutual relationship; transitive = inference through a chain; relation matrix = adjacency/similarity matrix; function = input-output mapping; domain = AI input space; codomain = possible prediction classes; range = actual predictions; dictionary = simple input-output mapping.
+Final concept map: RELATIONS -> Reflexive (self-loop), Symmetric (two-way), Transitive (chain) -> Graph/Matrix -> AI data structures (knowledge graph, similarity matrix, recommendation graph) -> AI reasoning. FUNCTIONS -> Input→Output -> Domain, Codomain, Range -> AI/ML models (classification, regression, prediction).
+Final takeaway: Relation = Connection; Function = Mapping.
+NOTE: these course notes do not separately cover one-to-one (injective), onto (surjective), bijective, inverse or composite functions, or equivalence relations / antisymmetric relations by name.
+
+######## [assign-275] Relations and Functions – Scenario-Based Case Studies (Exam) — assignment submitted 1 December 2026 (file Relations-Case-Studies PDF); no content in notes.
+
+######## [resource-252] COUNTING PRINCIPLES - PERMUTATION, COMBINATION (permutation and combination.docx)
+DM–U4: Counting Principles. Learning objectives: why counting principles are needed; addition principle; multiplication principle; factorial notation; differentiate permutations and combinations; Python; AI/data-science applications.
+1. Introduction: counting principles are mathematical rules used to calculate the number of possible choices, arrangements or selections without listing every outcome. Three notebooks, choose any one: 3 choices. Restaurant 2 rice and 3 curry, one of each: 6 meals (Rice1+Curry1 ... Rice2+Curry3). AI systems examine many possible choices; counting shows how large the set of possibilities can become.
+2. Addition principle: used when we have two or more separate alternatives and choose only one. "When we choose option A OR option B, we add the choices." The word OR is the clue. Total = n1 + n2 (+ n3 ...).
+2.3 4 books, 3 pens, buy either one book or one pen: 4 + 3 = 7. 2.4 3 bus routes, 2 train routes: 5.
+2.5 Important condition: addition is used directly when alternatives are mutually exclusive (choose one alternative from the groups). Book OR pen: addition. Book AND pen: multiplication.
+Worked: 3 CS electives + 4 maths electives = 7; 3 pizzas + 2 burgers = 5; 4 movies or 3 concerts = 7. Guide: 6+4=10; 5+3=8; 4+2=6; 5+3=8; 7+6=13. "OR means ADD".
+Quiz: 5 books and 3 pens -> 8; word associated with addition principle: OR; 3 bus or 4 train -> 7; 6 novels and 5 magazines -> 11; addition directly applicable when alternatives are mutually exclusive.
+Activities: 5 notebooks, 4 pencils, 3 erasers, buy one: 12. 3 bus + 2 train + 2 shared taxi: 7. 4 programming + 5 statistics electives: 9. 6 phones + 4 tablets: 10. 3 movies, 4 music programmes, 2 sports events: 9.
+Practice answer key: 8+5=13; 4+3=7; 5+4=9; 6+5+4=15; 7+3=10; 8+6=14; 5+4=9; 9+6+5=20; 4+5=9; 6+4=10.
+Case Study 1: library 10 maths books, 8 CS books, 6 magazines, choose one: 24 (multiplication not required because only one item chosen).
+
+######## NOTE FROM CAPTURE (2026-12-02)
+This file is a condensed transcription: definitions, worked examples and numbers kept; repeated Python code listings collapsed.
+The Chrome extension disconnected partway through the counting principles document, so the following were NOT captured:
+- remainder of resource-252 after Case Study 1 of the addition principle (multiplication principle, factorial, permutations, combinations sections);
+- resource-253 CASE STUDY ADDITION (case study addition.docx);
+- resource-254 CASE STUDY MULTIPLICATION (CASE STUDY MULTIPLICATION.docx).
+These remain in Chrome localStorage key "amberprep_discrete" (characters from about 240,000 to 330,995 of the raw text).

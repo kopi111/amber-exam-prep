@@ -1,0 +1,2370 @@
+{
+ "id": "communication",
+ "name": "Communications for Engineers",
+ "examDate": "2026-12-07",
+ "examTime": "9:00 AM – 12:00 PM",
+ "topics": [
+  {
+   "id": "foundations",
+   "name": "Foundations of Professional Communication",
+   "notes": [
+    "Professional communication is the purposeful exchange of information at work or in school, shaped by a clear purpose, an intended audience, and a standard of clarity, accuracy, and respect.",
+    "Casual communication is often unplanned and assumes shared context, while professional communication always has a goal, such as to inform, persuade, instruct, or document.",
+    "Texting a friend that your code is broken again is casual. Telling your team that the login endpoint returns a 500 error above 50 requests per second is professional, even though it is the same fact.",
+    "The communication process runs from sender, to message, to channel, to receiver, and back through feedback. Noise can disrupt any step along the way.",
+    "The channel is the medium you choose, such as email, a meeting, a chat message, a formal report, or a presentation.",
+    "Feedback is the receiver's response, spoken or unspoken, and it tells the sender whether the message landed as intended.",
+    "Physical noise is a loud room or a poor video connection. Semantic noise is jargon or wording the receiver reads differently from what you meant.",
+    "Psychological noise is stress, distraction, or an assumption in the receiver's mind. Cultural noise comes from different norms about directness, formality, or hierarchy.",
+    "Channel noise happens when the channel does not suit the message, such as delivering a sensitive point in a one line chat message.",
+    "The course example of semantic noise is the message, model's underperforming, might need to retrain. A product manager cannot tell whether that is urgent or optional.",
+    "The seven Cs are Clear, Concise, Concrete, Correct, Coherent, Complete, and Courteous.",
+    "Clear means one obvious meaning. Concise means no padding. Concrete means specific facts and figures, such as response time rising from 200 milliseconds to 1.2 seconds instead of saying it got slower.",
+    "Correct means accurate facts, grammar, and terms, such as never using precision and recall as if they were the same thing.",
+    "Coherent means ideas flow in a sensible order. Complete means nothing is left for the reader to guess, such as giving the environment, steps to reproduce, and impact in a bug report.",
+    "Courteous means respectful even in disagreement, for example saying, I don't think this approach will scale, here's why, instead of, this is a bad idea.",
+    "The modes of professional communication are written, verbal, presentational, non-verbal, visual, and digital or asynchronous. One project usually needs all of them.",
+    "Non-verbal communication includes tone of voice, body language, facial expression, and silence and pacing. The same words can sound curious or dismissive depending on tone.",
+    "Use chat for a quick clarifying question, email or a shared document for a decision that needs a record, and a call or face to face talk for a sensitive topic.",
+    "Use a structured document for a formal deliverable, and a direct message or a call for an urgent, blocking issue.",
+    "Good etiquette means replying within the expected time, matching the formality of the situation, proofreading anything going outside your team, and briefly acknowledging messages.",
+    "Common barriers are jargon overload, assumed context, poor listening, cultural and generational differences, channel mismatch, and overconfidence that you were understood.",
+    "The fix for nearly every barrier is a feedback check, such as asking, what's your understanding of the next step?",
+    "Communication ethics means honesty about what you know including uncertainty, transparency about problems before you are asked, confidentiality, and respect.",
+    "If a model performs worse for one group, you must disclose it clearly to stakeholders, not bury it in a footnote.",
+    "The professional mindset has four habits: self-awareness, adaptability, seeking feedback, and continuous improvement. Active listening means giving full attention and paraphrasing back what you heard before you respond."
+   ]
+  },
+  {
+   "id": "reports",
+   "name": "Engineering Reports and Technical Writing",
+   "notes": [
+    "An engineering report explains a technical problem, what was done to investigate or solve it, what was found, and what should happen next.",
+    "Code tells a computer what to do. A report tells a person what happened, why it matters, and what to decide.",
+    "Reports matter because they create a record, support decisions, protect you by showing what you knew and when, transfer knowledge, and are often the only part of your work non-engineers see.",
+    "The AI report template runs: executive summary, introduction, system overview, data description, methodology, results, bias and fairness, discussion, limitations, conclusions, recommendations, references, and appendices.",
+    "The executive summary is the most read part of a report and must stand alone. It states the problem, what was done, what was found, and the recommendation. Write it last even though it appears first.",
+    "The introduction has three parts. Purpose states the question and the decision it supports. Scope says what is covered and what is deliberately not covered. Background gives the context a reader needs.",
+    "The system overview describes in plain language what the system does and where humans stay involved, because non-technical stakeholders often read only this section.",
+    "The data description says where the data came from, which features were used, and how the data was cleaned and anonymised. It is where a careful reader looks for the root cause of later problems.",
+    "The methodology makes a report verifiable. An expert should be able to judge the approach and in principle repeat it. Vague methodology is the most common weakness in early career reports.",
+    "Results are reported, not interpreted. Give the actual numbers, tables, or charts. Mixing results with interpretation is the second most common weakness.",
+    "The bias and fairness section exists because a model can be accurate and still produce inequitable outcomes. It checks subgroup results and fairness metrics such as equal accuracy and equal opportunity.",
+    "A proxy variable is a feature that is not a protected characteristic but correlates strongly with one, such as postal code in the sample credit risk report.",
+    "The discussion interprets the results in plain language and answers the question, so what? It compares findings with expectations, earlier versions, or benchmarks.",
+    "Every report has limitations. Stating them makes the report trustworthy, and a report with no limitations should make a careful reader more suspicious.",
+    "The conclusion answers the exact question from the purpose, directly and without hedging. Recommendations must say what action, who owns it, and by when.",
+    "References make claims traceable to real laws, standards, or policies, and auditors often check them first. Appendices hold supporting detail, but nothing in them should be needed to understand the conclusions.",
+    "In the sample report, CreditScore AI version 2 reached 87 percent accuracy against 78 percent for the manual process, but approved rural applicants at 58 percent against 72 percent for urban applicants.",
+    "The sample report concluded the model was technically sound but not ready for unconditional deployment, and recommended a limited single region pilot with human review of every decline.",
+    "Report types include feasibility, progress, test or evaluation, incident, design, inspection or audit, and research reports. AI work adds model cards, fairness audits, AI incident reports, and data quality reports.",
+    "An incident report states what happened, the impact, the root cause, the resolution, and next steps with an owner and a target date.",
+    "Technical writing explains a process or system so clearly that the reader can use it without asking the writer any follow up questions.",
+    "Know your audience, use plain direct language, use numbered steps for actions in order, define every acronym on first use, and keep your terms consistent.",
+    "Prefer the active voice, never bury warnings in long paragraphs, never skip obvious steps, give one instruction per sentence, and replace vague words like soon with exact numbers.",
+    "Outdated documentation can be worse than none, so every document needs an owner. Test instructions on someone unfamiliar with the task, and fix wherever they hesitate.",
+    "The technical writing process is plan, research, draft, review and test, revise, then publish and maintain. When the product changes, you loop back to research."
+   ]
+  },
+  {
+   "id": "presentations",
+   "name": "Presentation and Pitch Skills",
+   "notes": [
+    "A presentation is a planned spoken delivery, usually supported by visuals, that aims to inform, persuade, or update a specific audience.",
+    "Step one is to know your audience and your purpose. Finish the sentence: by the end of this talk, this audience should understand, believe, or decide something specific.",
+    "Presenting the same content the same way to every audience is the most common mistake AI professionals make. Engineers want precision and recall, while a chief executive wants cost, risk, and return on investment.",
+    "Step two is to define one core message, the one idea that should survive even if listeners forget everything else. A talk with five equally weighted points has no message at all.",
+    "Write your core message before your slides. If you write slides first, you end up with a list of facts instead of a message.",
+    "A reliable structure is opening hook, context, core content, implications, and a closing call to action.",
+    "The hook grabs attention and says why the topic matters within the first 30 seconds, for example, our current fraud system misses 22 percent of fraud cases.",
+    "Context should be the minimum background the audience needs, and no more. Implications explain what the findings mean for this particular audience.",
+    "The close is a call to action, such as, I'm asking for approval to run a 90 day pilot. Write your closing line before your opening line.",
+    "Translate technical content using three levels: the technical peer version, the curious non-expert version, and a one line outcome.",
+    "A useful test is whether a smart twelve year old could follow your sentence. If not, simplify it for a non-technical audience.",
+    "Visuals should support what you say, not repeat it. A wall of text that you read aloud competes with your voice, because people either read or listen, rarely both.",
+    "Instead of four metrics in bullet points, show a simple chart of the one or two metrics that matter to this audience, and say the rest aloud.",
+    "Ask of every slide: if I removed all the text and talked over a blank screen, would this slide still add anything?",
+    "Common mistakes include assuming shared vocabulary, reading slides word for word, cramming every metric onto one slide, and rushing the explanation of why a result matters.",
+    "For the SmartBudget JA pitch, each group had seven strictly timed minutes on Zoom, followed by two to four minutes of questions.",
+    "The running order was: what SmartBudget JA is with its benefits and limits, then pitches to the teacher, the student, the everyday user, and the software developer, then the responsible AI verdict and close.",
+    "Each audience gets about 75 seconds, so pick the one or two points that matter most to that person, in the tone that suits them.",
+    "If you have too many slides, do not delete them. Move the extras after your closing slide as backup slides, since the full deck is still marked.",
+    "At least four members must speak, one per audience. The trainer then questions members who did not present, about any slide, so everyone must be able to explain the whole deck.",
+    "Do not read your slides. Speak in your own words, short notes are fine, and rehearse with a timer at least twice.",
+    "Be logged in to Zoom with your deck ready before your group is called. If your computer has no headset, join on your phone for audio. Missing audio is not an excuse, and absent presenters get zero.",
+    "The pitch rules required no AI generated content and the truth about the app: real benefits and real limits for every audience."
+   ]
+  },
+  {
+   "id": "oral",
+   "name": "Oral Communication and Delivery",
+   "notes": [
+    "Oral communication is the real time spoken exchange of information, where tone, pacing, body language, and live responses all carry meaning that text cannot.",
+    "Written communication gives you time to edit, but oral communication does not. You are judged live on whether you truly understand what you built.",
+    "Leadership decisions often happen in the room. A budget can be approved or a project killed based on how convincingly you speak.",
+    "Live questions expose gaps immediately, while a written report can quietly gloss over a weak point.",
+    "Trust is built or lost in real time. An engineer who calmly explains a model's limits without panic or over promising earns more credibility than one who only sounds confident reading a script.",
+    "Rehearse out loud, standing up, ideally in front of another person or a recording. Reading slides silently tests whether you can read, not whether you can speak.",
+    "Time your most technical section. If it runs long, simplify it rather than speeding through it.",
+    "Nervous speakers speed up, so deliberately slow down, especially at your most important sentence.",
+    "A short pause after a key point gives it weight and lets the audience absorb it. Silence is a tool, not a failure.",
+    "Make eye contact with individual people, not the slide or the back wall. That turns recitation into communication.",
+    "Vary your tone of voice, because a flat delivery makes even exciting results sound routine. Stand still enough to look composed, but not rigid.",
+    "When you disclose a limitation or failure, slow down and state it plainly rather than mumbling past it. That shows accountability.",
+    "Work on one delivery habit per presentation, such as pace, pauses, or eye contact. Trying to fix everything at once usually fixes nothing.",
+    "Questions are not an interruption. In technical reviews they are often the real point of the session.",
+    "Bluffing or over defending damages credibility far more than saying, I don't know, but here's how I'd find out.",
+    "Before presenting, write down the three toughest questions you could be asked and prepare a genuine answer to each.",
+    "A weak answer to a bias question is, it just follows the data, so it's objective. A strong answer says what subgroups were tested, what was found, and what is still being monitored.",
+    "Treating questions about limitations as attacks is a common mistake. They are a legitimate and expected part of the conversation.",
+    "Follow up in writing within 24 hours, confirming what was decided, what questions remain open, and what happens next, because people misremember spoken conversations within days.",
+    "Active listening means giving full attention, not preparing your reply while the other person is still talking, and paraphrasing back what you heard to confirm it.",
+    "Check understanding with an open question, such as asking what the listener sees as the next step, rather than assuming the message landed.",
+    "On video calls, calm and measured body language and tone communicate competence, while a flustered explanation can undermine confidence even when the content is correct.",
+    "The engineers trusted with the highest stakes work are often the ones who can answer any question clearly, honestly, and calmly in front of a room."
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "cm-001",
+   "topic": "foundations",
+   "scenario": "Shanice is a junior developer at a Kingston fintech. The payment API failed again during lunch-hour traffic, and she needs to tell the engineering team in their work channel.",
+   "question": "Which message is the professional version?",
+   "options": [
+    "Ugh, payments broke again lol, someone check it.",
+    "Hey everyone, payments are acting a bit weird again today, it might be nothing at all though.",
+    "The payment endpoint returns a 500 error when traffic passes 50 requests per second.",
+    "Hey all, big problem, please fix the payment thing ASAP!!!"
+   ],
+   "answer": 2,
+   "explanation": "Professional communication states the fact precisely for the team. The other versions are casual, vague, or alarmist and leave the reader guessing."
+  },
+  {
+   "id": "cm-002",
+   "topic": "foundations",
+   "scenario": "An AI engineer in Montego Bay posts in chat: \"Model's underperforming, might need to retrain.\" The product manager is unsure whether to pause the release or ignore it.",
+   "question": "What type of noise caused this confusion?",
+   "options": [
+    "Psychological noise",
+    "Physical noise",
+    "Cultural noise",
+    "Semantic noise"
+   ],
+   "answer": 3,
+   "explanation": "The imprecise wording could be read as urgent or optional, which is semantic noise. Nothing in the room or the receiver's mood caused it."
+  },
+  {
+   "id": "cm-003",
+   "topic": "foundations",
+   "scenario": "Andre presents his chatbot results at a co-working space in New Kingston while construction drilling next door makes it hard for the audience to hear him.",
+   "question": "Which type of noise is affecting his communication?",
+   "options": [
+    "Channel noise",
+    "Semantic noise",
+    "Physical noise",
+    "Cultural noise"
+   ],
+   "answer": 2,
+   "explanation": "A loud room is physical noise. Semantic noise would come from confusing wording, not from the environment."
+  },
+  {
+   "id": "cm-004",
+   "topic": "foundations",
+   "scenario": "Rumours of job cuts are spreading at a call centre. A supervisor emails a neutral note asking staff to update their timesheets, and several agents read it as a warning that they are being watched.",
+   "question": "Which type of noise best explains how the message was received?",
+   "options": [
+    "Psychological noise",
+    "Channel noise",
+    "Semantic noise",
+    "Physical noise"
+   ],
+   "answer": 0,
+   "explanation": "Stress and existing assumptions in the receivers coloured their interpretation, which is psychological noise. The wording itself was not ambiguous."
+  },
+  {
+   "id": "cm-005",
+   "topic": "foundations",
+   "scenario": "A new data analyst from a very hierarchical workplace never questions the team lead in meetings, even when she spots errors. The team lead takes her silence as full agreement.",
+   "question": "Which barrier is most likely at work?",
+   "options": [
+    "Channel noise from using email",
+    "Physical noise in the meeting room",
+    "Cultural noise around hierarchy and directness",
+    "Semantic noise from the technical jargon used in meetings"
+   ],
+   "answer": 2,
+   "explanation": "Different norms about hierarchy and directness are cultural noise. The problem is not the room, the wording, or the channel."
+  },
+  {
+   "id": "cm-006",
+   "topic": "foundations",
+   "scenario": "A team lead needs to tell a developer that his code caused an outage that upset a major client. He sends a single line in the group chat: \"Your bug cost us the client.\"",
+   "question": "What is the main communication problem?",
+   "options": [
+    "The message was not concise enough and should have been even shorter",
+    "The lead should have used more technical terms",
+    "The message should have been sent by email to the whole company",
+    "A sensitive message was sent through a channel too thin to carry it"
+   ],
+   "answer": 3,
+   "explanation": "Sensitive topics need a call or a face to face conversation. A one line chat is channel noise and also damages courtesy."
+  },
+  {
+   "id": "cm-007",
+   "topic": "foundations",
+   "scenario": "Kemar explains a data pipeline change to his manager. She nods, but Kemar is not sure she understood which reports will be affected.",
+   "question": "Which part of the communication process tells Kemar whether the message actually landed?",
+   "options": [
+    "Feedback",
+    "Noise",
+    "Message",
+    "Channel"
+   ],
+   "answer": 0,
+   "explanation": "Feedback is the receiver's response that shows whether the message was understood. The channel is only the medium used."
+  },
+  {
+   "id": "cm-008",
+   "topic": "foundations",
+   "scenario": "A project manager is deciding whether to send a model update as a chat message, an email, or a short meeting.",
+   "question": "Which element of the communication process is she choosing?",
+   "options": [
+    "The receiver",
+    "The feedback",
+    "The noise",
+    "The channel"
+   ],
+   "answer": 3,
+   "explanation": "The channel is the medium. Choosing between chat, email, and a meeting is a channel decision."
+  },
+  {
+   "id": "cm-009",
+   "topic": "foundations",
+   "scenario": "An engineer's status update says: \"There might be some issues with the model lately.\" The manager cannot tell what is wrong or how serious it is.",
+   "question": "Which rewrite best fixes the message for clarity?",
+   "options": [
+    "The model is having some problems, nothing major.",
+    "Things with the model are not great right now.",
+    "There may possibly be a few small issues to look at.",
+    "The model's accuracy dropped 4 percent this week."
+   ],
+   "answer": 3,
+   "explanation": "Clear means one obvious meaning, and the course example is the accuracy dropped 4 percent. The other rewrites stay vague."
+  },
+  {
+   "id": "cm-010",
+   "topic": "foundations",
+   "scenario": "A support ticket at a Spanish Town telecom says: \"The app got slower after the update.\"",
+   "question": "Which of the seven Cs does this ticket fail most clearly?",
+   "options": [
+    "Concrete",
+    "Courteous",
+    "Coherent",
+    "Concise"
+   ],
+   "answer": 0,
+   "explanation": "Concrete means specific facts and figures, such as response time going from 200 milliseconds to 1.2 seconds. The ticket is polite and short, but not specific."
+  },
+  {
+   "id": "cm-011",
+   "topic": "foundations",
+   "scenario": "Tanya edits an email that reads: \"In order to ensure that we are able to meet the deadline, it is necessary that we begin testing.\"",
+   "question": "Which of the seven Cs is she mainly applying if she cuts it to \"To meet the deadline, we must start testing\"?",
+   "options": [
+    "Concise",
+    "Correct",
+    "Concrete",
+    "Complete"
+   ],
+   "answer": 0,
+   "explanation": "Removing padding such as in order to is conciseness. No new facts were added, so it is not about concreteness."
+  },
+  {
+   "id": "cm-012",
+   "topic": "foundations",
+   "scenario": "In a weekly report, an intern writes that the classifier's precision was 90 percent, but the number he quotes is actually the share of real fraud cases the model caught.",
+   "question": "Which of the seven Cs has been broken?",
+   "options": [
+    "Correct",
+    "Coherent",
+    "Courteous",
+    "Concise"
+   ],
+   "answer": 0,
+   "explanation": "Using precision and recall interchangeably is a terminology error, which breaks Correct. The share of real cases caught is recall."
+  },
+  {
+   "id": "cm-013",
+   "topic": "foundations",
+   "scenario": "A bug report submitted to the IT helpdesk simply says: \"Login is broken.\"",
+   "question": "What should be added to make it complete?",
+   "options": [
+    "A more polite greeting and a friendly sign off at the end of the ticket",
+    "The environment, steps to reproduce, and the impact",
+    "Shorter wording and fewer details",
+    "A list of everyone who might be blamed"
+   ],
+   "answer": 1,
+   "explanation": "Complete means nothing is left for the reader to guess. The course example lists the environment, steps to reproduce, and impact."
+  },
+  {
+   "id": "cm-014",
+   "topic": "foundations",
+   "scenario": "Dwight's incident email starts with what he needs from the team, jumps back to when the error began, then explains impact, and ends with what happened.",
+   "question": "Which of the seven Cs does the email fail most?",
+   "options": [
+    "Coherent",
+    "Concrete",
+    "Concise",
+    "Courteous"
+   ],
+   "answer": 0,
+   "explanation": "Coherent means ideas connect in a sensible order, such as what happened, when, why it matters, and what is needed. Dwight has the facts but in a confusing order."
+  },
+  {
+   "id": "cm-015",
+   "topic": "foundations",
+   "scenario": "During a design review, a senior engineer disagrees with a junior's proposal to store all chat logs in one database table.",
+   "question": "Which response best shows courtesy while still disagreeing?",
+   "options": [
+    "Honestly, this is a bad idea and it is never going to work for us, so let's drop it.",
+    "Fine, do whatever you want with it.",
+    "I don't think this will scale past our current load, and here's why.",
+    "Whoever suggested this hasn't built anything real."
+   ],
+   "answer": 2,
+   "explanation": "Courteous means respectful even in disagreement, and the course gives almost this exact wording. Agreeing silently avoids the issue instead of communicating."
+  },
+  {
+   "id": "cm-016",
+   "topic": "foundations",
+   "scenario": "A shift supervisor at a BPO in Portmore sends: \"Pls fix the dashboard thing asap.\" The developer has no idea which dashboard, what is wrong, or the deadline.",
+   "question": "Which two of the seven Cs does the message fail most?",
+   "options": [
+    "Correct and coherent",
+    "Complete and concrete",
+    "Concise and coherent",
+    "Courteous and correct"
+   ],
+   "answer": 1,
+   "explanation": "The message leaves out which dashboard, the fault, and the deadline, so it is incomplete and not concrete. It is short, so conciseness is not the problem."
+  },
+  {
+   "id": "cm-017",
+   "topic": "foundations",
+   "scenario": "Kadian needs to ask a colleague which branch name the team agreed to use for the new feature.",
+   "question": "Which channel is most appropriate?",
+   "options": [
+    "A printed memo",
+    "A quick chat message on Teams",
+    "A formal written report",
+    "A scheduled one hour meeting"
+   ],
+   "answer": 1,
+   "explanation": "The channel guide recommends a chat message for a quick clarifying question. A report or meeting is far too heavy for it."
+  },
+  {
+   "id": "cm-018",
+   "topic": "foundations",
+   "scenario": "After a long call, the team agrees to switch the data warehouse provider next quarter. Someone will need to show later who agreed and why.",
+   "question": "What is the best way to communicate this decision?",
+   "options": [
+    "An email or shared document recording the decision",
+    "Nothing further, since everyone heard it on the call already",
+    "A quick voice note to one teammate",
+    "A reaction emoji in the group chat"
+   ],
+   "answer": 0,
+   "explanation": "A decision that needs a record belongs in email or a shared document. Spoken agreements are misremembered within days."
+  },
+  {
+   "id": "cm-019",
+   "topic": "foundations",
+   "scenario": "At 11 p.m., the online payment system at a Kingston pharmacy chain goes down, and the on-call engineer needs the database administrator immediately.",
+   "question": "What is the best way to reach the database administrator?",
+   "options": [
+    "Add it to next week's meeting agenda",
+    "Send an email and wait for the morning",
+    "Call or direct message the administrator directly",
+    "Post in a general channel and hope someone sees it"
+   ],
+   "answer": 2,
+   "explanation": "An urgent, blocking issue needs a direct message or call, not a message that might sit unread."
+  },
+  {
+   "id": "cm-020",
+   "topic": "foundations",
+   "scenario": "A ministry client asks for the final evaluation of a document classification model that will be presented to its board.",
+   "question": "Which channel fits this deliverable?",
+   "options": [
+    "A structured report",
+    "A phone call summary",
+    "A series of chat messages",
+    "An informal voice note"
+   ],
+   "answer": 0,
+   "explanation": "A formal deliverable calls for a structured document or report, according to the channel guide."
+  },
+  {
+   "id": "cm-021",
+   "topic": "foundations",
+   "scenario": "Your manager emails a request at 9 a.m. that you cannot get to until tomorrow, because you are fixing a production issue.",
+   "question": "What is the most professional response?",
+   "options": [
+    "Reply briefly to acknowledge it and say when you will handle it",
+    "Forward it to a random colleague without comment",
+    "Reply that you are too busy for this",
+    "Ignore it until you have time to do the whole task properly and fully"
+   ],
+   "answer": 0,
+   "explanation": "Etiquette says to acknowledge messages and say so if you cannot meet the expected timeframe. Silence leaves the sender wondering if it was seen."
+  },
+  {
+   "id": "cm-022",
+   "topic": "foundations",
+   "scenario": "Jerome usually writes casual messages to teammates. Today he must email a Permanent Secretary to request access to a government dataset.",
+   "question": "Which etiquette principle should guide his email?",
+   "options": [
+    "Keep his usual casual style for consistency",
+    "Match the formality of the person and situation",
+    "Use as much technical jargon as possible",
+    "Write in all capital letters to show importance"
+   ],
+   "answer": 1,
+   "explanation": "Professionals match the formality of the person and situation, not just their own default style."
+  },
+  {
+   "id": "cm-023",
+   "topic": "foundations",
+   "scenario": "A data scientist is about to send a project summary to an external client. She typed it quickly and has not reread it.",
+   "question": "What should she do before sending it?",
+   "options": [
+    "Add more jargon so it looks expert",
+    "Send it now, since speed matters most with external clients",
+    "Proofread it, since it goes outside the team",
+    "Copy the whole company for visibility"
+   ],
+   "answer": 2,
+   "explanation": "Proofreading anything read outside your immediate team is basic professional etiquette."
+  },
+  {
+   "id": "cm-024",
+   "topic": "foundations",
+   "scenario": "An ML engineer explains a delay to the HR manager by saying the hyperparameter sweep and F1 regression on the validation fold need another sprint. The HR manager looks lost.",
+   "question": "Which barrier to communication is this?",
+   "options": [
+    "Jargon overload",
+    "Channel mismatch",
+    "Cultural difference",
+    "Physical noise"
+   ],
+   "answer": 0,
+   "explanation": "Using technical terms without checking whether the audience shares them is jargon overload."
+  },
+  {
+   "id": "cm-025",
+   "topic": "foundations",
+   "scenario": "During a planning meeting, Nadine is mentally rehearsing her reply while her colleague is still explaining a data issue. She then answers a question he did not ask.",
+   "question": "Which barrier does this show?",
+   "options": [
+    "Channel mismatch",
+    "Poor listening",
+    "Assumed context",
+    "Jargon overload"
+   ],
+   "answer": 1,
+   "explanation": "Preparing your response while the other person is still talking is poor listening, as listed among the barriers."
+  },
+  {
+   "id": "cm-026",
+   "topic": "foundations",
+   "scenario": "A team lead explains a new deployment process once, clearly, and leaves. Two days later, half the team followed the old process.",
+   "question": "What would best have prevented this?",
+   "options": [
+    "Speaking faster to cover more detail",
+    "A feedback check such as asking what each person sees as the next step",
+    "Sending the same message again in capital letters",
+    "Assuming that a clear explanation is always understood the first time by everyone"
+   ],
+   "answer": 1,
+   "explanation": "Overconfidence in clarity is a barrier, and the fix is a feedback check. Assuming understanding is the barrier itself."
+  },
+  {
+   "id": "cm-027",
+   "topic": "foundations",
+   "scenario": "A new intern receives a ticket: \"Fix the drift issue on the Ochi model.\" She has never heard of the Ochi model or what drift means for it.",
+   "question": "Which barrier has the ticket writer created?",
+   "options": [
+    "Courtesy failure",
+    "Assumed context",
+    "Psychological noise",
+    "Physical noise"
+   ],
+   "answer": 1,
+   "explanation": "Skipping background the receiver actually needs is assumed context."
+  },
+  {
+   "id": "cm-028",
+   "topic": "foundations",
+   "scenario": "A loan model for a Jamaican credit union performs noticeably worse for applicants over 60. The team wants to mention this only in a footnote so the report looks positive.",
+   "question": "What do professional communication ethics require?",
+   "options": [
+    "Disclose the weaker performance clearly to stakeholders",
+    "Remove it, since it complicates a positive report",
+    "Leave it in the footnote, since it is still technically disclosed",
+    "Mention it only if a stakeholder asks directly"
+   ],
+   "answer": 0,
+   "explanation": "Ethics require clear disclosure, not burying it in a footnote. Waiting to be asked breaks the principle of transparency."
+  },
+  {
+   "id": "cm-029",
+   "topic": "foundations",
+   "scenario": "A developer pastes a customer's full name, TRN, and account balance into a public company channel while asking for debugging help.",
+   "question": "Which ethical principle of professional communication was broken?",
+   "options": [
+    "Adaptability",
+    "Coherence",
+    "Confidentiality",
+    "Conciseness"
+   ],
+   "answer": 2,
+   "explanation": "Confidentiality means knowing what information to share, with whom, and through which channel."
+  },
+  {
+   "id": "cm-030",
+   "topic": "foundations",
+   "scenario": "A client asks how sure the team is that a crop disease detector will work in St. Elizabeth. Testing covered only two farms so far.",
+   "question": "Which answer best reflects honesty in professional communication?",
+   "options": [
+    "We would rather not discuss confidence levels.",
+    "It worked well on two farms, but we have not tested it widely yet.",
+    "It is guaranteed to work on any farm anywhere in Jamaica, in every season of the year.",
+    "It is AI, so it will adapt to any farm."
+   ],
+   "answer": 1,
+   "explanation": "Honesty means representing what you know, including uncertainty. Over promising sounds competent but is misleading."
+  },
+  {
+   "id": "cm-031",
+   "topic": "foundations",
+   "scenario": "An engineer notices on Friday that a scheduled report has been sending incorrect totals to a client for a week. The client has not noticed yet.",
+   "question": "What does the principle of transparency call for?",
+   "options": [
+    "Wait to see whether the client notices",
+    "Tell the client about the problem proactively",
+    "Fix it quietly over the weekend and say nothing to the client",
+    "Blame the reporting tool if asked"
+   ],
+   "answer": 1,
+   "explanation": "Transparency means disclosing limitations or problems proactively, rather than waiting to be asked."
+  },
+  {
+   "id": "cm-032",
+   "topic": "foundations",
+   "scenario": "In a code review, Marlon replies to a teammate's question with \"That's an interesting approach\" in a flat, sarcastic voice. The teammate feels dismissed.",
+   "question": "What does this show about communication?",
+   "options": [
+    "Only the written words carry meaning",
+    "The teammate misread a clearly positive message",
+    "Code reviews should never include comments",
+    "Tone of voice can change the meaning of the same words"
+   ],
+   "answer": 3,
+   "explanation": "The course notes that the same sentence can sound curious or dismissive purely through tone."
+  },
+  {
+   "id": "cm-033",
+   "topic": "foundations",
+   "scenario": "Over a video call, Keisha explains to a hotel client why their booking chatbot failed overnight. Her content is accurate, but she is visibly flustered and keeps interrupting herself.",
+   "question": "What is the most likely effect on the client?",
+   "options": [
+    "No effect, since only the content matters",
+    "Increased trust because she seems honest",
+    "Reduced confidence in the whole team",
+    "Better understanding of the technical cause"
+   ],
+   "answer": 2,
+   "explanation": "A flustered delivery can undermine the client's confidence even when the content is correct. Calm, measured delivery communicates competence."
+  },
+  {
+   "id": "cm-034",
+   "topic": "foundations",
+   "scenario": "During a stand-up meeting, Ricardo sits with crossed arms, avoids eye contact, and answers in short phrases while explaining his progress.",
+   "question": "How is his non-verbal communication likely to affect his message?",
+   "options": [
+    "It has no effect, since only the words of an update matter",
+    "It may undercut an otherwise good update",
+    "It makes him look more confident",
+    "It shows active listening"
+   ],
+   "answer": 1,
+   "explanation": "Crossed arms and lack of eye contact can undercut an otherwise well prepared explanation."
+  },
+  {
+   "id": "cm-035",
+   "topic": "foundations",
+   "scenario": "In one week, Joel briefs a fellow engineer, a compliance officer, and a school principal about the same attendance prediction tool.",
+   "question": "Which mindset habit is most important for him?",
+   "options": [
+    "Using one fixed script for everyone",
+    "Avoiding non-technical audiences",
+    "Relying only on written reports",
+    "Adaptability"
+   ],
+   "answer": 3,
+   "explanation": "Adaptability means adjusting register, channel, and depth for each audience, every time."
+  },
+  {
+   "id": "cm-036",
+   "topic": "foundations",
+   "scenario": "After her first client demo, Sasha asks a senior colleague which part of her explanation confused people.",
+   "question": "Which professional communication habit is she practising?",
+   "options": [
+    "Channel selection",
+    "Feedback-seeking",
+    "Confidentiality",
+    "Jargon reduction"
+   ],
+   "answer": 1,
+   "explanation": "Actively asking others how your communication landed is feedback-seeking."
+  },
+  {
+   "id": "cm-037",
+   "topic": "foundations",
+   "scenario": "To explain a new approval process for a mobile app, a team draws a flowchart of the steps and decision points.",
+   "question": "Which mode of professional communication is this?",
+   "options": [
+    "Presentational",
+    "Visual",
+    "Verbal",
+    "Non-verbal"
+   ],
+   "answer": 1,
+   "explanation": "Diagrams, flowcharts, charts, and slides belong to the visual mode."
+  },
+  {
+   "id": "cm-038",
+   "topic": "foundations",
+   "scenario": "A team is deploying a traffic prediction model for a municipal corporation. One engineer says she only needs to be good at writing reports, since that is her strength.",
+   "question": "Which statement from the course best responds to her?",
+   "options": [
+    "Each engineer should pick the single mode they are best at and let teammates cover the other modes",
+    "Only presentations matter to leadership",
+    "Digital messages are not professional communication",
+    "One project usually needs written, verbal, presentational, and digital communication"
+   ],
+   "answer": 3,
+   "explanation": "The modes are not competing skills. One deployment will need a report, verbal briefings, a formal presentation, and chat coordination."
+  },
+  {
+   "id": "cm-039",
+   "topic": "foundations",
+   "scenario": "A product owner describes three changes she wants in a dashboard. Before replying, Omar says: \"So you want the date filter, a CSV export, and the parish breakdown, correct?\"",
+   "question": "What listening technique is Omar using?",
+   "options": [
+    "Preparing his rebuttal",
+    "Changing the subject",
+    "Paraphrasing to confirm understanding",
+    "Interrupting the speaker to save everyone time"
+   ],
+   "answer": 2,
+   "explanation": "Paraphrasing back what you heard is a core active listening technique and a feedback check."
+  },
+  {
+   "id": "cm-040",
+   "topic": "foundations",
+   "scenario": "An analyst emails the whole department with the subject line \"Hi\" to ask one manager to approve a data request.",
+   "question": "What is the best way to improve this email?",
+   "options": [
+    "Resend it every hour until someone replies",
+    "Send it to the one manager with a specific subject line",
+    "Leave the subject blank so it stands out",
+    "Keep the same subject line but add more recipients so someone replies"
+   ],
+   "answer": 1,
+   "explanation": "Good email etiquette uses a specific subject line and only the people who need it. A vague subject to everyone adds noise."
+  },
+  {
+   "id": "cm-041",
+   "topic": "reports",
+   "scenario": "A student at a Kingston bank is drafting an evaluation report for a new loan scoring model.",
+   "question": "Which report section does this sentence belong in: \"This report covers personal loans only; mortgages and business loans are not addressed.\"",
+   "options": [
+    "Limitations",
+    "Scope",
+    "Background",
+    "Purpose"
+   ],
+   "answer": 1,
+   "explanation": "Scope states what the report covers and deliberately does not cover. Limitations are about weaknesses in the work, not chosen boundaries."
+  },
+  {
+   "id": "cm-042",
+   "topic": "reports",
+   "scenario": "Your team is writing up a credit risk model to replace an older scoring process.",
+   "question": "Which report section does this sentence belong in: \"The manual scoring rubric has been used since 2019 and internal audit found it inconsistent between reviewers.\"",
+   "options": [
+    "Discussion",
+    "Executive summary",
+    "Scope",
+    "Background"
+   ],
+   "answer": 3,
+   "explanation": "Background gives the context a reader needs before the rest of the report makes sense."
+  },
+  {
+   "id": "cm-043",
+   "topic": "reports",
+   "scenario": "An engineer begins the introduction of a fraud model report.",
+   "question": "Which report section does this sentence belong in: \"This report evaluates whether fraud model version 3.2 is ready to replace version 3.1 in production.\"",
+   "options": [
+    "Scope",
+    "Conclusions",
+    "Purpose",
+    "Recommendations"
+   ],
+   "answer": 2,
+   "explanation": "The purpose states the question the report answers and the decision it supports. The conclusion later answers that question."
+  },
+  {
+   "id": "cm-044",
+   "topic": "reports",
+   "scenario": "A report on a road accident hotspot predictor includes a table of accuracy, precision, and recall for the old and new systems.",
+   "question": "Which report section does this sentence belong in: \"Accuracy rose from 78 percent with the manual process to 87 percent with the model.\"",
+   "options": [
+    "Discussion",
+    "Results",
+    "Methodology",
+    "Executive summary only"
+   ],
+   "answer": 1,
+   "explanation": "Results report the actual numbers without interpretation. Discussion is where you explain what they mean."
+  },
+  {
+   "id": "cm-045",
+   "topic": "reports",
+   "scenario": "A team has finished its results tables for a credit model and is now writing the next section.",
+   "question": "Which report section does this sentence belong in: \"The improvement is substantial, but the approval gap means the model is not ready for unconditional use.\"",
+   "options": [
+    "Limitations",
+    "Discussion",
+    "Results",
+    "References"
+   ],
+   "answer": 1,
+   "explanation": "The discussion interprets the results in plain language and answers so what. Results only state the numbers."
+  },
+  {
+   "id": "cm-046",
+   "topic": "reports",
+   "scenario": "An evaluation report for a customer churn model is nearly complete.",
+   "question": "Which report section does this sentence belong in: \"This evaluation used three years of historical data, which may not reflect conditions after recent interest rate changes.\"",
+   "options": [
+    "Limitations",
+    "Background",
+    "Data sources",
+    "Scope"
+   ],
+   "answer": 0,
+   "explanation": "Limitations state honestly what may weaken the findings. Scope describes chosen boundaries, not weaknesses."
+  },
+  {
+   "id": "cm-047",
+   "topic": "reports",
+   "scenario": "A report's purpose asked whether a model is ready for deployment. The team is writing the section that answers it.",
+   "question": "Which report section does this sentence belong in: \"The model is technically sound but not ready for unconditional deployment; a limited pilot is suitable.\"",
+   "options": [
+    "Executive summary",
+    "Purpose",
+    "Conclusions",
+    "Discussion"
+   ],
+   "answer": 2,
+   "explanation": "The conclusion answers the exact question from the purpose directly."
+  },
+  {
+   "id": "cm-048",
+   "topic": "reports",
+   "scenario": "A report lists actions with names and dates in a table.",
+   "question": "Which report section does this sentence belong in: \"Remove postal-code-linked regional indicators as a feature; owner: AI Engineering Team; within 30 days.\"",
+   "options": [
+    "Recommendations",
+    "Appendices",
+    "Limitations",
+    "Conclusions"
+   ],
+   "answer": 0,
+   "explanation": "Recommendations give a specific action, an owner, and a target date."
+  },
+  {
+   "id": "cm-049",
+   "topic": "reports",
+   "scenario": "A report on a Jamaican lending model cites laws and internal policies.",
+   "question": "Which report section does this sentence belong in: \"Jamaica Data Protection Act, 2020 (data handling and anonymisation requirements).\"",
+   "options": [
+    "Appendices",
+    "Data preparation",
+    "Background",
+    "References"
+   ],
+   "answer": 3,
+   "explanation": "References make legal and standards claims traceable to real sources."
+  },
+  {
+   "id": "cm-050",
+   "topic": "reports",
+   "scenario": "A report has a 40 row table of every subgroup tested, with confidence intervals. The main text only uses the key figures.",
+   "question": "Which report section does this sentence belong in: \"Full subgroup performance breakdown with confidence intervals for every tested group.\"",
+   "options": [
+    "Executive summary",
+    "Appendices",
+    "Results",
+    "Discussion"
+   ],
+   "answer": 1,
+   "explanation": "Appendices hold supporting detail that would slow the main narrative, such as full data tables."
+  },
+  {
+   "id": "cm-051",
+   "topic": "reports",
+   "scenario": "A data scientist describes how the training data was handled before modelling.",
+   "question": "Which report section does this sentence belong in: \"Records missing income verification were excluded, and names and national ID numbers were removed before training.\"",
+   "options": [
+    "Methodology",
+    "System overview",
+    "Limitations",
+    "Data description"
+   ],
+   "answer": 3,
+   "explanation": "Data preparation, including cleaning and anonymising, is part of the data description section."
+  },
+  {
+   "id": "cm-052",
+   "topic": "reports",
+   "scenario": "A report explains the choice of algorithm.",
+   "question": "Which report section does this sentence belong in: \"XGBoost was chosen over a deep neural network because feature contributions can be shown to loan officers.\"",
+   "options": [
+    "System overview",
+    "Discussion",
+    "Methodology",
+    "Recommendations"
+   ],
+   "answer": 2,
+   "explanation": "The model architecture and why it was chosen are part of the methodology, which makes the work verifiable."
+  },
+  {
+   "id": "cm-053",
+   "topic": "reports",
+   "scenario": "A team explains how it split its data.",
+   "question": "Which report section does this sentence belong in: \"The 41,200 labelled applications were split 70/15/15 into training, validation, and test sets, stratified by outcome.\"",
+   "options": [
+    "Data sources",
+    "Appendices",
+    "Results",
+    "Methodology"
+   ],
+   "answer": 3,
+   "explanation": "The training process, including the data split, belongs in the methodology."
+  },
+  {
+   "id": "cm-054",
+   "topic": "reports",
+   "scenario": "A report includes a plain-language description for non-technical managers.",
+   "question": "Which report section does this sentence belong in: \"The model gives each applicant a score from 0 to 100, and a loan officer keeps final authority on every application.\"",
+   "options": [
+    "Methodology",
+    "Conclusions",
+    "Bias and fairness",
+    "System overview"
+   ],
+   "answer": 3,
+   "explanation": "The system overview says in plain language what the system does and where humans stay involved."
+  },
+  {
+   "id": "cm-055",
+   "topic": "reports",
+   "scenario": "A report investigates why rural applicants are approved less often.",
+   "question": "Which report section does this sentence belong in: \"The 14 point approval gap traces to postal-code-linked indicators that act as a proxy for regional disadvantage.\"",
+   "options": [
+    "Results",
+    "Bias, fairness, and ethical considerations",
+    "Scope",
+    "Data sources"
+   ],
+   "answer": 1,
+   "explanation": "Explaining the cause of a subgroup disparity is the job of the bias and fairness section."
+  },
+  {
+   "id": "cm-056",
+   "topic": "reports",
+   "scenario": "The Chief Executive of a Montego Bay insurer has five minutes before a board meeting and will read only one part of your 30 page model report.",
+   "question": "Which section must give her the problem, what was done, the findings, and the recommendation?",
+   "options": [
+    "The discussion",
+    "The introduction",
+    "The executive summary",
+    "The conclusions"
+   ],
+   "answer": 2,
+   "explanation": "The executive summary must stand alone for someone who reads nothing else. The conclusion only answers the purpose question."
+  },
+  {
+   "id": "cm-057",
+   "topic": "reports",
+   "scenario": "A results section reads: \"Accuracy reached 87 percent, which proves our team did an outstanding job and the model is clearly ready.\"",
+   "question": "What is wrong with this sentence in the results section?",
+   "options": [
+    "It mixes interpretation into the results",
+    "It gives a number instead of a description",
+    "It belongs in the references",
+    "It should be in the appendix"
+   ],
+   "answer": 0,
+   "explanation": "Results are reported, not interpreted. Opinions about meaning and readiness belong in the discussion and conclusion."
+  },
+  {
+   "id": "cm-058",
+   "topic": "reports",
+   "scenario": "A methodology section says only: \"We trained a model on the data and tested it.\"",
+   "question": "Why would a reviewer reject this?",
+   "options": [
+    "It is too vague for anyone to verify or repeat the work",
+    "It should include the recommendations",
+    "Methodology sections should be left out of AI reports",
+    "It uses too much technical detail"
+   ],
+   "answer": 0,
+   "explanation": "Methodology must let an expert assess and in principle repeat the work. Vague methodology is the most common weakness in early career reports."
+  },
+  {
+   "id": "cm-059",
+   "topic": "reports",
+   "scenario": "A vendor submits an AI evaluation report to a hospital. It has no limitations section and says the system works perfectly in every case.",
+   "question": "How should a careful reader react?",
+   "options": [
+    "Assume the limitations are in the appendix",
+    "Become more suspicious of the report",
+    "Ignore the missing section, since it is optional",
+    "Trust it more, since nothing went wrong"
+   ],
+   "answer": 1,
+   "explanation": "Every report has limitations. A report with none should make a careful reader more suspicious, not more confident."
+  },
+  {
+   "id": "cm-060",
+   "topic": "reports",
+   "scenario": "A report's recommendations section says: \"We should look into the fairness issue more.\"",
+   "question": "What is the main problem with this recommendation?",
+   "options": [
+    "It belongs in the results",
+    "It has no specific action, owner, or date",
+    "It should have a reference",
+    "It is far too specific for a recommendations section"
+   ],
+   "answer": 1,
+   "explanation": "Recommendations must say what action, who owns it, and by when. Vague ones force the reader to do your thinking."
+  },
+  {
+   "id": "cm-061",
+   "topic": "reports",
+   "scenario": "The purpose of a report asked: \"Is the chatbot ready to handle customer queries at the Half Way Tree branch?\" The conclusion says: \"There are many factors, and in some ways it may be ready.\"",
+   "question": "What is wrong with this conclusion?",
+   "options": [
+    "It is too short and should list every factor considered in detail",
+    "It repeats the scope",
+    "It contains too many numbers",
+    "It does not answer the purpose question directly"
+   ],
+   "answer": 3,
+   "explanation": "The conclusion must answer the exact question from the purpose, directly and without hedging. It can be qualified, but not vague."
+  },
+  {
+   "id": "cm-062",
+   "topic": "reports",
+   "scenario": "In a draft report, the only explanation of why the model is unsafe for elderly patients appears in Appendix C.",
+   "question": "What should the writer do?",
+   "options": [
+    "Delete it to shorten the report",
+    "Leave it, since appendices hold extra detail",
+    "Move that explanation into the main body",
+    "Move it to the references"
+   ],
+   "answer": 2,
+   "explanation": "Nothing in an appendix should be required to understand the conclusions. If it is, it belongs in the main body."
+  },
+  {
+   "id": "cm-063",
+   "topic": "reports",
+   "scenario": "An external auditor from a regulator receives a lending model report and wants to check whether its legal claims are well founded.",
+   "question": "Which section is the auditor most likely to check first?",
+   "options": [
+    "Executive summary",
+    "Appendix C glossary",
+    "System overview",
+    "References"
+   ],
+   "answer": 3,
+   "explanation": "References make legal and standards claims traceable, and auditors often check them first."
+  },
+  {
+   "id": "cm-064",
+   "topic": "reports",
+   "scenario": "Your system overview section includes gradient boosting parameters and the full feature engineering code.",
+   "question": "Why is this a problem?",
+   "options": [
+    "The overview should only list references",
+    "Code belongs in the executive summary",
+    "The overview should contain the results tables and metrics instead",
+    "Non-technical readers often read only this section"
+   ],
+   "answer": 3,
+   "explanation": "The system overview should be plain language, because non-technical stakeholders often read only that section. Deep detail comes later."
+  },
+  {
+   "id": "cm-065",
+   "topic": "reports",
+   "scenario": "A school attendance prediction model performs poorly for students from one parish. A reviewer wants to find the root cause.",
+   "question": "Which section should the reviewer check first for the root cause?",
+   "options": [
+    "Data description",
+    "Executive summary",
+    "Recommendations",
+    "References"
+   ],
+   "answer": 0,
+   "explanation": "AI reports need a data description because an AI system is only as trustworthy as its data. It is where careful readers look for root causes."
+  },
+  {
+   "id": "cm-066",
+   "topic": "reports",
+   "scenario": "A manager asks why an AI report needs a separate bias and fairness section when the model is already 87 percent accurate.",
+   "question": "What is the best answer?",
+   "options": [
+    "It replaces the limitations section",
+    "Fairness only matters when a model's accuracy falls below an acceptable level",
+    "It is only needed for government projects",
+    "An accurate model can still produce unfair outcomes for some groups"
+   ],
+   "answer": 3,
+   "explanation": "The section exists because a model can be statistically accurate and still produce inequitable outcomes."
+  },
+  {
+   "id": "cm-067",
+   "topic": "reports",
+   "scenario": "In the sample credit risk report, the model is 89 percent accurate for urban applicants and 85 percent for rural ones, but approves 72 percent of urban and 58 percent of rural applicants.",
+   "question": "Which statement matches the report's discussion?",
+   "options": [
+    "The gap proves the data was fabricated",
+    "The gap exists because the model is inaccurate for rural people",
+    "There is no disparity, since accuracy is similar",
+    "Accuracy is not the source of the gap; what the model links to risk is"
+   ],
+   "answer": 3,
+   "explanation": "The discussion stresses that the model is almost equally accurate for both groups. The disparity comes from what it learned to associate with risk."
+  },
+  {
+   "id": "cm-068",
+   "topic": "reports",
+   "scenario": "A scholarship screening model does not use race, but it uses home postal district, which closely matches the ethnic makeup of some communities.",
+   "question": "What does the course call the postal district here?",
+   "options": [
+    "A baseline",
+    "A protected characteristic",
+    "A proxy variable",
+    "A hyperparameter"
+   ],
+   "answer": 2,
+   "explanation": "A proxy variable is not itself a protected characteristic but correlates strongly with one."
+  },
+  {
+   "id": "cm-069",
+   "topic": "reports",
+   "scenario": "A fairness section reports: equal accuracy, 89 versus 85 percent; equal approval rate, 72 versus 58 percent.",
+   "question": "Based on the sample report, which fairness check was not satisfied?",
+   "options": [
+    "Neither could be measured",
+    "Equal approval rate",
+    "Equal accuracy",
+    "Both were satisfied"
+   ],
+   "answer": 1,
+   "explanation": "The 14 point approval gap failed. Accuracy was within acceptable tolerance."
+  },
+  {
+   "id": "cm-070",
+   "topic": "reports",
+   "scenario": "A report lists \"equal opportunity\" as a fairness metric still to be tested.",
+   "question": "What does equal opportunity measure in the sample report?",
+   "options": [
+    "Overall accuracy across all applicants in the full held-out test set",
+    "How many applicants were in each region",
+    "Whether every applicant was approved",
+    "Approval rates among applicants who would have repaid"
+   ],
+   "answer": 3,
+   "explanation": "The sample defines equal opportunity as the approval rate among applicants who would have repaid."
+  },
+  {
+   "id": "cm-071",
+   "topic": "reports",
+   "scenario": "In a methodology section, a student writes that hyperparameters were tuned on the test set because it gave higher scores.",
+   "question": "Why would the sample report's approach be preferred?",
+   "options": [
+    "Tuning should happen after deployment",
+    "The validation set should be deleted",
+    "The test set should be untouched until final evaluation",
+    "The test set should be used for training so the model sees more data"
+   ],
+   "answer": 2,
+   "explanation": "In the sample, hyperparameters were tuned on the validation set only and the test set was not accessed until final evaluation, which keeps the result honest."
+  },
+  {
+   "id": "cm-072",
+   "topic": "reports",
+   "scenario": "A start-up in Ocho Rios wants leadership to decide whether an AI tour guide app is worth funding before any development.",
+   "question": "Which type of engineering report is needed?",
+   "options": [
+    "Feasibility report",
+    "Audit report",
+    "Incident report",
+    "Progress report"
+   ],
+   "answer": 0,
+   "explanation": "A feasibility report answers whether we should build this, before a project is funded."
+  },
+  {
+   "id": "cm-073",
+   "topic": "reports",
+   "scenario": "Every Friday, a team lead sends the director an update on how the student records migration is going.",
+   "question": "What type of report is this?",
+   "options": [
+    "Progress or status report",
+    "Research and investigation report",
+    "Design report",
+    "Feasibility report"
+   ],
+   "answer": 0,
+   "explanation": "Progress or status reports cover how an ongoing project is going, usually weekly or monthly."
+  },
+  {
+   "id": "cm-074",
+   "topic": "reports",
+   "scenario": "A bank's mobile app went down for two hours after a release. Management wants to know what went wrong and why.",
+   "question": "Which type of report should the engineer write?",
+   "options": [
+    "Research report",
+    "Incident report",
+    "Feasibility report",
+    "Design report"
+   ],
+   "answer": 1,
+   "explanation": "An incident report explains what went wrong and why, after an outage, bug, or safety issue."
+  },
+  {
+   "id": "cm-075",
+   "topic": "reports",
+   "scenario": "A new speech-to-text model must be approved before release to a call centre. Someone must show whether it performs as expected.",
+   "question": "Which report type fits?",
+   "options": [
+    "Incident report",
+    "Progress or status report",
+    "Test or evaluation report",
+    "Design report"
+   ],
+   "answer": 2,
+   "explanation": "A test or evaluation report checks whether a system performs as expected before release."
+  },
+  {
+   "id": "cm-076",
+   "topic": "reports",
+   "scenario": "A regulator asks a Kingston lender to show whether its AI system meets a required fairness standard.",
+   "question": "Which report type is this?",
+   "options": [
+    "Progress or status report",
+    "Design report",
+    "Inspection or audit report",
+    "Feasibility report"
+   ],
+   "answer": 2,
+   "explanation": "Inspection or audit reports check whether a system meets a required standard, including bias audits."
+  },
+  {
+   "id": "cm-077",
+   "topic": "reports",
+   "scenario": "A team compares three model architectures for Jamaican Patois speech recognition and writes up what it learned.",
+   "question": "Which type of report is this?",
+   "options": [
+    "Status report",
+    "Incident report",
+    "Design report",
+    "Research report"
+   ],
+   "answer": 3,
+   "explanation": "A research report covers what was learned from an investigation, such as comparing architectures."
+  },
+  {
+   "id": "cm-078",
+   "topic": "reports",
+   "scenario": "A university wants a one page standardised summary of a grading assistant model's purpose, training data, and limitations.",
+   "question": "Which AI-specific report fits this description?",
+   "options": [
+    "Incident report",
+    "Model card",
+    "Progress report",
+    "Feasibility report"
+   ],
+   "answer": 1,
+   "explanation": "A model card is a condensed, standardised report on a model's purpose, training data, and limitations."
+  },
+  {
+   "id": "cm-079",
+   "topic": "reports",
+   "scenario": "An incident report for a chatbot outage gives what happened, the impact, the root cause, and the resolution.",
+   "question": "What important element is still missing?",
+   "options": [
+    "The author's opinion of the team",
+    "Next steps with an owner and a target date",
+    "A full literature review of similar chatbot outages",
+    "The company's marketing plan"
+   ],
+   "answer": 1,
+   "explanation": "The sample incident report ends with next steps, an owner, and a target date, so the problem is less likely to happen again."
+  },
+  {
+   "id": "cm-080",
+   "topic": "reports",
+   "scenario": "A customer service chatbot returned errors for 93 minutes. A scheduled pipeline update failed silently and left the knowledge base pointing to an empty index.",
+   "question": "In the incident report, what is the failed pipeline update?",
+   "options": [
+    "The next step",
+    "The resolution",
+    "The root cause",
+    "The impact"
+   ],
+   "answer": 2,
+   "explanation": "The root cause explains why the failure happened. Rolling back the pipeline was the resolution."
+  },
+  {
+   "id": "cm-081",
+   "topic": "reports",
+   "scenario": "Months after a loan model was deployed, a complaint reaches the board. The engineer's report shows what was known, when, and what she recommended at the time.",
+   "question": "Which benefit of engineering reports does this show?",
+   "options": [
+    "Reports protect you",
+    "Reports remove the need for meetings",
+    "Reports replace testing",
+    "Reports make code run faster"
+   ],
+   "answer": 0,
+   "explanation": "A good report protects you by showing what you knew, when you knew it, and what you recommended."
+  },
+  {
+   "id": "cm-082",
+   "topic": "reports",
+   "scenario": "Kerry-Ann is leaving her job next month. The engineer taking over her school timetable optimiser asks how it was built and why it makes its decisions.",
+   "question": "Which benefit of reports matters most here?",
+   "options": [
+    "They support budget approvals",
+    "They make the model more accurate over time as it is retrained",
+    "They transfer knowledge to new team members",
+    "They remove the need for documentation"
+   ],
+   "answer": 2,
+   "explanation": "Reports transfer knowledge so a new team member can understand a system's history without tracking down everyone."
+  },
+  {
+   "id": "cm-083",
+   "topic": "reports",
+   "scenario": "Kemoy's report results section says the new model performed much better and users were happier.",
+   "question": "What does the report checklist say he should do?",
+   "options": [
+    "Keep the wording general for readability",
+    "Remove the results section",
+    "Move results into the references",
+    "Show the results with real numbers or data"
+   ],
+   "answer": 3,
+   "explanation": "The checklist asks whether results are shown with real numbers or data, not just described in words."
+  },
+  {
+   "id": "cm-084",
+   "topic": "reports",
+   "scenario": "A help guide for a school portal says: \"The password should be reset by the user before the deadline is reached.\"",
+   "question": "Which rewrite follows the technical writing guidance?",
+   "options": [
+    "Resetting of passwords is to be done by users.",
+    "It is recommended that password resetting occur.",
+    "The deadline should be reached after password resetting.",
+    "Reset your password before the deadline."
+   ],
+   "answer": 3,
+   "explanation": "Active voice is shorter and makes clear who acts. The other options keep the passive or wordy structure."
+  },
+  {
+   "id": "cm-085",
+   "topic": "reports",
+   "scenario": "An internal guide says: \"In the event that the aforementioned error should occur, it is recommended that the user proceed to restart the application.\"",
+   "question": "What is the best rewrite?",
+   "options": [
+    "Restart, if needed, at your discretion.",
+    "The aforementioned error requires restarting.",
+    "Should the error arise, restarting is advised.",
+    "If this error appears, restart the application."
+   ],
+   "answer": 3,
+   "explanation": "Plain, direct language uses the simplest words that keep the exact meaning."
+  },
+  {
+   "id": "cm-086",
+   "topic": "reports",
+   "scenario": "Router reset instructions for a call centre are written as one paragraph: unplug the cable, wait about ten seconds, plug it back in, and check that the lights blink.",
+   "question": "How should these instructions be presented?",
+   "options": [
+    "As a single bold sentence",
+    "As a table of references",
+    "As numbered steps",
+    "As a longer paragraph"
+   ],
+   "answer": 2,
+   "explanation": "Sequential actions should be numbered steps, so a reader can track where they are even if interrupted."
+  },
+  {
+   "id": "cm-087",
+   "topic": "reports",
+   "scenario": "A user manual for a ministry's case system mentions \"the RBAC module\" in the first paragraph without explanation.",
+   "question": "What should the writer do?",
+   "options": [
+    "Use a different acronym later",
+    "Explain it only in the appendix",
+    "Avoid the term everywhere",
+    "Spell out the acronym on first use"
+   ],
+   "answer": 3,
+   "explanation": "Define every acronym and technical term on first use, then use the short form afterwards."
+  },
+  {
+   "id": "cm-088",
+   "topic": "reports",
+   "scenario": "Section 2 of a guide refers to a \"user account\", Section 4 to a \"profile\", and Section 6 to a \"member login\", all meaning the same thing.",
+   "question": "What problem will this cause?",
+   "options": [
+    "Readers may think these are three different things",
+    "Nothing, since the meaning is obvious from the surrounding text",
+    "Readers will enjoy the variety",
+    "The guide will be more concise"
+   ],
+   "answer": 0,
+   "explanation": "Readers assume different words mean different things, so use consistent terminology."
+  },
+  {
+   "id": "cm-089",
+   "topic": "reports",
+   "scenario": "A maintenance guide says the server should be restarted \"as needed\" and patches applied \"soon\".",
+   "question": "How should these phrases be improved?",
+   "options": [
+    "Add more adjectives",
+    "Replace them with specific times or conditions",
+    "Make them friendlier and more conversational for readers",
+    "Move them to the appendix"
+   ],
+   "answer": 1,
+   "explanation": "Vague words like soon and as needed mean different things to different readers, so use specific, measurable language."
+  },
+  {
+   "id": "cm-090",
+   "topic": "reports",
+   "scenario": "A staff manual still describes a \"Sync Now\" button that was removed from the app eight months ago.",
+   "question": "Why is this a serious problem?",
+   "options": [
+    "It is fine as long as the rest is correct",
+    "Readers will simply skip that page",
+    "Old documentation is always better than having no documentation at all",
+    "Outdated documents mislead readers and damage trust"
+   ],
+   "answer": 3,
+   "explanation": "Outdated documentation can be worse than none because it actively misleads. Every document needs an owner to keep it current."
+  },
+  {
+   "id": "cm-091",
+   "topic": "reports",
+   "scenario": "Before publishing setup instructions for a lab's new GPU server, the writer asks a first-year student to follow them exactly. The student gets stuck at step 5.",
+   "question": "What does this tell the writer?",
+   "options": [
+    "Step 5 needs to be clearer",
+    "The test was not useful",
+    "The writer should add more jargon",
+    "The student made an error"
+   ],
+   "answer": 0,
+   "explanation": "Wherever an unfamiliar tester hesitates marks a spot that needs to be clearer, not a fault in the reader."
+  },
+  {
+   "id": "cm-092",
+   "topic": "reports",
+   "scenario": "A new mobile banking feature has changed after a documentation guide was published.",
+   "question": "According to the technical writing process, which step should the writer return to?",
+   "options": [
+    "Plan",
+    "Research",
+    "Publish",
+    "Revise"
+   ],
+   "answer": 1,
+   "explanation": "The process loops back to research when the product or process changes, so the facts can be checked again."
+  },
+  {
+   "id": "cm-093",
+   "topic": "reports",
+   "scenario": "Shawna is writing the first version of a procedure. She keeps stopping to polish the wording of every sentence and has only finished one page in two days.",
+   "question": "What does the course advise for the draft step?",
+   "options": [
+    "Skip drafting and go straight to publishing",
+    "Get the content down completely, then polish later",
+    "Write only the headings",
+    "Perfect each sentence before moving on to the next one"
+   ],
+   "answer": 1,
+   "explanation": "During drafting, focus on getting content down completely and in order. Polishing wording comes in the revise step."
+  },
+  {
+   "id": "cm-094",
+   "topic": "reports",
+   "scenario": "A team writes a guide without first deciding who the readers are. Beginners find it confusing and experts find it slow.",
+   "question": "Which step of the writing process was skipped?",
+   "options": [
+    "Publish and maintain",
+    "Plan",
+    "Research",
+    "Review and test"
+   ],
+   "answer": 1,
+   "explanation": "Planning means deciding who will read the document and what they need to do. Skipping it is the biggest cause of confusing writing."
+  },
+  {
+   "id": "cm-095",
+   "topic": "reports",
+   "scenario": "A data backup procedure mentions, in the middle of its fourth paragraph, that running step 3 on the live server deletes all records.",
+   "question": "How should this warning be handled?",
+   "options": [
+    "Put it on its own line or in a callout",
+    "Move it to the end",
+    "Keep it in the paragraph so the procedure reads smoothly",
+    "Remove it to avoid alarming readers"
+   ],
+   "answer": 0,
+   "explanation": "Important warnings need their own line, heading, or callout box. A detail buried in a long paragraph is easy to miss."
+  },
+  {
+   "id": "cm-096",
+   "topic": "reports",
+   "scenario": "A guide says: \"Open settings, then find the privacy tab, change the visibility, and remember to save before closing.\"",
+   "question": "What technical writing rule does this break?",
+   "options": [
+    "Define every acronym",
+    "Use subjective language",
+    "Use the passive voice",
+    "One instruction per sentence"
+   ],
+   "answer": 3,
+   "explanation": "Combining several actions in one sentence increases the chance a reader misses one, so split them into numbered steps."
+  },
+  {
+   "id": "cm-097",
+   "topic": "reports",
+   "scenario": "While writing a guide, Garfield is not sure whether the backup runs at midnight or at 2 a.m., so he writes midnight because it sounds right.",
+   "question": "What should he have done in the research step?",
+   "options": [
+    "Leave the guess, since it is close enough",
+    "Ask readers to work it out",
+    "Remove all times from the guide",
+    "Verify the fact with a subject matter expert"
+   ],
+   "answer": 3,
+   "explanation": "Research means verifying facts with a subject matter expert. A confident sentence built on a wrong fact is more dangerous than an honest gap."
+  },
+  {
+   "id": "cm-098",
+   "topic": "reports",
+   "scenario": "The fraud report executive summary states recall rose from 78 to 84 percent, false positives fell, and recommends deployment with monitoring of the 18 to 24 age group.",
+   "question": "Why does the course call this a strong executive summary?",
+   "options": [
+    "A manager could approve or reject from it alone",
+    "It contains the full data tables for every subgroup tested",
+    "It avoids giving a recommendation",
+    "It lists every method used"
+   ],
+   "answer": 0,
+   "explanation": "The executive summary alone gives a busy manager everything needed to approve or reject the recommendation."
+  },
+  {
+   "id": "cm-099",
+   "topic": "reports",
+   "scenario": "The fraud report says accuracy for 18 to 24 year olds improved but still lags, probably because younger customers have shorter transaction histories.",
+   "question": "Which section of the report contains this explanation?",
+   "options": [
+    "Results",
+    "Methodology",
+    "Purpose",
+    "Discussion"
+   ],
+   "answer": 3,
+   "explanation": "Explaining why a gap exists is interpretation, so it belongs in the discussion. The results only show the numbers."
+  },
+  {
+   "id": "cm-100",
+   "topic": "reports",
+   "scenario": "A tech lead asks a student which recommendation from the sample credit report keeps humans in control during the pilot.",
+   "question": "Which recommendation is it?",
+   "options": [
+    "Remove the fairness re-audit",
+    "Full deployment across all regions immediately after approval",
+    "Human loan officer review for every Decline recommendation",
+    "Stop retraining the model"
+   ],
+   "answer": 2,
+   "explanation": "Recommendation five keeps mandatory human review of all Decline recommendations during the pilot."
+  },
+  {
+   "id": "cm-101",
+   "topic": "presentations",
+   "scenario": "Rohan has been asked to present a new chatbot to the operations team next week and immediately starts making slides.",
+   "question": "What should he do before preparing a single slide?",
+   "options": [
+    "Choose a slide template, fonts, and a colour scheme that looks modern",
+    "Write the full script word for word",
+    "Gather every metric available",
+    "Decide who is listening and what they should do by the end"
+   ],
+   "answer": 3,
+   "explanation": "Step one is to know your audience and purpose, for example by finishing the sentence, by the end of this talk this audience should decide something."
+  },
+  {
+   "id": "cm-102",
+   "topic": "presentations",
+   "scenario": "The same fraud model results must be presented to a data science team on Monday and to the bank's chief executive on Tuesday.",
+   "question": "What should change for the chief executive?",
+   "options": [
+    "Focus on cost savings, risk, and return on investment",
+    "Use exactly the same slides",
+    "Explain the training method in depth",
+    "Add more detail on precision, recall, and the architecture choices"
+   ],
+   "answer": 0,
+   "explanation": "The facts are the same, but the chief executive cares about cost, risk, and return on investment. Using one version for all audiences is the most common mistake."
+  },
+  {
+   "id": "cm-103",
+   "topic": "presentations",
+   "scenario": "A team's 10 minute talk about a crop monitoring app has five sections, each given equal weight, and no clear takeaway.",
+   "question": "What does the course say about this talk?",
+   "options": [
+    "A talk with five equal points has no message",
+    "It should drop the conclusion",
+    "It is well balanced and ideal, since every section gets equal time",
+    "It needs more sections"
+   ],
+   "answer": 0,
+   "explanation": "A presentation with five equally weighted points has no message. Choose one core message the rest supports."
+  },
+  {
+   "id": "cm-104",
+   "topic": "presentations",
+   "scenario": "Mikhail built 20 slides of facts about his parking app and is now trying to work out what his main point is.",
+   "question": "What did he do in the wrong order?",
+   "options": [
+    "He should have rehearsed before writing slides",
+    "He should have written his core message before the slides",
+    "He should have chosen fonts first",
+    "He should have written the questions first"
+   ],
+   "answer": 1,
+   "explanation": "Write the core message before the slides. Otherwise you end up with a list of facts instead of a message."
+  },
+  {
+   "id": "cm-105",
+   "topic": "presentations",
+   "scenario": "A presenter at a Kingston tech meetup wants to grab attention in the first 30 seconds of her talk about a fraud model.",
+   "question": "Which opening best matches the course's hook advice?",
+   "options": [
+    "Let me start with the history of machine learning since 1950.",
+    "Today I'll walk you through 18 slides.",
+    "Good morning, my name is Lisa and I work in data.",
+    "Our current fraud system misses 22 percent of fraud cases."
+   ],
+   "answer": 3,
+   "explanation": "The hook grabs attention and states why the topic matters within 30 seconds. The others delay the point."
+  },
+  {
+   "id": "cm-106",
+   "topic": "presentations",
+   "scenario": "In a presentation about a new pharmacy stock predictor, the context section is running to six slides of company history.",
+   "question": "What does the course recommend for context?",
+   "options": [
+    "Give only the minimum background the audience needs",
+    "Put context after the call to action",
+    "Skip context altogether",
+    "Include as much company history as possible to build credibility"
+   ],
+   "answer": 0,
+   "explanation": "Context should be the minimum background the audience needs, no more."
+  },
+  {
+   "id": "cm-107",
+   "topic": "presentations",
+   "scenario": "After showing results to the finance department, a speaker explains what the new model would mean for their budgets and workload.",
+   "question": "Which part of the presentation structure is this?",
+   "options": [
+    "Hook",
+    "Core content",
+    "Implications",
+    "Context"
+   ],
+   "answer": 2,
+   "explanation": "Implications explain what the findings mean for this audience specifically."
+  },
+  {
+   "id": "cm-108",
+   "topic": "presentations",
+   "scenario": "A pitch to hospital management ends with: \"Thank you, that's all I have.\"",
+   "question": "What would be a better close according to the course?",
+   "options": [
+    "Sorry for running over time.",
+    "I'm asking for approval to run a 90 day pilot.",
+    "Any questions? No? Great, thanks for listening, bye everyone.",
+    "I hope that was not too boring."
+   ],
+   "answer": 1,
+   "explanation": "The close is a call to action stating what you want the audience to think or do next."
+  },
+  {
+   "id": "cm-109",
+   "topic": "presentations",
+   "scenario": "Tamara struggles to organise her talk and keeps rewriting her opening.",
+   "question": "What practical tip from the course should she try?",
+   "options": [
+    "Rewrite the opening line until it feels perfect",
+    "Start with the questions slide",
+    "Write the closing line before the opening line",
+    "Leave the ending to improvise"
+   ],
+   "answer": 2,
+   "explanation": "Knowing exactly where you are headed makes every earlier section easier to build."
+  },
+  {
+   "id": "cm-110",
+   "topic": "presentations",
+   "scenario": "A slide titled \"Model Results\" holds 12 lines of text, and the presenter reads every line aloud.",
+   "question": "Why is this a problem?",
+   "options": [
+    "Reading every line aloud makes the talk more accurate, so it is actually best practice",
+    "Twelve lines is too short",
+    "The audience reads or listens, rarely both, so the text competes with the speaker",
+    "The slide needs a darker background"
+   ],
+   "answer": 2,
+   "explanation": "A wall of text read aloud competes with your spoken words instead of supporting them."
+  },
+  {
+   "id": "cm-111",
+   "topic": "presentations",
+   "scenario": "A slide lists four bullet points: precision 0.83, recall 0.79, F1 0.81, accuracy 0.87. The audience is the bank's marketing team.",
+   "question": "What is the best improvement?",
+   "options": [
+    "Add five more metrics",
+    "Increase the font size of all four bullets so they are readable",
+    "Chart the one or two metrics that matter to them",
+    "Read each number twice"
+   ],
+   "answer": 2,
+   "explanation": "Show a simple chart of the one or two metrics that matter to this audience and say the rest aloud."
+  },
+  {
+   "id": "cm-112",
+   "topic": "presentations",
+   "scenario": "Before a pitch, a student goes through each slide asking whether it would still add anything if he removed the text and talked over a blank screen.",
+   "question": "What is he checking?",
+   "options": [
+    "Whether the slide colours match",
+    "Whether the slide supports the talk",
+    "Whether he spelled names right",
+    "Whether the slide count is even"
+   ],
+   "answer": 1,
+   "explanation": "The blank screen test asks whether a slide adds anything beyond the speaker's words."
+  },
+  {
+   "id": "cm-113",
+   "topic": "presentations",
+   "scenario": "A software engineer must explain a neural network to the board of a credit union in one sentence.",
+   "question": "Which sentence fits the one-line outcome level?",
+   "options": [
+    "It uses weighted sums and activation functions.",
+    "It minimises cross-entropy loss over many epochs.",
+    "It learns from examples instead of being told exact rules.",
+    "It is a multi-layer architecture trained by backpropagation."
+   ],
+   "answer": 2,
+   "explanation": "The one line outcome level states the result in everyday words. The others are the technical peer level."
+  },
+  {
+   "id": "cm-114",
+   "topic": "presentations",
+   "scenario": "Kayla wants to know whether her explanation of model confidence is simple enough for parents at a school meeting.",
+   "question": "Which quick test does the course suggest?",
+   "options": [
+    "Would a data scientist approve it?",
+    "Could a smart twelve-year-old follow it?",
+    "Is it longer than one minute?",
+    "Does it use at least three technical terms?"
+   ],
+   "answer": 1,
+   "explanation": "If a smart twelve-year-old could not follow it, simplify it further for a non-technical audience."
+  },
+  {
+   "id": "cm-115",
+   "topic": "presentations",
+   "scenario": "Group 19 is planning the SmartBudget JA pitch and has seven minutes to cover four audiences plus an introduction and a close.",
+   "question": "Roughly how long does each audience pitch get?",
+   "options": [
+    "About 2 minutes",
+    "About 3 minutes",
+    "About 75 seconds",
+    "About 30 seconds"
+   ],
+   "answer": 2,
+   "explanation": "The guidelines give each audience about 75 seconds, so pick the one or two points that matter most."
+  },
+  {
+   "id": "cm-116",
+   "topic": "presentations",
+   "scenario": "A group has 22 slides for a seven minute pitch and plans to delete half of them.",
+   "question": "What do the pitch guidelines say to do?",
+   "options": [
+    "Ask for extra time",
+    "Delete them, since only the slides presented live are marked",
+    "Speed up to cover all of them",
+    "Move extras after the closing slide as backup slides"
+   ],
+   "answer": 3,
+   "explanation": "Do not delete extra slides. Move them after the closing slide as backups, since the full deck is still marked."
+  },
+  {
+   "id": "cm-117",
+   "topic": "presentations",
+   "scenario": "In a group of six, two members want to present the whole SmartBudget JA pitch while the rest stay silent.",
+   "question": "What do the guidelines require?",
+   "options": [
+    "The two members are fine",
+    "All six must speak for exactly the same amount of time",
+    "At least four members speak, one per audience",
+    "Only one member may speak"
+   ],
+   "answer": 2,
+   "explanation": "At least four members must speak, one per audience."
+  },
+  {
+   "id": "cm-118",
+   "topic": "presentations",
+   "scenario": "Jodi did not present any slides in her group's pitch, so she did not study the developer section.",
+   "question": "Why is this risky?",
+   "options": [
+    "Only presenters are questioned",
+    "The developer slide is not marked",
+    "The trainer may question non-presenters about any slide",
+    "Non-presenters automatically get full marks for the question session"
+   ],
+   "answer": 2,
+   "explanation": "The trainer questions members who did not present about any slide, so everyone must be able to explain the whole deck."
+  },
+  {
+   "id": "cm-119",
+   "topic": "presentations",
+   "scenario": "On the morning of the pitch, Andre finds his laptop has no headset and his speakers echo badly on Zoom.",
+   "question": "What should he do according to the guidelines?",
+   "options": [
+    "Skip his section",
+    "Type his part in the chat",
+    "Ask the trainer for an extension until next week",
+    "Join the Zoom meeting on his phone for audio"
+   ],
+   "answer": 3,
+   "explanation": "If the computer has no headset, also log in on a mobile phone for audio. Lack of audio equipment is not an accepted excuse."
+  },
+  {
+   "id": "cm-120",
+   "topic": "presentations",
+   "scenario": "A group rehearsed its pitch once without a timer and felt it was fine.",
+   "question": "What do the guidelines say about rehearsal?",
+   "options": [
+    "One untimed run is enough",
+    "Rehearse with a timer at least twice",
+    "Rehearsal is optional for group pitches",
+    "Only the first speaker needs to rehearse"
+   ],
+   "answer": 1,
+   "explanation": "The guidelines say to rehearse with a timer at least twice, since the seven minutes are strictly kept."
+  },
+  {
+   "id": "cm-121",
+   "topic": "presentations",
+   "scenario": "In the SmartBudget JA pitch, one member is presenting to the software developer audience.",
+   "question": "Which point would suit that audience best?",
+   "options": [
+    "How teachers can use it in class",
+    "How easy it is for anyone to download",
+    "How students can use it to save their lunch money each week",
+    "How the app handles data and where the AI may fail"
+   ],
+   "answer": 3,
+   "explanation": "Each audience gets the points that matter most to it. A developer cares about data handling and technical limits."
+  },
+  {
+   "id": "cm-122",
+   "topic": "presentations",
+   "scenario": "A group member is pitching SmartBudget JA to an everyday user in Mandeville.",
+   "question": "Which approach fits that audience?",
+   "options": [
+    "A list of all ten features",
+    "Plain words on one or two everyday benefits and a real limit",
+    "Technical terms throughout so the app sounds advanced and trustworthy",
+    "Details of the model architecture"
+   ],
+   "answer": 1,
+   "explanation": "Pick the one or two points that matter most to that person, in a suitable tone, and show real benefits and limits."
+  },
+  {
+   "id": "cm-123",
+   "topic": "presentations",
+   "scenario": "A group thinks SmartBudget JA's offline mode is weak and wants to hide that from every audience to win marks.",
+   "question": "What do the guidelines require?",
+   "options": [
+    "Hide weaknesses, since a pitch is meant to persuade the audience",
+    "Leave limits for the backup slides",
+    "Show real benefits and real limits for every audience",
+    "Mention limits only to the developer"
+   ],
+   "answer": 2,
+   "explanation": "The guidelines say to tell the truth about the app and show real benefits and real limits for every audience."
+  },
+  {
+   "id": "cm-124",
+   "topic": "presentations",
+   "scenario": "A group is planning the last minute of its SmartBudget JA pitch.",
+   "question": "What should the final minute contain?",
+   "options": [
+    "The workbook and rough draft",
+    "A new pitch to a fifth audience",
+    "The group's responsible AI verdict and close",
+    "Questions from the trainer"
+   ],
+   "answer": 2,
+   "explanation": "The running order puts the responsible AI verdict and close from six to seven minutes."
+  },
+  {
+   "id": "cm-125",
+   "topic": "presentations",
+   "scenario": "A student wants to show the group's workbook and rough draft during the seven minute pitch.",
+   "question": "What do the guidelines say about these documents?",
+   "options": [
+    "They are shown during questions",
+    "They must be presented first, before the PowerPoint deck is shared",
+    "They are not presented; they are used for marking",
+    "They replace the PowerPoint"
+   ],
+   "answer": 2,
+   "explanation": "Only the PowerPoint is presented. The workbook and rough draft are used for marking."
+  },
+  {
+   "id": "cm-126",
+   "topic": "presentations",
+   "scenario": "A group is planning the first minute of the SmartBudget JA pitch.",
+   "question": "What should the opening minute cover?",
+   "options": [
+    "What SmartBudget JA is, with its main benefits and limits",
+    "The responsible AI verdict",
+    "The pitch to the teacher, since teachers are the first audience to win over",
+    "The group's question session"
+   ],
+   "answer": 0,
+   "explanation": "The first minute covers what SmartBudget JA is and its main benefits and limits, on the cover and one or two slides."
+  },
+  {
+   "id": "cm-127",
+   "topic": "presentations",
+   "scenario": "A student is pitching SmartBudget JA to a teacher.",
+   "question": "Which point is most likely to matter to the teacher?",
+   "options": [
+    "How to save for a new phone",
+    "How cheap the cloud hosting is",
+    "How it can support money lessons in class",
+    "How it stores data and handles requests through its API"
+   ],
+   "answer": 2,
+   "explanation": "Each audience should get the points that matter to that person. A teacher cares about classroom use."
+  },
+  {
+   "id": "cm-128",
+   "topic": "presentations",
+   "scenario": "Danielle presents to the Ministry's digital team. She explains how she built the model for five minutes but rushes through why the results matter in 20 seconds.",
+   "question": "Which common mistake has she made?",
+   "options": [
+    "Using too few technical terms",
+    "Rushing why the result matters",
+    "Making too much eye contact",
+    "Pausing after key points"
+   ],
+   "answer": 1,
+   "explanation": "A common mistake is rushing the explanation of why a result matters because the how felt more interesting."
+  },
+  {
+   "id": "cm-129",
+   "topic": "presentations",
+   "scenario": "A junior engineer's presentation for the sales team uses terms like \"embeddings\" and \"overfitting\" without explanation.",
+   "question": "Which common mistake is this?",
+   "options": [
+    "Explaining every term too slowly for the audience",
+    "Pausing after key points",
+    "Following up within 24 hours",
+    "Assuming the audience shares your vocabulary"
+   ],
+   "answer": 3,
+   "explanation": "Assuming the audience shares your technical vocabulary is the first common mistake listed."
+  },
+  {
+   "id": "cm-130",
+   "topic": "presentations",
+   "scenario": "A manager asks Leon what makes a presentation different from a regular conversation.",
+   "question": "Which answer matches the course definition?",
+   "options": [
+    "A recording with no audience",
+    "A planned spoken delivery, usually with visuals, for a specific audience",
+    "A written report sent by email",
+    "Any conversation between colleagues, planned or unplanned, in any setting at work"
+   ],
+   "answer": 1,
+   "explanation": "A presentation is a planned, structured spoken delivery to inform, persuade, or update a specific audience."
+  },
+  {
+   "id": "cm-131",
+   "topic": "presentations",
+   "scenario": "For his most technical slide, Nathan writes out exactly what he will say. When he reads it aloud, he stumbles on one sentence.",
+   "question": "What should he do?",
+   "options": [
+    "Rewrite that sentence in simpler words",
+    "Delete the whole slide",
+    "Read it faster next time so the stumble is less noticeable",
+    "Add more detail to it"
+   ],
+   "answer": 0,
+   "explanation": "If you stumble or pause to find a simpler word, that is the sentence to rewrite."
+  },
+  {
+   "id": "cm-132",
+   "topic": "presentations",
+   "scenario": "A presentation on a weather alert system for the Office of Disaster Preparedness puts one large number on a slide: \"Warnings now arrive 40 minutes earlier.\"",
+   "question": "Why is this effective?",
+   "options": [
+    "It replaces the need to speak",
+    "Single numbers are always misleading",
+    "It avoids saying anything",
+    "One key number can do more than a paragraph"
+   ],
+   "answer": 3,
+   "explanation": "A chart, a single key number, or a simple diagram usually does more work than a paragraph of text."
+  },
+  {
+   "id": "cm-133",
+   "topic": "oral",
+   "scenario": "An AI engineer who writes excellent reports is nervous about a live design review where she cannot edit what she says.",
+   "question": "Which difference between oral and written communication explains her worry?",
+   "options": [
+    "Spoken words carry less meaning than written words do",
+    "Written reports are never read",
+    "Oral talks avoid tough questions",
+    "Spoken communication gives no time to edit"
+   ],
+   "answer": 3,
+   "explanation": "Written communication gives you time to edit, but oral communication does not, so you are judged in real time."
+  },
+  {
+   "id": "cm-134",
+   "topic": "oral",
+   "scenario": "A report quietly skipped over a model's weak performance on night-time images. In the live briefing, a director asks about it within two minutes.",
+   "question": "What does this illustrate?",
+   "options": [
+    "Directors dislike AI projects",
+    "Written reports are always more honest than briefings",
+    "Live questions expose gaps immediately",
+    "Briefings should be avoided"
+   ],
+   "answer": 2,
+   "explanation": "A written report can gloss over a weak point, but a live audience will ask about it."
+  },
+  {
+   "id": "cm-135",
+   "topic": "oral",
+   "scenario": "The night before his pitch, Kirk silently reads through his slides three times and decides he has rehearsed.",
+   "question": "What is wrong with this rehearsal?",
+   "options": [
+    "It tests reading, not speaking",
+    "He read too many times",
+    "He should have changed the slides",
+    "Silent reading is the best rehearsal"
+   ],
+   "answer": 0,
+   "explanation": "Reading slides silently tests whether you can read, not whether you can speak. Rehearse out loud."
+  },
+  {
+   "id": "cm-136",
+   "topic": "oral",
+   "scenario": "Brianna rehearsed out loud alone. She wants one more step before presenting to the school board.",
+   "question": "What does the course recommend?",
+   "options": [
+    "Rehearse in front of someone who will say what confused them",
+    "Add more slides",
+    "Memorise every slide word for word so nothing can go wrong on the day",
+    "Skip rehearsal to stay fresh"
+   ],
+   "answer": 0,
+   "explanation": "Rehearse at least once fully out loud and once in front of someone who can honestly say which part confused them."
+  },
+  {
+   "id": "cm-137",
+   "topic": "oral",
+   "scenario": "During timed practice, Ravi's explanation of the training method takes four minutes of a ten minute slot.",
+   "question": "What should he do?",
+   "options": [
+    "Talk faster",
+    "Simplify the section",
+    "Drop the conclusion",
+    "Ask for more time"
+   ],
+   "answer": 1,
+   "explanation": "If the technical section runs long, simplify it further rather than speeding through."
+  },
+  {
+   "id": "cm-138",
+   "topic": "oral",
+   "scenario": "When nervous, Shamar speaks very fast, especially when he reaches the key finding of his talk.",
+   "question": "What delivery advice applies?",
+   "options": [
+    "Skip the key finding",
+    "Read the key finding from the slide",
+    "Slow down deliberately at the key sentence",
+    "Speed up so the talk finishes before the nerves get worse"
+   ],
+   "answer": 2,
+   "explanation": "Nervous speakers speed up, so deliberately slow down, especially at your most important sentence."
+  },
+  {
+   "id": "cm-139",
+   "topic": "oral",
+   "scenario": "After stating that the new triage model cut waiting time by half, Dr Brown stops talking for two seconds before moving on. A student thinks she forgot her lines.",
+   "question": "How does the course view this pause?",
+   "options": [
+    "It shows she is unprepared",
+    "It is a delivery failure that should be filled with words",
+    "It gives the point weight and time to sink in",
+    "It should be filled with um"
+   ],
+   "answer": 2,
+   "explanation": "A short pause after a key point gives it weight. Silence is a tool, not a failure."
+  },
+  {
+   "id": "cm-140",
+   "topic": "oral",
+   "scenario": "Throughout his talk, Craig looks at the projector screen and the back wall of the room.",
+   "question": "What should he do instead?",
+   "options": [
+    "Stare at one person for the whole talk",
+    "Look only at his notes",
+    "Close his eyes to concentrate",
+    "Make eye contact with individual people"
+   ],
+   "answer": 3,
+   "explanation": "Eye contact with individuals makes a talk feel like communication rather than recitation."
+  },
+  {
+   "id": "cm-141",
+   "topic": "oral",
+   "scenario": "Jada's model doubled detection rates, but she announces it in the same flat voice she uses for the agenda. The room barely reacts.",
+   "question": "Which delivery element should she work on?",
+   "options": [
+    "Varying her tone of voice",
+    "Talking faster",
+    "Adding more slides",
+    "Standing more rigidly"
+   ],
+   "answer": 0,
+   "explanation": "A flat, uniform delivery makes even exciting results sound routine, so vary your tone."
+  },
+  {
+   "id": "cm-142",
+   "topic": "oral",
+   "scenario": "Kevin must tell a client that the chatbot performs poorly in Jamaican Creole. He is tempted to mention it quickly and quietly near the end.",
+   "question": "What does the course advise?",
+   "options": [
+    "Slow down and state it plainly, with the plan to address it",
+    "Leave it out of the talk",
+    "Mention it quickly at the very end so it does not spoil the good news",
+    "Mumble past it to avoid concern"
+   ],
+   "answer": 0,
+   "explanation": "Slowing down and stating a limitation plainly is more credible than mumbling past it, and it shows accountability."
+  },
+  {
+   "id": "cm-143",
+   "topic": "oral",
+   "scenario": "After feedback, Tia wants to fix her pace, filler words, eye contact, posture, and pauses all in her next presentation.",
+   "question": "What does the course recommend?",
+   "options": [
+    "Focus on one habit per presentation",
+    "Fix all five at once while the feedback is fresh",
+    "Ignore the feedback",
+    "Fix them only in writing"
+   ],
+   "answer": 0,
+   "explanation": "Pick one delivery habit per presentation. Trying to fix everything at once usually fixes nothing."
+  },
+  {
+   "id": "cm-144",
+   "topic": "oral",
+   "scenario": "During a technical review, the panel stops Marcus several times with questions. He feels the questions are disrupting his talk.",
+   "question": "How should he view the questions?",
+   "options": [
+    "As often the real point of a technical review",
+    "As a sign the talk failed",
+    "As interruptions he should politely stop until the end",
+    "As personal attacks"
+   ],
+   "answer": 0,
+   "explanation": "Questions are not an interruption. In technical reviews they are often the real point."
+  },
+  {
+   "id": "cm-145",
+   "topic": "oral",
+   "scenario": "A council member asks: \"How do you know your parking enforcement model isn't biased against certain communities?\"",
+   "question": "Which answer is strongest?",
+   "options": [
+    "We tested each area, found a gap in two, and we're monitoring them.",
+    "AI cannot be biased.",
+    "That question is outside the scope of my talk.",
+    "The model just follows the data, so it is objective and cannot be unfair to anyone."
+   ],
+   "answer": 0,
+   "explanation": "A strong answer describes the subgroup testing, what was found, and what is being monitored. Claiming data is objective is the course's weak answer."
+  },
+  {
+   "id": "cm-146",
+   "topic": "oral",
+   "scenario": "A board member asks about the energy cost of running the model, and Dane does not know the figure.",
+   "question": "What is the best response?",
+   "options": [
+    "I don't know, but I'll check and get back to you today.",
+    "Change the subject to accuracy.",
+    "Say it is not important.",
+    "Guess a figure that sounds reasonable."
+   ],
+   "answer": 0,
+   "explanation": "Bluffing damages credibility far more than an honest, I don't know, but here's how I'd find out."
+  },
+  {
+   "id": "cm-147",
+   "topic": "oral",
+   "scenario": "Two days before a project review, Simone lists the three hardest questions the panel might ask, including the one she least wants.",
+   "question": "Why is this a good practice?",
+   "options": [
+    "So she can steer the discussion away from those topics during the review",
+    "So she can prepare genuine answers to tough questions",
+    "So she can ask the panel not to raise them",
+    "So she can add them to the slides as text"
+   ],
+   "answer": 1,
+   "explanation": "Preparing genuine answers to the three toughest questions, including unwelcome ones, is a step in handling questions."
+  },
+  {
+   "id": "cm-148",
+   "topic": "oral",
+   "scenario": "A manager asks Leroy about the model's weakness with low-light images. Leroy responds defensively and argues with the manager.",
+   "question": "What common mistake is Leroy making?",
+   "options": [
+    "Making too much eye contact",
+    "Following up too quickly",
+    "Answering too briefly and too politely",
+    "Treating limitation questions as attacks"
+   ],
+   "answer": 3,
+   "explanation": "Questions about limitations are legitimate and expected, not attacks."
+  },
+  {
+   "id": "cm-149",
+   "topic": "oral",
+   "scenario": "After a project meeting at the Kingston office, the team agrees to pilot a fraud model in one branch. Nobody writes anything down.",
+   "question": "What should the presenter do next?",
+   "options": [
+    "Send a written follow-up within 24 hours",
+    "Present the same talk again next week",
+    "Do nothing, since the decision was made aloud",
+    "Wait for someone else to remember"
+   ],
+   "answer": 0,
+   "explanation": "Send a follow-up within 24 hours confirming what was decided, what is still open, and what happens next."
+  },
+  {
+   "id": "cm-150",
+   "topic": "oral",
+   "scenario": "A week after a verbal agreement on a delivery date, two managers remember different dates.",
+   "question": "What would have prevented this?",
+   "options": [
+    "A longer meeting with more people in the room to witness it",
+    "More slides",
+    "A written follow-up summary after the meeting",
+    "Speaking more loudly"
+   ],
+   "answer": 2,
+   "explanation": "People misremember spoken conversations within days. A written follow-up turns them into a documented record."
+  },
+  {
+   "id": "cm-151",
+   "topic": "oral",
+   "scenario": "In a meeting about requirements for a parish council app, a client explains a problem while the developer is already typing his answer.",
+   "question": "What should the developer do to listen actively?",
+   "options": [
+    "Give full attention, then paraphrase before replying",
+    "Keep typing his answer so he can respond as soon as she finishes",
+    "Wait silently and change the topic",
+    "Interrupt with his solution"
+   ],
+   "answer": 0,
+   "explanation": "Active listening means full attention, no rehearsing your reply, and confirming what you heard."
+  },
+  {
+   "id": "cm-152",
+   "topic": "oral",
+   "scenario": "A nurse asks an AI engineer what it means that the triage model is \"85 percent confident\".",
+   "question": "Which explanation is best for her?",
+   "options": [
+    "In similar cases it was right about 85 times out of 100.",
+    "It depends on the cross-entropy loss.",
+    "It's a softmax probability from the output layer.",
+    "It means the model is guaranteed correct."
+   ],
+   "answer": 0,
+   "explanation": "The curious non-expert level uses everyday words without jargon. The softmax and loss answers are for technical peers, and guaranteed is false."
+  },
+  {
+   "id": "cm-153",
+   "topic": "oral",
+   "scenario": "At the end of a short briefing, a team lead asks: \"Any questions?\" Nobody answers, and later the team does the work wrongly.",
+   "question": "Which check would have worked better?",
+   "options": [
+    "Asking the same question again, louder, until somebody answers it",
+    "Ending the meeting sooner",
+    "Asking what each person sees as their next step",
+    "Sending the slides with no message"
+   ],
+   "answer": 2,
+   "explanation": "An open feedback check, such as asking for their understanding of the next step, shows whether the message landed."
+  },
+  {
+   "id": "cm-154",
+   "topic": "oral",
+   "scenario": "Courtney says she does not need to rehearse her pitch because the content is all in her head already.",
+   "question": "How does the course describe this attitude?",
+   "options": [
+    "The best way to stay natural",
+    "A common mistake",
+    "Only fine for group pitches",
+    "Recommended for experts"
+   ],
+   "answer": 1,
+   "explanation": "Skipping rehearsal because the content is all in your head is one of the common mistakes listed."
+  },
+  {
+   "id": "cm-155",
+   "topic": "oral",
+   "scenario": "Two engineers present the same model limits to a client. One reads confidently from a script. The other speaks calmly in her own words and admits a weakness without panic.",
+   "question": "Who is likely to earn more lasting trust?",
+   "options": [
+    "Both equally, since the content is the same",
+    "The engineer who speaks calmly and admits the weakness",
+    "Neither, since clients only read reports",
+    "The engineer who reads confidently from a script"
+   ],
+   "answer": 1,
+   "explanation": "Trust is built in real time. Calmly explaining limitations without over promising earns more credibility than sounding confident from a script."
+  },
+  {
+   "id": "cm-156",
+   "topic": "oral",
+   "scenario": "A panel member asks Dahlia a hard question about her model's failures. She rushes into a long, anxious answer.",
+   "question": "What would the course suggest instead?",
+   "options": [
+    "Refusing to answer",
+    "Answering even faster so the panel can see she is confident",
+    "Changing the subject",
+    "A brief, thoughtful pause, then a calm answer"
+   ],
+   "answer": 3,
+   "explanation": "A thoughtful pause before a hard question reads very differently from an anxious, rushed response."
+  },
+  {
+   "id": "cm-157",
+   "topic": "oral",
+   "scenario": "Leadership is deciding today whether to fund a new AI service desk. The report was sent last week, but the decision will be made in the meeting.",
+   "question": "Why does Omar's spoken delivery in the meeting matter so much?",
+   "options": [
+    "The meeting replaces the report",
+    "Reports are never read by leadership",
+    "Spoken words are recorded by law",
+    "Decisions often happen in the room"
+   ],
+   "answer": 3,
+   "explanation": "Leadership decisions often happen in the room, so how convincingly you speak can decide the outcome."
+  },
+  {
+   "id": "cm-158",
+   "topic": "oral",
+   "scenario": "During a Zoom presentation, Jason stands rigidly without moving his hands, while Ashley paces constantly across the room.",
+   "question": "What body language does the course recommend?",
+   "options": [
+    "Rigid and motionless throughout",
+    "Constant movement around the room to show energy and passion",
+    "Seated with arms crossed",
+    "Still enough to look composed, but not rigid"
+   ],
+   "answer": 3,
+   "explanation": "Stand still enough to look composed, but not so rigid that you look uncomfortable."
+  },
+  {
+   "id": "cm-159",
+   "topic": "oral",
+   "scenario": "A manager wants to know which engineer to send to an unpredictable meeting with a regulator.",
+   "question": "According to the course, who is most often trusted with high-stakes situations?",
+   "options": [
+    "The one who answers any question clearly, honestly, and calmly",
+    "The one who talks the longest",
+    "The one who built the most complex and technically impressive model on the team",
+    "The one who avoids questions"
+   ],
+   "answer": 0,
+   "explanation": "The engineers trusted with high-stakes work are often those who answer clearly, honestly, and calmly, not the most technically brilliant."
+  },
+  {
+   "id": "cm-160",
+   "topic": "oral",
+   "scenario": "Natalie's model was correct, but in the meeting she kept stopping, looking down, and saying \"I think, maybe\". The project was not approved.",
+   "question": "What does this show about oral communication?",
+   "options": [
+    "Hesitation always shows honesty",
+    "Approval depends only on the written report",
+    "Delivery shapes how your message is received",
+    "Only the data matters in meetings"
+   ],
+   "answer": 2,
+   "explanation": "In oral communication, tone, pacing, and body language carry meaning that text alone cannot."
+  }
+ ]
+}

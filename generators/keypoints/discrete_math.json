@@ -1,0 +1,699 @@
+{
+  "subjectId": "discrete_math",
+  "topics": [
+    {
+      "topicId": "relfun",
+      "points": [
+        {
+          "kind": "definition",
+          "term": "Relation",
+          "text": "A relation R from set A to set B is any subset of the Cartesian product A×B (R ⊆ A×B). It picks out which elements of A are connected to which elements of B.",
+          "code": "",
+          "source": "Relations and Functions - Real-World Examples"
+        },
+        {
+          "kind": "definition",
+          "term": "Cartesian product A×B",
+          "text": "A×B = {(a,b) | a∈A, b∈B}: every possible ordered pair with the first item from A and the second from B. A relation keeps only the pairs that meet its condition.",
+          "code": "",
+          "source": "Relations and Functions - Real-World Examples"
+        },
+        {
+          "kind": "definition",
+          "term": "Ordered pair",
+          "text": "(a,b) has a first and a second position, so (a,b) ≠ (b,a) in general. The order gives the direction: (S1, AI) means student S1 studies AI.",
+          "code": "",
+          "source": "Relations and Functions - Real-World Examples"
+        },
+        {
+          "kind": "definition",
+          "term": "Reflexive relation",
+          "text": "R on A is reflexive if every element is related to itself: (a,a) ∈ R for ALL a in A. On {1,2,3} it must contain (1,1), (2,2) and (3,3); extra pairs are allowed.",
+          "code": "",
+          "source": "Relations and Functions - Real-World Examples"
+        },
+        {
+          "kind": "definition",
+          "term": "Symmetric relation",
+          "text": "R is symmetric if (a,b) ∈ R always means (b,a) ∈ R: every link has its reverse. Friendship is symmetric; following someone on social media is not.",
+          "code": "",
+          "source": "Relations and Functions - Real-World Examples"
+        },
+        {
+          "kind": "definition",
+          "term": "Transitive relation",
+          "text": "R is transitive if (a,b) ∈ R and (b,c) ∈ R always means (a,c) ∈ R. Every two-step chain a→b→c must have the direct arrow a→c.",
+          "code": "",
+          "source": "Relations and Functions - Real-World Examples"
+        },
+        {
+          "kind": "definition",
+          "term": "Antisymmetric relation",
+          "text": "R is antisymmetric if (a,b) ∈ R and (b,a) ∈ R together force a = b. So two DIFFERENT elements never point both ways; ≤ on numbers is antisymmetric.",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "definition",
+          "term": "Equivalence relation",
+          "text": "A relation that is reflexive, symmetric AND transitive. It splits the set into separate groups called equivalence classes, e.g. 'has the same remainder when divided by 3'.",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "definition",
+          "term": "Partial order",
+          "text": "A relation that is reflexive, antisymmetric and transitive, such as ≤ on numbers or ⊆ on sets.",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "definition",
+          "term": "Function",
+          "text": "A function f: A→B is a special relation where each input in A has exactly one output in B. Two inputs may share an output; one input may never have two.",
+          "code": "",
+          "source": "Relations and Functions - Real-World Examples"
+        },
+        {
+          "kind": "definition",
+          "term": "Domain",
+          "text": "The set of all input values. For f: A→B the domain is A (e.g. f: Images→Classes has the images as its domain).",
+          "code": "",
+          "source": "Relations and Functions - Real-World Examples"
+        },
+        {
+          "kind": "definition",
+          "term": "Codomain",
+          "text": "The set of possible outputs the function is allowed to give. For f: A→B the codomain is B, e.g. every class a classifier is designed to output.",
+          "code": "",
+          "source": "Relations and Functions - Real-World Examples"
+        },
+        {
+          "kind": "definition",
+          "term": "Range",
+          "text": "The set of outputs the function actually produces. Range ⊆ codomain, and the range may be smaller than the codomain.",
+          "code": "",
+          "source": "Relations and Functions - Real-World Examples"
+        },
+        {
+          "kind": "definition",
+          "term": "One-to-one (injective)",
+          "text": "A function is one-to-one if different inputs always give different outputs: f(a) = f(b) only when a = b. No output is hit twice.",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "definition",
+          "term": "Onto (surjective)",
+          "text": "A function is onto if every element of the codomain is hit by some input, so range = codomain.",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "definition",
+          "term": "Bijection",
+          "text": "A function that is both one-to-one and onto: a perfect pairing between domain and codomain. For finite sets this needs |A| = |B|.",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "definition",
+          "term": "Inverse function",
+          "text": "f⁻¹ undoes f by reversing every pair (a,b) into (b,a). It exists only when f is a bijection. Example: f(x) = 2x + 3 gives f⁻¹(x) = (x − 3)/2.",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "definition",
+          "term": "Composition g∘f",
+          "text": "(g∘f)(x) = g(f(x)): apply f first, then g to the result. With f(x) = x + 1 and g(x) = 2x: (g∘f)(3) = g(4) = 8, but (f∘g)(3) = f(6) = 7.",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "key fact",
+          "term": "Three ways to show a relation",
+          "text": "A relation can be written as a list of ordered pairs, as a relation matrix of 1s and 0s, or as a graph where elements are nodes and pairs are arrows.",
+          "code": "",
+          "source": "Relations and Functions - Real-World Examples"
+        },
+        {
+          "kind": "key fact",
+          "term": "Relation matrix",
+          "text": "Row i, column j is 1 if (i,j) is in R, else 0. R = {(1,1),(1,2),(2,3),(3,3)} on {1,2,3} gives rows [1,1,0], [0,0,1], [0,0,1].",
+          "code": "",
+          "source": "Relations and Functions - Real-World Examples"
+        },
+        {
+          "kind": "key fact",
+          "term": "Spotting properties in a matrix",
+          "text": "Reflexive: every diagonal entry is 1 (a self-loop on every node). Symmetric: the matrix equals its transpose (S = Sᵀ), mirrored across the main diagonal.",
+          "code": "",
+          "source": "Relations and Functions - Real-World Examples"
+        },
+        {
+          "kind": "key fact",
+          "term": "Worked property checks",
+          "text": "On {1,2,3}: {(1,2),(2,1),(2,3),(3,2)} is symmetric; {(1,2),(2,3)} is not symmetric (no (2,1)) and not transitive (no (1,3)); {(1,2),(2,3),(1,3)} is transitive.",
+          "code": "",
+          "source": "Relations and Functions - Real-World Examples"
+        },
+        {
+          "kind": "key fact",
+          "term": "Transitivity lets AI infer facts",
+          "text": "From (BrainCancer isA Cancer) and (Cancer isA Disease), a knowledge graph infers (BrainCancer isA Disease). Prerequisite chains and ancestry work the same way.",
+          "code": "",
+          "source": "Relations and Functions - Real-World Examples"
+        },
+        {
+          "kind": "key fact",
+          "term": "Domain, codomain, range worked",
+          "text": "A = {1,2,3,4}, B = {2,4,6,8,10}, f(x) = 2x gives outputs 2, 4, 6, 8. Range = {2,4,6,8}; 10 is in the codomain but not in the range.",
+          "code": "",
+          "source": "Relations and Functions - Real-World Examples"
+        },
+        {
+          "kind": "key fact",
+          "term": "How to test 'is this a function'",
+          "text": "Check every input appears exactly once as a first element. {(1,A),(1,B),(2,C)} is NOT a function (1 has two outputs); {(1,A),(2,B),(3,B)} IS a function.",
+          "code": "",
+          "source": "Relations and Functions - Real-World Examples"
+        },
+        {
+          "kind": "key fact",
+          "term": "Function test on diagrams and graphs",
+          "text": "Arrow diagram: exactly one arrow must leave each input. Graph of y = f(x): any vertical line may cross it at most once (vertical line test).",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "formula",
+          "term": "Counting pairs, relations, functions",
+          "text": "|A×B| = |A|·|B|. With |A| = m and |B| = n there are 2^(m·n) relations and n^m functions from A to B. For m = 2, n = 3: 6 pairs, 64 relations, 9 functions.",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "compare",
+          "term": "Relation vs function",
+          "text": "Relation = connection; function = mapping. A relation may give one input several outputs or none; a function gives every input exactly one. Every function is a relation, but not every relation is a function.",
+          "code": "",
+          "source": "Relations and Functions - Real-World Examples"
+        },
+        {
+          "kind": "compare",
+          "term": "Codomain vs range",
+          "text": "Codomain = what the function is allowed to output; range = what it actually outputs. Codomain {Cat, Dog, Bird} with only cats and dogs predicted gives range {Cat, Dog}.",
+          "code": "",
+          "source": "Relations and Functions - Real-World Examples"
+        },
+        {
+          "kind": "compare",
+          "term": "Symmetric vs transitive",
+          "text": "Symmetric checks the REVERSE (aRb ⇒ bRa). Transitive checks the CHAIN (aRb and bRc ⇒ aRc).",
+          "code": "",
+          "source": "Relations and Functions - Real-World Examples"
+        },
+        {
+          "kind": "compare",
+          "term": "Symmetric vs antisymmetric",
+          "text": "They are not opposites. {(1,1),(2,2)} is both; {(1,2),(2,1),(1,3)} is neither.",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "compare",
+          "term": "One-to-one vs onto",
+          "text": "One-to-one: no output is used twice. Onto: no codomain element is left unused. Bijection: both at once.",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "watch out",
+          "term": "Repeated outputs are allowed",
+          "text": "f(1) = A and f(2) = A is still a function. It fails only when ONE input has two outputs, e.g. f(1) = A and f(1) = B; User1 linked to two movies is a relation, not a function.",
+          "code": "",
+          "source": "Relations and Functions - Real-World Examples"
+        },
+        {
+          "kind": "watch out",
+          "term": "Counterexamples and self-loops",
+          "text": "One missing (a,a) is enough to show a relation is not reflexive. Self-loops alone do not make a relation transitive; the rule must hold for every chain.",
+          "code": "",
+          "source": "Relations and Functions - Real-World Examples"
+        },
+        {
+          "kind": "watch out",
+          "term": "Inverse and composition traps",
+          "text": "f⁻¹(x) is not 1/f(x). In g∘f the RIGHT-hand function (f) is applied first, and g∘f is usually not equal to f∘g.",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        }
+      ]
+    },
+    {
+      "topicId": "permcomb",
+      "points": [
+        {
+          "kind": "definition",
+          "term": "Counting principles",
+          "text": "Rules for working out how many choices, arrangements or selections are possible without listing every outcome.",
+          "code": "",
+          "source": "Counting Principles (first part only)"
+        },
+        {
+          "kind": "definition",
+          "term": "Addition principle",
+          "text": "When there are separate alternatives and you choose only ONE, add the choices: total = n1 + n2 + n3 + .... The word OR is the clue.",
+          "code": "",
+          "source": "Counting Principles (first part only)"
+        },
+        {
+          "kind": "definition",
+          "term": "Multiplication principle",
+          "text": "If a task has stages done one after another, with m ways for the first and n ways for the second, the total is m × n. The word AND (one from each) is the clue.",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "definition",
+          "term": "Factorial n!",
+          "text": "n! = n × (n−1) × ... × 2 × 1, the number of ways to arrange n different items in a row. 5! = 120.",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "definition",
+          "term": "0! = 1",
+          "text": "Zero factorial is defined as 1 (there is exactly one way to arrange nothing). This keeps nPr and nCr working when r = n or r = 0.",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "definition",
+          "term": "Permutation",
+          "text": "An arrangement of items where ORDER matters: ABC and CBA count as different.",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "definition",
+          "term": "Combination",
+          "text": "A selection of items where order does NOT matter: {A,B,C} and {C,B,A} are the same group.",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "formula",
+          "term": "Permutations nPr",
+          "text": "nPr = n!/(n−r)!: arrangements of r items chosen from n different items. 5P3 = 5!/2! = 60.",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "formula",
+          "term": "Combinations nCr",
+          "text": "nCr = n!/(r!(n−r)!): selections of r items from n. 5C3 = 5!/(3!·2!) = 10.",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "formula",
+          "term": "Link between nPr and nCr",
+          "text": "nPr = r! × nCr, because each group of r can be ordered r! ways. 5P3 = 3! × 5C3 = 6 × 10 = 60.",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "formula",
+          "term": "Special values",
+          "text": "nC0 = nCn = 1, nC1 = n, nPn = n!. Example: 6C6 = 1, 6C1 = 6, 4P4 = 24.",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "formula",
+          "term": "Symmetry nCr = nC(n−r)",
+          "text": "Choosing r to take is the same as choosing n−r to leave. 10C8 = 10C2 = 45.",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "formula",
+          "term": "Repetition allowed",
+          "text": "When order matters and items can repeat, there are n^r outcomes. A 4-digit PIN using 0–9: 10^4 = 10,000; with no repeated digit: 10P4 = 5,040.",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "formula",
+          "term": "Arrangements with identical items",
+          "text": "n!/(a!·b!·...) where a, b, ... are counts of each repeated item. BANANA: 6!/(3!·2!) = 60; MISSISSIPPI: 11!/(4!·4!·2!) = 34,650.",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "formula",
+          "term": "Circular arrangements",
+          "text": "n different items around a circle: (n−1)!, because rotations of the same seating are counted once. 6 people at a round table: 5! = 120.",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "key fact",
+          "term": "Keyword cues",
+          "text": "OR = add (choose one alternative). AND = multiply (one from each stage). Arrange/order/rank/positions/passwords → permutation; choose/select/committee/team/handshakes → combination.",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "key fact",
+          "term": "Addition worked examples",
+          "text": "4 books or 3 pens, buy one: 4 + 3 = 7. 3 bus routes or 2 train routes: 5. Library with 10 maths books, 8 CS books, 6 magazines, choose one: 24.",
+          "code": "",
+          "source": "Counting Principles (first part only)"
+        },
+        {
+          "kind": "key fact",
+          "term": "Multiplication worked example",
+          "text": "2 kinds of rice and 3 kinds of curry, one of each: 2 × 3 = 6 meals (Rice1+Curry1 up to Rice2+Curry3).",
+          "code": "",
+          "source": "Counting Principles (first part only)"
+        },
+        {
+          "kind": "key fact",
+          "term": "Permutation worked examples",
+          "text": "Arrange the letters of MATHS: 5! = 120. President, vice-president and secretary from 10 people: 10P3 = 720 (the posts are different, so order matters).",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "key fact",
+          "term": "Combination worked examples",
+          "text": "Committee of 3 from 10 people: 10C3 = 120. Handshakes among 8 people (each pair once): 8C2 = 28. 5-card hands from 52 cards: 52C5 = 2,598,960.",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "key fact",
+          "term": "Combining both principles",
+          "text": "Pick 3 men from 6 AND 2 women from 5: 6C3 × 5C2 = 20 × 10 = 200. Number plates with 3 letters then 3 digits (repeats allowed): 26³ × 10³ = 17,576,000.",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "key fact",
+          "term": "'At least one' by subtraction",
+          "text": "Total minus the 'none' case. Committees of 3 from 6 men and 4 women with at least one woman: 10C3 − 6C3 = 120 − 20 = 100.",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "compare",
+          "term": "OR vs AND",
+          "text": "Book OR pen (choose one item): add, 4 + 3 = 7. Book AND pen (one of each): multiply, 4 × 3 = 12.",
+          "code": "",
+          "source": "Counting Principles (first part only)"
+        },
+        {
+          "kind": "compare",
+          "term": "Permutation vs combination",
+          "text": "Same items, different order: permutation counts them separately, combination counts once. From 5 people choosing 2: 5P2 = 20 ordered pairs but 5C2 = 10 pairs.",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "compare",
+          "term": "With vs without repetition",
+          "text": "With repetition the choices stay the same each stage (n × n × ...); without, they drop by one each stage (n × (n−1) × ...). 3 letters from 3 with repeats: 3³ = 27; without: 3! = 6.",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "watch out",
+          "term": "Addition needs mutually exclusive options",
+          "text": "Add directly only when the alternatives do not overlap and you choose one item. If you pick one from EACH group, multiply instead.",
+          "code": "",
+          "source": "Counting Principles (first part only)"
+        },
+        {
+          "kind": "watch out",
+          "term": "0! is 1, not 0",
+          "text": "Writing 0! = 0 makes nCn divide by zero. Always use 0! = 1.",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "watch out",
+          "term": "Sanity check nCr ≤ nPr",
+          "text": "For the same n and r, the combination count is never bigger than the permutation count. If it is, you used the wrong formula.",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "watch out",
+          "term": "Circular and identical-item traps",
+          "text": "Use (n−1)! only for items in a circle where rotations are the same, not for a straight row (n!). Divide by the factorial of each repeated letter, not just one of them.",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        }
+      ]
+    },
+    {
+      "topicId": "sets",
+      "points": [
+        {
+          "kind": "definition",
+          "term": "Set",
+          "text": "A set is a well-defined collection of distinct objects, written inside curly brackets { }, e.g. F = {Apple, Mango, Banana}.",
+          "code": "",
+          "source": "Set Theory Notes"
+        },
+        {
+          "kind": "definition",
+          "term": "Element (member)",
+          "text": "The objects inside a set are its elements or members. 10 ∈ A means 10 belongs to A; 60 ∉ A means 60 does not belong to A.",
+          "code": "",
+          "source": "Set Theory Notes"
+        },
+        {
+          "kind": "definition",
+          "term": "Roster form",
+          "text": "List every element inside curly brackets, separated by commas, e.g. B = {2,4,6,8}. Best for small finite sets; do not repeat elements.",
+          "code": "",
+          "source": "Set Theory Notes"
+        },
+        {
+          "kind": "definition",
+          "term": "Set-builder form",
+          "text": "Describe the set by a rule: A = {x | condition}, where | is read 'such that'. {x ∈ N | x < 6} = {1,2,3,4,5}.",
+          "code": "",
+          "source": "Set Theory Notes"
+        },
+        {
+          "kind": "definition",
+          "term": "Descriptive form",
+          "text": "Describe the set in words, e.g. 'the set of even numbers less than 10'.",
+          "code": "",
+          "source": "Set Theory Notes"
+        },
+        {
+          "kind": "definition",
+          "term": "Empty set",
+          "text": "A set with no elements, written ∅ or {}, cardinality 0. Example: months having 32 days, or natural numbers between 2 and 3.",
+          "code": "",
+          "source": "Set Theory Notes"
+        },
+        {
+          "kind": "definition",
+          "term": "Singleton, finite, infinite",
+          "text": "Singleton: exactly one element, e.g. {5}. Finite: a limited number of elements. Infinite: unlimited, e.g. N = {1,2,3,...}, where the dots show it continues.",
+          "code": "",
+          "source": "Set Theory Notes"
+        },
+        {
+          "kind": "definition",
+          "term": "Equal sets",
+          "text": "Two sets are equal if they contain exactly the same elements; order does not matter, so {1,2,3} = {3,2,1}.",
+          "code": "",
+          "source": "Set Theory Notes"
+        },
+        {
+          "kind": "definition",
+          "term": "Universal set U",
+          "text": "The set of all elements being considered in a particular problem, e.g. U = {1,...,10} or all students in a class.",
+          "code": "",
+          "source": "Set Theory Notes"
+        },
+        {
+          "kind": "definition",
+          "term": "Cardinality",
+          "text": "The number of distinct elements in a set, written |A| or n(A). |{10,20,30,40}| = 4 and |{1,2,2,3}| = 3.",
+          "code": "",
+          "source": "Set Theory Notes"
+        },
+        {
+          "kind": "definition",
+          "term": "Subset and proper subset",
+          "text": "A ⊆ B means every element of A is also in B. A ⊂ B (proper subset) means A ⊆ B and A ≠ B. ∅ and A itself are always subsets of A.",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "definition",
+          "term": "Power set",
+          "text": "P(A) is the set of all subsets of A. If |A| = n then |P(A)| = 2^n; for A = {a,b,c}, P(A) has 2³ = 8 subsets including ∅ and A.",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "definition",
+          "term": "Union A ∪ B",
+          "text": "All elements in A, in B, or in both (think OR). {1,2,3,4} ∪ {3,4,5,6} = {1,2,3,4,5,6}; common elements are written once.",
+          "code": "",
+          "source": "Set Theory Notes"
+        },
+        {
+          "kind": "definition",
+          "term": "Intersection A ∩ B",
+          "text": "Only the elements common to both sets (think AND). {1,2,3,4} ∩ {3,4,5,6} = {3,4}. No common elements gives ∅.",
+          "code": "",
+          "source": "Set Theory Notes"
+        },
+        {
+          "kind": "definition",
+          "term": "Difference A − B",
+          "text": "Elements in A but not in B (think A BUT NOT B). A = {1,2,3,4,5}, B = {4,5,6,7}: A − B = {1,2,3}, B − A = {6,7}.",
+          "code": "",
+          "source": "Set Theory Notes"
+        },
+        {
+          "kind": "definition",
+          "term": "Complement A′ (Aᶜ)",
+          "text": "All elements of the universal set U that are not in A: A′ = U − A (think NOT A). U = {1,...,10}, A = {2,4,6,8,10}: A′ = {1,3,5,7,9}.",
+          "code": "",
+          "source": "Set Theory Notes"
+        },
+        {
+          "kind": "definition",
+          "term": "Venn diagram",
+          "text": "A picture of sets as circles inside a rectangle U. Union shades both circles, intersection only the overlap, A − B the part of A outside B, complement everything outside A.",
+          "code": "",
+          "source": "Set Theory Notes"
+        },
+        {
+          "kind": "formula",
+          "term": "Union counting formula",
+          "text": "|A ∪ B| = |A| + |B| − |A ∩ B|; subtract the overlap because it was counted twice. Neither = total − |A ∪ B|.",
+          "code": "",
+          "source": "Set Theory Notes"
+        },
+        {
+          "kind": "key fact",
+          "term": "Venn worked example",
+          "text": "50 students, 30 like Python, 25 like Java, 10 like both: Python only 20, Java only 15, at least one 30 + 25 − 10 = 45, neither 50 − 45 = 5.",
+          "code": "",
+          "source": "Set Theory Notes"
+        },
+        {
+          "kind": "key fact",
+          "term": "Complement properties",
+          "text": "A ∪ A′ = U, A ∩ A′ = ∅, U′ = ∅ and ∅′ = U.",
+          "code": "",
+          "source": "Set Theory Notes"
+        },
+        {
+          "kind": "key fact",
+          "term": "Set laws",
+          "text": "Commutative: A ∪ B = B ∪ A, A ∩ B = B ∩ A. Identity: A ∪ ∅ = A, A ∩ U = A. Domination: A ∪ U = U, A ∩ ∅ = ∅. Absorption: A ∪ (A ∩ B) = A.",
+          "code": "",
+          "source": "Set Theory Notes"
+        },
+        {
+          "kind": "key fact",
+          "term": "Associative and distributive laws",
+          "text": "(A ∪ B) ∪ C = A ∪ (B ∪ C). A ∪ (B ∩ C) = (A ∪ B) ∩ (A ∪ C) and A ∩ (B ∪ C) = (A ∩ B) ∪ (A ∩ C).",
+          "code": "",
+          "source": "Set Theory Notes"
+        },
+        {
+          "kind": "key fact",
+          "term": "De Morgan's laws",
+          "text": "(A ∪ B)′ = A′ ∩ B′ (NOT (A OR B) = NOT A AND NOT B). (A ∩ B)′ = A′ ∪ B′ (NOT (A AND B) = NOT A OR NOT B).",
+          "code": "",
+          "source": "Set Theory Notes"
+        },
+        {
+          "kind": "key fact",
+          "term": "Symmetric difference",
+          "text": "A Δ B holds elements in exactly one of the sets: {1,2,3} Δ {3,4,5} = {1,2,4,5}. It is commutative, and A Δ ∅ = A.",
+          "code": "",
+          "source": "Set Theory Notes"
+        },
+        {
+          "kind": "code",
+          "term": "Python set operations",
+          "text": "Union is A | B, intersection A & B, difference A - B. Prints [1, 2, 3, 4, 5, 6], then [3, 4], then [1, 2].",
+          "code": "A = {1, 2, 3, 4}\nB = {3, 4, 5, 6}\nprint(sorted(A | B))\nprint(sorted(A & B))\nprint(sorted(A - B))",
+          "source": "Set Theory Notes"
+        },
+        {
+          "kind": "code",
+          "term": "Python complement and cardinality",
+          "text": "Python has no complement operator, so use U - A. len() gives the cardinality and duplicates are dropped. Prints [1, 3, 5, 7, 9], then 5.",
+          "code": "U = set(range(1, 11))\nA = {2, 4, 6, 8, 10}\nprint(sorted(U - A))\nprint(len({1, 2, 2, 3, 3, 4, 4, 5}))",
+          "source": "Set Theory Notes"
+        },
+        {
+          "kind": "code",
+          "term": "Set comprehension = set-builder",
+          "text": "{x for x in range(1, 11) if x % 2 == 0} builds {x | x is even, 1 ≤ x ≤ 10}; range(1, 11) stops before 11. Prints [2, 4, 6, 8, 10].",
+          "code": "evens = {x for x in range(1, 11) if x % 2 == 0}\nprint(sorted(evens))",
+          "source": "Set Theory Notes"
+        },
+        {
+          "kind": "code",
+          "term": "Empty set and membership in Python",
+          "text": "{} makes an empty dictionary; use set() for an empty set. x in A tests x ∈ A. Prints <class 'dict'>, then 0, then True.",
+          "code": "print(type({}))\nprint(len(set()))\nprint(4 in {2, 4, 6, 8, 10})",
+          "source": "Set Theory Notes"
+        },
+        {
+          "kind": "compare",
+          "term": "∅ vs {0}",
+          "text": "∅ has no elements (|∅| = 0); {0} has one element, the number 0 (|{0}| = 1). They are different sets.",
+          "code": "",
+          "source": "Set Theory Notes"
+        },
+        {
+          "kind": "compare",
+          "term": "∈ vs ⊆",
+          "text": "∈ links an element to a set (2 ∈ {1,2,3}); ⊆ links a set to a set ({2} ⊆ {1,2,3}). Writing 2 ⊆ {1,2,3} is wrong.",
+          "code": "",
+          "source": "General knowledge (not in captured notes)"
+        },
+        {
+          "kind": "compare",
+          "term": "Union vs intersection",
+          "text": "Union (OR) keeps everything from either set; intersection (AND) keeps only what is in both. Someone who knows only Python is in Python ∪ Java but not in Python ∩ Java.",
+          "code": "",
+          "source": "Set Theory Notes"
+        },
+        {
+          "kind": "watch out",
+          "term": "Difference is not symmetric",
+          "text": "A ∪ B = B ∪ A and A ∩ B = B ∩ A, but A − B ≠ B − A in general: {1,2,3} − {3,4,5} = {1,2} while {3,4,5} − {1,2,3} = {4,5}.",
+          "code": "",
+          "source": "Set Theory Notes"
+        },
+        {
+          "kind": "watch out",
+          "term": "Common set mistakes",
+          "text": "Duplicates count once and order does not matter. A complement needs the universal set U. 'Neither' = total − at least one, not total − both.",
+          "code": "",
+          "source": "Set Theory Notes"
+        }
+      ]
+    }
+  ]
+}

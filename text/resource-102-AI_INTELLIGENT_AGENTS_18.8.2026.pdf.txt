@@ -1,0 +1,2290 @@
+UNIT: INTELLIGENT AGENTS & ENVIRONMENTS
+
+Learning Objectives
+
+By the end of this lecture, students will be able to:
+
+   1.   Explain the concept of an agent and an intelligent agent.
+   2.   Describe how an intelligent agent interacts with its environment.
+   3.   Explain percepts, percept sequences, sensors, actuators and actions.
+   4.   Identify the major characteristics of intelligent agents.
+   5.   Differentiate between:
+            o Simple Reflex Agents
+            o Model-Based Reflex Agents
+            o Goal-Based Agents
+            o Utility-Based Agents
+            o Learning Agents
+   6.   Identify different types of AI environments.
+   7.   Apply the PEAS framework to real-world intelligent agents.
+   8.   Analyze real-world systems and identify their agent type and environment.
+   9.   Design a simple intelligent agent for a real-world problem.
+
+
+
+1. INTRODUCTION TO INTELLIGENT AGENTS
+
+Artificial Intelligence is not only about building machines that can perform calculations or
+classify data. A major objective of AI is to create systems that can
+observe their surroundings, understand what is happening,
+make appropriate decisions and perform actions.
+Such systems are commonly described as agents.
+An agent continuously interacts with the world around it. It receives information from its
+environment through sensors, processes that information, decides what should be done, and
+then performs an action through actuators.
+
+A simple way of remembering the concept is:
+
+PERCEIVE → THINK → ACT
+
+For an advanced agent:
+
+PERCEIVE → UNDERSTAND → REASON → DECIDE → ACT → LEARN
+Real-Time Example: A Human Crossing a Road
+
+Consider a person standing beside a busy road.
+
+The person first observes the environment.
+
+   •    Is the traffic signal red or green?
+   •    Are vehicles approaching?
+   •    How far away are the vehicles?
+   •    Is there a pedestrian crossing?
+   •    Is it safe to cross?
+
+The brain processes this information and decides whether to cross.
+
+The person then walks across the road.
+
+Here:
+
+Environment: Road and traffic
+
+Sensors: Eyes and ears
+
+Decision-making: Brain
+
+Actuators: Legs, hands and body
+
+Action: Walking across the road
+
+This is a natural example of an intelligent agent.
+
+
+
+        CLASSROOM ACTIVITY 1: "Am I an Agent?"
+
+Time:5 minutes
+Mode: Individual → Pair Discussion
+
+Ask students to decide whether each of the following can be considered an agent.
+
+   1. Human being
+   2. Calculator
+   3. Robot vacuum cleaner
+   4. Traffic-light controller
+   5. Smartphone voice assistant
+   6. Electric bulb
+   7. Self-driving car
+   8. Chess-playing program
+   9. Washing machine
+   10. Spam filter
+No.   System                Agent?         Why?
+1     Human being           ✅ Yes          Perceives          the
+                                           environment through
+                                           senses and takes
+                                           actions.
+2     Calculator            ❌ Usually No   It           performs
+                                           calculations based on
+                                           explicit user input
+                                           but       does     not
+                                           independently
+                                           perceive and act on
+                                           an environment.
+3     Robot           vacuum ✅ Yes         Uses sensors to
+      cleaner                              detect surroundings
+                                           and decides how to
+                                           move/clean.
+4     Traffic-light         ✅ Yes          Receives
+      controller                           traffic/timing
+                                           information       and
+                                           changes signal states
+                                           accordingly.
+5     Smartphone       voice ✅ Yes         Receives voice input
+      assistant                            and responds by
+                                           performing actions.
+6     Electric bulb         ❌ No           It simply produces
+                                           light when supplied
+                                           with electricity; it
+                                           does not perceive or
+                                           make decisions.
+7     Self-driving car      ✅ Yes          Perceives       roads,
+                                           vehicles          and
+                                           obstacles and takes
+                                           driving actions.
+8     Chess-playing         ✅ Yes          Observes the game
+      program                              state and selects
+                                           moves as actions.
+9     Washing machine          Depends     A basic timer-based
+                                           machine is usually
+                                           not considered an
+                                           intelligent agent; a
+                                           smart         washing
+                                           machine that senses
+                                           load/water
+                                           conditions        and
+                                           adapts its operation
+                                           can be considered an
+                                           agent.
+10    Spam filter           ✅ Yes          Examines incoming
+                                           emails and decides
+                                           whether they are
+                                           spam or legitimate.
+What common feature do the systems that you classified as agents have?
+
+Expected idea:
+
+They receive information from their surroundings and perform actions based on that
+information.
+
+The common feature of an agent is:
+
+An agent perceives information from its environment through sensors/input, processes
+that information, and performs actions through actuators/output to achieve a goal.
+
+Easy formula to put on the board
+
+Environment → Perception/Input → Agent → Decision → Action → Environment
+
+For example:
+
+Self-driving car:
+Camera/Sensors      → Detect road/obstacles → Decide → Brake/Steer/Accelerate
+
+    Important teaching point
+
+“Not every automated machine is an intelligent agent.”
+
+A calculator, bulb, or simple timer-based washing machine responds to direct input but does
+not independently perceive, decide, and act toward a goal.
+
+
+
+2. WHAT IS AN AGENT?
+
+An agent is an entity that can perceive its environment through sensors and act upon that
+environment through actuators.
+
+This definition contains two fundamental terms:
+
+Sensors
+
+Sensors allow the agent to observe or perceive the environment.
+
+Actuators
+
+Actuators allow the agent to perform actions in the environment.
+
+Therefore:
+Agent = Sensors + Decision Process + Actuators
+
+For example, consider a robotic vacuum cleaner.
+
+The robot may use:
+
+   •   Cameras
+   •   Infrared sensors
+   •   Distance sensors
+   •   Dirt sensors
+
+to understand its surroundings.
+
+It may then use:
+
+   •   Wheels
+   •   Brushes
+   •   Motors
+
+to interact with the environment.
+6
+
+Real-Time Example: Robot Vacuum Cleaner
+Imagine that the robot is moving through a living room.
+
+It detects an obstacle.
+
+The sensor sends information:
+
+Obstacle detected ahead.
+
+The control system processes the information.
+
+The robot decides:
+
+Change direction.
+
+The wheels then move the robot around the obstacle.
+
+This is an example of the perception-action cycle.
+
+
+
+
+                                    QUIZ
+3. AGENT AND ENVIRONMENT
+
+The environment is everything external to the agent that the agent can perceive or interact
+with.
+
+For a robot vacuum:
+
+Environment = Floor + Walls + Furniture + Dirt + People + Objects
+
+For a self-driving car:
+
+Environment = Road + Vehicles + Pedestrians + Traffic Signals + Weather + Buildings
+
+For a chess-playing AI:
+
+Environment = Chessboard + Pieces + Opponent + Game State
+
+The environment provides information to the agent, while the agent produces actions that may
+change the environment.
+
+                                  The Interaction Cycle
+    Environment
+
+         ↓
+
+       Sensors
+
+         ↓
+
+     Perception
+
+         ↓
+
+Agent Decision-Making
+
+         ↓
+
+       Action
+
+         ↓
+
+      Actuators
+
+         ↓
+
+Environment Changes
+
+         ↓
+
+   New Perception
+4. REAL-WORLD EXAMPLE: SELF-DRIVING CAR
+
+A self-driving car provides one of the best examples for understanding intelligent agents.
+
+Imagine that the car is travelling through a city.
+
+The car receives information from:
+
+    •   Cameras
+    •   Radar
+    •   LiDAR
+    •   GPS
+    •   Ultrasonic sensors
+
+The AI system processes information such as:
+
+"Traffic signal is red."
+
+"Pedestrian detected."
+
+"Vehicle is approaching from the right."
+
+"Road ahead is congested."
+
+The agent then makes decisions.
+
+For example:
+
+Red signal → Stop
+Pedestrian crossing → Reduce speed/stop
+
+Obstacle ahead → Change path if appropriate
+
+The car's actuators then control:
+
+   •   Steering
+   •   Braking
+   •   Acceleration
+
+The important point is that the car does not simply execute one fixed action. It continuously
+observes and responds to a changing environment.
+
+
+
+    THINK ABOUT IT
+
+Imagine you are sitting inside a self-driving car.
+
+Suddenly:
+
+   •   A pedestrian appears.
+   •   A vehicle changes lanes.
+   •   The traffic light changes from green to yellow.
+   •   Rain begins.
+
+Question:
+
+Can the car make one decision at the beginning of the journey and continue using it
+throughout the trip?
+
+Answer: No.
+
+The environment changes continuously.
+
+Therefore, the car must continuously:
+
+Perceive → Analyze → Decide → Act
+
+This is one of the fundamental characteristics of intelligent agents.
+
+
+
+5. PERCEPT
+
+A percept is the information received by an agent from the environment at a particular point
+in time.
+
+A percept can be generated by one sensor or multiple sensors.
+Example: Self-Driving Car
+
+At a particular moment, the car may receive:
+
+   •   Red traffic signal
+   •   Vehicle ahead
+   •   Speed = 45 km/h
+   •   Pedestrian near road
+   •   Rain detected
+
+These observations collectively form the percept available to the agent at that moment.
+
+Example: Smart Home
+
+A smart-home system may receive:
+
+Room temperature = 31°C
+
+Human presence detected
+
+Window open
+
+Electricity consumption high
+
+These are percepts.
+
+Example: Medical AI
+
+A clinical AI system may receive:
+
+   •   Patient age
+   •   Blood pressure
+   •   Blood glucose
+   •   ECG information
+   •   Symptoms
+   •   Medical images
+
+These become perceptual inputs for the AI system.
+
+
+
+       ACTIVITY 2: "What Does the Agent See?"
+
+Time: 5 minutes
+
+Divide the class into small groups.
+
+Give each group one agent:
+
+   •   Autonomous car
+   •   Smart refrigerator
+   •   Agricultural drone
+   •   Hospital monitoring system
+   •   Security robot
+
+A percept is the information an agent receives from its environment through sensors or
+inputs.
+
+         Agent                                   Five Possible Percepts
+                         1. Traffic light status 2. Nearby vehicles 3. Pedestrians 4.
+    Autonomous Car
+                         Road/lane markings 5. Obstacles
+   Smart                 1. Internal temperature 2. Door open/closed status 3. Food/item
+Refrigerator             quantity 4. Expiry dates 5. Power consumption
+                         1. Crop health 2. Soil/moisture condition 3. Weather conditions 4.
+    Agricultural Drone
+                         Pests/disease symptoms 5. Field boundaries
+  Hospital               1. Heart rate 2. Blood pressure 3. Oxygen saturation 4. Body
+Monitoring System        temperature 5. Patient movement
+                         1. Human presence 2. Unauthorized movement 3. Doors/windows
+    Security Robot
+                         status 4. Smoke/fire 5. Unusual sounds
+
+⭐ Key concept for students
+
+    PERCEPT = What the agent receives from the environment
+For example:
+
+                                    Autonomous Car
+
+Camera + Radar + LiDAR → Percepts → Agent → Decision → Action
+Example:
+    Camera detects a pedestrian →      Agent processes the information →         Car applies
+brakes.
+
+   Quick classroom question
+
+“What sensor could provide this percept?”
+
+For example:
+
+   •   Pedestrian → Camera/LiDAR
+   •   Heart rate → ECG/heart-rate sensor
+   •   Soil moisture → Moisture sensor
+   •   Temperature → Temperature sensor
+   •   Smoke → Smoke sensor
+This helps students understand the important relationship:
+
+Environment → Sensors → Percepts → Agent → Action.
+
+Discussion
+
+Are all percepts equally important?
+
+This introduces the idea that intelligent agents must determine which information is relevant
+for decision-making.
+
+
+
+6. PERCEPT SEQUENCE
+
+An intelligent agent may need more than the current percept.
+
+A percept sequence represents the history of percepts received by an agent.
+
+Consider an autonomous robot searching a building.
+
+At different moments it observes:
+
+10:00: Corridor detected
+
+10:02: Room 101 detected
+
+10:04: Person detected
+
+10:06: Staircase detected
+
+10:08: Room 102 detected
+
+The complete sequence provides historical information.
+
+This history can help the agent determine:
+
+   •   Where it has already been
+   •   What it has already observed
+   •   What actions have already been performed
+   •   What may happen next
+
+This becomes particularly important for model-based agents.
+
+
+
+7. SENSORS
+
+Sensors provide information about the environment.
+     Human beings have biological sensors, while artificial agents use technological sensors.
+
+     Examples of Artificial Sensors
+
+           •   Camera
+           •   Microphone
+           •   GPS
+           •   Radar
+           •   LiDAR
+           •   Temperature sensor
+           •   Humidity sensor
+           •   Pressure sensor
+           •   Motion sensor
+           •   Proximity sensor
+           •   Accelerometer
+           •   Gyroscope
+           •   Heart-rate sensor
+           •   Fingerprint sensor
+
+
+     Sensor                              Purpose                       Example in an Intelligent Agent
+
+                     Captures images and video from the             Self-driving car detects vehicles,
+   Camera
+                     environment                                    pedestrians and traffic signs
+
+                                                                    Voice assistant recognizes a user's
+   Microphone        Detects and records sound/voice
+                                                                    command
+                     Determines geographical location and           Drone determines its position in a
+  GPS
+                     movement                                       field
+                     Detects objects, distance and relative speed
+   Radar                                                            Car detects nearby vehicles
+                     using radio waves
+                     Measures distance and creates a 3D
+                                                                    Autonomous car maps roads and
+   LiDAR             representation of surroundings using laser
+                                                                    obstacles
+                     pulses
+  Temperature                                                       Smart refrigerator monitors internal
+                     Measures temperature
+Sensor                                                              temperature
+                                                                    Agricultural system monitors
+  Humidity Sensor Measures moisture/humidity in the air
+                                                                    environmental conditions
+   Pressure                                                         Weather station measures
+                     Measures pressure
+Sensor                                                              atmospheric pressure
+                                                                    Security robot detects a person
+  Motion Sensor      Detects movement or changes in movement
+                                                                    entering an area
+
+   Proximity         Detects whether an object is nearby without
+                                                                    Robot detects an obstacle in front of it
+Sensor               necessarily measuring detailed distance
+
+                     Measures linear acceleration and changes in    Smartphone detects whether it is
+   Accelerometer
+                     movement                                       being tilted or moved
+     Sensor                         Purpose                         Example in an Intelligent Agent
+
+                                                                  Drone maintains its orientation while
+   Gyroscope     Measures rotation and angular movement
+                                                                  flying
+   Heart-Rate                                                     Hospital monitoring system tracks a
+                 Measures heart rate/pulse
+Sensor                                                            patient's heart rate
+                                                                  Smartphone unlocks when the
+   Fingerprint   Captures and analyzes fingerprint patterns for
+                                                                  authorized user's fingerprint is
+Sensor           identification/authentication
+                                                                  detected
+Real-Time Example: Agricultural Drone
+
+An agricultural drone can capture images of crops.
+
+The camera provides visual information.
+
+AI can analyze the images and identify:
+
+   •   Yellowing leaves
+   •   Pest damage
+   •   Water stress
+   •   Disease symptoms
+
+The sensor therefore acts as the eyes of the intelligent agent.
+
+
+
+
+       ACTIVITY 3: "Build the Sensor System"
+
+Imagine that your university wants to develop a Smart Classroom Agent.
+
+What sensors would you install?
+
+Students may suggest:
+   •   Camera → Detect occupancy
+   •   Temperature sensor → Measure temperature
+   •   Microphone → Detect sound
+   •   Light sensor → Measure brightness
+   •   CO₂ sensor → Monitor air quality
+   •   Motion sensor → Detect movement
+
+
+
+
+Challenge
+
+Ask:
+
+Which sensor would help the system save electricity?
+
+Possible answer:
+Occupancy/motion sensor.
+
+If no students are present, the system could turn off unnecessary lights or air conditioning.
+
+
+
+8. ACTUATORS
+
+Sensors allow agents to perceive.
+
+Actuators allow agents to act.
+
+An actuator converts the agent's decision into a physical or digital action.
+
+Physical Actuators
+
+   •   Motors
+   •   Wheels
+   •   Robotic arms
+   •   Brakes
+   •   Steering mechanisms
+   •   Valves
+   •   Pumps
+   •   Grippers
+
+Digital Actuators
+
+A software agent can perform actions such as:
+
+   •   Send a notification
+   •   Block an account
+   •   Generate a report
+   •   Recommend a product
+   •   Send an email
+   •   Trigger an alert
+9. CHARACTERISTICS OF INTELLIGENT AGENTS
+
+An intelligent agent generally exhibits several important characteristics.
+
+9.1 Autonomy
+
+Autonomy refers to the ability of an agent to operate without continuous human intervention.
+
+Consider a robot vacuum.
+
+A human may initially configure:
+
+"Clean the house at 10 AM."
+After that, the robot can:
+
+      •   Start cleaning
+      •   Detect obstacles
+      •   Change direction
+      •   Monitor battery
+      •   Return to charging station
+
+without requiring a person to control every movement.
+
+More examples
+
+Autonomous drone: Maintains its flight path.
+
+Smart irrigation: Activates watering automatically.
+
+Chatbot: Responds without a human operator composing every response.
+
+Cybersecurity agent: Detects suspicious behavior and can initiate defensive actions.
+
+
+
+      REAL-WORLD EXAMPLE: Smart Irrigation
+
+A smart irrigation agent can monitor soil moisture.
+
+If:
+
+Soil moisture is low
+
+the agent may activate irrigation.
+
+If:
+
+Soil moisture is sufficient
+
+it can keep irrigation OFF.
+
+The farmer does not need to manually operate the pump every time.
+
+This illustrates autonomy.
+
+
+
+9.2 Reactivity
+
+An intelligent agent should respond appropriately to changes in the environment.
+
+Consider a fire detection system.
+Initially:
+
+No smoke detected.
+
+Suddenly:
+
+Smoke detected.
+
+The system immediately reacts:
+
+Activate alarm.
+
+Real-world examples
+
+Self-driving car: Pedestrian → Brake.
+
+Robot: Obstacle → Change direction.
+
+Smart AC: Temperature rises → Increase cooling.
+
+Banking system: Suspicious transaction → Generate alert.
+
+Security system: Intruder detected → Notify security personnel.
+
+
+
+        ACTIVITY 4: "React or Not?"
+
+Tell students the following situations.
+
+Situation 1
+
+A smart light turns ON when movement is detected.
+
+Reactive? YES
+
+Situation 2
+
+A maintenance system predicts that a motor may fail next week and schedules inspection today.
+
+Reactive or proactive?
+
+Answer: Proactive.
+
+Situation 3
+
+A navigation system changes the route after detecting an accident.
+
+Answer: Reactive.
+Situation 4
+
+A navigation system changes the route because it predicts traffic congestion 30 minutes later.
+
+Answer: Proactive.
+
+This helps students distinguish reactivity from proactiveness.
+
+
+
+9.3 Proactiveness
+
+A reactive system responds to what has already happened.
+
+A proactive system attempts to anticipate future situations and take action toward a desired
+objective.
+
+Example: Predictive Maintenance
+
+A conventional maintenance system may wait for:
+
+Machine failure
+
+A proactive AI system continuously monitors:
+
+   •   Vibration
+   •   Temperature
+   •   Pressure
+   •   Motor current
+
+and predicts:
+
+Possible failure in the near future.
+
+It can then recommend maintenance before the actual failure occurs.
+9.4 Goal-Oriented Behavior
+
+Intelligent agents generally work toward goals.
+
+A goal specifies the desired outcome.
+Examples
+
+Navigation agent
+
+Goal → Reach destination.
+
+Chess agent
+
+Goal → Win the game.
+
+Robot vacuum
+
+Goal → Clean the floor.
+
+Delivery drone
+
+Goal → Deliver package.
+
+Medical diagnostic system
+
+Goal → Provide an accurate diagnostic assessment.
+
+The same environment may lead to completely different actions depending on the goal.
+
+
+
+9.5 Learning
+
+Learning allows an agent to improve its behavior based on experience.
+
+Consider an online recommendation system.
+
+At first, it may not know much about the user.
+
+Over time it observes:
+
+   •   Searches
+   •   Clicks
+   •   Purchases
+   •   Ratings
+   •   Viewing duration
+
+It can then improve future recommendations.
+
+Real-world examples
+
+   •   E-commerce recommendations
+   •   Streaming recommendations
+   •   Spam filtering
+   •   Fraud detection
+   •     Speech recognition
+   •     Game AI
+   •     Medical prediction
+   •     Predictive maintenance
+
+
+
+         ACTIVITY 5: "How Could the Agent Learn?"
+
+Suppose a food-delivery application recommends restaurants.
+             How can it learn what a user likes?
+
+
+Expected ideas:
+
+   •     Previous orders
+   •     Cuisine preference : = What type of food you like to eat.
+   •     Ratings
+   •     Order frequency
+   •     Location
+   •     Time of order
+   •     Food categories
+
+Follow-up question:
+
+What happens if the user suddenly starts ordering vegetarian food instead of their
+previous preference?
+
+Students should recognize that a good learning agent needs to adapt to changing preferences.
+
+
+
+9.6 Adaptability
+
+An intelligent agent should be able to adjust its behavior when circumstances change.
+
+Example: Navigation
+
+Yesterday:
+
+Route A = fastest.
+
+Today:
+
+Accident on Route A.
+
+The intelligent navigation agent should reconsider its decision.
+It may choose:
+
+Route B.
+
+This illustrates adaptation to environmental change.
+
+
+
+10. TYPES OF INTELLIGENT AGENTS
+
+Now we move from what intelligent agents are to how different intelligent agents make
+decisions.
+
+The five major types are:
+
+   1.   Simple Reflex Agent
+   2.   Model-Based Reflex Agent
+   3.   Goal-Based Agent
+   4.   Utility-Based Agent
+   5.   Learning Agent
+
+A very useful memory sequence is:
+
+REACT → REMEMBER → ACHIEVE → OPTIMIZE → LEARN
+
+
+
+11. SIMPLE REFLEX AGENT
+
+A simple reflex agent selects an action based primarily on the current percept.
+
+It follows condition-action rules:
+
+IF condition → THEN action
+
+The agent does not perform complex reasoning about long-term consequences.
+Example 1: Automatic Door
+
+IF person detected
+
+→ Open door.
+
+IF person not detected
+
+→ Close door.
+
+
+
+Example 2: Automatic Street Light
+
+IF light intensity is low
+
+→ Turn ON.
+
+IF light intensity is high
+
+→ Turn OFF.
+
+
+
+Example 3: Thermostat
+
+IF temperature < threshold
+
+→ Turn heating ON.
+
+IF temperature > threshold
+
+→ Turn heating OFF.
+Example 4: Motion-Based Security Light
+
+IF movement detected
+
+→ Turn light ON.
+
+
+
+Example 5: Basic Robot
+
+IF obstacle detected
+
+→ Turn.
+
+
+
+Important Limitation
+
+A simple reflex agent mainly considers the current situation.
+
+Suppose a robot sees an obstacle.
+
+It turns left.
+
+Later, it encounters the same obstacle again.
+
+If it has no memory, it may repeat the same action.
+
+Therefore:
+
+Simple reflex agents are suitable for simple environments but are limited in complex or
+partially observable environments.
+
+
+
+        ACTIVITY 6: "Find the Rule"
+
+Give students these situations and ask them to formulate an IF–THEN rule.
+
+    A. Smart fan detects high temperature.
+
+Answer:
+
+IF temperature > threshold
+THEN turn fan ON.
+
+    B. Security camera detects unauthorized movement.
+
+Answer:
+IF unauthorized movement detected
+THEN trigger alert.
+
+C.Smart bin is full.
+
+Answer:
+
+IF waste level > threshold
+THEN send collection notification.
+
+D.Soil is dry.
+
+Answer:
+
+IF soil moisture < threshold
+THEN activate irrigation.
+
+
+
+12. MODEL-BASED REFLEX AGENT
+
+A model-based reflex agent is more sophisticated because it maintains an internal state.
+
+The agent does not depend only on what it sees at the current moment.
+
+It considers:
+
+Current percept + previous information + internal state
+6
+
+Real-Time Example: Robot Vacuum
+
+Imagine that a robot vacuum has cleaned:
+
+    •   Room A
+    •   Room B
+    •   Corridor C
+
+It stores this information.
+
+When it reaches Room A again, it knows:
+
+"This area has already been cleaned."
+
+Therefore, it can prioritize another location.
+
+This is different from a simple reflex agent.
+
+
+
+Real-Time Example: Autonomous Vehicle
+Imagine a vehicle travelling behind a large truck.
+
+A pedestrian is visible for a moment.
+
+The truck then blocks the camera's view.
+
+A model-based agent can maintain an internal representation:
+
+"The pedestrian was recently detected and may still be present."
+
+Therefore, it can continue to behave cautiously.
+
+
+
+Real-Time Example: Robot Mapping
+
+A robot exploring a building may maintain:
+
+Corridor A → explored
+Room 1 → explored
+Room 2 → unexplored
+Staircase → detected
+
+This internal state helps it make better decisions.
+
+
+
+       ACTIVITY 7: "What Does the Robot Remember?"
+
+Imagine a campus security robot.
+
+At 8:00 AM it visits:
+
+Gate → Block A → Library → Parking Area
+
+At 9:00 AM it reaches the Library again.
+
+What information should the robot remember?
+
+Possible answers:
+
+   •   Locations already visited
+   •   Time of previous visit
+   •   Detected people
+   •   Detected obstacles
+   •   Security alerts
+   •   Unusual events
+
+Follow-up
+Why can't a simple reflex agent do this effectively?
+
+Because it does not maintain the required internal state.
+
+
+
+13. GOAL-BASED AGENT
+
+A goal-based agent considers the desired future state before selecting an action.
+
+The key question is:
+
+"What action will help me achieve my goal?"
+
+This means that the agent may need to consider several possible actions.
+6
+
+Example: GPS Navigation
+
+Goal:
+
+Reach the destination.
+
+The navigation agent may consider several routes.
+
+It determines which sequence of actions can eventually lead to the desired destination.
+
+
+
+Example: Chess AI
+
+Goal:
+
+Win the game.
+
+The chess agent cannot simply react to the current move.
+
+It considers possible future moves.
+
+It asks:
+
+"If I make this move, what could the opponent do?"
+
+This makes goal-based reasoning more sophisticated than simple reflex behavior.
+
+
+
+Example: Delivery Robot
+Goal:
+
+Deliver package to Room 305.
+
+The robot may need to:
+
+    1.   Identify its current position.
+    2.   Identify Room 305.
+    3.   Find a suitable path.
+    4.   Avoid obstacles.
+    5.   Reach the destination.
+
+
+
+         ACTIVITY 8: "Reach the Goal"
+
+Draw a simple grid on the board.
+
+S   .     .    X    .
+.   X     .    X    .
+.   .     .    .    .
+X   X     .    X    .
+.   .     .    .    G
+
+Where:
+
+S = Start
+
+G = Goal
+
+X = Obstacle
+
+"You are the robot. Which path will you choose to reach G?"
+
+Then ask:
+
+Is the robot simply reacting, or is it planning toward a goal?
+
+Expected answer:
+
+It is using goal-directed behavior.
+
+This activity naturally introduces search and path planning, which students will encounter
+later in AI.
+
+SOLUTION
+
+Here is the same grid with one correct path clearly marked.
+    Reach the Goal – Solution
+
+Legend:
+   S = Start
+   X = Obstacle
+⭐ G = Goal
+   Path chosen by the robot
+
+┌───┬───┬───┬───┬───┐
+│ S │ ➡ ➡│ X │      │
+├───┼───┼───┼───┼───┤
+│   │ X │ ⬇│ X │
+├───┼───┼───┼───┼───┤
+│   │   │ ⬇│➡│ ➡│
+├───┼───┼───┼───┼───┤
+│ X │ X │   │ X │ ⬇
+├───┼───┼───┼───┼───┤
+│   │   │   │   │ G │
+└───┴───┴───┴───┴───┘
+
+Robot's path
+
+S→→↓↓→→↓↓→G
+
+Or step-by-step:
+
+Start
+
+Actually, the robot first moves:
+
+   1.    Right
+   2.    Right
+   3.    Down
+   4.    Down
+   5.    Right
+   6.    Right
+   7.    Down
+   8.    Down
+   9.    Right
+   10. ⭐ Goal
+
+What should students understand?
+
+The robot cannot simply move randomly because there are obstacles.
+
+It must:
+Look at the environment → Consider possible paths → Avoid obstacles → Choose a
+path → Reach the goal
+
+Therefore:
+
+The robot is planning toward a goal, not simply reacting to the current situation.
+
+AI concept
+
+Goal → Search → Path Planning → Action
+
+This is a very good activity for introducing search algorithms such as BFS and A* later in
+the course.
+
+
+
+14. UTILITY-BASED AGENT
+
+A goal-based agent can determine whether an objective can be achieved.
+
+But what happens when there are several possible ways to achieve the same goal?
+
+This is where a utility-based agent becomes important.
+
+A utility-based agent evaluates the desirability of different outcomes and attempts to select the
+action that provides the best overall outcome.
+
+Example: Travelling to College
+
+Suppose there are three routes.
+
+Route A
+
+   •   Fast
+   •   Expensive toll
+   •   Heavy traffic
+
+Route B
+
+   •   Moderate time
+   •   Low cost
+   •   Safe
+
+Route C
+
+   •   Very slow
+   •   Very cheap
+
+All routes may reach the college.
+A utility-based agent evaluates multiple factors before selecting the preferred route.
+Possible Utility Factors
+
+   •   Time
+   •   Cost
+   •   Safety
+   •   Energy
+   •   Comfort
+   •   Reliability
+   •   Environmental impact
+        ACTIVITY 9: "Which Route Would You Choose?"
+
+
+
+
+Route         Time           Cost      Safety
+A             20 min         ₹200      Medium
+B             30 min         ₹80       High
+C             45 min         ₹30       High
+
+Ask:
+
+Which route should an intelligent navigation agent select?
+
+There is no single answer until the priority is specified.
+
+Ask another question:
+
+"What if the passenger is late for an examination?"
+
+The preferred route may change.
+
+Now ask:
+
+"What if the passenger is travelling with a small child?"
+
+Again, the preference may change.
+
+Teaching Point
+
+Utility depends on the relative desirability of different outcomes.
+
+This is why utility-based agents are useful in complex decision-making.
+
+
+
+15. LEARNING AGENT
+
+A learning agent is capable of improving its behavior through experience.
+
+This is particularly important in modern AI because many real-world environments are too
+complex to describe completely using manually written rules.
+
+A learning agent can receive feedback, identify patterns and modify its future behavior.
+A classical learning-agent architecture contains four important components:
+
+1. Performance Element
+
+Chooses actions.
+
+2. Critic
+
+Evaluates the performance.
+
+3. Learning Element
+
+Uses feedback to improve future behavior.
+
+4. Problem Generator
+
+Encourages exploration of new possibilities.
+
+
+
+16. REAL-TIME EXAMPLE: RECOMMENDATION SYSTEM
+
+Imagine a student uses an online learning platform.
+
+Initially, the system does not know much about the student.
+
+It recommends different courses.
+
+The student:
+
+   •   Opens AI courses.
+   •   Ignores unrelated courses.
+   •   Watches machine-learning videos completely.
+   •   Searches for deep learning topics.
+
+The system observes this behavior.
+
+Over time it learns:
+
+"This learner is interested in AI and machine learning."
+
+It can then provide more relevant recommendations.
+
+This is a practical example of learning from user interaction.
+
+
+
+17. REAL-TIME EXAMPLE: SPAM DETECTION
+
+Suppose an email system receives thousands of emails.
+
+The system attempts to classify messages as:
+
+Spam or Not Spam
+
+A user may mark an incorrectly classified email as spam.
+
+That feedback can contribute to improving the model.
+
+The agent therefore becomes better at recognizing patterns associated with unwanted messages.
+
+
+
+       ACTIVITY 10: "Teach the Agent"
+
+You are designing an AI agent that recommends books. What information would you give
+it so that it can learn your preferences?
+
+Students may suggest:
+
+   •   Books previously purchased
+   •   Books read
+   •   Ratings
+   •   Genre
+   •   Author
+   •   Reading time
+   •   Search history
+   •   Books skipped
+
+If your interests change next year, should the agent continue using only your old
+preferences?
+
+Expected answer:
+No. It should adapt to new behavior.
+
+This reinforces learning + adaptability.
+
+
+
+18. COMPARING THE FIVE AGENTS THROUGH ONE REAL-WORLD SCENARIO
+
+    Scenario: Intelligent Taxi
+
+Let us imagine an intelligent taxi travelling through a city.
+
+Simple Reflex Agent
+
+Red light → Stop.
+
+It reacts to the current condition.
+
+Model-Based Agent
+
+"I remember that a vehicle was approaching from behind."
+
+It uses internal information.
+
+Goal-Based Agent
+
+"My goal is to take the passenger to the airport."
+
+It plans toward a destination.
+
+Utility-Based Agent
+
+"I need to reach the airport safely, quickly and economically."
+
+It evaluates alternatives.
+
+Learning Agent
+
+"From previous trips, I learned that this road is usually congested at 6 PM."
+
+It improves its future decisions.
+
+
+
+    CLASSROOM DISCUSSION
+
+Which of these five agents would be most suitable for a modern autonomous taxi? Why?
+  A sophisticated autonomous taxi would generally need capabilities
+  associated with model-based, goal-based, utility-based and learning
+     approaches, rather than relying solely on simple reflex rules.
+
+
+19. INTELLIGENT AGENTS IN DIFFERENT DOMAINS
+
+The concept of agents is not limited to robots.
+
+    Healthcare
+
+An intelligent clinical system may:
+
+   •   Receive patient information.
+   •   Analyze medical data.
+   •   Identify possible risks.
+   •   Generate recommendations.
+   •   Learn from historical cases.
+
+Example: Clinical decision-support system.
+
+
+
+    Banking
+
+A banking AI agent can monitor transactions.
+
+It may identify:
+
+Unusual transaction amount + unusual location + unusual device
+
+and generate a fraud alert.
+
+
+
+    Agriculture
+
+A smart agricultural agent may monitor:
+
+   •   Soil moisture
+   •   Temperature
+   •   Humidity
+   •   Crop images
+
+and determine whether irrigation or intervention is required.
+    Education
+
+An intelligent tutoring system can:
+
+   •   Monitor student performance.
+   •   Identify weak topics.
+   •   Recommend learning material.
+   •   Adjust question difficulty.
+
+
+
+    E-Commerce
+
+A recommendation agent can analyze:
+
+   •   Search history
+   •   Purchases
+   •   Product views
+   •   Ratings
+
+and recommend relevant products.
+
+
+
+   Cybersecurity
+
+A cybersecurity agent can monitor:
+
+   •   Network traffic
+   •   Login patterns
+   •   Access attempts
+   •   Device behavior
+
+and identify suspicious activities.
+
+
+
+20. TYPES OF ENVIRONMENTS
+
+The behavior of an intelligent agent depends on the environment in which it operates.
+
+AI environments can be classified according to several properties.
+
+
+
+20.1 Fully Observable Environment
+
+An environment is fully observable when the agent can access all relevant information required
+for decision-making.
+Example: Chess
+
+The entire chessboard is visible.
+
+The player can see:
+
+   •    Position of pieces
+   •    Available pieces
+   •    Opponent's pieces
+   •    Current board state
+
+
+
+20.2 Partially Observable Environment
+
+The agent cannot access complete information.
+
+Example: Autonomous Driving
+
+The vehicle cannot see:
+
+   •    Around a corner
+   •    Behind a large truck
+   •    Inside another vehicle
+
+Therefore, it must make decisions under incomplete information.
+
+Other examples
+
+   •    Medical diagnosis
+   •    Weather forecasting
+   •    Financial markets
+   •    Search-and-rescue
+   •    Security surveillance
+
+
+
+        ACTIVITY 11: "Fully or Partially Observable?"
+
+Ask students to classify:
+
+   1.   Chess
+   2.   Driving in Chennai traffic
+   3.   Sudoku
+   4.   Medical diagnosis
+   5.   Poker
+   6.   Robot vacuuming a house
+
+Then ask:
+Why is driving partially observable?
+
+Students should recognize that important information may be hidden or unavailable.
+
+Solution: “Fully or Partially Observable?”
+Students should decide whether the agent can see/access all the information needed to
+make a decision.
+
+    Situation         Answer                                    Why?
+
+                     Fully
+1. Chess                          The entire board and all pieces are visible to both players.
+                  Observable
+
+2. Driving in                     The driver cannot know everything—for example, what is
+                     Partially
+Chennai traffic                   happening around a corner, what another driver will suddenly
+                  Observable
+                                  do, or whether traffic is blocked farther ahead.
+
+                     Fully        The complete puzzle grid is visible. The challenge is solving it,
+3. Sudoku
+                  Observable      not discovering hidden information.
+
+                                  The doctor cannot directly observe everything about a patient's
+4. Medical           Partially
+                                  internal condition and must use symptoms, tests, and medical
+diagnosis         Observable
+                                  history.
+
+                     Partially    A player can see their own cards but cannot see the other
+5. Poker
+                  Observable      players' cards.
+
+6. Robot
+                     Partially    The robot's sensors cannot detect everything—for example,
+vacuuming a
+                  Observable      objects behind furniture or areas outside its sensing range.
+house
+
+
+⭐ Key Question: Why is driving partially observable?
+
+Imagine you are driving in Chennai traffic.
+
+You can see:
+
+Your car → nearby vehicles → traffic signals → pedestrians
+
+But you cannot see everything:
+
+❓ Is there a vehicle approaching from behind a large bus?
+❓ Is there a traffic jam around the next corner?
+❓ Will the vehicle ahead suddenly change lanes?
+❓ Is a pedestrian about to cross from behind another vehicle?
+Therefore:
+
+Driving is partially observable because the driver/AI cannot access the complete state of
+the environment at every moment.
+
+Simple rule for students
+
+Can the agent see all relevant information?
+
+    Yes → Fully Observable
+
+    No → Partially Observable
+
+Final classification
+
+Chess → Fully Observable
+Driving → Partially Observable
+Sudoku → Fully Observable
+Medical Diagnosis → Partially Observable
+Poker → Partially Observable
+Robot Vacuum → Partially Observable
+
+AI concept introduced:
+    Observability is a property of the environment that describes how much
+information an agent can perceive about the current state.
+
+
+
+21. DETERMINISTIC AND STOCHASTIC ENVIRONMENTS
+
+Deterministic
+
+An action produces a predictable result.
+
+Example
+
+A mathematical calculation.
+
+5 + 5 → 10
+
+
+
+Stochastic
+
+The outcome involves uncertainty.
+
+Example
+
+A self-driving car changes lanes.
+Other vehicles may:
+
+   •   Speed up
+   •   Slow down
+   •   Stop
+   •   Change lanes
+
+The exact outcome cannot always be predicted.
+
+
+
+22. STATIC AND DYNAMIC ENVIRONMENTS
+
+Static Environment
+
+Does not change while the agent is deciding.
+
+Example: Crossword puzzle.
+
+Dynamic Environment
+
+Changes while the agent is making decisions.
+
+Example: Traffic.
+23. EPISODIC AND SEQUENTIAL ENVIRONMENTS
+
+Episodic
+Each decision is largely independent.
+
+Example: Image classification.
+
+An image can be classified without necessarily depending on previous images.
+
+Sequential
+
+Current decisions affect future situations.
+
+Example: Chess.
+
+One move influences future possibilities.
+
+Real-world examples
+
+Episodic:
+
+   •   Image classification
+   •   Object detection
+   •   Individual quality inspection
+
+Sequential:
+
+   •   Driving
+   •   Chess
+   •   Robot navigation
+   •   Financial planning
+   •   Game playing
+
+
+
+24. DISCRETE AND CONTINUOUS ENVIRONMENTS
+
+Discrete
+
+States/actions are countable.
+
+Example: Chess.
+
+Continuous
+
+Variables can take many possible values.
+
+Example: Autonomous driving.
+
+Vehicle speed might be:
+
+40.0 km/h → 40.1 → 40.2 → 40.3 ...
+Similarly:
+
+   •   Steering angle
+   •   Distance
+   •   Acceleration
+
+can vary continuously.
+
+
+
+25. PEAS FRAMEWORK
+
+A practical way to describe an intelligent agent is the PEAS framework.
+
+P — Performance Measure
+
+How do we determine whether the agent is successful?
+
+E — Environment
+
+Where does the agent operate?
+
+A — Actuators
+
+How does it act?
+
+S — Sensors
+
+How does it perceive?
+26. PEAS EXAMPLE: SELF-DRIVING CAR
+
+Performance Measure
+
+   •   Safety
+   •   Low travel time
+   •   Passenger comfort
+   •   Fuel/energy efficiency
+   •   Traffic-rule compliance
+
+Environment
+
+   •   Roads
+   •   Vehicles
+   •   Pedestrians
+   •   Traffic signals
+   •   Weather
+   •   Buildings
+
+Actuators
+
+   •   Steering
+   •   Brake
+   •   Accelerator
+   •   Horn
+Sensors
+
+   •   Camera
+   •   GPS
+   •   Radar
+   •   LiDAR
+   •   Ultrasonic sensors
+
+
+
+       ACTIVITY 12: "Design the PEAS"
+
+Give each group one application:
+
+Group 1: Smart hospital assistant
+
+Group 2: Agricultural robot
+
+Group 3: Online learning agent
+
+Group 4: Banking fraud detection agent
+
+Group 5: Smart traffic controller
+
+Each group has 7 minutes to prepare:
+
+P – What does success mean?
+E – Where does it operate?
+A – How does it act?
+S – How does it perceive?
+
+Then each group gets 2 minutes to present.
+
+
+
+
+SOLUTION: “Design the PEAS”
+PEAS = Performance Measure + Environment + Actuators + Sensors
+
+Students can compare their answers with the following possible solutions.
+
+                P – Performance
+    Group                            E – Environment         A – Actuators             S – Sensors
+                    Measure
+
+               Accurate assistance,                     Display                    Patient monitors,
+    1. Smart                         Hospital, wards,
+               patient safety, quick                    recommendations,           medical records,
+Hospital                             ICU, patient
+               response, correct                        send alerts, call staff,   cameras,
+Assistant                            rooms
+               alerts                                   update records             microphones,
+                 P – Performance
+    Group                            E – Environment        A – Actuators          S – Sensors
+                     Measure
+
+                                                                               temperature
+                                                                               sensors
+
+               Healthy crops,
+                                                                               Cameras, GPS, soil-
+               efficient harvesting,                   Move, water crops,
+    2.                               Farms, crop                               moisture sensors,
+               low resource use,                       spray
+Agricultural                         fields,                                   temperature
+               accurate                                fertilizer/pesticide,
+Robot                                greenhouses                               sensors, humidity
+               weed/disease                            remove weeds
+                                                                               sensors
+               detection
+
+              Improved student                                                 Quiz results,
+                                                       Recommend content,
+    3. Online learning, accurate                                               student responses,
+                                    Online             give feedback, ask
+Learning      feedback,                                                        activity logs, time
+                                    classroom/LMS      questions, send
+Agent         engagement,                                                      spent, interaction
+                                                       reminders
+              completion                                                       data
+
+    4.                                                                         Transaction
+               Detect fraud         Banking systems, Block/flag
+Banking                                                                        history, location,
+               accurately while     online           transactions, send
+Fraud                                                                          device information,
+               minimizing false     transactions,    alerts, request
+Detection                                                                      spending patterns,
+               alarms               ATMs             verification
+Agent                                                                          login data
+
+               Reduce congestion,
+   5. Smart    minimize waiting   Roads,              Change traffic lights,   Cameras, traffic
+Traffic        time, improve      intersections, city control signals, send    sensors, GPS data,
+Controller     traffic flow and   traffic             traffic information      vehicle detectors
+               safety
+
+
+Example: Agricultural Robot
+
+Students could present it as:
+
+P – Success:
+    Detect crop problems accurately and maintain healthy crops.
+
+E – Environment:
+    Agricultural fields and greenhouses.
+
+A – Actions:
+    Move, water plants, spray treatment, remove weeds.
+
+S – Perception:
+    Cameras + soil sensors + temperature/humidity sensors + GPS.
+27. CAPSTONE CLASSROOM ACTIVITY
+
+    "DESIGN YOUR OWN INTELLIGENT AGENT"
+
+This can be the final activity of the lecture.
+
+Step 1: Choose a problem
+
+Students select one:
+
+    •   Smart classroom
+    •   Smart hospital
+    •   Smart agriculture
+    •   Smart city
+    •   Autonomous vehicle
+    •   Campus security
+    •   Smart library
+    •   Banking fraud detection
+    •   Waste-management system
+    •   Personal learning assistant
+
+Step 2: Define the agent
+
+What is your intelligent agent?
+
+Step 3: Identify the environment
+
+Where will it operate?
+
+Step 4: Identify sensors
+
+What information does it need?
+
+Step 5: Identify actions
+
+What can it do?
+
+Step 6: Define the goal
+
+What does it want to achieve?
+
+Step 7: Define utility
+
+How can it determine which solution is better?
+
+Step 8: Define learning
+
+What can it learn from experience?
+Example Student Solution: Smart Classroom Agent
+
+Agent: AI-based classroom management system
+
+Environment: Classroom
+
+Sensors:
+
+   •    Camera
+   •    Temperature sensor
+   •    Light sensor
+   •    CO₂ sensor
+   •    Occupancy sensor
+
+Goal:
+
+Maintain a comfortable and energy-efficient classroom.
+
+Actions:
+
+   •    Control lights
+   •    Adjust AC
+   •    Notify maintenance
+   •    Monitor occupancy
+
+Utility:
+
+   •    Student comfort
+   •    Energy efficiency
+   •    Air quality
+
+Learning:
+
+   •    Learn class schedules
+   •    Learn typical occupancy patterns
+   •    Predict energy requirements
+
+
+
+28. QUICK-FIRE ROUND
+
+Use these in the last 10 minutes.
+
+Question 1
+
+A door opens when a person is detected.
+
+Answer: Simple Reflex Agent.
+Question 2
+
+A robot remembers previously visited rooms.
+
+Answer: Model-Based Agent.
+
+Question 3
+
+A delivery robot tries to reach Room 205.
+
+Answer: Goal-Based Agent.
+
+Question 4
+
+A taxi chooses between routes based on time, cost and safety.
+
+Answer: Utility-Based Agent.
+
+Question 5
+
+A recommendation system improves based on user behavior.
+
+Answer: Learning Agent.
+
+Question 6
+
+Camera, GPS and LiDAR belong to which component?
+
+Answer: Sensors.
+
+Question 7
+
+Steering and braking belong to which component?
+
+Answer: Actuators.
+
+Question 8
+
+Traffic is an example of what type of environment?
+
+Answer: Dynamic.
+
+Question 9
+
+Chess is generally an example of what type of environment with respect to observability?
+
+Answer: Fully observable.
+
+Question 10
+Driving is generally what type of environment with respect to observability?
+
+Answer: Partially observable.
+
+
+
+29. EXIT TICKET
+
+Q1.What is the difference between a sensor and an actuator?
+
+Q2.Give one real-world example of a goal-based agent.
+
+Q3.Complete the sequence:
+
+Simple Reflex → Model-Based → ______ → ______ → Learning
+
+Expected:
+
+Goal-Based → Utility-Based
+
+
+
+30. CONCEPT MAP
+
+The entire lecture can finally be summarized as:
+
+                  INTELLIGENT AGENTS
+                          │
+          ┌──────────────┴──────────────┐
+          │                              │
+       AGENT                         ENVIRONMENT
+          │                              │
+    ┌─────┴─────┐               ┌────────┼────────┐
+    │           │               │        │        │
+ Sensors     Actuators      Observable Static    Dynamic
+    │           │               │
+    │           │           Deterministic /
+    │           │           Stochastic
+    │
+    ▼
+ PERCEPTION
+    │
+    ▼
+ DECISION
+    │
+    ▼
+ ACTION
+    │
+    ▼
+ EXPERIENCE
+    │
+    ▼
+ LEARNING
+
+
+31. THE FIVE AGENTS — ONE FINAL STORY
+
+Tell students this story at the end:
+
+"Imagine five robots entering the same college building."
+
+    Robot 1 — Simple Reflex
+
+It sees an obstacle.
+
+"Obstacle → Turn."
+
+    Robot 2 — Model-Based
+
+It says:
+
+"I remember that corridor. I have already visited it."
+
+    Robot 3 — Goal-Based
+
+It says:
+
+"My goal is to reach the library."
+
+    Robot 4 — Utility-Based
+
+It says:
+
+"I can reach the library through three routes. I will choose the safest and fastest route with
+minimum energy."
+
+    Robot 5 — Learning Agent
+
+It says:
+
+"I have travelled through this building many times. I have learned which routes are usually
+crowded and which paths are faster."
+
+Then ask the class:
+
+Which robot is simply reacting?
+
+Which robot remembers?
+Which robot has a goal?
+
+Which robot compares alternatives?
+
+Which robot learns from experience?
+
+Finally write on the board:
+
+REACT → REMEMBER → ACHIEVE → OPTIMIZE → LEARN
+
+That becomes the central takeaway of the entire lecture.
+
+
+
+An intelligent agent is not simply a machine that performs an action. It is a system
+that perceives its environment, makes decisions, acts toward objectives, and, in
+advanced cases, learns from experience. The intelligence of an agent is therefore
+reflected not only in what it can do, but also in how effectively it can decide what to
+do in a changing environment.
+
+32. TAKE-HOME CHALLENGE
+
+Ask students to choose one AI application they use in everyday life and prepare a one-page
+analysis containing:
+
+1. Name of the application
+
+2. What is the agent?
+
+3. What is its environment?
+
+4. What are its sensors/input sources?
+
+5. What actions does it perform?
+
+6. What is its goal?
+
+7. Does it maintain memory?
+
+8. Does it learn?
+
+9. Which type of intelligent agent best describes it?
+
+10. What limitations might the agent have?
+
+Suggested applications
+
+   •   Google Maps-type navigation
+   •   Voice assistant
+   •   Recommendation system
+   •   Smartwatch
+   •   Food-delivery application
+   •   Online banking fraud detection
+   •   Smart home
+   •   AI chatbot
+   •   Fitness application
+   •   Autonomous vehicle
+
+This makes the students apply the concepts to systems they actually use, rather than
+memorizing definitions.
+

@@ -1,0 +1,99 @@
+Assessment Schedule - December 2026
+
+                        AI features
+                    Summarise
+                    Explain
+AMBER NATIONAL AI LAB | EXAMINATION NOTICE
+December 2026 Examination Timetable
+Monday, December 7 – Thursday, December 10, 2026
+Scenario-Based MCQ Assessments • Moodle LMS • Safe Exam Browser
+Dear Students,
+Please be advised that the upcoming examinations will be conducted from Monday, December 7 to Thursday, December 10, 2026.
+Each course will consist of one scenario-based Multiple-Choice Question (MCQ) assessment administered electronically through the Moodle Learning Management System (LMS), using the Safe Exam Browser (SEB) protocol.
+Assessment Overview
+Examination Period
+December 7–10, 2026
+Number of Courses
+5
+Assessment Format
+Scenario-Based MCQ
+Assessment Instruments
+One assessment per course
+Delivery Platform
+Moodle LMS
+Security Protocol
+Safe Exam Browser (SEB)
+Examination Mode
+Individual Assessment
+Daily Examination Sessions
+Session
+Time
+Duration
+Morning Session
+9:00 AM – 12:00 PM
+3 Hours
+Lunch Break
+12:00 PM – 1:30 PM
+1 Hour 30 Minutes
+Afternoon Session
+1:30 PM – 3:30 PM
+2 Hours
+Examination Timetable
+Date
+Morning Session9:00 AM – 12:00 PM
+Afternoon Session1:30 PM – 3:30 PM
+MondayDecember 7, 2026
+Communications for EngineersScenario-Based MCQ
+AI Ethics & Responsible AIScenario-Based MCQ
+TuesdayDecember 8, 2026
+Python ProgrammingScenario-Based MCQ
+Independent Revision & Preparation
+WednesdayDecember 9, 2026
+Introduction to AI & AI ApplicationsScenario-Based MCQ
+Independent Revision & Preparation
+ThursdayDecember 10, 2026
+Discrete MathematicsScenario-Based MCQ
+Reserved Contingency Session
+All examination times are Jamaica local time. The contingency session will only be used if required and authorized by the examination administration team.
+Understanding the Assessment Format
+The examinations are designed to assess your ability to understand, interpret and apply the knowledge and skills acquired throughout your course of study.
+Students should be prepared to:
+Read and interpret real-world scenarios.
+Apply relevant theoretical concepts.
+Analyse problems and identify appropriate solutions.
+Interpret Python code and predict program output where applicable.
+Apply mathematical reasoning and problem-solving techniques.
+Evaluate ethical considerations and responsible AI practices.
+Select the most appropriate answer from the options provided.
+Safe Exam Browser (SEB) Requirements
+All assessments will be administered through the Moodle LMS using Safe Exam Browser (SEB).
+Students are responsible for ensuring that they are adequately prepared to access the examination platform.
+Ensure Safe Exam Browser is installed and configured as instructed.
+Verify that your Moodle login credentials are working.
+Complete any required SEB readiness or compatibility checks.
+Ensure your computer is adequately charged or connected to a power source.
+Follow the instructions provided by the examination invigilators.
+Do not attempt to bypass examination security restrictions.
+Report technical difficulties immediately to the invigilator.
+Examination Conduct & Academic Integrity
+All examinations must be completed individually.
+Students must not communicate with other candidates during an assessment.
+Unauthorized websites, applications, notes and reference materials are prohibited.
+The use of generative AI tools during examinations is prohibited unless expressly authorized.
+Students must comply with all examination and invigilation instructions.
+Review your responses before submitting your assessment.
+Examination Day Preparation
+Be ready at least 30 minutes before your scheduled examination.
+Ensure that all required technical checks are completed before the session begins.
+Read all assessment instructions carefully.
+Manage your examination time effectively.
+Remain focused and work independently.
+Confirm that your assessment has been successfully submitted.
+Prepare. Practise. Perform.
+Approach your examinations with confidence, discipline and a commitment to excellence.
+Wishing all students every success in their December 2026 examinations!
+AMBER NATIONAL AI LAB
+Academic Excellence • Innovation • Continuous Learning
+DECEMBER 2026 EXAMINATIONS
+Last modified: Tuesday, 1 December 2026, 7:47 AM
+            Close drawer

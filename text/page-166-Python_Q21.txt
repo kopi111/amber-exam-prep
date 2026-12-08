@@ -1,0 +1,8 @@
+Python Q21
+A. Define an algorithm and outline its essential characteristics. Construct an algorithm for finding the largest of three numbers.
+OR
+B. Recall the major flowchart symbols and formulate a flowchart for calculating the area of a rectangle.
+Clearly label your chosen alternative.
+If you choose A, type your algorithm and explanation in the answer box.
+If you choose B, type your explanation of the flowchart symbols in the answer box and upload your completed flowchart using the attachment area. Submit a readable PDF, PNG, or JPG containing a digitally drawn flowchart or a clear photograph of a hand-drawn flowchart. Ensure all symbols, labels, and arrows are visible.Last modified: Friday, 2 October 2026, 1:58 PM
+            Close drawer

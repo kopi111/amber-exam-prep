@@ -1,0 +1,2494 @@
+            UNIT 1: INTRODUCTION TO ARTIFICIAL INTELLIGENCE
+
+          Topic: Major Subfields of AI, Current Trends and Future Directions
+
+
+
+1. Introduction to the Major Subfields of Artificial Intelligence
+
+Artificial Intelligence is a broad and multidisciplinary area of computer science that focuses on
+developing computer systems capable of performing tasks that normally require some form of
+human intelligence.
+
+  Human beings can observe their surroundings, understand spoken
+   and written language, learn from previous experiences, identify
+ objects, solve problems, make decisions, plan activities, communicate
+    with others, and adapt their behaviour according to changing
+                            circumstances.
+
+ Artificial Intelligence attempts to reproduce, simulate, or support some of
+              these capabilities through computational methods.
+
+It is important for students to understand that Artificial Intelligence is not one single
+technology. When people hear the term AI, they may immediately think about robots,
+ChatGPT, self-driving cars, or voice assistants. However, these are only examples of systems
+that use one or more AI technologies. Underneath these applications are several specialized
+areas known as AI subfields.
+
+For example, when a smartphone recognizes a person's face, the system is using computer
+vision and machine learning techniques. When a chatbot understands a student's question,
+Natural Language Processing is involved. When a banking system identifies an unusual
+transaction, machine learning and anomaly detection may be used.
+
+ When a robot learns how to navigate through an environment, robotics
+ may be combined with computer vision, machine learning, planning, and
+                       reinforcement learning.
+
+                    ACTIVITY 1 — "Where Did You Use AI Today?"
+
+Purpose
+
+Before introducing technical terminology, make students realize that AI is already part of
+their everyday lives.
+
+I want you to think about your own day. From the moment you woke up until now,
+where do you think you interacted with AI?"
+
+"What did you use today?"
+   •   YouTube
+   •   WhatsApp
+   •   Google Maps
+   •   Instagram
+   •   TikTok
+   •   Netflix
+   •   Google Search
+   •   Voice assistants
+   •   Online shopping
+   •   Face unlock
+   •   Email
+   •   Chatbots
+
+"Which of these do you think uses AI?"
+
+Now connect their answers to the subfields.
+
+        Student Example              AI Technology
+Face unlock                     Computer Vision
+YouTube recommendations         Machine Learning
+Google Maps                     ML + Optimization
+Voice assistant                 Speech AI + NLP
+Chatbot                         NLP + Generative AI
+Instagram filters               Computer Vision
+Online shopping recommendations Recommendation Systems
+
+Therefore, AI should be understood as an umbrella discipline.
+Example to understand
+
+"Think about a university. A university is one organization, but it
+    contains different departments such as Computer Science,
+Mathematics, Physics, Biology and Economics. Each department
+has a different specialization. Artificial Intelligence is similar. AI
+  is the main field, while Machine Learning, Computer Vision,
+    NLP, Robotics and other areas are specialized subfields."
+This analogy helps students understand why there are many different AI technologies.
+
+For example, consider a smart healthcare system. The system may receive medical images,
+patient records, laboratory results, and doctors' notes. Computer Vision can process medical
+images, NLP can process clinical text, Machine Learning can identify patterns in patient data,
+and Explainable AI can help doctors understand why the system produced a particular
+prediction.
+
+                             ACTIVITY 2 — "AI or Not AI?"
+
+Ask students to show:
+
+   = AI
+
+   = Not AI
+
+Examples
+
+1. Calculator performing 25 × 35
+
+AI or not AI?
+Expected:
+
+
+
+2. Netflix recommending a movie
+
+
+
+3. Automatic door opening when a sensor detects someone
+
+Ask:
+
+Is this necessarily AI?
+
+
+
+4. Face recognition
+
+
+
+5. Washing machine following a fixed timer
+
+
+
+6. ChatGPT generating an answer
+
+Key teaching point
+
+Automation ≠ AI
+
+   Note : some AI systems automate tasks, but not every automated
+                            system is AI.
+
+
+Therefore, modern AI systems frequently combine multiple subfields rather than depending
+on one technique alone.
+
+For example:
+
+                 Human Ability             AI Subfield
+            Learning from experience Machine Learning
+            Seeing                   Computer Vision
+            Understanding language NLP
+            Hearing and speaking     Speech AI
+               Human Ability                           AI Subfield
+          Creating content                       Generative AI
+          Making decisions                       Reinforcement Learning
+          Physical movement                      Robotics
+          Using expert knowledge                 Expert Systems
+          Explaining decisions                   Explainable AI
+The important point is that these subfields are not completely isolated. Modern AI systems
+often combine several subfields.
+
+For example, an autonomous vehicle may use:
+
+ Computer Vision + Machine Learning + Sensor Fusion + Planning +
+               Reinforcement Learning + Robotics
+
+
+2. Major Subfields of Artificial Intelligence
+
+    The major subfields of AI include Machine Learning, Deep
+   Learning, Natural Language Processing, Computer Vision,
+Robotics, Expert Systems, Knowledge Representation, Search and
+ Optimization, Reinforcement Learning, Speech AI, Generative
+            AI, Explainable AI, and Multi-Agent AI.
+Each subfield addresses a different aspect of intelligent behaviour.
+
+AI Subfield                 Main Capability
+Machine Learning            Learning from data
+Deep Learning               Learning complex representations
+Natural Language Processing Understanding and generating language
+Computer Vision             Understanding images and video
+Robotics                    Acting in the physical world
+Expert Systems              Applying expert knowledge and rules
+Knowledge Representation Representing facts and relationships
+Search and Optimization     Finding good solutions
+Reinforcement Learning      Learning through rewards
+Speech AI                   Understanding and generating speech
+Generative AI               Creating new content
+Explainable AI              Explaining AI decisions
+AI Subfield                      Main Capability
+Multi-Agent AI                   Coordinating intelligent agents
+
+
+
+                           ACTIVITY 3 — "Guess the AI Subfield"
+
+This should be one of your main interactive activities.
+
+Procedure
+
+Show a situation.
+
+Students have to identify the AI subfield.
+
+Give them these options:
+
+A. Machine Learning
+
+B. Natural Language Processing
+
+C. Computer Vision
+
+D. Robotics
+
+E. Reinforcement Learning
+
+F. Generative AI
+
+Example 1
+
+A phone recognizes your face and unlocks.
+
+Students choose:
+
+
+
+Example 2
+
+A chatbot understands a customer's question.
+
+Students choose:
+
+
+
+Example 3
+
+An AI system predicts whether a bank transaction is suspicious.
+Students choose:
+
+
+
+Example 4
+
+A robot learns how to move through a room.
+
+Students choose:
+
+
+
+Example 5
+
+AI creates an image from a text description.
+
+Students choose:
+
+
+
+Example 6
+
+AI predicts tomorrow's electricity demand.
+
+Students choose:
+
+---------------------------------------------------------------------------------------------------------------
+
+           The following sections explain each subfield in detail.
+3. Machine Learning
+
+3.1 Meaning of Machine Learning
+
+Machine Learning is one of the most important and widely used subfields of Artificial
+Intelligence. It refers to computational methods that allow a system to learn patterns from data
+and use those learned patterns to make predictions, classifications, recommendations, or
+decisions.
+
+In traditional programming, a programmer generally specifies the rules that the computer must
+follow. For example, if we want to create a simple system to identify whether a student has
+satisfactory attendance, a programmer might write:
+
+If attendance is greater than or equal to 75%, classify the student as having satisfactory
+                                       attendance.
+
+This approach works when the problem can be clearly described using a small number of rules.
+However, many real-world problems are much more complicated. It may be difficult or even
+impossible for a programmer to manually write rules that describe every possible situation.
+Machine Learning addresses this problem by allowing the computer to learn patterns from
+examples.
+
+The general process can be represented as:
+
+Data → Learning Algorithm → Trained Model → Prediction
+6
+Example: Student Performance Prediction
+
+Suppose a university wants to identify students who may be at risk of failing a course.
+
+The university may have historical information about thousands of students, including:
+
+   •   Attendance percentage
+   •   Assignment marks
+   •   Internal examination marks
+   •   Previous semester performance
+   •   Number of missed assignments
+   •   Practical performance
+   •   Study activity
+
+The dataset also contains the final result of each student.
+
+The Machine Learning algorithm examines the historical examples and attempts to identify
+relationships between the input variables and the final outcome.
+
+After training, the system can receive information about a new student.
+
+For example:
+
+Attendance = 58%
+Assignment average = 42%
+Internal examination = 45%
+
+The model may predict:
+
+High risk of failure
+
+The university could then use this information to provide additional academic support.
+
+Important teaching point
+
+    Students should understand that the ML model is not simply
+  memorizing one student's answer. It is learning statistical patterns
+                      from many examples.
+
+
+4. Why Machine Learning Is Important
+
+Machine Learning is important because many real-world problems involve patterns that are
+difficult to describe manually.
+
+Consider fraud detection in banking.
+A fraudulent transaction may depend on:
+
+   •   Transaction amount
+   •   Location
+   •   Time
+   •   Customer behaviour
+   •   Device
+   •   Previous transaction history
+   •   Frequency of transactions
+
+    Writing a separate rule for every possible combination would be
+                          extremely difficult.
+
+ Machine Learning can instead learn from historical transaction data and
+identify combinations of characteristics associated with unusual behaviour.
+This is why Machine Learning is widely used in:
+
+   •   Banking
+   •   Healthcare
+   •   Education
+   •   Retail
+   •   Agriculture
+   •   Transportation
+   •   Manufacturing
+   •   Cybersecurity
+   •   Energy
+
+
+
+5. Types of Machine Learning
+
+Machine Learning is commonly divided into three major learning approaches:
+
+   1. Supervised Learning
+   2. Unsupervised Learning
+   3. Reinforcement Learning
+
+
+
+5.1 Supervised Learning
+
+Supervised learning is a type of machine learning in which the algorithm learns from labelled
+examples.(eg a person can be identified short, medium, tall based on the height given as input
+)
+A labelled dataset contains both the input information and the correct
+                                output.
+For example:
+
+Attendance Assignment Exam Mark Result
+90%        85         82        Pass
+55%        40         35        Fail
+80%        72         70        Pass
+60%        45         42        Fail
+
+Here, the result column is the label.
+The model examines the relationship between the input variables and the known outcome.
+
+ Once the model has learned from the training data, it can be applied
+         to new students whose final result is not yet known.
+Classification
+
+When the output is a category, the task is called classification.
+
+Examples include:
+
+   •   Spam / Not Spam
+   •   Disease / No Disease
+   •   Fraud / Not Fraud
+   •   Pass / Fail
+
+Regression
+
+ When the model predicts a numerical value, the task is generally
+                      called regression.
+Examples include:
+
+   •   Predicting house price
+   •   Predicting electricity demand
+   •   Predicting crop yield
+   •   Predicting temperature
+
+                                          ACTIVITY 4
+
+Classroom question
+
+Ask students:
+
+"If I want to predict whether a student will pass or fail, is that classification or regression?"
+
+Answer:
+
+Then ask:
+
+"If I want to predict the student's final numerical mark, what is it?"
+
+Answer:
+
+
+
+6. Unsupervised Learning
+Unsupervised learning works with data where the desired output is not already provided.
+
+   The objective is to discover hidden structures, patterns, or groups
+                             within the data.
+
+
+
+
+For example, suppose a tourism organization has information about 10,000 tourists.
+
+The dataset contains:
+
+   •   Age
+   •   Spending
+   •   Number of visits
+   •   Preferred activities
+   •   Accommodation type
+   •   Length of stay
+
+However, the organization does not know what types of tourists exist.
+ A clustering algorithm can analyze the data and identify groups with
+                        similar characteristics.
+It may discover:
+
+Group 1: Budget travellers
+
+Group 2: Luxury travellers
+
+Group 3: Adventure travellers
+
+Group 4: Family travellers
+
+The important point is that the algorithm was not explicitly told these categories beforehand.
+
+Applications
+
+Unsupervised learning can be used for:
+
+   •   Customer segmentation
+   •   Market analysis
+   •   Pattern discovery
+   •   Data exploration
+   •   Anomaly detection
+   •   Group identification
+7. Reinforcement Learning
+
+Reinforcement Learning is a different approach because the system learns by interacting with
+an environment.
+
+An AI system, called an agent, performs actions and receives feedback.
+
+If an action produces a desirable outcome, the agent receives a positive reward. If the action
+produces an undesirable outcome, the reward may be low or negative.
+
+The basic cycle is:
+
+Environment → State → Agent → Action → Reward → Learning
+Example: Traffic Management
+
+Imagine an AI controlling traffic signals at a busy intersection.
+
+The current environment may contain:
+
+   •   80 vehicles on Road A
+   •   20 vehicles on Road B
+   •   10 pedestrians waiting
+   •   A long queue on Road A
+
+The AI chooses an action:
+
+Keep Road A green for an additional 20 seconds.
+
+If the queue decreases, the system receives a positive reward.
+If congestion becomes worse, the reward is lower.
+
+After many interactions, the AI can learn a policy that attempts to minimize traffic congestion.
+
+
+
+8. Deep Learning
+
+Deep Learning is a specialized branch of Machine Learning that uses multi-layer artificial
+neural networks.
+
+An artificial neural network is inspired loosely by the structure and functioning of biological
+neural systems, although modern artificial neural networks are mathematical computational
+models rather than direct copies of the human brain.
+
+A deep neural network may contain:
+
+Input Layer
+
+↓
+
+Hidden Layer 1
+
+↓
+
+Hidden Layer 2
+
+↓
+
+Hidden Layer 3
+
+↓
+
+Output Layer
+            The word deep generally refers to the presence of multiple layers.
+
+The network learns by adjusting internal parameters during training so that its predictions
+become increasingly accurate according to the training objective.
+
+Deep Learning is particularly powerful when large amounts of data are available.
+
+
+
+9. Why Deep Learning Became Important
+
+Traditional Machine Learning often requires humans to design or select useful features.
+For example, when identifying a face, a traditional computer vision system
+         might require manually designed features related to:
+
+    •    Edges
+    •    Shapes
+    •    Textures
+    •    Corners
+
+Deep Learning can learn increasingly complex representations automatically from training
+data.
+
+In image recognition, early layers may learn simple visual patterns, while later layers may
+represent more complex structures.
+
+For example:
+
+Pixels
+
+↓
+
+Edges
+
+↓
+
+Shapes
+
+↓
+
+Parts of objects
+
+↓
+
+Complete object representation
+
+This ability to learn hierarchical representations is one reason deep learning has become
+important in modern AI.
+
+
+
+10. Important Deep Learning Architectures
+
+CNN
+
+Convolutional Neural Networks are widely used for image-related tasks.
+
+Applications include:
+
+    •    Face recognition
+    •    Medical imaging
+   •   Object detection
+   •   Crop disease detection
+
+RNN
+
+Recurrent Neural Networks were designed for sequential data.
+
+Applications include:
+
+   •   Time-series analysis
+   •   Speech
+   •   Text
+   •   Sensor sequences
+
+LSTM
+
+Long Short-Term Memory networks were developed to better handle dependencies over longer
+sequences.
+
+Applications include:
+
+   •   Forecasting
+   •   Speech processing
+   •   Sequential prediction
+
+Transformer
+
+Transformers have become central to many modern AI systems.
+
+They are particularly important in:
+
+   •   NLP
+   •   Large Language Models
+   •   Generative AI
+   •   Multimodal AI
+
+
+
+11. Natural Language Processing
+
+Natural Language Processing, abbreviated NLP, is the subfield of AI that focuses on enabling
+computers to process and work with human language.
+Human language is complex because words can have different meanings depending on context.
+
+For example:
+
+"The bank is closed."
+
+    The word "bank" could refer to a financial institution or, in another
+                      context, the side of a river.
+
+A useful NLP system needs to consider the surrounding context.
+6
+
+
+12. NLP Processing Example
+
+Consider the question:
+
+"Can I book a hotel near the beach for three nights?"
+
+An NLP system needs to identify several elements.
+
+Intent
+
+The user wants to make a hotel-related request.
+
+Entity
+
+Hotel.
+
+Location
+
+Near the beach.
+
+Duration
+
+Three nights.
+
+A sophisticated NLP system uses language models and contextual representations to interpret
+the complete request rather than merely looking for individual keywords.
+13. NLP Applications
+
+NLP is used in:
+
+Chatbots
+
+Allow organizations to provide automated conversational assistance.
+
+Translation
+
+Convert text from one language to another.
+
+Sentiment Analysis
+
+Determine whether a statement expresses positive, negative, or neutral sentiment.
+
+Summarization
+
+Convert long documents into concise summaries.
+
+Question Answering
+
+Answer questions based on available information.
+
+Search
+
+Interpret what users are looking for.
+
+Text Classification
+
+Classify documents according to categories.
+
+Generative AI
+
+Generate natural-language responses.
+
+
+
+14. Computer Vision
+
+Computer Vision is the AI subfield concerned with enabling computers to interpret images and
+video.
+
+Human vision is extremely sophisticated. When a person looks at a photograph, they can
+identify:
+
+   •     People
+   •     Objects
+   •     Colours
+   •     Locations
+   •   Relationships
+   •   Movement
+   •   Text
+
+Computer Vision attempts to perform computational versions of these tasks.
+                     ACTIVITY 5 — "Which AI Would You Choose?"
+
+Now make the activity slightly more challenging.
+
+Scenario
+
+"A Jamaican farmer sends a photograph of a sick-looking plant to an AI application. The
+system examines the photograph and tells the farmer that the plant may have a particular
+disease."
+
+Ask:
+
+Question 1
+
+What type of data?
+
+Students:
+
+Image.
+
+Question 2
+
+Which AI subfield?
+
+Students:
+Question 3
+
+Would Machine Learning be involved?
+
+Students:
+
+Yes.
+
+Question 4
+
+Could Deep Learning be used?
+
+Students:
+
+Yes.
+
+Question 5
+
+Who should make the final decision?
+
+Students:
+
+Farmer/agricultural expert.
+
+This teaches them to reason through an AI problem rather than memorize definitions.
+15. Main Computer Vision Tasks
+
+Image Classification
+
+Determines what an image represents.
+
+Example:
+
+Image → Mango leaf → Diseased
+
+Object Detection
+
+Identifies objects and their positions.
+
+Example:
+
+Image → Cars + pedestrians + traffic lights.
+
+Image Segmentation
+Identifies individual regions or objects at pixel level.
+
+For example, in medical imaging, segmentation can identify the region of a tumour.
+
+Facial Recognition
+
+Identifies or verifies individuals based on facial characteristics.
+
+Optical Character Recognition
+
+Extracts text from images or scanned documents.
+
+
+
+16. Robotics
+
+Robotics focuses on machines that can sense, move, manipulate objects, and interact with
+physical environments.
+
+When AI is integrated into robotics, robots can become more adaptive.
+
+A useful conceptual architecture is:
+
+Sensing → Perception → Decision → Planning → Action
+Example
+
+Consider a warehouse robot.
+
+It needs to:
+
+    1.   Detect obstacles.
+    2.   Identify its location.
+    3.   Determine the destination.
+    4.   Plan a path.
+    5.   Move.
+    6.   Respond if an obstacle appears.
+
+This requires multiple AI and engineering techniques working together.
+
+
+
+Robotics vs Automation
+
+This is an important distinction for students.
+
+Automation
+
+A predefined procedure is repeatedly executed.
+
+Example:
+
+A machine places exactly one component on every product.
+
+Intelligent Robotics
+
+The system may perceive the environment and adapt its actions.
+
+Example:
+
+A robot identifies different objects and determines how to pick them up.
+
+Therefore:
+
+Automation does not necessarily require AI, but AI can make automated systems more
+adaptive and intelligent.
+
+
+
+17. Expert Systems
+
+Expert systems represent one of the classical approaches to Artificial Intelligence.
+  An expert system attempts to capture specialized human knowledge in a
+                        computer-readable form.
+
+Suppose an experienced agricultural specialist knows:
+
+If a plant has certain symptoms under certain environmental conditions, a
+particular disease may be suspected.
+
+The knowledge can be represented through rules.
+
+For example:
+
+IF
+
+leaf spots are present
+
+AND
+
+humidity is high
+
+AND
+
+temperature is within a particular range
+
+THEN
+
+consider a particular disease.
+
+An expert system uses its knowledge base and inference mechanism to evaluate such rules.
+5
+
+
+18. Knowledge Representation
+
+Knowledge Representation concerns how information about the world can be stored in a form
+that an AI system can use.
+
+An AI system may need to know:
+
+    •   What objects exist?
+    •   What properties do they have?
+   •   How are they related?
+   •   What rules apply?
+   •   What events have occurred?
+
+For example:
+
+Jamaica
+
+→ located in → Caribbean
+
+Jamaica
+
+→ has → Tourism Industry
+
+Tourism Industry
+
+→ includes → Hotels
+
+This network of concepts and relationships can be represented using knowledge graphs.
+Knowledge representation is particularly useful for information retrieval, question
+         answering, recommendation systems, and intelligent search.
+19. Search and Optimization
+
+Many AI problems do not have one obvious solution.
+
+Instead, there may be thousands or millions of possible solutions.
+
+Consider university timetable generation.
+
+We need to assign:
+
+   •   Courses
+   •   Rooms
+   •   Teachers
+   •   Students
+   •   Time slots
+
+while satisfying constraints.
+
+The system must find a timetable that avoids conflicts and uses resources effectively.
+
+This is an optimization problem.
+
+Why can't we simply try every possible university timetable?"
+Because the number of possible timetables becomes extremely large when we have many
+courses, rooms, teachers, students, and time slots.
+
+For example, if we have:
+
+   •   20 courses
+   •   10 time slots
+   •   5 rooms
+
+There are already many possible combinations. When we also consider teacher availability,
+student schedules, room capacity, and other constraints, the number of possibilities grows
+very quickly.
+
+So, instead of checking every possible timetable, search and optimization methods try to
+find a good or near-optimal solution efficiently while satisfying the important constraints.
+
+Simple answer
+
+“We cannot simply try every timetable because there may be millions or billions of
+possible combinations. Checking all of them would take too much time. Optimization
+techniques help us search intelligently for a good timetable without checking every
+possible solution.”
+
+Optimization techniques can be used in:
+
+   •   Transportation
+   •   Logistics
+   •   Energy
+   •   Scheduling
+   •   Manufacturing
+   •   Telecommunications
+
+
+
+20. Speech AI
+
+Speech AI allows computers to work with spoken language.
+
+The two major directions are:
+
+Speech Recognition
+
+Speech → Text
+
+Speech Synthesis
+
+Text → Speech
+
+Speech AI is useful for:
+   •   Voice assistants
+   •   Automated customer service
+   •   Transcription
+   •   Accessibility
+   •   Language learning
+   •   Hands-free computer interaction
+
+
+
+21. Generative AI
+
+Generative AI refers to AI systems capable of producing new content based on learned patterns.
+
+It can generate:
+
+   •   Text
+   •   Images
+   •   Audio
+   •   Video
+   •   Code
+
+This represents an important shift from traditional AI.
+
+Traditional AI often asks:
+
+"What is this?"
+
+Generative AI can ask:
+
+"What can I create based on what I have learned?"
+                                    Classroom Example
+
+"If I give an AI system 10,000 photographs of cats, can it simply memorize all the photographs
+and create a completely new image?"
+
+This opens discussion about learning representations and generation, rather than simple
+copying.
+
+Another student asks:
+
+"Create a Python program to calculate the average of five numbers."
+
+The AI may generate code.
+
+              "If AI can generate an essay, what should education assess?"
+
+Education should assess what students can do with knowledge, not simply their ability
+to produce written text.
+
+So assessment should focus on:
+
+   •   Critical thinking
+   •   Reasoning
+   •   Problem-solving
+   •   Oral explanation
+   •   Project implementation
+   •   Reflection
+
+“If AI can generate an essay, education should assess whether the student understands
+the topic, can explain their reasoning, solve problems, apply the knowledge, implement
+                     a project, and critically evaluate information.”
+                      ACTIVITY 4 — "Match the Problem to the AI"
+
+Give students two columns.
+
+Column A — Problems
+
+   1.    Detect crop disease from a photograph.
+   2.    Translate a sentence.
+   3.    Predict electricity demand.
+   4.    Detect a suspicious banking transaction.
+   5.    Generate a tourism itinerary.
+   6.    Control traffic signals.
+   7.    Recognize speech.
+
+Column B — AI Technologies
+
+A. NLP
+B. Computer Vision
+C. Machine Learning
+D. Generative AI
+E. Reinforcement Learning
+F. Speech AI
+
+Ask students to match them.
+
+Answers
+
+        Problem                    Answer
+
+Crop disease image Computer Vision
+
+Translation           NLP
+
+Electricity demand Machine Learning
+
+Banking fraud         ML/Anomaly Detection
+
+Tourism itinerary     Generative AI + Recommendation
+
+Traffic signals       Reinforcement Learning
+
+Speech recognition Speech AI
+"The same industry can use more than one AI subfield."
+
+For example:
+
+                                           Agriculture
+
+                       Computer Vision + ML + IoT + Optimization.
+
+                              This is a very important concept.
+
+Important Limitation of Generative AI
+
+Students must understand an important concept:
+
+Fluent output does not necessarily mean correct output.
+
+Generative AI can sometimes produce information that:
+
+   •   Sounds convincing
+   •   Is incomplete
+   •   Is inaccurate
+   •   Contains fabricated information
+   •   Uses incorrect references
+
+Therefore, users should apply:
+
+Generate → Check → Verify → Use
+
+This is particularly important in:
+
+   •   Academic research
+   •   Healthcare
+   •   Finance
+   •   Law
+   •   Government
+
+
+
+22. Explainable AI
+
+Explainable AI addresses a major challenge in modern AI: understanding why a model
+produced a particular result.
+
+Consider a banking system that predicts:
+
+High Risk
+
+The customer or financial officer may ask:
+
+"Why?"
+An explainable model could indicate that important contributing factors included:
+
+   •   Unusual transaction amount
+   •   Unusual transaction location
+   •   Abnormal transaction timing
+   •   Previous transaction patterns
+
+
+
+
+For example:
+
+AI: "Loan Approved." ✅
+
+XAI: "Loan approved because income had a positive impact, while age and other factors also
+contributed to the decision."
+
+Key idea
+
+XAI = Making the AI decision understandable to humans.
+
+Suppose an AI system predicts:
+
+Patient = High Risk
+
+A doctor may ask:
+
+"Why did the system make this prediction?"
+
+ If the system cannot provide meaningful information about the prediction, it becomes
+                        difficult to evaluate or trust the result.
+
+ Explainable AI techniques attempt to identify factors that contributed to predictions.
+Examples include:
+
+   •   Feature importance
+   •   SHAP
+   •   LIME
+   •   Saliency methods
+   •   Attention-based analysis
+
+The objective is not necessarily to expose every internal mathematical calculation but to
+provide useful explanations to appropriate users.
+1. Input
+
+The AI receives input data.
+
+For example, in a text classification problem:
+
+   •   "The movie was excellent."
+   •   "The service was poor."
+   •   "The food was amazing."
+
+These are the inputs given to the model.
+
+
+
+
+2. Model
+
+The neural network (AI model) processes the input and makes a prediction.
+
+For example:
+
+   •   Positive Review
+   •   Negative Review
+
+The model may be accurate, but we don't know why it made the prediction.
+
+
+
+
+3. Local Explanation
+
+XAI identifies which words or features influenced the prediction.
+In the diagram:
+
+   •        Green bars = Positive contribution
+   •        Red bars = Negative contribution
+
+For example:
+
+  Word     Contribution
+
+Excellent Positive
+
+Amazing Positive
+
+Poor       Negative
+
+
+This explains the decision for one specific prediction.
+
+
+
+
+4. Model Understanding
+
+After analyzing many explanations, humans can understand the model's behavior.
+
+In this example:
+
+"The model thinks that adjectives are important."
+
+This means words such as:
+
+   •     Excellent
+   •     Amazing
+   •     Good
+   •     Bad
+   •     Poor
+
+strongly influence the model's decisions.
+
+
+
+What do "Correctness" and "Understandability" mean?
+
+Correctness ✔️
+
+The model makes accurate predictions.
+
+Example:
+
+Review = Positive → Model predicts Positive
+The prediction is correct.
+
+Understandability 🔍
+
+Humans can understand why the prediction was made.
+
+Example:
+
+The review was classified as Positive because the words "excellent" and "amazing"
+contributed the most.
+
+
+
+One-Line Explanation for Students
+
+XAI explains which features or words influenced an AI model's prediction, helping
+humans understand why the model made a particular decision.
+
+Easy Flow
+
+Input Data → AI Model → XAI Explanation → Human Understanding of Model
+Behavior
+
+
+
+Why is XAI important?
+
+Because people may be affected by AI decisions.
+
+Important areas include:
+
+   •   Healthcare
+   •   Banking
+   •   Education
+   •   Employment
+   •   Insurance
+   •   Government
+
+                             ACTIVITY 7 — "Human or AI?"
+
+This activity is particularly useful when discussing AI vs Human Intelligence.
+
+Give students statements.
+
+"Should this task be performed completely by AI, completely by humans, or by AI +
+humans?"
+
+Use:
+Example 1
+
+Recommend a movie.
+
+Students:
+
+
+
+Example 2
+
+Diagnose a serious medical condition.
+
+Students:
+
+AI + Human
+
+Explain why.
+
+Example 3
+
+Detect suspicious banking transactions.
+
+Students:
+
+AI + Human
+
+Example 4
+
+Generate possible tourism itineraries.
+
+Students:
+
+AI + Human
+
+Example 5
+
+Make a final decision about a patient's treatment.
+
+Students:
+
+Human + AI support
+
+Key message
+
+AI can assist human decision-making, but high-stakes decisions require appropriate
+human responsibility and oversight.
+
+
+
+23. Multi-Agent AI
+Multi-Agent AI involves multiple agents that interact in a shared environment.
+
+Each agent may have a different role.
+
+For example, in a smart city:
+
+Traffic Agent
+
+manages traffic.
+
+Energy Agent
+
+manages energy.
+
+Transport Agent
+
+manages public transportation.
+
+Emergency Agent
+
+responds to emergencies.
+
+The agents may exchange information and coordinate their actions.
+
+This can be useful for complex systems where no single AI agent needs to control everything.
+Sensors collect data → Data is combined → Digital Twin understands the city → AI
+agents analyze different problems → Policy provides rules → Orchestration coordinates
+the agents → Actuation takes action → Real-world feedback comes back to the system.
+
+One-line flow
+
+   Sense →   Combine →    Understand →     Analyze →            Govern →
+Coordinate →  Act →    Learn from Feedback
+Example
+
+Suppose there is a major traffic accident.
+
+The: Traffic Agent detects congestion.
+
+The: Emergency Agent identifies an emergency response requirement.
+
+The: Transport Agent adjusts public transportation routes.
+
+This demonstrates how multiple AI systems could cooperate
+
+
+
+24. Current Trends in Artificial Intelligence
+
+AI is currently undergoing rapid development.
+
+Several trends are particularly important for students to understand:
+
+   1.   Generative AI
+   2.   Multimodal AI
+   3.   AI Agents
+   4.   Responsible AI
+   5.   Explainable AI
+   6.   Edge AI
+   7.   AI + IoT
+   8. AI in healthcare
+   9. AI in education
+   10. Human-AI collaboration
+
+                      ACTIVITY 10 — "One-Minute AI Challenge"
+
+"You have exactly one minute. Write down three industries in Jamaica where AI could be
+useful."
+
+Then:
+
+"Now write one AI application for each."
+
+Example:
+
+Agriculture →
+
+Tourism →
+
+Banking →
+
+
+
+Why Is AI Advancing So Quickly?
+
+There are several major reasons.
+
+More Data
+
+Digital systems generate enormous quantities of:
+
+   •    Text
+   •    Images
+   •    Video
+   •    Sensor data
+   •    Transactions
+   •    Social interactions
+
+More Computing Power
+
+Modern GPUs and specialized hardware allow AI models to process large datasets and
+perform complex calculations.
+
+Better Algorithms
+
+Advances in:
+
+   •    Deep Learning
+   •    Transformers
+   •    Foundation Models
+   •   Reinforcement Learning
+   •   Generative Models
+
+have expanded AI capabilities.
+
+
+
+27. Current Trend 1 — Generative AI
+
+Generative AI has moved AI from:
+
+Prediction → Creation
+
+AI can assist with:
+
+   •   Writing
+   •   Programming
+   •   Image generation
+   •   Audio generation
+   •   Video generation
+   •   Summarization
+   •   Research assistance
+
+Classroom Discussion
+
+"If students can use AI to generate an essay, what should education assess?"
+
+Possible answers:
+
+   •   Critical thinking
+   •   Reasoning
+   •   Problem-solving
+   •   Oral explanation
+   •   Project implementation
+   •   Reflection
+
+This introduces students to the concept of AI-assisted learning rather than simply AI-
+generated answers.
+
+
+
+25. Multimodal AI
+
+Multimodal AI refers to systems that can process multiple types of information.
+
+For example:
+
+Text + Image + Audio + Video
+
+A user might provide an image and ask a question about it.
+The AI needs to process both the visual information and the language.
+5
+
+Example
+
+A student uploads:
+
+A diagram of a neural network
+
+and asks:
+"Explain this diagram."
+
+The AI must interpret the diagram and produce a language-based explanation.
+
+
+
+26. AI Agents
+
+AI agents represent a movement from systems that simply respond to systems that can
+potentially act toward a goal.
+
+A conventional system might tell the user:
+
+"Here are the steps for cleaning a dataset."
+
+An agentic system could potentially perform several steps itself:
+
+Goal
+
+↓
+
+Plan
+
+↓
+
+Access Data
+
+↓
+
+Clean Data
+
+↓
+
+Analyze
+
+↓
+
+Generate Charts
+
+↓
+
+Verify
+
+↓
+
+Produce Report
+
+This raises important questions about autonomy, reliability, permissions, security and human
+oversight.
+27. Responsible AI
+
+As AI becomes increasingly powerful, technical performance alone is not enough.
+
+An AI system may have high accuracy but still create problems if:
+
+    •   The training data is biased.
+    •   Private information is exposed.
+    •   Decisions cannot be explained.
+    •   The system is insecure.
+    •   Humans rely on incorrect predictions.
+    •   Responsibility is unclear.
+
+Responsible AI therefore considers:
+
+Accuracy + Fairness + Privacy + Security + Transparency + Accountability + Human
+Oversight
+
+                              ACTIVITY 8 — "Find the Risk"
+
+This is extremely useful when teaching Responsible AI.
+
+Give each group one AI application.
+
+Ask:
+
+"What is the biggest thing that could go wrong?"
+
+Group 1 — Healthcare
+
+Possible answers:
+
+Incorrect diagnosis.
+
+Group 2 — Banking
+
+False fraud alert.
+
+Group 3 — Tourism
+
+Incorrect or outdated information.
+
+Group 4 — Agriculture
+
+Incorrect disease identification.
+
+Group 5 — Transportation
+Unsafe traffic decision.
+
+Group 6 — Public Services
+
+Incorrect government information.
+
+Then ask:
+
+"How can humans reduce this risk?"
+
+Students may suggest:
+
+   •   Verification
+   •   Human review
+   •   Testing
+   •   Monitoring
+   •   Updating data
+   •   Explainability
+   •   Security controls
+
+This naturally introduces Responsible AI.
+
+
+
+28. Edge AI
+
+Edge AI refers to processing AI information closer to the location where data is generated.
+
+For example, consider a smart security camera.
+
+A cloud-based approach might be:
+
+Camera → Internet → Cloud → AI Analysis
+
+An edge-based approach may be:
+
+Camera → Local AI Processor → Detection
+
+This can reduce latency and network requirements and may provide privacy advantages in
+some scenarios.
+1. Edge AI
+AI works directly on the device.
+
+For example:
+
+   •   Camera
+   •   Mobile phone
+   •   Sensor
+   •   IoT device
+
+The data is processed near where it is generated.
+
+   Simple idea:
+Device → AI processing → Result
+
+Example: A security camera detects a person without sending the video to the cloud.
+
+
+
+2. Cloud AI
+
+AI works in a remote cloud/data center.
+
+The device sends data through the Internet to the cloud.
+
+The cloud has:
+
+   •   Large storage
+   •   Powerful computers
+   •   Large AI models
+
+   Simple idea:
+Device → Internet → Cloud AI → Result
+
+Example: You upload a photo to an online AI service, and the cloud analyzes it.
+
+
+
+3. Hybrid AI
+
+Edge AI + Cloud AI work together.
+
+Some processing happens on the device, and more complex processing happens in the cloud.
+
+   Simple idea:
+Device → Quick processing → Cloud → Further analysis
+
+Example:
+A camera first detects something locally. Then it sends important information to the cloud for
+deeper analysis.
+29. AI + IoT
+
+The Internet of Things allows physical devices and sensors to collect information.
+
+AI can then analyze this information.
+
+Therefore:
+
+IoT = Data Collection
+
+AI = Intelligence
+
+Together:
+
+IoT + AI = Intelligent Systems
+
+Agricultural Example
+
+Soil sensor
+
+↓
+
+Moisture data
+↓
+
+AI model
+
+↓
+
+Irrigation decision
+
+↓
+
+Water management
+
+This is a strong example of how different technologies work together.
+
+Current Trend 7 — AI in Healthcare
+
+AI is increasingly used or researched for:
+
+    •   Medical imaging
+    •   Disease prediction
+    •   Clinical decision support
+    •   Patient monitoring
+    •   Drug discovery
+    •   Documentation
+    •   Personalized medicine
+6
+
+Important message
+
+AI can provide decision support, but high-stakes healthcare decisions require appropriate
+professional oversight.
+
+
+
+34. Current Trend 8 — AI in Education
+
+AI can support:
+   •   Personalized learning
+   •   Intelligent tutoring
+   •   Automated feedback
+   •   Student analytics
+   •   Accessibility
+   •   Content generation
+
+Example
+
+A beginner student asks:
+
+"What is a neural network?"
+
+The system provides a basic explanation.
+
+An advanced student asks:
+
+"Explain backpropagation mathematically."
+
+The system provides a more advanced explanation.
+
+This demonstrates the potential for adaptive learning.
+
+
+
+30. Future Directions of AI
+
+The future of AI is likely to involve increasingly capable systems, but future development will
+not only be about making AI more powerful.
+
+It will also involve making AI:
+
+   •   Safer
+   •   More reliable
+   •   More explainable
+   •   More personalized
+   •   More energy efficient
+   •   More secure
+   •   More useful in real-world environments
+   •   A possible architecture is:
+
+   Goal
+
+   ↓
+
+   Planning
+
+   ↓
+
+   Task Decomposition
+   ↓
+
+   Tool Selection
+
+   ↓
+
+   Execution
+
+   ↓
+
+   Verification
+
+   ↓
+
+   Result
+
+   The major challenge is ensuring that increased autonomy does not reduce safety or
+   accountability.
+
+
+
+Important future directions include:
+
+AI Agents
+
+More autonomous task execution.
+
+AI + Robotics
+
+Intelligence moving into physical environments.
+
+AI may increasingly move from the digital world into the physical world.
+
+Potential applications include:
+
+   •   Agricultural robots
+   •   Medical robots
+   •   Manufacturing robots
+   •   Warehouse robots
+   •   Disaster-response robots
+   •   Assistive robots
+Future Direction 3 — AI and Quantum Computing
+
+Quantum computing is based on principles of quantum mechanics and uses quantum
+information processing.
+
+Researchers are investigating whether quantum computing could eventually contribute to
+selected AI-related problems.
+
+Potential areas include:
+
+   •   Optimization
+   •   Simulation
+   •   Machine learning
+   •   Cryptography
+
+However, students should understand:
+Quantum AI is an emerging research area, not a replacement for conventional AI
+today.
+
+
+
+38. Future Direction 4 — Personalized AI
+
+AI systems may increasingly adapt to individual users.
+
+For example, an educational AI could learn about:
+
+      •   Student knowledge
+      •   Previous mistakes
+      •   Learning progress
+      •   Course requirements
+      •   Preferred explanations
+
+It could then adapt the learning material.
+
+The idea changes from:
+
+One-size-fits-all AI
+
+to:
+
+Context-aware personalized AI
+
+
+
+39. Future Direction 5 — Human-AI Collaboration
+
+One of the most important future directions is collaboration.
+
+AI can be particularly useful for:
+
+      •   Large-scale data processing
+      •   Pattern identification
+      •   Repetitive tasks
+      •   Generating alternatives
+      •   Information retrieval
+
+Humans contribute:
+
+      •   Context
+      •   Ethics
+      •   Responsibility
+      •   Creativity
+      •   Empathy
+      •   Social understanding
+      •   Final judgement
+Therefore:
+
+Human + AI
+
+may be more useful than thinking only in terms of:
+
+Human vs AI
+
+
+
+31. AI and Jamaican Agriculture
+
+Now bring the lecture into the Jamaican context.
+
+Agriculture provides a particularly useful example because several AI technologies can work
+together.
+6
+
+Imagine a Jamaican farmer growing crops.
+
+The farmer needs to know:
+
+    •   Is the crop healthy?
+    •   Is there disease?
+    •   Does the soil have enough moisture?
+    •   What will the weather be like?
+    •   What might the crop yield be?
+    •   When should irrigation occur?
+
+AI can support these questions.
+
+Computer Vision
+
+A smartphone photograph can be analyzed to identify possible crop diseases.
+
+Machine Learning
+
+Historical information can be used to predict crop yield.
+
+IoT
+
+Sensors can measure:
+
+    •   Soil moisture
+    •   Temperature
+    •   Humidity
+
+Optimization
+
+AI can help determine efficient use of:
+
+    •   Water
+    •   Fertilizer
+    •   Labour
+    •   Equipment
+
+Complete System
+
+Sensors + Camera
+
+↓
+
+Data Collection
+
+↓
+
+AI Processing
+
+↓
+
+Prediction
+
+↓
+
+Farmer Decision
+
+This is an example of AI-assisted agriculture.
+
+
+
+32. AI and Jamaican Tourism
+
+Tourism provides another strong application area.
+7
+
+Imagine a tourist asking:
+
+"I have three days in Jamaica and I like beaches, nature and local food. What should I do?"
+
+An AI tourism assistant could potentially combine:
+
+NLP
+
+to understand the request,
+
+Recommendation Systems
+
+to identify suitable activities,
+
+Generative AI
+
+to organize the information into an itinerary.
+
+The system could potentially consider:
+
+    •   Interests
+    •   Duration
+    •   Location
+   •   Budget
+   •   Travel preferences
+
+However, recommendations should be checked against current information such as availability,
+opening times and transportation conditions.
+
+                               ACTIVITY 6 — "AI Detective"
+
+This one can be very enjoyable.
+
+Tell students:
+
+"You are now AI detectives. I will give you a situation. Your job is to identify what is
+happening behind the scenes."
+
+Case
+
+"A tourist arrives in Jamaica. She tells an AI assistant: 'I have three days, I love nature and
+beaches, and I have a medium budget.' The AI produces a three-day itinerary."
+
+Ask students:
+
+Detective Question 1
+
+What did the AI receive?
+
+Natural language.
+
+Detective Question 2
+
+Which AI understands the request?
+
+NLP.
+
+Detective Question 3
+
+How does it choose suitable activities?
+
+Recommendation system.
+
+Detective Question 4
+
+How does it write the itinerary?
+
+Generative AI.
+
+Detective Question 5
+
+What could go wrong?
+Students may identify:
+
+   •   Incorrect information
+   •   Outdated information
+   •   Wrong recommendations
+   •   Hallucination
+
+Detective Question 6
+
+Who makes the final decision?
+
+Tourist.
+
+This is excellent preparation for your tourism case study.
+
+
+
+33. AI and Jamaican Banking
+
+Imagine a customer normally makes:
+
+Small local transactions during the day.
+
+Suddenly the system receives:
+
+A very large transaction from an unusual location at an unusual time.
+
+Machine Learning can compare the new transaction with historical behaviour.
+
+The system may generate:
+
+High anomaly score
+
+This does not automatically mean fraud.
+
+Instead:
+
+AI → Risk indication → Human/organizational investigation → Decision
+
+This example helps students understand that AI can support decision-making without
+necessarily replacing human responsibility.
+
+
+
+34. AI and Jamaican Healthcare
+
+Healthcare is a high-impact area where AI requires particular care.
+
+AI may support:
+    •   Medical image analysis
+    •   Patient-risk prediction
+    •   Clinical information extraction
+    •   Patient monitoring
+    •   Research
+    •   Administrative tasks
+
+For example:
+
+Medical Image
+
+↓
+
+Computer Vision
+
+↓
+
+AI Analysis
+
+↓
+
+Possible Finding
+
+↓
+
+Healthcare Professional Review
+
+The key point is that AI should be appropriately evaluated and supervised before being relied
+upon for high-stakes clinical decisions.
+Potential AI applications include:
+
+Computer Vision
+
+Medical image analysis.
+
+Machine Learning
+
+Patient-risk prediction.
+
+NLP
+
+Processing clinical notes.
+
+Generative AI
+
+Supporting documentation and educational information.
+
+Example
+
+Patient information
+
+↓
+AI Model
+
+↓
+
+Risk Prediction
+
+↓
+
+Doctor Review
+
+↓
+
+Clinical Decision
+
+This is a useful example for teaching human-in-the-loop AI.
+
+
+
+45. AI in Jamaican Transportation
+
+Transportation systems generate large amounts of data.
+
+Examples include:
+
+    •   Vehicle counts
+    •   Travel times
+    •   Traffic speeds
+    •   Routes
+    •   Passenger demand
+
+AI can analyze this information.
+
+Applications
+
+Machine Learning
+
+→ Traffic prediction
+
+Optimization
+
+→ Route planning
+
+Reinforcement Learning
+
+→ Intelligent traffic signal control
+
+Architecture
+
+Traffic Sensors
+↓
+
+Data Collection
+
+↓
+
+AI Prediction
+
+↓
+
+Traffic Control
+
+↓
+
+Reduced Congestion
+
+
+
+
+35. AI and Jamaican Transportation
+
+Traffic congestion is a useful example.
+
+Imagine sensors collecting:
+
+    •   Number of vehicles
+    •   Average speed
+    •   Queue length
+    •   Time of day
+    •   Road conditions
+
+Machine Learning can predict congestion.
+
+Optimization can identify better routes.
+
+Reinforcement Learning can potentially learn traffic-control policies.
+
+Therefore:
+
+Sensors → ML → Prediction → Optimization/RL → Traffic Control
+
+
+
+36. AI and Jamaican Energy
+
+Energy systems can generate large quantities of time-series data.
+
+AI can use historical information to predict:
+    •   Electricity demand
+    •   Renewable generation
+    •   Equipment failures
+    •   Consumption patterns
+
+For example:
+
+Historical demand + Weather + Time
+
+↓
+
+Machine Learning
+
+↓
+
+Demand forecast
+
+↓
+
+Energy planning
+
+This can support more efficient energy management.
+
+
+
+37. AI and Jamaican Government Services
+
+Government services often involve large amounts of information and repetitive enquiries.
+
+An NLP-based system could help citizens find information.
+
+For example:
+
+Citizen: "What documents are required for this application?"
+
+The system retrieves information from a verified government knowledge source and presents
+the answer.
+
+AI can also support:
+
+    •   Document classification
+    •   Information retrieval
+    •   Service navigation
+    •   Data analysis
+    •   Resource planning
+
+However, government AI must pay particular attention to:
+
+Privacy + Security + Fairness + Transparency + Accountability
+38. AI for Jamaica — Industry Mapping
+
+Jamaican Industry AI Subfield       Example
+Agriculture       Computer Vision   Crop disease detection
+Agriculture       ML                Crop-yield prediction
+Agriculture       AI + IoT          Smart irrigation
+Tourism           NLP               Tourist chatbot
+Tourism           Recommendation AI Activity recommendations
+Tourism           Generative AI     Itinerary assistance
+Banking           ML                Fraud-risk detection
+Banking           Anomaly Detection Unusual transactions
+Healthcare        Computer Vision   Medical image analysis
+Healthcare        ML                Risk prediction
+Transportation    Optimization      Route planning
+Transportation    RL                Traffic signal control
+Energy            ML                Demand forecasting
+Energy            AI + IoT          Smart energy management
+Government        NLP               Citizen-service assistant
+Education         Generative AI     Personalized learning
+Manufacturing     Computer Vision   Quality inspection
+
+                         ACTIVITY 9 — "Build the AI Pipeline"
+
+Give each group cards containing:
+
+   •   Problem
+   •   Data
+   •   AI Model
+   •   Prediction
+   •   Human
+   •   Action
+
+Ask them to arrange the cards in the correct order.
+
+The answer should be:
+
+Why this is valuable
+
+Students begin to understand the architecture of an AI application without writing a
+single line of code.
+                      ACTIVITY 10 — "One-Minute AI Challenge"
+
+Ask:
+
+"You have exactly one minute. Write down three industries in Jamaica where AI could be
+useful."
+
+Then:
+
+"Now write one AI application for each."
+
+Example:
+
+Agriculture →
+
+Tourism →
+
+Banking →
+
+Then ask two or three students to share their answers.
+
+
+
+                    ACTIVITY 12 — Jamaican AI Industry Mapping
+
+This should come immediately before your final assignment.
+
+                                         AI
+                                         │
+                       ┌────────────┼────────────┐
+                                 │       │     │
+                           Agriculture Tourism Banking
+                                 │       │     │
+                                  ?       ?    ?
+
+Ask students to fill in the AI technology.
+
+For example:
+
+Agriculture
+
+→
+
+Tourism
+
+→
+
+Banking
+
+→
+Then add:
+
+Healthcare
+
+Transportation
+
+Energy
+
+Education
+
+Government
+
+Ask students to complete the map.
+
+
+
+                           ACTIVITY 11 — "Which Subfield Am I?"
+
+The student cannot say the words.
+
+They give clues:
+
+"I help computers understand photographs."
+
+Students:
+
+Another:
+
+Clue:
+
+"I help computers work with human language."
+
+Another:
+
+Clue:
+
+"I learn using rewards."
+
+This is simple but highly engaging.
+

@@ -1,0 +1,755 @@
+{
+ "subjectId": "intro_ai",
+ "topics": [
+  {
+   "topicId": "search",
+   "points": [
+    {
+     "kind": "definition",
+     "term": "State",
+     "text": "A state is one snapshot of the situation the agent is in. In the course's Google Maps example, the state is your current road or location.",
+     "code": "",
+     "source": "Comparing Programming, ML and Search"
+    },
+    {
+     "kind": "definition",
+     "term": "Initial state and goal state",
+     "text": "The initial state is where the search starts (your current location); the goal state is the situation you want to reach (the airport).",
+     "code": "",
+     "source": "Comparing Programming, ML and Search"
+    },
+    {
+     "kind": "definition",
+     "term": "State space",
+     "text": "The state space is all the states that can be reached and the actions that connect them. In route finding it is the set of available roads and routes.",
+     "code": "",
+     "source": "Comparing Programming, ML and Search"
+    },
+    {
+     "kind": "definition",
+     "term": "Action, edge and cost",
+     "text": "An action moves the agent from one state to another (take a particular road). An edge is the connection between two states, and cost is what the step uses up, such as distance, time or toll.",
+     "code": "",
+     "source": "Comparing Programming, ML and Search"
+    },
+    {
+     "kind": "definition",
+     "term": "Solution",
+     "text": "A solution is the sequence of actions (the selected route) that leads from the initial state to a goal state.",
+     "code": "",
+     "source": "Comparing Programming, ML and Search"
+    },
+    {
+     "kind": "definition",
+     "term": "Problem formulation",
+     "text": "To formulate a search problem, state the initial state, the actions, the transition model (what each action leads to), the goal test and the path cost. A wrong goal test gives a wrong answer even if the search is perfect.",
+     "code": "",
+     "source": "General knowledge (not in captured notes)"
+    },
+    {
+     "kind": "definition",
+     "term": "Uninformed vs informed search",
+     "text": "Uninformed (blind) search uses only the problem definition: BFS, DFS, UCS, depth-limited and iterative deepening. Informed (heuristic) search also uses an estimate of how far each state is from the goal: greedy best-first and A*.",
+     "code": "",
+     "source": "General knowledge (not in captured notes)"
+    },
+    {
+     "kind": "definition",
+     "term": "Heuristic h(n)",
+     "text": "A heuristic is an estimate of the cost from node n to the nearest goal, for example straight-line distance on a map. It guides the search toward promising nodes.",
+     "code": "",
+     "source": "General knowledge (not in captured notes)"
+    },
+    {
+     "kind": "definition",
+     "term": "Admissible heuristic",
+     "text": "A heuristic is admissible if it never overestimates the true remaining cost to the goal. Straight-line distance is admissible because no road is shorter than a straight line.",
+     "code": "",
+     "source": "General knowledge (not in captured notes)"
+    },
+    {
+     "kind": "definition",
+     "term": "Complete and optimal",
+     "text": "A complete algorithm always finds a solution if one exists. An optimal algorithm finds the lowest-cost solution.",
+     "code": "",
+     "source": "General knowledge (not in captured notes)"
+    },
+    {
+     "kind": "definition",
+     "term": "Branching factor and depth",
+     "text": "The branching factor b is the number of children each node has. The depth d is the level of the shallowest goal; m is the maximum depth of the tree.",
+     "code": "",
+     "source": "General knowledge (not in captured notes)"
+    },
+    {
+     "kind": "key fact",
+     "term": "Breadth-first search (BFS)",
+     "text": "BFS explores level by level: the start node, then all its neighbours, then theirs. In the course's robot example (A; B, C; D, E, F, G), BFS finds target F only after exploring the nearer locations first.",
+     "code": "",
+     "source": "Comparing Programming, ML and Search"
+    },
+    {
+     "kind": "key fact",
+     "term": "BFS properties",
+     "text": "BFS uses a FIFO queue. It is complete for finite b and finds the shallowest goal, so it is optimal only when every step costs the same. Its weakness is memory: it stores a whole level of the frontier.",
+     "code": "",
+     "source": "General knowledge (not in captured notes)"
+    },
+    {
+     "kind": "code",
+     "term": "BFS order on the course tree",
+     "text": "A FIFO queue makes BFS visit the tree level by level. This prints ['A', 'B', 'C', 'D', 'E', 'F', 'G'].",
+     "code": "from collections import deque\ntree = {\"A\": [\"B\", \"C\"], \"B\": [\"D\", \"E\"], \"C\": [\"F\", \"G\"], \"D\": [], \"E\": [], \"F\": [], \"G\": []}\nqueue, order = deque([\"A\"]), []\nwhile queue:\n    node = queue.popleft()\n    order.append(node)\n    queue.extend(tree[node])\nprint(order)",
+     "source": "Comparing Programming, ML and Search"
+    },
+    {
+     "kind": "key fact",
+     "term": "Depth-first search (DFS)",
+     "text": "DFS follows one route as deep as it can; at a dead end it backtracks and tries another branch. The course lists puzzle solving, game search, maze solving and website crawling as DFS-style uses.",
+     "code": "",
+     "source": "Comparing Programming, ML and Search"
+    },
+    {
+     "kind": "key fact",
+     "term": "DFS properties",
+     "text": "DFS uses a LIFO stack and stores mainly the current path, so it needs little memory. It is not optimal, and it can run forever on infinite or cyclic spaces without a visited check.",
+     "code": "",
+     "source": "General knowledge (not in captured notes)"
+    },
+    {
+     "kind": "key fact",
+     "term": "Uniform cost search (UCS)",
+     "text": "UCS always expands the frontier node with the lowest path cost so far, g(n). It is complete and optimal when every step cost is positive, so use it when step costs differ.",
+     "code": "",
+     "source": "General knowledge (not in captured notes)"
+    },
+    {
+     "kind": "key fact",
+     "term": "Depth-limited search",
+     "text": "Depth-limited search is DFS that stops at a fixed depth limit l. It cannot loop forever, but it fails to find a goal that lies deeper than l.",
+     "code": "",
+     "source": "General knowledge (not in captured notes)"
+    },
+    {
+     "kind": "key fact",
+     "term": "Iterative deepening search (IDS)",
+     "text": "IDS runs depth-limited search with limits 0, 1, 2 and so on until it finds the goal. It is complete and optimal for equal step costs like BFS, but uses little memory like DFS.",
+     "code": "",
+     "source": "General knowledge (not in captured notes)"
+    },
+    {
+     "kind": "key fact",
+     "term": "Greedy best-first search",
+     "text": "Greedy best-first search expands the node with the smallest heuristic, f(n) = h(n). It is often fast but ignores the cost already spent, so it is not optimal and can get stuck.",
+     "code": "",
+     "source": "General knowledge (not in captured notes)"
+    },
+    {
+     "kind": "formula",
+     "term": "A* evaluation function",
+     "text": "f(n) = g(n) + h(n): g(n) is the cost from the start to n, and h(n) is the estimated cost from n to the goal. A* always expands the node with the lowest f(n).",
+     "code": "",
+     "source": "General knowledge (not in captured notes)"
+    },
+    {
+     "kind": "key fact",
+     "term": "When A* is optimal",
+     "text": "With an admissible heuristic, A* finds the optimal (cheapest) path. A* is also complete when step costs are positive.",
+     "code": "",
+     "source": "General knowledge (not in captured notes)"
+    },
+    {
+     "kind": "formula",
+     "term": "Time and space complexity",
+     "text": "BFS: time and space O(b^d). DFS: time O(b^m), space O(bm). Iterative deepening: time O(b^d), space O(bd). Exponential growth is why blind search breaks down on large problems.",
+     "code": "",
+     "source": "General knowledge (not in captured notes)"
+    },
+    {
+     "kind": "key fact",
+     "term": "Graph search and the visited set",
+     "text": "Graph search keeps a visited set so each state is explored only once. The course uses a social-network example where the visited set stops cycles such as A → B → C → A.",
+     "code": "",
+     "source": "Comparing Programming, ML and Search"
+    },
+    {
+     "kind": "key fact",
+     "term": "Local search and hill climbing",
+     "text": "Hill climbing keeps only the current state and moves to a better neighbour until no neighbour is better. It uses little memory but can stop at a local maximum, plateau or ridge; random restarts help.",
+     "code": "",
+     "source": "General knowledge (not in captured notes)"
+    },
+    {
+     "kind": "key fact",
+     "term": "Search and optimisation",
+     "text": "Problems like university timetabling have too many combinations to try them all. Search and optimisation look for a good or near-optimal solution that satisfies the constraints.",
+     "code": "",
+     "source": "AI and its Subfields"
+    },
+    {
+     "kind": "key fact",
+     "term": "Game search",
+     "text": "When a computer plays chess it does not know what the opponent will do. It builds a tree of possible moves and replies, and an evaluation model scores how good each position is.",
+     "code": "",
+     "source": "Comparing Programming, ML and Search"
+    },
+    {
+     "kind": "key fact",
+     "term": "Minimax",
+     "text": "In a two-player game, MAX picks the move with the highest value and MIN the lowest, assuming both play their best. Values are backed up from the leaves of the game tree to choose the move at the root.",
+     "code": "",
+     "source": "General knowledge (not in captured notes)"
+    },
+    {
+     "kind": "key fact",
+     "term": "Alpha-beta pruning",
+     "text": "Alpha-beta pruning skips branches that cannot change the minimax decision. It gives the same answer as minimax but faster; with good move ordering it can search about twice as deep.",
+     "code": "",
+     "source": "General knowledge (not in captured notes)"
+    },
+    {
+     "kind": "key fact",
+     "term": "Goal-based agents use search",
+     "text": "In the course's grid activity, the robot must avoid obstacles and plan a path from S to G. The pattern is Goal → Search → Path Planning → Action, which leads to BFS and A*.",
+     "code": "",
+     "source": "AI Intelligent Agents"
+    },
+    {
+     "kind": "compare",
+     "term": "AI search vs machine learning",
+     "text": "Search explores possible solutions through states and actions (BFS, DFS, UCS, A*). ML learns patterns from data (regression, decision trees, neural networks). The course's line: ML tells the AI what is likely to happen; search helps it explore what it can do.",
+     "code": "",
+     "source": "Comparing Programming, ML and Search"
+    },
+    {
+     "kind": "compare",
+     "term": "BFS vs DFS",
+     "text": "BFS uses a queue, finds the shallowest goal and uses a lot of memory. DFS uses a stack, goes deep first, uses little memory, and is neither optimal nor always complete.",
+     "code": "",
+     "source": "General knowledge (not in captured notes)"
+    },
+    {
+     "kind": "compare",
+     "term": "Greedy best-first vs A* vs UCS",
+     "text": "UCS uses g(n) only, greedy uses h(n) only, and A* uses g(n) + h(n). Only UCS and A* (with an admissible h) are guaranteed optimal.",
+     "code": "",
+     "source": "General knowledge (not in captured notes)"
+    },
+    {
+     "kind": "watch out",
+     "term": "A* with h = 0",
+     "text": "If the heuristic is zero everywhere, A* becomes uniform cost search. If the heuristic overestimates, A* may return a path that is not the cheapest.",
+     "code": "",
+     "source": "General knowledge (not in captured notes)"
+    },
+    {
+     "kind": "watch out",
+     "term": "Hill climbing is not complete",
+     "text": "Hill climbing keeps no frontier and does not backtrack, so it can stop on a local maximum and miss the best solution.",
+     "code": "",
+     "source": "General knowledge (not in captured notes)"
+    }
+   ]
+  },
+  {
+   "topicId": "kr",
+   "points": [
+    {
+     "kind": "definition",
+     "term": "Knowledge Representation (KR)",
+     "text": "KR is the process of representing information about objects, events, concepts, properties, relationships and rules in a structured form that an AI system can use for reasoning. Short version: storing knowledge so the AI can understand, reason and decide.",
+     "code": "",
+     "source": "Knowledge Representation and Reasoning"
+    },
+    {
+     "kind": "definition",
+     "term": "Knowledge",
+     "text": "Knowledge adds facts, relationships, rules, experience and patterns to information, so the AI can reason. Example: students scoring above 80 get a merit scholarship, so Ravi (85) is eligible.",
+     "code": "",
+     "source": "Knowledge Representation and Reasoning"
+    },
+    {
+     "kind": "definition",
+     "term": "Concept and category",
+     "text": "A concept is a general class of objects, such as Animal or Vehicle. Concepts can be arranged in a hierarchy from general to specific: Animal → Mammal → Dog.",
+     "code": "",
+     "source": "Knowledge Representation and Reasoning"
+    },
+    {
+     "kind": "definition",
+     "term": "Inheritance",
+     "text": "A lower-level concept receives the properties of higher-level concepts. If a dog is a mammal and a mammal is an animal, the AI can infer that a dog is an animal, so information need not be repeated.",
+     "code": "",
+     "source": "Knowledge Representation and Reasoning"
+    },
+    {
+     "kind": "definition",
+     "term": "Attribute (Entity-Attribute-Value)",
+     "text": "An attribute or property describes an entity: Entity → Attribute → Value, such as Car → Colour → Red. In ML, attributes become features.",
+     "code": "",
+     "source": "Knowledge Representation and Reasoning"
+    },
+    {
+     "kind": "definition",
+     "term": "Relationship",
+     "text": "A relationship states how entities are connected. Common types: is-a (Dog is-a Animal), has-a (Car has-a Engine), part-of (Wheel part-of Car), located-in, works-for.",
+     "code": "",
+     "source": "Knowledge Representation and Reasoning"
+    },
+    {
+     "kind": "definition",
+     "term": "Semantic network and knowledge graph",
+     "text": "A semantic network shows knowledge as nodes (entities, concepts) joined by labelled links (relationships). A knowledge graph uses the same idea, and a question-answering system can follow its links.",
+     "code": "",
+     "source": "Knowledge Representation and Reasoning"
+    },
+    {
+     "kind": "definition",
+     "term": "Fact",
+     "text": "A fact is a statement considered true in the knowledge domain, such as Student(Ravi). Static facts rarely change (Chennai is in Tamil Nadu); dynamic facts change over time (traffic on Road A is heavy).",
+     "code": "",
+     "source": "Knowledge Representation and Reasoning"
+    },
+    {
+     "kind": "definition",
+     "term": "Rule",
+     "text": "A rule states how conditions lead to a conclusion or action: IF condition THEN conclusion. The IF part is the condition and the THEN part is the conclusion.",
+     "code": "",
+     "source": "Knowledge Representation and Reasoning"
+    },
+    {
+     "kind": "definition",
+     "term": "Constraint",
+     "text": "A constraint is a condition or restriction that every valid solution must satisfy, such as room capacity ≤ 60 or 'a teacher cannot teach two classes at the same time'. It matters most in scheduling, planning and timetabling.",
+     "code": "",
+     "source": "Knowledge Representation and Reasoning"
+    },
+    {
+     "kind": "definition",
+     "term": "Event, situation and state transition",
+     "text": "An event is something that happens; a situation is the current state of the environment. A state transition diagram shows Current state + Input event → New state, such as a game monster moving from Attack to Dodge when the enemy fires.",
+     "code": "",
+     "source": "Knowledge Representation and Reasoning"
+    },
+    {
+     "kind": "definition",
+     "term": "Knowledge base (KB)",
+     "text": "A knowledge base stores the facts, rules, concepts, relationships and constraints an AI system uses.",
+     "code": "",
+     "source": "Knowledge Representation and Reasoning"
+    },
+    {
+     "kind": "definition",
+     "term": "Inference and reasoning",
+     "text": "Inference derives new knowledge from existing knowledge: a fact plus a rule gives a new fact. Reasoning is using the available knowledge to reach a conclusion or choose an action.",
+     "code": "",
+     "source": "Knowledge Representation and Reasoning"
+    },
+    {
+     "kind": "definition",
+     "term": "Propositional logic",
+     "text": "A proposition is a statement that is either TRUE or FALSE, such as P = 'The room is hot'. Propositional logic combines whole statements with AND (∧), OR (∨) and NOT.",
+     "code": "",
+     "source": "Knowledge Representation and Reasoning"
+    },
+    {
+     "kind": "definition",
+     "term": "Predicate (first-order) logic",
+     "text": "Predicate logic looks inside a statement: in Studies(Ravi, AI), Studies is the predicate and Ravi and AI are arguments (constants). A variable such as x in Student(x) stands for any object.",
+     "code": "",
+     "source": "Knowledge Representation and Reasoning"
+    },
+    {
+     "kind": "definition",
+     "term": "Quantifiers ∀ and ∃",
+     "text": "The universal quantifier ∀ means 'for all': ∀x Student(x) → HasID(x) means all students have an ID. The existential quantifier ∃ means 'there exists at least one': ∃x Student(x).",
+     "code": "",
+     "source": "Knowledge Representation and Reasoning"
+    },
+    {
+     "kind": "formula",
+     "term": "KR summary formula",
+     "text": "Knowledge Representation = Representation + Storage + Reasoning. The process runs Real world → Data → Representation → Knowledge base → Inference → Reasoning → Decision/Action.",
+     "code": "",
+     "source": "Knowledge Representation and Reasoning"
+    },
+    {
+     "kind": "code",
+     "term": "Truth tables for AND, OR, NOT",
+     "text": "AND is true only when both inputs are true. OR is true when at least one is true. NOT flips the value. This prints one row per combination: p, q, p and q, p or q, not p.",
+     "code": "for p in (True, False):\n    for q in (True, False):\n        print(p, q, p and q, p or q, not p)",
+     "source": "Knowledge Representation and Reasoning"
+    },
+    {
+     "kind": "formula",
+     "term": "Modus ponens",
+     "text": "If P → Q is known and P is true, conclude Q. Example: if it rains, the ground is wet; it is raining; so the ground is wet.",
+     "code": "",
+     "source": "Knowledge Representation and Reasoning"
+    },
+    {
+     "kind": "key fact",
+     "term": "Rule-based system components",
+     "text": "A rule-based system has a knowledge base (facts + rules), working memory (current facts) and an inference engine (applies the rules). An expert system has a knowledge base, an inference engine and a user interface.",
+     "code": "",
+     "source": "Knowledge Representation and Reasoning"
+    },
+    {
+     "kind": "key fact",
+     "term": "Forward chaining",
+     "text": "Forward chaining starts from known facts and applies matching rules to add new facts until it reaches a conclusion. It is data-driven: Student(Ravi) → HasID(Ravi) → CanAccessPortal(Ravi).",
+     "code": "",
+     "source": "Knowledge Representation and Reasoning"
+    },
+    {
+     "kind": "code",
+     "term": "Forward chaining in Python",
+     "text": "Each rule adds a new fact to the dictionary. This prints {'student': True, 'has_id': True, 'portal_access': True}.",
+     "code": "facts = {\"student\": True}\nif facts[\"student\"]:\n    facts[\"has_id\"] = True\nif facts.get(\"has_id\"):\n    facts[\"portal_access\"] = True\nprint(facts)",
+     "source": "Knowledge Representation and Reasoning"
+    },
+    {
+     "kind": "key fact",
+     "term": "Backward chaining",
+     "text": "Backward chaining starts from a goal and works back to the facts needed to prove it. It is goal-driven: to prove CanAccessPortal(Ravi), prove HasID(Ravi), which needs Student(Ravi).",
+     "code": "",
+     "source": "Knowledge Representation and Reasoning"
+    },
+    {
+     "kind": "key fact",
+     "term": "Deductive reasoning",
+     "text": "Deduction goes from a general rule to a specific conclusion: all students have IDs; Ravi is a student; so Ravi has an ID. If the premises are true, the conclusion is certain.",
+     "code": "",
+     "source": "Knowledge Representation and Reasoning"
+    },
+    {
+     "kind": "key fact",
+     "term": "Inductive reasoning",
+     "text": "Induction goes from many examples to a general pattern: students who studied regularly passed, so regular study may help you pass. It is the reasoning closest to machine learning, and its conclusions are probable, not guaranteed.",
+     "code": "",
+     "source": "Knowledge Representation and Reasoning"
+    },
+    {
+     "kind": "key fact",
+     "term": "Abductive reasoning",
+     "text": "Abduction goes from an observation to the most plausible explanation: the road is wet, so it may have rained. It is used in diagnosis, fault detection and troubleshooting.",
+     "code": "",
+     "source": "Knowledge Representation and Reasoning"
+    },
+    {
+     "kind": "key fact",
+     "term": "Characteristics of a good KR",
+     "text": "Representational adequacy (can represent the needed knowledge), inferential adequacy (supports reasoning), inferential efficiency (reaches conclusions without wasted computation) and acquisitional efficiency (new knowledge is easy to add).",
+     "code": "",
+     "source": "Knowledge Representation and Reasoning"
+    },
+    {
+     "kind": "key fact",
+     "term": "Hybrid AI",
+     "text": "Hybrid (neuro-symbolic) AI combines ML with rules. Example: an ML model gives a fraud probability of 0.91, and the rule 'IF probability > 0.90 AND amount is high THEN verify' makes the decision.",
+     "code": "",
+     "source": "Knowledge Representation and Reasoning"
+    },
+    {
+     "kind": "key fact",
+     "term": "Decision trees link logic and ML",
+     "text": "A decision tree is an ML model, but each learned path can be read as an IF-THEN rule, such as IF attendance >= 75 AND marks >= 50 THEN Pass.",
+     "code": "",
+     "source": "Knowledge Representation and Reasoning"
+    },
+    {
+     "kind": "compare",
+     "term": "Data vs information vs knowledge",
+     "text": "Data: 35. Information: room temperature = 35°C. Knowledge: IF temperature > 30 THEN cooling is required, which leads to the decision to turn on cooling.",
+     "code": "",
+     "source": "Knowledge Representation and Reasoning"
+    },
+    {
+     "kind": "compare",
+     "term": "Forward vs backward chaining",
+     "text": "Forward: starts with facts, data-driven, facts → conclusion, good for monitoring. Backward: starts with a goal, goal-driven, goal → required facts, good for diagnosis and queries.",
+     "code": "",
+     "source": "Knowledge Representation and Reasoning"
+    },
+    {
+     "kind": "compare",
+     "term": "Deduction vs induction vs abduction",
+     "text": "Deductive: general → specific (rule → result). Inductive: examples → general pattern (data → learned pattern). Abductive: observation → best explanation (symptom → possible cause).",
+     "code": "",
+     "source": "Knowledge Representation and Reasoning"
+    },
+    {
+     "kind": "compare",
+     "term": "Symbolic (rule-based) AI vs ML",
+     "text": "In symbolic AI, knowledge comes from human experts, rules are explicit, large datasets may not be needed, and results are often easier to explain. In ML, knowledge comes from data and rules are learned. Rule-based: Human → Rule → Decision; ML: Data → Algorithm → Model → Prediction.",
+     "code": "",
+     "source": "Knowledge Representation and Reasoning"
+    },
+    {
+     "kind": "watch out",
+     "term": "Abductive and inductive are not certain",
+     "text": "Only deduction from true premises gives a certain conclusion. A wet road has other causes besides rain, and a pattern seen in past examples can fail on a new case.",
+     "code": "",
+     "source": "Knowledge Representation and Reasoning"
+    },
+    {
+     "kind": "watch out",
+     "term": "Knowledge acquisition bottleneck",
+     "text": "The main weakness of expert systems is turning an expert's thousands of rules into a formal rule base. Real-world knowledge is also incomplete, uncertain and full of exceptions.",
+     "code": "",
+     "source": "AI and ML - Detail Notes"
+    }
+   ]
+  },
+  {
+   "topicId": "apps",
+   "points": [
+    {
+     "kind": "definition",
+     "term": "AI application",
+     "text": "An AI application is a software or hardware system that uses techniques such as ML, deep learning, NLP, computer vision, speech, reinforcement learning, expert systems, robotics or generative AI to do tasks that normally need human intelligence.",
+     "code": "",
+     "source": "Artificial Intelligence Applications"
+    },
+    {
+     "kind": "definition",
+     "term": "General AI application architecture",
+     "text": "Environment → Data input (images, text/speech, sensors) → Data processing → AI/ML model → Pattern recognition → Prediction/decision → Output → Human or machine action. Example: camera → pedestrian detected → vehicle slows down.",
+     "code": "",
+     "source": "Artificial Intelligence Applications"
+    },
+    {
+     "kind": "definition",
+     "term": "Narrow AI vs AGI",
+     "text": "Narrow AI is built for a specific task, such as face recognition, spam detection or chess. Artificial General Intelligence (AGI) is a hypothetical system with flexible, human-like intelligence across many tasks.",
+     "code": "",
+     "source": "AI and ML - Detail Notes"
+    },
+    {
+     "kind": "definition",
+     "term": "Natural Language Processing (NLP)",
+     "text": "NLP lets computers process and work with human language, using context (does 'bank' mean money or a river?). Uses include chatbots, translation, sentiment analysis, summarisation, question answering, search and text classification.",
+     "code": "",
+     "source": "AI and its Subfields"
+    },
+    {
+     "kind": "definition",
+     "term": "Computer vision",
+     "text": "Computer vision lets computers interpret images and video. Main tasks are image classification, object detection, image segmentation, facial recognition and optical character recognition (OCR).",
+     "code": "",
+     "source": "AI and its Subfields"
+    },
+    {
+     "kind": "definition",
+     "term": "Robotics",
+     "text": "Robotics deals with machines that sense, move, handle objects and interact with the physical world. With AI the loop is Sensing → Perception → Decision → Planning → Action.",
+     "code": "",
+     "source": "AI and its Subfields"
+    },
+    {
+     "kind": "definition",
+     "term": "Expert system",
+     "text": "An expert system captures a human expert's knowledge as rules. Its main parts are a knowledge base (facts and rules), an inference engine (applies the rules) and a user interface.",
+     "code": "",
+     "source": "AI and ML - Detail Notes"
+    },
+    {
+     "kind": "definition",
+     "term": "Recommendation system",
+     "text": "A recommendation system studies user behaviour and predicts which items a user is likely to want: User behaviour → Historical data → Preference learning → Model → Recommended content. Used in shopping, streaming, music and social media.",
+     "code": "",
+     "source": "Artificial Intelligence Applications"
+    },
+    {
+     "kind": "definition",
+     "term": "Speech AI and generative AI",
+     "text": "Speech AI covers speech recognition (speech → text) and speech synthesis (text → speech). Generative AI creates new text, images, audio, video or code from learned patterns, moving AI from prediction to creation.",
+     "code": "",
+     "source": "AI and its Subfields"
+    },
+    {
+     "kind": "definition",
+     "term": "Reinforcement learning",
+     "text": "An agent learns by acting in an environment and receiving rewards or penalties: Environment → State → Agent → Action → Reward → Learning. Example: a traffic-signal agent rewarded when queues shrink.",
+     "code": "",
+     "source": "AI and its Subfields"
+    },
+    {
+     "kind": "definition",
+     "term": "Intelligent agent",
+     "text": "An agent perceives its environment through sensors and acts on it through actuators: Agent = Sensors + Decision process + Actuators. A percept is what it receives at one moment; a percept sequence is the history of percepts.",
+     "code": "",
+     "source": "AI Intelligent Agents"
+    },
+    {
+     "kind": "definition",
+     "term": "PEAS framework",
+     "text": "PEAS describes an agent: Performance measure (what success means), Environment (where it works), Actuators (how it acts), Sensors (how it perceives). Self-driving car: safety/time; roads; steering/brake; camera/LiDAR/GPS.",
+     "code": "",
+     "source": "AI Intelligent Agents"
+    },
+    {
+     "kind": "key fact",
+     "term": "Five agent types",
+     "text": "Simple reflex (current percept, IF-THEN), model-based reflex (keeps an internal state or memory), goal-based (plans toward a goal), utility-based (picks the best trade-off of time, cost, safety), learning (improves from feedback). Memory line: REACT → REMEMBER → ACHIEVE → OPTIMIZE → LEARN.",
+     "code": "",
+     "source": "AI Intelligent Agents"
+    },
+    {
+     "kind": "key fact",
+     "term": "Agent type examples",
+     "text": "A door that opens when a person is detected is simple reflex. A robot that remembers visited rooms is model-based. A robot heading to Room 205 is goal-based. A taxi weighing time, cost and safety is utility-based. A recommender that improves with use is a learning agent.",
+     "code": "",
+     "source": "AI Intelligent Agents"
+    },
+    {
+     "kind": "key fact",
+     "term": "Learning agent components",
+     "text": "Performance element (chooses actions), critic (evaluates performance), learning element (uses feedback to improve), problem generator (suggests new things to explore).",
+     "code": "",
+     "source": "AI Intelligent Agents"
+    },
+    {
+     "kind": "key fact",
+     "term": "Environment types",
+     "text": "Fully vs partially observable (chess vs driving or poker), deterministic vs stochastic, static vs dynamic (crossword vs traffic), episodic vs sequential (image classification vs chess), discrete vs continuous (chess vs driving).",
+     "code": "",
+     "source": "AI Intelligent Agents"
+    },
+    {
+     "kind": "key fact",
+     "term": "AI in healthcare",
+     "text": "Uses include disease-risk prediction (supervised classification), medical image analysis with CNNs, patient monitoring, drug discovery, personalised medicine, virtual assistants and hospital management. AI is decision support; the clinician makes the final decision.",
+     "code": "",
+     "source": "Artificial Intelligence Applications"
+    },
+    {
+     "kind": "key fact",
+     "term": "AI in finance",
+     "text": "Uses include fraud detection (behaviour analysis and anomaly detection → risk score), credit scoring, algorithmic trading, insurance claims, banking chatbots, and OCR + NLP to pull fields out of documents.",
+     "code": "",
+     "source": "Artificial Intelligence Applications"
+    },
+    {
+     "kind": "key fact",
+     "term": "AI in robotics and industry",
+     "text": "Uses include robot vision, defect inspection, predictive maintenance (learns normal vibration and temperature, warns on drift), collaborative robots (cobots) working near people, warehouse robots (localisation → path planning → obstacle avoidance), and RL for movement.",
+     "code": "",
+     "source": "Artificial Intelligence Applications"
+    },
+    {
+     "kind": "key fact",
+     "term": "AI in transportation",
+     "text": "Navigation predicts travel time and recommends a route. Traffic prediction uses GPS, cameras and sensors. Autonomous vehicles fuse camera, LiDAR, radar and GPS data → perception → object detection → path planning → steering/braking.",
+     "code": "",
+     "source": "Artificial Intelligence Applications"
+    },
+    {
+     "kind": "key fact",
+     "term": "AI in education",
+     "text": "Uses include personalised learning (finds weak topics), intelligent tutoring systems (adjust difficulty), chatbots, automated assessment, learning analytics, generated content and performance prediction for early support. The teacher should still review AI output.",
+     "code": "",
+     "source": "Artificial Intelligence Applications"
+    },
+    {
+     "kind": "key fact",
+     "term": "AI in everyday technology",
+     "text": "Voice assistants (speech recognition → NLP → intent detection), search engines, recommenders, spam filters (classifier), face unlock, smart homes (a robot vacuum maps and plans routes), social media, online shopping and generative AI.",
+     "code": "",
+     "source": "Artificial Intelligence Applications"
+    },
+    {
+     "kind": "key fact",
+     "term": "Eight application concepts",
+     "text": "Prediction (traffic), classification (spam), detection (tumour region), recommendation (movie), optimisation (efficient route), automation (document processing), generation (text, images, code), decision support (clinical).",
+     "code": "",
+     "source": "Artificial Intelligence Applications"
+    },
+    {
+     "kind": "key fact",
+     "term": "One technique, many domains",
+     "text": "Computer vision appears in MRI analysis, robot vision, self-driving cars and face recognition. ML appears in disease prediction, fraud detection and traffic prediction. NLP appears in medical records, banking chatbots, AI tutors and voice assistants.",
+     "code": "",
+     "source": "Artificial Intelligence Applications"
+    },
+    {
+     "kind": "key fact",
+     "term": "Advantages of AI applications",
+     "text": "Automation, speed on large data, pattern recognition, personalisation, continuous operation, prediction and resource optimisation.",
+     "code": "",
+     "source": "Artificial Intelligence Applications"
+    },
+    {
+     "kind": "key fact",
+     "term": "Limitations and risks",
+     "text": "Data dependency (garbage in, garbage out), bias from unrepresentative data, privacy, explainability, security attacks and the need for human oversight.",
+     "code": "",
+     "source": "Artificial Intelligence Applications"
+    },
+    {
+     "kind": "key fact",
+     "term": "AI development cycle",
+     "text": "Identify problem → collect data → clean → explore → select features → select model → train → validate → evaluate → deploy → monitor → update/retrain. An AI project does not start with choosing a model.",
+     "code": "",
+     "source": "Artificial Intelligence Applications"
+    },
+    {
+     "kind": "key fact",
+     "term": "Responsible and explainable AI",
+     "text": "Responsible AI = accuracy + fairness + privacy + security + transparency + accountability + human oversight. Explainable AI (XAI) shows which features drove a prediction, using methods such as SHAP and LIME.",
+     "code": "",
+     "source": "AI and its Subfields"
+    },
+    {
+     "kind": "compare",
+     "term": "Automation vs AI",
+     "text": "Automation follows predefined steps (a washing machine with a 30-minute timer). AI may learn, recognise patterns, predict and decide (a smart washer adjusting to the load). Automation ≠ AI.",
+     "code": "",
+     "source": "AI and ML - Detail Notes"
+    },
+    {
+     "kind": "compare",
+     "term": "Face detection vs face recognition",
+     "text": "Detection asks 'Is there a face in this image?' Recognition asks 'Whose face is this?'",
+     "code": "",
+     "source": "Artificial Intelligence Applications"
+    },
+    {
+     "kind": "compare",
+     "term": "Classification vs segmentation",
+     "text": "Image classification asks 'What category does this image belong to?' Segmentation asks 'Which pixels belong to the abnormal region?', for example outlining a tumour.",
+     "code": "",
+     "source": "Artificial Intelligence Applications"
+    },
+    {
+     "kind": "compare",
+     "term": "Reactive vs proactive",
+     "text": "A reactive agent responds to what has already happened (reroutes after an accident). A proactive agent anticipates (reroutes because congestion is predicted in 30 minutes, or schedules maintenance before a failure).",
+     "code": "",
+     "source": "AI Intelligent Agents"
+    },
+    {
+     "kind": "watch out",
+     "term": "Not every machine is an agent",
+     "text": "A calculator, an electric bulb or a timer-only washing machine reacts to direct input but does not perceive, decide and act toward a goal on its own, so it is not an intelligent agent.",
+     "code": "",
+     "source": "AI Intelligent Agents"
+    },
+    {
+     "kind": "watch out",
+     "term": "Fluent output is not correct output",
+     "text": "Generative AI can sound convincing while being incomplete, wrong or made up. Follow Generate → Check → Verify → Use, especially in healthcare, finance, law and academic work.",
+     "code": "",
+     "source": "AI and its Subfields"
+    },
+    {
+     "kind": "watch out",
+     "term": "Risk score is not a verdict",
+     "text": "A high anomaly score does not automatically mean fraud, and a trading prediction does not guarantee profit. AI gives a risk signal; humans or the organisation investigate and decide.",
+     "code": "",
+     "source": "AI and its Subfields"
+    }
+   ]
+  }
+ ]
+}
