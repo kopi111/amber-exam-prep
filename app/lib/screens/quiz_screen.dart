@@ -6,6 +6,8 @@ import '../score_store.dart';
 import '../speaker.dart';
 import '../widgets/code_box.dart';
 import 'result_screen.dart';
+import '../theme/app_theme.dart';
+import '../widgets/colour_parts.dart';
 
 // This file runs a test one question at a time, with read-aloud.
 
@@ -136,8 +138,8 @@ class _QuizScreenState extends State<QuizScreen> {
     final total = widget.test.questions.length;
     final topic = widget.subject.topicById(_question.topicId);
     return Scaffold(
-      appBar: AppBar(
-        titleSpacing: 0,
+      appBar: GradientAppBar(
+        gradient: _style.gradient,
         title: Row(
           children: [
             _ScoreBadge(right: _rightCount, answered: _chosen.length),
@@ -159,35 +161,36 @@ class _QuizScreenState extends State<QuizScreen> {
             icon: Icon(_autoRead ? Icons.volume_up : Icons.volume_off),
             onPressed: _toggleAutoRead,
           ),
-          TextButton(onPressed: _finish, child: const Text('End')),
+          TextButton(
+            style: TextButton.styleFrom(foregroundColor: Colors.white),
+            onPressed: _finish,
+            child: const Text('End'),
+          ),
         ],
         bottom: PreferredSize(
-          preferredSize: const Size.fromHeight(4),
-          child: LinearProgressIndicator(value: (_current + 1) / total),
+          preferredSize: const Size.fromHeight(6),
+          child: LinearProgressIndicator(
+            value: (_current + 1) / total,
+            minHeight: 6,
+            color: AppColours.amber,
+            backgroundColor: Colors.white24,
+          ),
         ),
       ),
       body: ListView(
         padding: const EdgeInsets.all(16),
         children: [
-          Text(
-            topic.name,
-            style: TextStyle(color: Theme.of(context).colorScheme.primary),
-          ),
-          const SizedBox(height: 8),
-          if (_question.scenario.isNotEmpty)
-            Card(
-              child: Padding(
-                padding: const EdgeInsets.all(12),
-                child: Text(
-                  _question.scenario,
-                  style: const TextStyle(fontStyle: FontStyle.italic),
-                ),
-              ),
-            ),
-          const SizedBox(height: 8),
+          _topicPill(topic.name),
+          const SizedBox(height: 10),
+          if (_question.scenario.isNotEmpty) _scenarioCard(),
+          const SizedBox(height: 10),
           Text(
             _question.prompt,
-            style: Theme.of(context).textTheme.titleMedium,
+            style: const TextStyle(
+              fontFamily: AppTheme.titleFont,
+              fontSize: 20,
+              fontWeight: FontWeight.w600,
+            ),
           ),
           if (_question.code.isNotEmpty) CodeBox(code: _question.code),
           const SizedBox(height: 12),
@@ -220,57 +223,179 @@ class _QuizScreenState extends State<QuizScreen> {
     );
   }
 
-  /// This function builds one answer choice, coloured once answered.
+  SubjectStyle get _style => SubjectStyle.of(widget.subject.id);
+
+  /// This function draws the topic name as a small coloured pill.
+  Widget _topicPill(String name) => Align(
+    alignment: Alignment.centerLeft,
+    child: Container(
+      padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 5),
+      decoration: BoxDecoration(
+        color: _style.main.withValues(alpha: 0.12),
+        borderRadius: BorderRadius.circular(20),
+      ),
+      child: Row(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          Icon(_style.icon, size: 16, color: _style.main),
+          const SizedBox(width: 6),
+          Flexible(
+            child: Text(
+              name,
+              style: TextStyle(
+                color: _style.main,
+                fontWeight: FontWeight.w800,
+                fontSize: 13,
+              ),
+            ),
+          ),
+        ],
+      ),
+    ),
+  );
+
+  /// This function draws the scenario in a tinted box with a coloured edge.
+  Widget _scenarioCard() => Container(
+    padding: const EdgeInsets.all(14),
+    decoration: BoxDecoration(
+      color: _style.light.withValues(alpha: 0.12),
+      borderRadius: BorderRadius.circular(16),
+      border: Border(left: BorderSide(color: _style.main, width: 5)),
+    ),
+    child: Text(
+      _question.scenario,
+      style: const TextStyle(
+        fontStyle: FontStyle.italic,
+        fontSize: 15,
+        height: 1.35,
+      ),
+    ),
+  );
+
+  /// This function builds one answer choice: a coloured letter, then green or red once answered.
   Widget _optionTile(int index) {
-    final scheme = Theme.of(context).colorScheme;
-    Color? colour;
-    if (_answered && index == _question.answerIndex) {
-      colour = Colors.green.withValues(alpha: 0.25);
-    }
-    if (_answered &&
+    final right = _answered && index == _question.answerIndex;
+    final wrong =
+        _answered &&
         index == _chosen[_current] &&
-        index != _question.answerIndex) {
-      colour = scheme.errorContainer;
-    }
-    return Card(
-      color: colour,
-      child: ListTile(
-        leading: CircleAvatar(child: Text(optionLetter(index))),
-        title: Text(
-          _question.options[index],
-          style: _question.code.isEmpty
-              ? null
-              : const TextStyle(fontFamily: 'monospace'),
+        index != _question.answerIndex;
+    final edge = right
+        ? AppColours.green
+        : (wrong ? AppColours.red : _style.main.withValues(alpha: 0.25));
+    final fill = right
+        ? AppColours.green.withValues(alpha: 0.14)
+        : (wrong
+              ? AppColours.red.withValues(alpha: 0.12)
+              : Theme.of(context).cardTheme.color);
+    final badge = right
+        ? AppColours.green
+        : (wrong ? AppColours.red : _style.main);
+    return Padding(
+      padding: const EdgeInsets.symmetric(vertical: 5),
+      child: Material(
+        color: fill,
+        borderRadius: BorderRadius.circular(16),
+        child: InkWell(
+          borderRadius: BorderRadius.circular(16),
+          onTap: () => _choose(index),
+          child: Container(
+            padding: const EdgeInsets.all(12),
+            decoration: BoxDecoration(
+              borderRadius: BorderRadius.circular(16),
+              border: Border.all(color: edge, width: 2),
+            ),
+            child: Row(
+              children: [
+                CircleAvatar(
+                  radius: 17,
+                  backgroundColor: badge,
+                  child: right
+                      ? const Icon(Icons.check_rounded, color: Colors.white)
+                      : (wrong
+                            ? const Icon(
+                                Icons.close_rounded,
+                                color: Colors.white,
+                              )
+                            : Text(
+                                optionLetter(index),
+                                style: const TextStyle(
+                                  color: Colors.white,
+                                  fontWeight: FontWeight.w900,
+                                ),
+                              )),
+                ),
+                const SizedBox(width: 12),
+                Expanded(
+                  child: Text(
+                    _question.options[index],
+                    style: TextStyle(
+                      fontSize: 15,
+                      fontWeight: FontWeight.w700,
+                      fontFamily: _question.code.isEmpty ? null : 'monospace',
+                    ),
+                  ),
+                ),
+              ],
+            ),
+          ),
         ),
-        onTap: () => _choose(index),
       ),
     );
   }
 
-  /// This function shows whether the answer was right and why.
+  /// This function shows whether the answer was right and why, in a green or red card.
   Widget _explanationCard() {
-    final correct = _chosen[_current] == _question.answerIndex;
-    return Card(
-      child: Padding(
-        padding: const EdgeInsets.all(12),
-        child: Column(
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: [
+    final chosen = _chosen[_current]!;
+    final correct = chosen == _question.answerIndex;
+    final colour = correct ? AppColours.green : AppColours.red;
+    final whyWrong = correct ? '' : _question.whyOptionIsWrong(chosen);
+    return Container(
+      margin: const EdgeInsets.only(top: 12),
+      padding: const EdgeInsets.all(14),
+      decoration: BoxDecoration(
+        color: colour.withValues(alpha: 0.08),
+        borderRadius: BorderRadius.circular(18),
+        border: Border.all(color: colour.withValues(alpha: 0.5), width: 1.5),
+      ),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Row(
+            children: [
+              Icon(
+                correct ? Icons.celebration_rounded : Icons.school_rounded,
+                color: colour,
+              ),
+              const SizedBox(width: 8),
+              Text(
+                correct
+                    ? 'Correct! Nice one'
+                    : 'Answer: ${optionLetter(_question.answerIndex)}',
+                style: TextStyle(
+                  fontFamily: AppTheme.titleFont,
+                  fontSize: 19,
+                  color: colour,
+                  fontWeight: FontWeight.w600,
+                ),
+              ),
+            ],
+          ),
+          const SizedBox(height: 8),
+          Text(
+            _question.explanation,
+            style: const TextStyle(height: 1.4, fontSize: 15),
+          ),
+          if (whyWrong.isNotEmpty) ...[
+            const SizedBox(height: 8),
             Text(
-              correct
-                  ? 'Correct!'
-                  : 'Answer: ${optionLetter(_question.answerIndex)}',
+              'Why ${optionLetter(chosen)} is wrong: $whyWrong',
               style: TextStyle(
-                fontWeight: FontWeight.bold,
-                color: correct
-                    ? Colors.green
-                    : Theme.of(context).colorScheme.error,
+                height: 1.4,
+                color: Theme.of(context).colorScheme.onSurfaceVariant,
               ),
             ),
-            const SizedBox(height: 6),
-            Text(_question.explanation),
           ],
-        ),
+        ],
       ),
     );
   }
@@ -291,13 +416,13 @@ class _ScoreBadge extends StatelessWidget {
       child: Container(
         padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
         decoration: BoxDecoration(
-          color: Colors.green.withValues(alpha: 0.18),
+          color: Colors.white.withValues(alpha: 0.2),
           borderRadius: BorderRadius.circular(20),
         ),
         child: Row(
           mainAxisSize: MainAxisSize.min,
           children: [
-            const Icon(Icons.check_circle, color: Colors.green, size: 18),
+            const Icon(Icons.check_circle, color: AppColours.amber, size: 18),
             const SizedBox(width: 4),
             Text(
               '$right/$answered right',

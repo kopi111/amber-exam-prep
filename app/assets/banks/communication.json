@@ -138,7 +138,13 @@
     "Hey all, big problem, please fix the payment thing ASAP!!!"
    ],
    "answer": 2,
-   "explanation": "Professional communication states the fact precisely for the team. The other versions are casual, vague, or alarmist and leave the reader guessing."
+   "explanation": "Professional communication states the fact precisely for the team. The other versions are casual, vague, or alarmist and leave the reader guessing.",
+   "whyWrong": [
+    "Ugh and lol sound careless, and someone check it gives no facts about what broke.",
+    "It is vague and even says it might be nothing, so the team cannot tell what is wrong.",
+    "",
+    "The capital letters and exclamation marks cause alarm but give no details about the error or when it happens."
+   ]
   },
   {
    "id": "cm-002",
@@ -152,7 +158,13 @@
     "Semantic noise"
    ],
    "answer": 3,
-   "explanation": "The imprecise wording could be read as urgent or optional, which is semantic noise. Nothing in the room or the receiver's mood caused it."
+   "explanation": "The imprecise wording could be read as urgent or optional, which is semantic noise. Nothing in the room or the receiver's mood caused it.",
+   "whyWrong": [
+    "Nobody's mood or stress caused the mix-up; the unclear words did.",
+    "There was no loud noise or bad sound; the problem was the vague wording.",
+    "No different customs or norms were involved; the message itself could be read two ways.",
+    ""
+   ]
   },
   {
    "id": "cm-003",
@@ -166,7 +178,13 @@
     "Cultural noise"
    ],
    "answer": 2,
-   "explanation": "A loud room is physical noise. Semantic noise would come from confusing wording, not from the environment."
+   "explanation": "A loud room is physical noise. Semantic noise would come from confusing wording, not from the environment.",
+   "whyWrong": [
+    "The channel was a live talk, which is fine; the drilling sound is the problem.",
+    "Andre's words are not confusing; the audience simply cannot hear him over the drilling.",
+    "",
+    "No difference in customs is involved; the noise comes from the construction next door."
+   ]
   },
   {
    "id": "cm-004",
@@ -180,7 +198,13 @@
     "Physical noise"
    ],
    "answer": 0,
-   "explanation": "Stress and existing assumptions in the receivers coloured their interpretation, which is psychological noise. The wording itself was not ambiguous."
+   "explanation": "Stress and existing assumptions in the receivers coloured their interpretation, which is psychological noise. The wording itself was not ambiguous.",
+   "whyWrong": [
+    "",
+    "Email is a normal way to ask for timesheets, so the channel did not cause the fear.",
+    "The note was neutral and clear; the staff's worry about job cuts changed how they read it.",
+    "Nothing was hard to hear or see; the problem was in the readers' minds."
+   ]
   },
   {
    "id": "cm-005",
@@ -194,7 +218,13 @@
     "Semantic noise from the technical jargon used in meetings"
    ],
    "answer": 2,
-   "explanation": "Different norms about hierarchy and directness are cultural noise. The problem is not the room, the wording, or the channel."
+   "explanation": "Different norms about hierarchy and directness are cultural noise. The problem is not the room, the wording, or the channel.",
+   "whyWrong": [
+    "Email is not even being used here; she stays silent in face to face meetings.",
+    "Nothing in the room stops her speaking; her habit of not questioning bosses does.",
+    "",
+    "Her silence comes from her workplace habits about bosses, not from confusing technical words."
+   ]
   },
   {
    "id": "cm-006",
@@ -208,7 +238,13 @@
     "A sensitive message was sent through a channel too thin to carry it"
    ],
    "answer": 3,
-   "explanation": "Sensitive topics need a call or a face to face conversation. A one line chat is channel noise and also damages courtesy."
+   "explanation": "Sensitive topics need a call or a face to face conversation. A one line chat is channel noise and also damages courtesy.",
+   "whyWrong": [
+    "Making it shorter would make it even colder; the problem is the hurtful one line, not its length.",
+    "More technical words would not fix it; the issue is how a painful message was delivered.",
+    "Emailing the whole company would shame him publicly and make things much worse.",
+    ""
+   ]
   },
   {
    "id": "cm-007",
@@ -222,7 +258,13 @@
     "Channel"
    ],
    "answer": 0,
-   "explanation": "Feedback is the receiver's response that shows whether the message was understood. The channel is only the medium used."
+   "explanation": "Feedback is the receiver's response that shows whether the message was understood. The channel is only the medium used.",
+   "whyWrong": [
+    "",
+    "Noise is anything that gets in the way of the message; it cannot tell Kemar if she understood.",
+    "The message is what Kemar said; it cannot show him how it was understood.",
+    "The channel is just how he spoke to her; it does not show whether she understood."
+   ]
   },
   {
    "id": "cm-008",
@@ -236,7 +278,13 @@
     "The channel"
    ],
    "answer": 3,
-   "explanation": "The channel is the medium. Choosing between chat, email, and a meeting is a channel decision."
+   "explanation": "The channel is the medium. Choosing between chat, email, and a meeting is a channel decision.",
+   "whyWrong": [
+    "The receiver is the person getting the update; she is choosing how to send it, not who gets it.",
+    "Feedback is the reply that comes back after the message; she has not sent anything yet.",
+    "Noise is what interferes with a message; nobody chooses noise on purpose.",
+    ""
+   ]
   },
   {
    "id": "cm-009",
@@ -250,7 +298,13 @@
     "The model's accuracy dropped 4 percent this week."
    ],
    "answer": 3,
-   "explanation": "Clear means one obvious meaning, and the course example is the accuracy dropped 4 percent. The other rewrites stay vague."
+   "explanation": "Clear means one obvious meaning, and the course example is the accuracy dropped 4 percent. The other rewrites stay vague.",
+   "whyWrong": [
+    "Some problems and nothing major are still vague, so the manager still cannot tell what is wrong.",
+    "Not great right now gives no fact or number, so it is just as unclear as before.",
+    "Adding may possibly makes it even more unsure, not clearer.",
+    ""
+   ]
   },
   {
    "id": "cm-010",
@@ -264,7 +318,13 @@
     "Concise"
    ],
    "answer": 0,
-   "explanation": "Concrete means specific facts and figures, such as response time going from 200 milliseconds to 1.2 seconds. The ticket is polite and short, but not specific."
+   "explanation": "Concrete means specific facts and figures, such as response time going from 200 milliseconds to 1.2 seconds. The ticket is polite and short, but not specific.",
+   "whyWrong": [
+    "",
+    "The ticket is not rude at all, so courtesy is not the problem.",
+    "It is one short idea, so there is nothing out of order to make it incoherent.",
+    "It is already short; the problem is that it has no specific numbers."
+   ]
   },
   {
    "id": "cm-011",
@@ -278,7 +338,13 @@
     "Complete"
    ],
    "answer": 0,
-   "explanation": "Removing padding such as in order to is conciseness. No new facts were added, so it is not about concreteness."
+   "explanation": "Removing padding such as in order to is conciseness. No new facts were added, so it is not about concreteness.",
+   "whyWrong": [
+    "",
+    "The original sentence was not wrong; she only cut extra words.",
+    "She added no new facts or numbers; she just removed padding.",
+    "She did not add missing information; she only made it shorter."
+   ]
   },
   {
    "id": "cm-012",
@@ -292,7 +358,13 @@
     "Concise"
    ],
    "answer": 0,
-   "explanation": "Using precision and recall interchangeably is a terminology error, which breaks Correct. The share of real cases caught is recall."
+   "explanation": "Using precision and recall interchangeably is a terminology error, which breaks Correct. The share of real cases caught is recall.",
+   "whyWrong": [
+    "",
+    "The report's order is not the problem; he used the wrong name for the number.",
+    "Nothing rude was written; the mistake is about using the wrong term.",
+    "Length is not the issue; the number was given the wrong label."
+   ]
   },
   {
    "id": "cm-013",
@@ -306,7 +378,13 @@
     "A list of everyone who might be blamed"
    ],
    "answer": 1,
-   "explanation": "Complete means nothing is left for the reader to guess. The course example lists the environment, steps to reproduce, and impact."
+   "explanation": "Complete means nothing is left for the reader to guess. The course example lists the environment, steps to reproduce, and impact.",
+   "whyWrong": [
+    "Being polite does not tell the helpdesk where, how, or how badly login fails.",
+    "",
+    "It is already too short; cutting more would leave even more for them to guess.",
+    "Blaming people does not help anyone fix the bug and is not part of a complete report."
+   ]
   },
   {
    "id": "cm-014",
@@ -320,7 +398,13 @@
     "Courteous"
    ],
    "answer": 0,
-   "explanation": "Coherent means ideas connect in a sensible order, such as what happened, when, why it matters, and what is needed. Dwight has the facts but in a confusing order."
+   "explanation": "Coherent means ideas connect in a sensible order, such as what happened, when, why it matters, and what is needed. Dwight has the facts but in a confusing order.",
+   "whyWrong": [
+    "",
+    "Dwight has the facts; the problem is the jumbled order, not missing details.",
+    "Length is not mentioned as a problem; the order of ideas is.",
+    "Nothing rude is described; the email is just out of order."
+   ]
   },
   {
    "id": "cm-015",
@@ -334,7 +418,13 @@
     "Whoever suggested this hasn't built anything real."
    ],
    "answer": 2,
-   "explanation": "Courteous means respectful even in disagreement, and the course gives almost this exact wording. Agreeing silently avoids the issue instead of communicating."
+   "explanation": "Courteous means respectful even in disagreement, and the course gives almost this exact wording. Agreeing silently avoids the issue instead of communicating.",
+   "whyWrong": [
+    "Calling the idea bad and never going to work is harsh and gives no reason.",
+    "This gives up instead of explaining the concern, and it sounds sulky.",
+    "",
+    "This attacks the person instead of discussing the idea, which is rude."
+   ]
   },
   {
    "id": "cm-016",
@@ -348,7 +438,13 @@
     "Courteous and correct"
    ],
    "answer": 1,
-   "explanation": "The message leaves out which dashboard, the fault, and the deadline, so it is incomplete and not concrete. It is short, so conciseness is not the problem."
+   "explanation": "The message leaves out which dashboard, the fault, and the deadline, so it is incomplete and not concrete. It is short, so conciseness is not the problem.",
+   "whyWrong": [
+    "Nothing in it is factually wrong, and one short line cannot be out of order.",
+    "",
+    "It is already very short, so conciseness is not what it lacks.",
+    "Pls and asap are casual but not rude, and nothing stated is wrong; the missing details are the problem."
+   ]
   },
   {
    "id": "cm-017",
@@ -362,7 +458,13 @@
     "A scheduled one hour meeting"
    ],
    "answer": 1,
-   "explanation": "The channel guide recommends a chat message for a quick clarifying question. A report or meeting is far too heavy for it."
+   "explanation": "The channel guide recommends a chat message for a quick clarifying question. A report or meeting is far too heavy for it.",
+   "whyWrong": [
+    "A printed memo is far too slow and formal for a quick one-line question.",
+    "",
+    "A formal report is far too heavy just to ask a branch name.",
+    "An hour-long meeting wastes everyone's time for a quick question."
+   ]
   },
   {
    "id": "cm-018",
@@ -376,7 +478,13 @@
     "A reaction emoji in the group chat"
    ],
    "answer": 0,
-   "explanation": "A decision that needs a record belongs in email or a shared document. Spoken agreements are misremembered within days."
+   "explanation": "A decision that needs a record belongs in email or a shared document. Spoken agreements are misremembered within days.",
+   "whyWrong": [
+    "",
+    "Spoken agreements get forgotten, and there is nothing to show later who agreed and why.",
+    "A voice note to one person leaves no shared record for the team.",
+    "An emoji does not explain the decision or who agreed and why."
+   ]
   },
   {
    "id": "cm-019",
@@ -390,7 +498,13 @@
     "Post in a general channel and hope someone sees it"
    ],
    "answer": 2,
-   "explanation": "An urgent, blocking issue needs a direct message or call, not a message that might sit unread."
+   "explanation": "An urgent, blocking issue needs a direct message or call, not a message that might sit unread.",
+   "whyWrong": [
+    "Next week is far too late when payments are down right now.",
+    "Waiting until morning leaves the pharmacy unable to take payments all night.",
+    "",
+    "A general post may sit unread, and the problem needs this one person now."
+   ]
   },
   {
    "id": "cm-020",
@@ -404,7 +518,13 @@
     "An informal voice note"
    ],
    "answer": 0,
-   "explanation": "A formal deliverable calls for a structured document or report, according to the channel guide."
+   "explanation": "A formal deliverable calls for a structured document or report, according to the channel guide.",
+   "whyWrong": [
+    "",
+    "A phone call leaves the board nothing formal to read and present.",
+    "Scattered chat messages are too informal and messy for a board deliverable.",
+    "A casual voice note is not a proper formal document for a ministry board."
+   ]
   },
   {
    "id": "cm-021",
@@ -418,7 +538,13 @@
     "Ignore it until you have time to do the whole task properly and fully"
    ],
    "answer": 0,
-   "explanation": "Etiquette says to acknowledge messages and say so if you cannot meet the expected timeframe. Silence leaves the sender wondering if it was seen."
+   "explanation": "Etiquette says to acknowledge messages and say so if you cannot meet the expected timeframe. Silence leaves the sender wondering if it was seen.",
+   "whyWrong": [
+    "",
+    "Passing it on with no note leaves both your manager and the colleague confused about who owns it.",
+    "Saying you are too busy sounds rude and does not tell your manager when it will be done.",
+    "Staying silent leaves your manager wondering whether the request was even seen."
+   ]
   },
   {
    "id": "cm-022",
@@ -432,7 +558,13 @@
     "Write in all capital letters to show importance"
    ],
    "answer": 1,
-   "explanation": "Professionals match the formality of the person and situation, not just their own default style."
+   "explanation": "Professionals match the formality of the person and situation, not just their own default style.",
+   "whyWrong": [
+    "A casual style suits teammates, not a senior government official he is asking for a favour.",
+    "",
+    "Heavy jargon makes the request harder to read, not more polite or professional.",
+    "All capitals reads like shouting, which is rude, not important."
+   ]
   },
   {
    "id": "cm-023",
@@ -446,7 +578,13 @@
     "Copy the whole company for visibility"
    ],
    "answer": 2,
-   "explanation": "Proofreading anything read outside your immediate team is basic professional etiquette."
+   "explanation": "Proofreading anything read outside your immediate team is basic professional etiquette.",
+   "whyWrong": [
+    "Extra jargon makes it harder for the client to read and does not fix any mistakes.",
+    "Sending unchecked work to a client risks errors that look careless; a quick reread is worth it.",
+    "",
+    "Copying the whole company adds noise and still leaves the typos unfixed."
+   ]
   },
   {
    "id": "cm-024",
@@ -460,7 +598,13 @@
     "Physical noise"
    ],
    "answer": 0,
-   "explanation": "Using technical terms without checking whether the audience shares them is jargon overload."
+   "explanation": "Using technical terms without checking whether the audience shares them is jargon overload.",
+   "whyWrong": [
+    "",
+    "Talking in person is a fine channel; the problem is the technical words he chose.",
+    "Nothing here is about different customs; the HR manager simply does not know the technical terms.",
+    "Nothing stops the HR manager hearing him; she just cannot understand the terms."
+   ]
   },
   {
    "id": "cm-025",
@@ -474,7 +618,13 @@
     "Jargon overload"
    ],
    "answer": 1,
-   "explanation": "Preparing your response while the other person is still talking is poor listening, as listed among the barriers."
+   "explanation": "Preparing your response while the other person is still talking is poor listening, as listed among the barriers.",
+   "whyWrong": [
+    "They are talking face to face in a meeting, which is a fine channel for this.",
+    "",
+    "Nadine has the background she needs; she just is not paying attention to what he says.",
+    "No technical words confused her; she stopped listening while planning her reply."
+   ]
   },
   {
    "id": "cm-026",
@@ -488,7 +638,13 @@
     "Assuming that a clear explanation is always understood the first time by everyone"
    ],
    "answer": 1,
-   "explanation": "Overconfidence in clarity is a barrier, and the fix is a feedback check. Assuming understanding is the barrier itself."
+   "explanation": "Overconfidence in clarity is a barrier, and the fix is a feedback check. Assuming understanding is the barrier itself.",
+   "whyWrong": [
+    "Speaking faster makes it harder to follow, so even more people would miss it.",
+    "",
+    "Shouting the same message in capitals does not check whether anyone understood it.",
+    "Assuming everyone got it the first time is exactly the mistake that caused the problem."
+   ]
   },
   {
    "id": "cm-027",
@@ -502,7 +658,13 @@
     "Physical noise"
    ],
    "answer": 1,
-   "explanation": "Skipping background the receiver actually needs is assumed context."
+   "explanation": "Skipping background the receiver actually needs is assumed context.",
+   "whyWrong": [
+    "The ticket is not rude; it just skips background the intern needs.",
+    "",
+    "The intern's mood or stress is not the issue; the ticket leaves out who and what the Ochi model is.",
+    "Nothing stops her reading the ticket; it simply lacks the background she needs."
+   ]
   },
   {
    "id": "cm-028",
@@ -516,7 +678,13 @@
     "Mention it only if a stakeholder asks directly"
    ],
    "answer": 0,
-   "explanation": "Ethics require clear disclosure, not burying it in a footnote. Waiting to be asked breaks the principle of transparency."
+   "explanation": "Ethics require clear disclosure, not burying it in a footnote. Waiting to be asked breaks the principle of transparency.",
+   "whyWrong": [
+    "",
+    "Deleting the weaker result hides a real problem from the people who rely on the model.",
+    "Burying it in a footnote so few will notice is hiding it, even if it is technically there.",
+    "Waiting to be asked is not transparent; people may never know to ask."
+   ]
   },
   {
    "id": "cm-029",
@@ -530,7 +698,13 @@
     "Conciseness"
    ],
    "answer": 2,
-   "explanation": "Confidentiality means knowing what information to share, with whom, and through which channel."
+   "explanation": "Confidentiality means knowing what information to share, with whom, and through which channel.",
+   "whyWrong": [
+    "Adaptability is about adjusting to your audience; the problem is sharing private customer data.",
+    "Coherence is about the order of ideas; the problem is exposing private data in public.",
+    "",
+    "Conciseness is about length; the real wrong is leaking a customer's private details."
+   ]
   },
   {
    "id": "cm-030",
@@ -544,7 +718,13 @@
     "It is AI, so it will adapt to any farm."
    ],
    "answer": 1,
-   "explanation": "Honesty means representing what you know, including uncertainty. Over promising sounds competent but is misleading."
+   "explanation": "Honesty means representing what you know, including uncertainty. Over promising sounds competent but is misleading.",
+   "whyWrong": [
+    "Refusing to answer dodges the question instead of giving an honest picture.",
+    "",
+    "This promises far more than two farms of testing can prove, so it is not honest.",
+    "Saying AI adapts to anything is an empty claim with no testing to back it up."
+   ]
   },
   {
    "id": "cm-031",
@@ -558,7 +738,13 @@
     "Blame the reporting tool if asked"
    ],
    "answer": 1,
-   "explanation": "Transparency means disclosing limitations or problems proactively, rather than waiting to be asked."
+   "explanation": "Transparency means disclosing limitations or problems proactively, rather than waiting to be asked.",
+   "whyWrong": [
+    "Hoping the client never notices is hiding the problem, the opposite of transparency.",
+    "",
+    "Fixing it quietly still leaves the client unaware they got a week of wrong totals.",
+    "Blaming the tool shifts responsibility and still is not open about the problem."
+   ]
   },
   {
    "id": "cm-032",
@@ -572,7 +758,13 @@
     "Tone of voice can change the meaning of the same words"
    ],
    "answer": 3,
-   "explanation": "The course notes that the same sentence can sound curious or dismissive purely through tone."
+   "explanation": "The course notes that the same sentence can sound curious or dismissive purely through tone.",
+   "whyWrong": [
+    "The words sounded polite, yet the teammate felt dismissed, so more than the words carried meaning.",
+    "The flat, sarcastic tone made it not clearly positive, so the teammate did not misread it.",
+    "Comments are a normal part of code review; the problem was the tone, not commenting.",
+    ""
+   ]
   },
   {
    "id": "cm-033",
@@ -586,7 +778,13 @@
     "Better understanding of the technical cause"
    ],
    "answer": 2,
-   "explanation": "A flustered delivery can undermine the client's confidence even when the content is correct. Calm, measured delivery communicates competence."
+   "explanation": "A flustered delivery can undermine the client's confidence even when the content is correct. Calm, measured delivery communicates competence.",
+   "whyWrong": [
+    "How she comes across matters too; a flustered manner affects the client even when facts are right.",
+    "Seeming nervous and scattered does not usually build trust; it makes the team look shaky.",
+    "",
+    "Interrupting herself makes the cause harder to follow, not easier."
+   ]
   },
   {
    "id": "cm-034",
@@ -600,7 +798,13 @@
     "It shows active listening"
    ],
    "answer": 1,
-   "explanation": "Crossed arms and lack of eye contact can undercut an otherwise well prepared explanation."
+   "explanation": "Crossed arms and lack of eye contact can undercut an otherwise well prepared explanation.",
+   "whyWrong": [
+    "Body language matters too; crossed arms and no eye contact send their own message.",
+    "",
+    "Avoiding eye contact and crossed arms usually look closed off, not confident.",
+    "He is the one speaking, and his posture does not show he is listening to anyone."
+   ]
   },
   {
    "id": "cm-035",
@@ -614,7 +818,13 @@
     "Adaptability"
    ],
    "answer": 3,
-   "explanation": "Adaptability means adjusting register, channel, and depth for each audience, every time."
+   "explanation": "Adaptability means adjusting register, channel, and depth for each audience, every time.",
+   "whyWrong": [
+    "One fixed script cannot suit an engineer, a compliance officer, and a principal all at once.",
+    "He has to brief non-technical people, so avoiding them is not an option.",
+    "Different people need different channels, so using only reports would not fit everyone.",
+    ""
+   ]
   },
   {
    "id": "cm-036",
@@ -628,7 +838,13 @@
     "Jargon reduction"
    ],
    "answer": 1,
-   "explanation": "Actively asking others how your communication landed is feedback-seeking."
+   "explanation": "Actively asking others how your communication landed is feedback-seeking.",
+   "whyWrong": [
+    "She is not choosing how to send a message; she is asking how her talk went.",
+    "",
+    "Nothing private is being protected here; she is asking for comments on her explanation.",
+    "She has not said anything about cutting jargon; she is asking what confused people."
+   ]
   },
   {
    "id": "cm-037",
@@ -642,7 +858,13 @@
     "Non-verbal"
    ],
    "answer": 1,
-   "explanation": "Diagrams, flowcharts, charts, and slides belong to the visual mode."
+   "explanation": "Diagrams, flowcharts, charts, and slides belong to the visual mode.",
+   "whyWrong": [
+    "A presentation is a formal talk to an audience; here the team drew a flowchart.",
+    "",
+    "Verbal means spoken words, but a flowchart is a drawing people look at.",
+    "Non-verbal means body language and tone, not a drawn chart."
+   ]
   },
   {
    "id": "cm-038",
@@ -656,7 +878,13 @@
     "One project usually needs written, verbal, presentational, and digital communication"
    ],
    "answer": 3,
-   "explanation": "The modes are not competing skills. One deployment will need a report, verbal briefings, a formal presentation, and chat coordination."
+   "explanation": "The modes are not competing skills. One deployment will need a report, verbal briefings, a formal presentation, and chat coordination.",
+   "whyWrong": [
+    "The course says one project needs every mode, so she cannot just leave the others to teammates.",
+    "Leaders also read reports and chats; presentations are not the only thing that matters.",
+    "Chat and email are part of professional work, especially for coordinating a project.",
+    ""
+   ]
   },
   {
    "id": "cm-039",
@@ -670,7 +898,13 @@
     "Interrupting the speaker to save everyone time"
    ],
    "answer": 2,
-   "explanation": "Paraphrasing back what you heard is a core active listening technique and a feedback check."
+   "explanation": "Paraphrasing back what you heard is a core active listening technique and a feedback check.",
+   "whyWrong": [
+    "He is not arguing back; he is checking what she asked for.",
+    "He stays right on her topic by repeating her three changes.",
+    "",
+    "He waits until she finishes before he speaks, so he is not interrupting."
+   ]
   },
   {
    "id": "cm-040",
@@ -684,7 +918,13 @@
     "Keep the same subject line but add more recipients so someone replies"
    ],
    "answer": 1,
-   "explanation": "Good email etiquette uses a specific subject line and only the people who need it. A vague subject to everyone adds noise."
+   "explanation": "Good email etiquette uses a specific subject line and only the people who need it. A vague subject to everyone adds noise.",
+   "whyWrong": [
+    "Sending it every hour just annoys people and does not make the request clearer.",
+    "",
+    "A blank subject tells people nothing and is easy to ignore.",
+    "Adding more people spreads the noise further and still leaves a useless subject line."
+   ]
   },
   {
    "id": "cm-041",
@@ -698,7 +938,13 @@
     "Purpose"
    ],
    "answer": 1,
-   "explanation": "Scope states what the report covers and deliberately does not cover. Limitations are about weaknesses in the work, not chosen boundaries."
+   "explanation": "Scope states what the report covers and deliberately does not cover. Limitations are about weaknesses in the work, not chosen boundaries.",
+   "whyWrong": [
+    "Limitations are weaknesses in the work; leaving out mortgages was a chosen boundary, not a weakness.",
+    "",
+    "Background explains the history behind the project, not what the report covers.",
+    "Purpose states the question the report answers, not which loans are in or out."
+   ]
   },
   {
    "id": "cm-042",
@@ -712,7 +958,13 @@
     "Background"
    ],
    "answer": 3,
-   "explanation": "Background gives the context a reader needs before the rest of the report makes sense."
+   "explanation": "Background gives the context a reader needs before the rest of the report makes sense.",
+   "whyWrong": [
+    "Discussion explains what results mean; this sentence describes the old process before any results.",
+    "The executive summary gives the whole report in short; this is just one piece of history.",
+    "Scope says what the report covers; this sentence explains the problem with the old rubric.",
+    ""
+   ]
   },
   {
    "id": "cm-043",
@@ -726,7 +978,13 @@
     "Recommendations"
    ],
    "answer": 2,
-   "explanation": "The purpose states the question the report answers and the decision it supports. The conclusion later answers that question."
+   "explanation": "The purpose states the question the report answers and the decision it supports. The conclusion later answers that question.",
+   "whyWrong": [
+    "Scope lists what is covered or left out; this sentence states the question being asked.",
+    "Conclusions answer the question at the end; this sentence asks it at the start.",
+    "",
+    "Recommendations give actions to take; this sentence only says what the report will check."
+   ]
   },
   {
    "id": "cm-044",
@@ -740,7 +998,13 @@
     "Executive summary only"
    ],
    "answer": 1,
-   "explanation": "Results report the actual numbers without interpretation. Discussion is where you explain what they mean."
+   "explanation": "Results report the actual numbers without interpretation. Discussion is where you explain what they mean.",
+   "whyWrong": [
+    "Discussion explains what numbers mean; this sentence only states the numbers.",
+    "",
+    "Methodology explains how the work was done, not what scores came out.",
+    "The summary may repeat it, but the number first belongs where all results are reported."
+   ]
   },
   {
    "id": "cm-045",
@@ -754,7 +1018,13 @@
     "References"
    ],
    "answer": 1,
-   "explanation": "The discussion interprets the results in plain language and answers so what. Results only state the numbers."
+   "explanation": "The discussion interprets the results in plain language and answers so what. Results only state the numbers.",
+   "whyWrong": [
+    "Limitations are weaknesses in the study itself; this sentence explains what the results mean.",
+    "",
+    "Results only state numbers; saying the model is not ready is interpretation.",
+    "References list sources; this sentence is the team's own interpretation."
+   ]
   },
   {
    "id": "cm-046",
@@ -768,7 +1038,13 @@
     "Scope"
    ],
    "answer": 0,
-   "explanation": "Limitations state honestly what may weaken the findings. Scope describes chosen boundaries, not weaknesses."
+   "explanation": "Limitations state honestly what may weaken the findings. Scope describes chosen boundaries, not weaknesses.",
+   "whyWrong": [
+    "",
+    "Background explains why the project started, not weaknesses in the evaluation.",
+    "Data sources say where data came from; this sentence warns it may be out of date.",
+    "Scope is a chosen boundary; this sentence admits a weakness that could affect findings."
+   ]
   },
   {
    "id": "cm-047",
@@ -782,7 +1058,13 @@
     "Discussion"
    ],
    "answer": 2,
-   "explanation": "The conclusion answers the exact question from the purpose directly."
+   "explanation": "The conclusion answers the exact question from the purpose directly.",
+   "whyWrong": [
+    "The summary covers the whole report in short; this is the direct answer to the purpose question.",
+    "Purpose asks the question; this sentence answers it.",
+    "",
+    "Discussion interprets results; this sentence gives the final verdict on the question."
+   ]
   },
   {
    "id": "cm-048",
@@ -796,7 +1078,13 @@
     "Conclusions"
    ],
    "answer": 0,
-   "explanation": "Recommendations give a specific action, an owner, and a target date."
+   "explanation": "Recommendations give a specific action, an owner, and a target date.",
+   "whyWrong": [
+    "",
+    "Appendices hold extra detail like big tables, not the actions the team should take.",
+    "Limitations are weaknesses in the work, not a task with an owner and a deadline.",
+    "Conclusions answer the main question; an action with an owner and date is a recommendation."
+   ]
   },
   {
    "id": "cm-049",
@@ -810,7 +1098,13 @@
     "References"
    ],
    "answer": 3,
-   "explanation": "References make legal and standards claims traceable to real sources."
+   "explanation": "References make legal and standards claims traceable to real sources.",
+   "whyWrong": [
+    "Appendices hold extra data and tables, not a list of the laws the report cites.",
+    "Data preparation describes how data was cleaned, not which laws are cited.",
+    "Background tells the story of the problem; the citation itself belongs in the source list.",
+    ""
+   ]
   },
   {
    "id": "cm-050",
@@ -824,7 +1118,13 @@
     "Discussion"
    ],
    "answer": 1,
-   "explanation": "Appendices hold supporting detail that would slow the main narrative, such as full data tables."
+   "explanation": "Appendices hold supporting detail that would slow the main narrative, such as full data tables.",
+   "whyWrong": [
+    "The executive summary is short and would never hold a 40 row table.",
+    "",
+    "Results give the key figures; the full big table would slow readers down there.",
+    "Discussion explains meaning, not a full table of every number."
+   ]
   },
   {
    "id": "cm-051",
@@ -838,7 +1138,13 @@
     "Data description"
    ],
    "answer": 3,
-   "explanation": "Data preparation, including cleaning and anonymising, is part of the data description section."
+   "explanation": "Data preparation, including cleaning and anonymising, is part of the data description section.",
+   "whyWrong": [
+    "Methodology covers the model and training; how the data was cleaned belongs in the data section.",
+    "System overview is a plain description of what the system does, not how data was cleaned.",
+    "Limitations are weaknesses; removing names and missing records is a data preparation step.",
+    ""
+   ]
   },
   {
    "id": "cm-052",
@@ -852,7 +1158,13 @@
     "Recommendations"
    ],
    "answer": 2,
-   "explanation": "The model architecture and why it was chosen are part of the methodology, which makes the work verifiable."
+   "explanation": "The model architecture and why it was chosen are part of the methodology, which makes the work verifiable.",
+   "whyWrong": [
+    "System overview says what the tool does in plain words, not why an algorithm was picked.",
+    "Discussion interprets results; the choice of algorithm is part of how the work was done.",
+    "",
+    "Recommendations are future actions; this explains a choice already made."
+   ]
   },
   {
    "id": "cm-053",
@@ -866,7 +1178,13 @@
     "Methodology"
    ],
    "answer": 3,
-   "explanation": "The training process, including the data split, belongs in the methodology."
+   "explanation": "The training process, including the data split, belongs in the methodology.",
+   "whyWrong": [
+    "Data sources say where data came from, not how it was split for training.",
+    "Appendices hold extra detail; how the data was split is a key step readers need in the main text.",
+    "Results give scores; the data split is part of how the work was done.",
+    ""
+   ]
   },
   {
    "id": "cm-054",
@@ -880,7 +1198,13 @@
     "System overview"
    ],
    "answer": 3,
-   "explanation": "The system overview says in plain language what the system does and where humans stay involved."
+   "explanation": "The system overview says in plain language what the system does and where humans stay involved.",
+   "whyWrong": [
+    "Methodology explains technical training steps, not a plain-language picture for managers.",
+    "Conclusions answer the report's question; this sentence just describes what the system does.",
+    "Bias and fairness is about unfair gaps between groups; this sentence describes how the system works.",
+    ""
+   ]
   },
   {
    "id": "cm-055",
@@ -894,7 +1218,13 @@
     "Data sources"
    ],
    "answer": 1,
-   "explanation": "Explaining the cause of a subgroup disparity is the job of the bias and fairness section."
+   "explanation": "Explaining the cause of a subgroup disparity is the job of the bias and fairness section.",
+   "whyWrong": [
+    "Results would just state the 14 point gap; explaining its unfair cause belongs to fairness.",
+    "",
+    "Scope says what the report covers, not why one group is treated worse.",
+    "Data sources say where data came from, not why rural applicants are approved less."
+   ]
   },
   {
    "id": "cm-056",
@@ -908,7 +1238,13 @@
     "The conclusions"
    ],
    "answer": 2,
-   "explanation": "The executive summary must stand alone for someone who reads nothing else. The conclusion only answers the purpose question."
+   "explanation": "The executive summary must stand alone for someone who reads nothing else. The conclusion only answers the purpose question.",
+   "whyWrong": [
+    "The discussion explains results in detail, and she will not have time to read that far.",
+    "The introduction sets up the problem but does not give findings or a recommendation.",
+    "",
+    "Conclusions only answer the purpose question and do not cover what was done."
+   ]
   },
   {
    "id": "cm-057",
@@ -922,7 +1258,13 @@
     "It should be in the appendix"
    ],
    "answer": 0,
-   "explanation": "Results are reported, not interpreted. Opinions about meaning and readiness belong in the discussion and conclusion."
+   "explanation": "Results are reported, not interpreted. Opinions about meaning and readiness belong in the discussion and conclusion.",
+   "whyWrong": [
+    "",
+    "Giving a number is exactly what results should do, so that part is fine.",
+    "References list sources, not the report's own scores.",
+    "The appendix is for big extra tables; the real problem is the opinion mixed into results."
+   ]
   },
   {
    "id": "cm-058",
@@ -936,7 +1278,13 @@
     "It uses too much technical detail"
    ],
    "answer": 0,
-   "explanation": "Methodology must let an expert assess and in principle repeat the work. Vague methodology is the most common weakness in early career reports."
+   "explanation": "Methodology must let an expert assess and in principle repeat the work. Vague methodology is the most common weakness in early career reports.",
+   "whyWrong": [
+    "",
+    "Recommendations are a separate section; the issue is that methodology gives no detail.",
+    "Methodology is needed in AI reports so others can check the work.",
+    "It has almost no detail at all, so too much detail is clearly not the problem."
+   ]
   },
   {
    "id": "cm-059",
@@ -950,7 +1298,13 @@
     "Trust it more, since nothing went wrong"
    ],
    "answer": 1,
-   "explanation": "Every report has limitations. A report with none should make a careful reader more suspicious, not more confident."
+   "explanation": "Every report has limitations. A report with none should make a careful reader more suspicious, not more confident.",
+   "whyWrong": [
+    "Nothing suggests limitations are hidden elsewhere, and the report claims it works perfectly.",
+    "",
+    "Limitations are not optional; leaving them out is a warning sign.",
+    "No system works perfectly every time, so this claim should lower trust, not raise it."
+   ]
   },
   {
    "id": "cm-060",
@@ -964,7 +1318,13 @@
     "It is far too specific for a recommendations section"
    ],
    "answer": 1,
-   "explanation": "Recommendations must say what action, who owns it, and by when. Vague ones force the reader to do your thinking."
+   "explanation": "Recommendations must say what action, who owns it, and by when. Vague ones force the reader to do your thinking.",
+   "whyWrong": [
+    "It is a suggested action, not a number, so it does not belong in results.",
+    "",
+    "A source would not fix it; it still would not say what to do, who, or when.",
+    "It is far too vague, not too specific."
+   ]
   },
   {
    "id": "cm-061",
@@ -978,7 +1338,13 @@
     "It does not answer the purpose question directly"
    ],
    "answer": 3,
-   "explanation": "The conclusion must answer the exact question from the purpose, directly and without hedging. It can be qualified, but not vague."
+   "explanation": "The conclusion must answer the exact question from the purpose, directly and without hedging. It can be qualified, but not vague.",
+   "whyWrong": [
+    "Listing every factor makes it longer but still does not say yes or no to the question.",
+    "It does not repeat the scope; it gives a fuzzy answer to the main question.",
+    "It has no numbers at all, so too many numbers cannot be the problem.",
+    ""
+   ]
   },
   {
    "id": "cm-062",
@@ -992,7 +1358,13 @@
     "Move it to the references"
    ],
    "answer": 2,
-   "explanation": "Nothing in an appendix should be required to understand the conclusions. If it is, it belongs in the main body."
+   "explanation": "Nothing in an appendix should be required to understand the conclusions. If it is, it belongs in the main body.",
+   "whyWrong": [
+    "Deleting it removes the key reason the model is unsafe, which readers must know.",
+    "Appendices are for extra detail, but this explanation is needed to understand the conclusion.",
+    "",
+    "References list sources, not the report's own key explanation."
+   ]
   },
   {
    "id": "cm-063",
@@ -1006,7 +1378,13 @@
     "References"
    ],
    "answer": 3,
-   "explanation": "References make legal and standards claims traceable, and auditors often check them first."
+   "explanation": "References make legal and standards claims traceable, and auditors often check them first.",
+   "whyWrong": [
+    "The summary gives the overall story but not the sources behind the legal claims.",
+    "A glossary explains words; it does not show where legal claims come from.",
+    "The system overview describes what the tool does, not the laws it relies on.",
+    ""
+   ]
   },
   {
    "id": "cm-064",
@@ -1020,7 +1398,13 @@
     "Non-technical readers often read only this section"
    ],
    "answer": 3,
-   "explanation": "The system overview should be plain language, because non-technical stakeholders often read only that section. Deep detail comes later."
+   "explanation": "The system overview should be plain language, because non-technical stakeholders often read only that section. Deep detail comes later.",
+   "whyWrong": [
+    "References have their own section; the overview should describe the system in plain words.",
+    "The executive summary is for busy readers too, so code does not belong there either.",
+    "Results and metrics belong in the results section, not in the overview.",
+    ""
+   ]
   },
   {
    "id": "cm-065",
@@ -1034,7 +1418,13 @@
     "References"
    ],
    "answer": 0,
-   "explanation": "AI reports need a data description because an AI system is only as trustworthy as its data. It is where careful readers look for root causes."
+   "explanation": "AI reports need a data description because an AI system is only as trustworthy as its data. It is where careful readers look for root causes.",
+   "whyWrong": [
+    "",
+    "The summary is a short overview and will not show where the parish data went wrong.",
+    "Recommendations are fixes for later; the reviewer first needs to find the cause.",
+    "References list sources and will not reveal why one parish does poorly."
+   ]
   },
   {
    "id": "cm-066",
@@ -1048,7 +1438,13 @@
     "An accurate model can still produce unfair outcomes for some groups"
    ],
    "answer": 3,
-   "explanation": "The section exists because a model can be statistically accurate and still produce inequitable outcomes."
+   "explanation": "The section exists because a model can be statistically accurate and still produce inequitable outcomes.",
+   "whyWrong": [
+    "Fairness and limitations are separate sections, and one does not replace the other.",
+    "A model can be very accurate and still unfair, so high accuracy does not make fairness irrelevant.",
+    "Unfair outcomes can hurt people in any project, not just government ones.",
+    ""
+   ]
   },
   {
    "id": "cm-067",
@@ -1062,7 +1458,13 @@
     "Accuracy is not the source of the gap; what the model links to risk is"
    ],
    "answer": 3,
-   "explanation": "The discussion stresses that the model is almost equally accurate for both groups. The disparity comes from what it learned to associate with risk."
+   "explanation": "The discussion stresses that the model is almost equally accurate for both groups. The disparity comes from what it learned to associate with risk.",
+   "whyWrong": [
+    "Nothing suggests fake data; the gap comes from what the model learned to link with risk.",
+    "Accuracy for rural people is 85 percent, nearly the same as urban, so inaccuracy is not the cause.",
+    "Similar accuracy does not hide the big 14 point difference in approvals.",
+    ""
+   ]
   },
   {
    "id": "cm-068",
@@ -1076,7 +1478,13 @@
     "A hyperparameter"
    ],
    "answer": 2,
-   "explanation": "A proxy variable is not itself a protected characteristic but correlates strongly with one."
+   "explanation": "A proxy variable is not itself a protected characteristic but correlates strongly with one.",
+   "whyWrong": [
+    "A baseline is a starting score to compare against, not a stand-in for a protected trait.",
+    "The protected characteristic is race or ethnicity; postal district is the stand-in for it.",
+    "",
+    "A hyperparameter is a training setting, not a feature that stands in for ethnicity."
+   ]
   },
   {
    "id": "cm-069",
@@ -1090,7 +1498,13 @@
     "Both were satisfied"
    ],
    "answer": 1,
-   "explanation": "The 14 point approval gap failed. Accuracy was within acceptable tolerance."
+   "explanation": "The 14 point approval gap failed. Accuracy was within acceptable tolerance.",
+   "whyWrong": [
+    "Both were measured, since the report gives numbers for each.",
+    "",
+    "Accuracy was 89 versus 85 percent, which the report treats as close enough.",
+    "A 72 versus 58 percent approval gap is far too big to count as satisfied."
+   ]
   },
   {
    "id": "cm-070",
@@ -1104,7 +1518,13 @@
     "Approval rates among applicants who would have repaid"
    ],
    "answer": 3,
-   "explanation": "The sample defines equal opportunity as the approval rate among applicants who would have repaid."
+   "explanation": "The sample defines equal opportunity as the approval rate among applicants who would have repaid.",
+   "whyWrong": [
+    "Overall accuracy is a different measure; equal opportunity looks at approvals for people who would repay.",
+    "Counting applicants per region does not show fairness in approvals.",
+    "Approving everyone is not a fairness measure; it is about approval rates for good payers.",
+    ""
+   ]
   },
   {
    "id": "cm-071",
@@ -1118,7 +1538,13 @@
     "The test set should be used for training so the model sees more data"
    ],
    "answer": 2,
-   "explanation": "In the sample, hyperparameters were tuned on the validation set only and the test set was not accessed until final evaluation, which keeps the result honest."
+   "explanation": "In the sample, hyperparameters were tuned on the validation set only and the test set was not accessed until final evaluation, which keeps the result honest.",
+   "whyWrong": [
+    "Tuning happens before deployment, not after it.",
+    "The validation set is exactly where tuning should happen, so deleting it is wrong.",
+    "",
+    "Training on the test set means it can no longer give an honest final score."
+   ]
   },
   {
    "id": "cm-072",
@@ -1132,7 +1558,13 @@
     "Progress report"
    ],
    "answer": 0,
-   "explanation": "A feasibility report answers whether we should build this, before a project is funded."
+   "explanation": "A feasibility report answers whether we should build this, before a project is funded.",
+   "whyWrong": [
+    "",
+    "An audit checks an existing system against a standard; nothing has been built yet.",
+    "An incident report explains something that went wrong; nothing has happened yet.",
+    "A progress report tracks work already underway; development has not started."
+   ]
   },
   {
    "id": "cm-073",
@@ -1146,7 +1578,13 @@
     "Feasibility report"
    ],
    "answer": 0,
-   "explanation": "Progress or status reports cover how an ongoing project is going, usually weekly or monthly."
+   "explanation": "Progress or status reports cover how an ongoing project is going, usually weekly or monthly.",
+   "whyWrong": [
+    "",
+    "A research report covers what was learned from an investigation, not a weekly update.",
+    "A design report explains how something will be built, not weekly progress.",
+    "A feasibility report asks whether to build something; this project is already running."
+   ]
   },
   {
    "id": "cm-074",
@@ -1160,7 +1598,13 @@
     "Design report"
    ],
    "answer": 1,
-   "explanation": "An incident report explains what went wrong and why, after an outage, bug, or safety issue."
+   "explanation": "An incident report explains what went wrong and why, after an outage, bug, or safety issue.",
+   "whyWrong": [
+    "A research report covers an investigation into a question, not an outage.",
+    "",
+    "A feasibility report asks whether to build something, not why it broke.",
+    "A design report explains how to build a system, not what went wrong."
+   ]
   },
   {
    "id": "cm-075",
@@ -1174,7 +1618,13 @@
     "Design report"
    ],
    "answer": 2,
-   "explanation": "A test or evaluation report checks whether a system performs as expected before release."
+   "explanation": "A test or evaluation report checks whether a system performs as expected before release.",
+   "whyWrong": [
+    "Nothing has gone wrong yet, so there is no incident to report.",
+    "A status report tracks how the work is going, not whether the model performs as expected.",
+    "",
+    "A design report explains how it is built, not whether it passes testing."
+   ]
   },
   {
    "id": "cm-076",
@@ -1188,7 +1638,13 @@
     "Feasibility report"
    ],
    "answer": 2,
-   "explanation": "Inspection or audit reports check whether a system meets a required standard, including bias audits."
+   "explanation": "Inspection or audit reports check whether a system meets a required standard, including bias audits.",
+   "whyWrong": [
+    "A status report tracks progress on work, not whether a system meets a rule.",
+    "A design report explains how something is built, not whether it meets a fairness standard.",
+    "",
+    "A feasibility report decides whether to build something; this system already exists."
+   ]
   },
   {
    "id": "cm-077",
@@ -1202,7 +1658,13 @@
     "Research report"
    ],
    "answer": 3,
-   "explanation": "A research report covers what was learned from an investigation, such as comparing architectures."
+   "explanation": "A research report covers what was learned from an investigation, such as comparing architectures.",
+   "whyWrong": [
+    "A status report gives updates on ongoing work, not findings from a comparison.",
+    "Nothing broke, so there is no incident to explain.",
+    "A design report explains how one system will be built, not what was learned comparing options.",
+    ""
+   ]
   },
   {
    "id": "cm-078",
@@ -1216,7 +1678,13 @@
     "Feasibility report"
    ],
    "answer": 1,
-   "explanation": "A model card is a condensed, standardised report on a model's purpose, training data, and limitations."
+   "explanation": "A model card is a condensed, standardised report on a model's purpose, training data, and limitations.",
+   "whyWrong": [
+    "An incident report explains a failure, not a model's purpose and data.",
+    "",
+    "A progress report tracks work as it happens, not a fixed summary of a model.",
+    "A feasibility report asks whether to build something, but this model already exists."
+   ]
   },
   {
    "id": "cm-079",
@@ -1230,7 +1698,13 @@
     "The company's marketing plan"
    ],
    "answer": 1,
-   "explanation": "The sample incident report ends with next steps, an owner, and a target date, so the problem is less likely to happen again."
+   "explanation": "The sample incident report ends with next steps, an owner, and a target date, so the problem is less likely to happen again.",
+   "whyWrong": [
+    "Opinions about the team do not belong in an incident report and do not prevent repeats.",
+    "",
+    "A literature review is far beyond what an incident report needs.",
+    "A marketing plan has nothing to do with explaining or preventing an outage."
+   ]
   },
   {
    "id": "cm-080",
@@ -1244,7 +1718,13 @@
     "The impact"
    ],
    "answer": 2,
-   "explanation": "The root cause explains why the failure happened. Rolling back the pipeline was the resolution."
+   "explanation": "The root cause explains why the failure happened. Rolling back the pipeline was the resolution.",
+   "whyWrong": [
+    "The next step is what happens to stop it happening again, not what caused it.",
+    "The resolution is how the problem was fixed, which was rolling back the pipeline.",
+    "",
+    "The impact is the 93 minutes of errors, not why they happened."
+   ]
   },
   {
    "id": "cm-081",
@@ -1258,7 +1738,13 @@
     "Reports make code run faster"
    ],
    "answer": 0,
-   "explanation": "A good report protects you by showing what you knew, when you knew it, and what you recommended."
+   "explanation": "A good report protects you by showing what you knew, when you knew it, and what you recommended.",
+   "whyWrong": [
+    "",
+    "Reports do not replace meetings; here the report shows what she knew and recommended.",
+    "Reports never replace testing; the benefit here is having a written record.",
+    "A report has nothing to do with how fast code runs."
+   ]
   },
   {
    "id": "cm-082",
@@ -1272,7 +1758,13 @@
     "They remove the need for documentation"
    ],
    "answer": 2,
-   "explanation": "Reports transfer knowledge so a new team member can understand a system's history without tracking down everyone."
+   "explanation": "Reports transfer knowledge so a new team member can understand a system's history without tracking down everyone.",
+   "whyWrong": [
+    "Nobody is asking for money here; the new engineer needs to learn how the system works.",
+    "Writing a report does not change how accurate a model is.",
+    "",
+    "Reports are a form of documentation, so they do not remove the need for it."
+   ]
   },
   {
    "id": "cm-083",
@@ -1286,7 +1778,13 @@
     "Show the results with real numbers or data"
    ],
    "answer": 3,
-   "explanation": "The checklist asks whether results are shown with real numbers or data, not just described in words."
+   "explanation": "The checklist asks whether results are shown with real numbers or data, not just described in words.",
+   "whyWrong": [
+    "General words like much better are the problem; readers need real numbers.",
+    "Results are a key part of the report, so removing them makes it worse.",
+    "References list sources, not the team's own results.",
+    ""
+   ]
   },
   {
    "id": "cm-084",
@@ -1300,7 +1798,13 @@
     "Reset your password before the deadline."
    ],
    "answer": 3,
-   "explanation": "Active voice is shorter and makes clear who acts. The other options keep the passive or wordy structure."
+   "explanation": "Active voice is shorter and makes clear who acts. The other options keep the passive or wordy structure.",
+   "whyWrong": [
+    "This is still passive and wordy, so it does not clearly tell the reader to act.",
+    "This is vague and passive and does not even say who should reset or when.",
+    "This changes the meaning, making the deadline come after the reset.",
+    ""
+   ]
   },
   {
    "id": "cm-085",
@@ -1314,7 +1818,13 @@
     "If this error appears, restart the application."
    ],
    "answer": 3,
-   "explanation": "Plain, direct language uses the simplest words that keep the exact meaning."
+   "explanation": "Plain, direct language uses the simplest words that keep the exact meaning.",
+   "whyWrong": [
+    "At your discretion makes it optional and drops which error it is about.",
+    "This keeps the stiff word aforementioned and does not tell the reader what to do.",
+    "This is still formal and wordy instead of a plain direct instruction.",
+    ""
+   ]
   },
   {
    "id": "cm-086",
@@ -1328,7 +1838,13 @@
     "As a longer paragraph"
    ],
    "answer": 2,
-   "explanation": "Sequential actions should be numbered steps, so a reader can track where they are even if interrupted."
+   "explanation": "Sequential actions should be numbered steps, so a reader can track where they are even if interrupted.",
+   "whyWrong": [
+    "Squeezing all steps into one bold sentence still makes them hard to follow in order.",
+    "A table of references is for sources, not for steps to follow.",
+    "",
+    "A longer paragraph makes the steps even harder to track."
+   ]
   },
   {
    "id": "cm-087",
@@ -1342,7 +1858,13 @@
     "Spell out the acronym on first use"
    ],
    "answer": 3,
-   "explanation": "Define every acronym and technical term on first use, then use the short form afterwards."
+   "explanation": "Define every acronym and technical term on first use, then use the short form afterwards.",
+   "whyWrong": [
+    "Switching to another acronym adds confusion and still never explains the first one.",
+    "Readers meet it in the first paragraph, so hiding the meaning in the appendix makes them hunt for it.",
+    "The term may be needed; the fix is to explain it, not ban it.",
+    ""
+   ]
   },
   {
    "id": "cm-088",
@@ -1356,7 +1878,13 @@
     "The guide will be more concise"
    ],
    "answer": 0,
-   "explanation": "Readers assume different words mean different things, so use consistent terminology."
+   "explanation": "Readers assume different words mean different things, so use consistent terminology.",
+   "whyWrong": [
+    "",
+    "Readers often assume different words mean different things, so it is not obvious.",
+    "Variety in names confuses people in a guide; it is not enjoyable.",
+    "Using three names does not shorten anything; it just causes confusion."
+   ]
   },
   {
    "id": "cm-089",
@@ -1370,7 +1898,13 @@
     "Move them to the appendix"
    ],
    "answer": 1,
-   "explanation": "Vague words like soon and as needed mean different things to different readers, so use specific, measurable language."
+   "explanation": "Vague words like soon and as needed mean different things to different readers, so use specific, measurable language.",
+   "whyWrong": [
+    "More adjectives would make the timing even vaguer, not clearer.",
+    "",
+    "Friendlier wording does not fix the problem that nobody knows when to act.",
+    "Moving vague phrases to the appendix still leaves them vague."
+   ]
   },
   {
    "id": "cm-090",
@@ -1384,7 +1918,13 @@
     "Outdated documents mislead readers and damage trust"
    ],
    "answer": 3,
-   "explanation": "Outdated documentation can be worse than none because it actively misleads. Every document needs an owner to keep it current."
+   "explanation": "Outdated documentation can be worse than none because it actively misleads. Every document needs an owner to keep it current.",
+   "whyWrong": [
+    "One wrong instruction can send readers hunting for a button that does not exist.",
+    "Readers will not know the page is wrong, so they will follow it rather than skip it.",
+    "Outdated documents can be worse than none because they actively mislead.",
+    ""
+   ]
   },
   {
    "id": "cm-091",
@@ -1398,7 +1938,13 @@
     "The student made an error"
    ],
    "answer": 0,
-   "explanation": "Wherever an unfamiliar tester hesitates marks a spot that needs to be clearer, not a fault in the reader."
+   "explanation": "Wherever an unfamiliar tester hesitates marks a spot that needs to be clearer, not a fault in the reader.",
+   "whyWrong": [
+    "",
+    "The test was very useful because it found a weak spot before publishing.",
+    "More jargon would make step 5 even harder for a beginner.",
+    "Getting stuck shows the writing is unclear, not that the reader did something wrong."
+   ]
   },
   {
    "id": "cm-092",
@@ -1412,7 +1958,13 @@
     "Revise"
    ],
    "answer": 1,
-   "explanation": "The process loops back to research when the product or process changes, so the facts can be checked again."
+   "explanation": "The process loops back to research when the product or process changes, so the facts can be checked again.",
+   "whyWrong": [
+    "Planning decides the readers and goals, which have not changed; the facts have.",
+    "",
+    "Publishing again without checking the new facts would spread wrong information.",
+    "Revising wording comes after the new facts are checked, so research comes first."
+   ]
   },
   {
    "id": "cm-093",
@@ -1426,7 +1978,13 @@
     "Perfect each sentence before moving on to the next one"
    ],
    "answer": 1,
-   "explanation": "During drafting, focus on getting content down completely and in order. Polishing wording comes in the revise step."
+   "explanation": "During drafting, focus on getting content down completely and in order. Polishing wording comes in the revise step.",
+   "whyWrong": [
+    "Skipping the draft means there is nothing to publish.",
+    "",
+    "Headings alone leave out the content readers actually need.",
+    "Perfecting each sentence is exactly what is slowing her down; polish comes later."
+   ]
   },
   {
    "id": "cm-094",
@@ -1440,7 +1998,13 @@
     "Review and test"
    ],
    "answer": 1,
-   "explanation": "Planning means deciding who will read the document and what they need to do. Skipping it is the biggest cause of confusing writing."
+   "explanation": "Planning means deciding who will read the document and what they need to do. Skipping it is the biggest cause of confusing writing.",
+   "whyWrong": [
+    "Publishing and maintaining come at the end, but the trouble began with not knowing the readers.",
+    "",
+    "Research checks facts; the problem is that nobody decided who the readers were.",
+    "Testing catches problems late; the missing step was deciding the audience first."
+   ]
   },
   {
    "id": "cm-095",
@@ -1454,7 +2018,13 @@
     "Remove it to avoid alarming readers"
    ],
    "answer": 0,
-   "explanation": "Important warnings need their own line, heading, or callout box. A detail buried in a long paragraph is easy to miss."
+   "explanation": "Important warnings need their own line, heading, or callout box. A detail buried in a long paragraph is easy to miss.",
+   "whyWrong": [
+    "",
+    "Putting it at the end means readers may run step 3 before they ever see it.",
+    "Smooth reading does not matter if people miss a warning that deletes everything.",
+    "Removing it hides real danger, and readers could wipe all records."
+   ]
   },
   {
    "id": "cm-096",
@@ -1468,7 +2038,13 @@
     "One instruction per sentence"
    ],
    "answer": 3,
-   "explanation": "Combining several actions in one sentence increases the chance a reader misses one, so split them into numbered steps."
+   "explanation": "Combining several actions in one sentence increases the chance a reader misses one, so split them into numbered steps.",
+   "whyWrong": [
+    "There is no acronym in the sentence at all.",
+    "Nothing here is a personal opinion; it is just too many actions at once.",
+    "The sentence uses direct commands, not the passive voice.",
+    ""
+   ]
   },
   {
    "id": "cm-097",
@@ -1482,7 +2058,13 @@
     "Verify the fact with a subject matter expert"
    ],
    "answer": 3,
-   "explanation": "Research means verifying facts with a subject matter expert. A confident sentence built on a wrong fact is more dangerous than an honest gap."
+   "explanation": "Research means verifying facts with a subject matter expert. A confident sentence built on a wrong fact is more dangerous than an honest gap.",
+   "whyWrong": [
+    "A wrong backup time could cause real problems, so close enough is not good enough.",
+    "Readers rely on the guide for the answer; they cannot work it out.",
+    "Dropping the time hides useful information instead of checking it.",
+    ""
+   ]
   },
   {
    "id": "cm-098",
@@ -1496,7 +2078,13 @@
     "It lists every method used"
    ],
    "answer": 0,
-   "explanation": "The executive summary alone gives a busy manager everything needed to approve or reject the recommendation."
+   "explanation": "The executive summary alone gives a busy manager everything needed to approve or reject the recommendation.",
+   "whyWrong": [
+    "",
+    "Full data tables belong in the appendix, not the summary.",
+    "It does give a recommendation, which is exactly what makes it strong.",
+    "Listing every method is for the methodology section, not a short summary."
+   ]
   },
   {
    "id": "cm-099",
@@ -1510,7 +2098,13 @@
     "Discussion"
    ],
    "answer": 3,
-   "explanation": "Explaining why a gap exists is interpretation, so it belongs in the discussion. The results only show the numbers."
+   "explanation": "Explaining why a gap exists is interpretation, so it belongs in the discussion. The results only show the numbers.",
+   "whyWrong": [
+    "Results only state numbers; this sentence explains why the gap exists.",
+    "Methodology explains how the work was done, not why one age group lags.",
+    "Purpose states the report's question, not an explanation of results.",
+    ""
+   ]
   },
   {
    "id": "cm-100",
@@ -1524,7 +2118,13 @@
     "Stop retraining the model"
    ],
    "answer": 2,
-   "explanation": "Recommendation five keeps mandatory human review of all Decline recommendations during the pilot."
+   "explanation": "Recommendation five keeps mandatory human review of all Decline recommendations during the pilot.",
+   "whyWrong": [
+    "Removing the fairness re-audit would reduce checks, not keep humans in control.",
+    "Rolling out everywhere at once is the opposite of a careful pilot with humans in charge.",
+    "",
+    "Stopping retraining has nothing to do with a person checking decisions."
+   ]
   },
   {
    "id": "cm-101",
@@ -1538,7 +2138,13 @@
     "Decide who is listening and what they should do by the end"
    ],
    "answer": 3,
-   "explanation": "Step one is to know your audience and purpose, for example by finishing the sentence, by the end of this talk this audience should decide something."
+   "explanation": "Step one is to know your audience and purpose, for example by finishing the sentence, by the end of this talk this audience should decide something.",
+   "whyWrong": [
+    "Looks come later; without knowing the audience he cannot know what slides to make.",
+    "A word-for-word script before knowing the audience may be aimed at the wrong people.",
+    "Piling up every number does not tell him which ones this team needs.",
+    ""
+   ]
   },
   {
    "id": "cm-102",
@@ -1552,7 +2158,13 @@
     "Add more detail on precision, recall, and the architecture choices"
    ],
    "answer": 0,
-   "explanation": "The facts are the same, but the chief executive cares about cost, risk, and return on investment. Using one version for all audiences is the most common mistake."
+   "explanation": "The facts are the same, but the chief executive cares about cost, risk, and return on investment. Using one version for all audiences is the most common mistake.",
+   "whyWrong": [
+    "",
+    "The same slides would bore the chief executive with technical detail meant for engineers.",
+    "A deep dive into training suits the data scientists, not a busy chief executive.",
+    "Precision, recall, and architecture are technical details the chief executive does not need."
+   ]
   },
   {
    "id": "cm-103",
@@ -1566,7 +2178,13 @@
     "It needs more sections"
    ],
    "answer": 0,
-   "explanation": "A presentation with five equally weighted points has no message. Choose one core message the rest supports."
+   "explanation": "A presentation with five equally weighted points has no message. Choose one core message the rest supports.",
+   "whyWrong": [
+    "",
+    "Dropping the conclusion would leave the talk with even less of a takeaway.",
+    "Equal weight on every section means nothing stands out, so there is no clear message.",
+    "More sections would spread the message even thinner."
+   ]
   },
   {
    "id": "cm-104",
@@ -1580,7 +2198,13 @@
     "He should have written the questions first"
    ],
    "answer": 1,
-   "explanation": "Write the core message before the slides. Otherwise you end up with a list of facts instead of a message."
+   "explanation": "Write the core message before the slides. Otherwise you end up with a list of facts instead of a message.",
+   "whyWrong": [
+    "Rehearsing comes after slides exist; his problem is starting slides with no main point.",
+    "",
+    "Fonts are decoration and would not give him a main point.",
+    "Audience questions come later; the main message must come first."
+   ]
   },
   {
    "id": "cm-105",
@@ -1594,7 +2218,13 @@
     "Our current fraud system misses 22 percent of fraud cases."
    ],
    "answer": 3,
-   "explanation": "The hook grabs attention and states why the topic matters within 30 seconds. The others delay the point."
+   "explanation": "The hook grabs attention and states why the topic matters within 30 seconds. The others delay the point.",
+   "whyWrong": [
+    "Starting in 1950 delays the point and is likely to lose the audience.",
+    "Saying how many slides there are gives no reason to care about the topic.",
+    "A name and job title introduce her but do not say why the topic matters.",
+    ""
+   ]
   },
   {
    "id": "cm-106",
@@ -1608,7 +2238,13 @@
     "Include as much company history as possible to build credibility"
    ],
    "answer": 0,
-   "explanation": "Context should be the minimum background the audience needs, no more."
+   "explanation": "Context should be the minimum background the audience needs, no more.",
+   "whyWrong": [
+    "",
+    "Context has to come before the main content so the audience can follow it.",
+    "Some background is still needed, or the audience may be lost.",
+    "Lots of company history wastes time and buries the main point."
+   ]
   },
   {
    "id": "cm-107",
@@ -1622,7 +2258,13 @@
     "Context"
    ],
    "answer": 2,
-   "explanation": "Implications explain what the findings mean for this audience specifically."
+   "explanation": "Implications explain what the findings mean for this audience specifically.",
+   "whyWrong": [
+    "The hook is the attention grabber at the start, not the explanation after results.",
+    "Core content is the findings themselves; this part explains what they mean for the audience.",
+    "",
+    "Context is the background given before the results, not what the results mean."
+   ]
   },
   {
    "id": "cm-108",
@@ -1636,7 +2278,13 @@
     "I hope that was not too boring."
    ],
    "answer": 1,
-   "explanation": "The close is a call to action stating what you want the audience to think or do next."
+   "explanation": "The close is a call to action stating what you want the audience to think or do next.",
+   "whyWrong": [
+    "Apologising for time does not tell the audience what to do next.",
+    "",
+    "Rushing through questions and saying bye still gives no clear ask.",
+    "Putting the talk down weakens it and gives no call to action."
+   ]
   },
   {
    "id": "cm-109",
@@ -1650,7 +2298,13 @@
     "Leave the ending to improvise"
    ],
    "answer": 2,
-   "explanation": "Knowing exactly where you are headed makes every earlier section easier to build."
+   "explanation": "Knowing exactly where you are headed makes every earlier section easier to build.",
+   "whyWrong": [
+    "Endlessly rewriting the opening is the very thing that is stuck.",
+    "A questions slide does not help her decide where the talk is going.",
+    "",
+    "Improvising the ending leaves her with no destination, making the talk harder to organise."
+   ]
   },
   {
    "id": "cm-110",
@@ -1664,7 +2318,13 @@
     "The slide needs a darker background"
    ],
    "answer": 2,
-   "explanation": "A wall of text read aloud competes with your spoken words instead of supporting them."
+   "explanation": "A wall of text read aloud competes with your spoken words instead of supporting them.",
+   "whyWrong": [
+    "Reading slides aloud does not add accuracy; it bores people and splits their attention.",
+    "Twelve lines is a wall of text, which is too much, not too little.",
+    "",
+    "Background colour is not the problem; the amount of text and reading it aloud is."
+   ]
   },
   {
    "id": "cm-111",
@@ -1678,7 +2338,13 @@
     "Read each number twice"
    ],
    "answer": 2,
-   "explanation": "Show a simple chart of the one or two metrics that matter to this audience and say the rest aloud."
+   "explanation": "Show a simple chart of the one or two metrics that matter to this audience and say the rest aloud.",
+   "whyWrong": [
+    "Five more numbers would overwhelm a marketing team even more.",
+    "Bigger text keeps the same four technical numbers that do not matter to marketing.",
+    "",
+    "Reading numbers twice wastes time and still does not show what matters to them."
+   ]
   },
   {
    "id": "cm-112",
@@ -1692,7 +2358,13 @@
     "Whether the slide count is even"
    ],
    "answer": 1,
-   "explanation": "The blank screen test asks whether a slide adds anything beyond the speaker's words."
+   "explanation": "The blank screen test asks whether a slide adds anything beyond the speaker's words.",
+   "whyWrong": [
+    "The blank screen test is about whether a slide adds value, not about colour.",
+    "",
+    "Spelling matters, but this test checks whether the slide adds anything to his words.",
+    "The number of slides being even or odd does not matter at all."
+   ]
   },
   {
    "id": "cm-113",
@@ -1706,7 +2378,13 @@
     "It is a multi-layer architecture trained by backpropagation."
    ],
    "answer": 2,
-   "explanation": "The one line outcome level states the result in everyday words. The others are the technical peer level."
+   "explanation": "The one line outcome level states the result in everyday words. The others are the technical peer level.",
+   "whyWrong": [
+    "Weighted sums and activation functions are technical words a board would not follow.",
+    "Cross-entropy loss and epochs are expert terms, not everyday words.",
+    "",
+    "Multi-layer architecture and backpropagation are jargon for engineers, not the board."
+   ]
   },
   {
    "id": "cm-114",
@@ -1720,7 +2398,13 @@
     "Does it use at least three technical terms?"
    ],
    "answer": 1,
-   "explanation": "If a smart twelve-year-old could not follow it, simplify it further for a non-technical audience."
+   "explanation": "If a smart twelve-year-old could not follow it, simplify it further for a non-technical audience.",
+   "whyWrong": [
+    "A data scientist already knows the terms, so their approval does not show parents would follow it.",
+    "",
+    "Length does not tell you whether the words are simple enough.",
+    "Adding technical terms makes it harder for parents, not easier."
+   ]
   },
   {
    "id": "cm-115",
@@ -1734,7 +2418,13 @@
     "About 30 seconds"
    ],
    "answer": 2,
-   "explanation": "The guidelines give each audience about 75 seconds, so pick the one or two points that matter most."
+   "explanation": "The guidelines give each audience about 75 seconds, so pick the one or two points that matter most.",
+   "whyWrong": [
+    "Four pitches of 2 minutes would use 8 minutes, more than the whole seven.",
+    "Four pitches of 3 minutes would need 12 minutes, far past the limit.",
+    "",
+    "30 seconds each would leave most of the seven minutes unused."
+   ]
   },
   {
    "id": "cm-116",
@@ -1748,7 +2438,13 @@
     "Move extras after the closing slide as backup slides"
    ],
    "answer": 3,
-   "explanation": "Do not delete extra slides. Move them after the closing slide as backups, since the full deck is still marked."
+   "explanation": "Do not delete extra slides. Move them after the closing slide as backups, since the full deck is still marked.",
+   "whyWrong": [
+    "The seven minutes are strict, so asking for more time is not the answer.",
+    "The full deck is still marked, so deleting slides loses marks.",
+    "Rushing through 22 slides makes the talk hard to follow and still runs over.",
+    ""
+   ]
   },
   {
    "id": "cm-117",
@@ -1762,7 +2458,13 @@
     "Only one member may speak"
    ],
    "answer": 2,
-   "explanation": "At least four members must speak, one per audience."
+   "explanation": "At least four members must speak, one per audience.",
+   "whyWrong": [
+    "Two speakers is not enough; at least four must speak.",
+    "Exact equal time is not required; the rule is at least four speakers.",
+    "",
+    "One speaker breaks the rule that at least four members must speak."
+   ]
   },
   {
    "id": "cm-118",
@@ -1776,7 +2478,13 @@
     "Non-presenters automatically get full marks for the question session"
    ],
    "answer": 2,
-   "explanation": "The trainer questions members who did not present about any slide, so everyone must be able to explain the whole deck."
+   "explanation": "The trainer questions members who did not present about any slide, so everyone must be able to explain the whole deck.",
+   "whyWrong": [
+    "Non-presenters can be questioned too, so this is not true.",
+    "The developer slide is part of the deck that is marked.",
+    "",
+    "Nobody gets free marks; non-presenters must answer questions on any slide."
+   ]
   },
   {
    "id": "cm-119",
@@ -1790,7 +2498,13 @@
     "Join the Zoom meeting on his phone for audio"
    ],
    "answer": 3,
-   "explanation": "If the computer has no headset, also log in on a mobile phone for audio. Lack of audio equipment is not an accepted excuse."
+   "explanation": "If the computer has no headset, also log in on a mobile phone for audio. Lack of audio equipment is not an accepted excuse.",
+   "whyWrong": [
+    "Skipping his part leaves a gap and loses marks; there is a simple fix.",
+    "Typing in chat is not presenting, and the pitch must be spoken.",
+    "Missing audio gear is not an accepted excuse, so no extension will be given.",
+    ""
+   ]
   },
   {
    "id": "cm-120",
@@ -1804,7 +2518,13 @@
     "Only the first speaker needs to rehearse"
    ],
    "answer": 1,
-   "explanation": "The guidelines say to rehearse with a timer at least twice, since the seven minutes are strictly kept."
+   "explanation": "The guidelines say to rehearse with a timer at least twice, since the seven minutes are strictly kept.",
+   "whyWrong": [
+    "One untimed run cannot show whether they fit the strict seven minutes.",
+    "",
+    "Rehearsal is expected, not optional, because the time limit is strict.",
+    "Every speaker has to fit the timing, so everyone must rehearse."
+   ]
   },
   {
    "id": "cm-121",
@@ -1818,7 +2538,13 @@
     "How the app handles data and where the AI may fail"
    ],
    "answer": 3,
-   "explanation": "Each audience gets the points that matter most to it. A developer cares about data handling and technical limits."
+   "explanation": "Each audience gets the points that matter most to it. A developer cares about data handling and technical limits.",
+   "whyWrong": [
+    "Classroom use matters to a teacher, not to a developer.",
+    "Easy downloading matters to everyday users, not to someone who cares how the app is built.",
+    "Saving lunch money is a point for students or users, not for a developer.",
+    ""
+   ]
   },
   {
    "id": "cm-122",
@@ -1832,7 +2558,13 @@
     "Details of the model architecture"
    ],
    "answer": 1,
-   "explanation": "Pick the one or two points that matter most to that person, in a suitable tone, and show real benefits and limits."
+   "explanation": "Pick the one or two points that matter most to that person, in a suitable tone, and show real benefits and limits.",
+   "whyWrong": [
+    "All ten features would overwhelm an everyday user who only needs the main benefits.",
+    "",
+    "Technical terms would confuse an everyday user, not build trust.",
+    "Model architecture is for developers; an everyday user just wants to know how it helps."
+   ]
   },
   {
    "id": "cm-123",
@@ -1846,7 +2578,13 @@
     "Mention limits only to the developer"
    ],
    "answer": 2,
-   "explanation": "The guidelines say to tell the truth about the app and show real benefits and real limits for every audience."
+   "explanation": "The guidelines say to tell the truth about the app and show real benefits and real limits for every audience.",
+   "whyWrong": [
+    "The guidelines say to tell the truth, so hiding weaknesses breaks the rules.",
+    "Backup slides are not presented live, so the limits would stay hidden.",
+    "",
+    "Every audience deserves to know the real limits, not only developers."
+   ]
   },
   {
    "id": "cm-124",
@@ -1860,7 +2598,13 @@
     "Questions from the trainer"
    ],
    "answer": 2,
-   "explanation": "The running order puts the responsible AI verdict and close from six to seven minutes."
+   "explanation": "The running order puts the responsible AI verdict and close from six to seven minutes.",
+   "whyWrong": [
+    "The workbook and draft are not presented at all; they are only for marking.",
+    "There are only four audiences, and the last minute is for the verdict and close.",
+    "",
+    "Questions come after the seven minute pitch, not inside the final minute."
+   ]
   },
   {
    "id": "cm-125",
@@ -1874,7 +2618,13 @@
     "They replace the PowerPoint"
    ],
    "answer": 2,
-   "explanation": "Only the PowerPoint is presented. The workbook and rough draft are used for marking."
+   "explanation": "Only the PowerPoint is presented. The workbook and rough draft are used for marking.",
+   "whyWrong": [
+    "They are not shown during questions either; they are only used for marking.",
+    "They are never presented, so they cannot come first.",
+    "",
+    "The PowerPoint is the thing presented; these documents do not replace it."
+   ]
   },
   {
    "id": "cm-126",
@@ -1888,7 +2638,13 @@
     "The group's question session"
    ],
    "answer": 0,
-   "explanation": "The first minute covers what SmartBudget JA is and its main benefits and limits, on the cover and one or two slides."
+   "explanation": "The first minute covers what SmartBudget JA is and its main benefits and limits, on the cover and one or two slides.",
+   "whyWrong": [
+    "",
+    "The responsible AI verdict belongs in the last minute, not the first.",
+    "The audience pitches come after the opening, which first explains what the app is.",
+    "The question session happens after the pitch, not in its first minute."
+   ]
   },
   {
    "id": "cm-127",
@@ -1902,7 +2658,13 @@
     "How it stores data and handles requests through its API"
    ],
    "answer": 2,
-   "explanation": "Each audience should get the points that matter to that person. A teacher cares about classroom use."
+   "explanation": "Each audience should get the points that matter to that person. A teacher cares about classroom use.",
+   "whyWrong": [
+    "Saving for a phone is a point for a student or everyday user, not a teacher.",
+    "Hosting costs matter to the business or developer, not to a teacher.",
+    "",
+    "Data storage and the API interest a developer, not a teacher."
+   ]
   },
   {
    "id": "cm-128",
@@ -1916,7 +2678,13 @@
     "Pausing after key points"
    ],
    "answer": 1,
-   "explanation": "A common mistake is rushing the explanation of why a result matters because the how felt more interesting."
+   "explanation": "A common mistake is rushing the explanation of why a result matters because the how felt more interesting.",
+   "whyWrong": [
+    "Nothing says she lacked technical terms; she spent too long on how and too little on why.",
+    "",
+    "Eye contact is not mentioned; the problem is how she split her time.",
+    "Pausing after key points is good practice, and she did the opposite by rushing."
+   ]
   },
   {
    "id": "cm-129",
@@ -1930,7 +2698,13 @@
     "Assuming the audience shares your vocabulary"
    ],
    "answer": 3,
-   "explanation": "Assuming the audience shares your technical vocabulary is the first common mistake listed."
+   "explanation": "Assuming the audience shares your technical vocabulary is the first common mistake listed.",
+   "whyWrong": [
+    "He is not explaining terms at all, let alone too slowly.",
+    "Pausing after key points is good practice and is not described here.",
+    "Following up later is good practice and has nothing to do with unexplained terms.",
+    ""
+   ]
   },
   {
    "id": "cm-130",
@@ -1944,7 +2718,13 @@
     "Any conversation between colleagues, planned or unplanned, in any setting at work"
    ],
    "answer": 1,
-   "explanation": "A presentation is a planned, structured spoken delivery to inform, persuade, or update a specific audience."
+   "explanation": "A presentation is a planned, structured spoken delivery to inform, persuade, or update a specific audience.",
+   "whyWrong": [
+    "A presentation is given to a live audience, not just recorded with nobody there.",
+    "",
+    "A written report is a document, not a spoken delivery.",
+    "An unplanned chat is a conversation; a presentation is planned and structured."
+   ]
   },
   {
    "id": "cm-131",
@@ -1958,7 +2738,13 @@
     "Add more detail to it"
    ],
    "answer": 0,
-   "explanation": "If you stumble or pause to find a simpler word, that is the sentence to rewrite."
+   "explanation": "If you stumble or pause to find a simpler word, that is the sentence to rewrite.",
+   "whyWrong": [
+    "",
+    "Deleting the whole slide throws away useful content over one bad sentence.",
+    "Reading faster makes the stumble worse and harder to follow.",
+    "Adding detail makes the sentence harder to say, not easier."
+   ]
   },
   {
    "id": "cm-132",
@@ -1972,7 +2758,13 @@
     "One key number can do more than a paragraph"
    ],
    "answer": 3,
-   "explanation": "A chart, a single key number, or a simple diagram usually does more work than a paragraph of text."
+   "explanation": "A chart, a single key number, or a simple diagram usually does more work than a paragraph of text.",
+   "whyWrong": [
+    "The speaker still needs to explain it; the number supports the talk, not replaces it.",
+    "A clear key number is not misleading; it sums up the main result.",
+    "It says the most important result very clearly, so it is not empty.",
+    ""
+   ]
   },
   {
    "id": "cm-133",
@@ -1986,7 +2778,13 @@
     "Spoken communication gives no time to edit"
    ],
    "answer": 3,
-   "explanation": "Written communication gives you time to edit, but oral communication does not, so you are judged in real time."
+   "explanation": "Written communication gives you time to edit, but oral communication does not, so you are judged in real time.",
+   "whyWrong": [
+    "Spoken words can carry just as much meaning; the issue is having no time to fix them.",
+    "Reports are read; her worry is about speaking live, not about readers.",
+    "Live talks bring more tough questions, not fewer.",
+    ""
+   ]
   },
   {
    "id": "cm-134",
@@ -2000,7 +2798,13 @@
     "Briefings should be avoided"
    ],
    "answer": 2,
-   "explanation": "A written report can gloss over a weak point, but a live audience will ask about it."
+   "explanation": "A written report can gloss over a weak point, but a live audience will ask about it.",
+   "whyWrong": [
+    "Nothing shows the director dislikes AI; they simply spotted a gap.",
+    "The report hid the weak point, so it was not more honest than the briefing.",
+    "",
+    "Briefings are useful precisely because they bring hidden gaps into the open."
+   ]
   },
   {
    "id": "cm-135",
@@ -2014,7 +2818,13 @@
     "Silent reading is the best rehearsal"
    ],
    "answer": 0,
-   "explanation": "Reading slides silently tests whether you can read, not whether you can speak. Rehearse out loud."
+   "explanation": "Reading slides silently tests whether you can read, not whether you can speak. Rehearse out loud.",
+   "whyWrong": [
+    "",
+    "Reading many times is not the issue; reading silently does not practise speaking.",
+    "The slides may be fine; the problem is that he never spoke the talk aloud.",
+    "Silent reading only tests reading, so it is a weak rehearsal, not the best."
+   ]
   },
   {
    "id": "cm-136",
@@ -2028,7 +2838,13 @@
     "Skip rehearsal to stay fresh"
    ],
    "answer": 0,
-   "explanation": "Rehearse at least once fully out loud and once in front of someone who can honestly say which part confused them."
+   "explanation": "Rehearse at least once fully out loud and once in front of someone who can honestly say which part confused them.",
+   "whyWrong": [
+    "",
+    "More slides do not show her which parts confuse listeners.",
+    "Memorising word for word makes delivery stiff and does not reveal confusing parts.",
+    "Skipping rehearsal throws away the chance to find confusing parts first."
+   ]
   },
   {
    "id": "cm-137",
@@ -2042,7 +2858,13 @@
     "Ask for more time"
    ],
    "answer": 1,
-   "explanation": "If the technical section runs long, simplify it further rather than speeding through."
+   "explanation": "If the technical section runs long, simplify it further rather than speeding through.",
+   "whyWrong": [
+    "Talking faster makes the hard part even harder to follow.",
+    "",
+    "The conclusion is where the main point lands, so dropping it makes things worse.",
+    "Time slots are fixed, so the fix is to make his section simpler."
+   ]
   },
   {
    "id": "cm-138",
@@ -2056,7 +2878,13 @@
     "Speed up so the talk finishes before the nerves get worse"
    ],
    "answer": 2,
-   "explanation": "Nervous speakers speed up, so deliberately slow down, especially at your most important sentence."
+   "explanation": "Nervous speakers speed up, so deliberately slow down, especially at your most important sentence.",
+   "whyWrong": [
+    "The key finding is the most important part, so skipping it defeats the talk.",
+    "Reading from the slide does not fix his speed and loses contact with the audience.",
+    "",
+    "Speeding up makes the key point even harder to catch."
+   ]
   },
   {
    "id": "cm-139",
@@ -2070,7 +2898,13 @@
     "It should be filled with um"
    ],
    "answer": 2,
-   "explanation": "A short pause after a key point gives it weight. Silence is a tool, not a failure."
+   "explanation": "A short pause after a key point gives it weight. Silence is a tool, not a failure.",
+   "whyWrong": [
+    "A short planned pause is a sign of control, not being unprepared.",
+    "Silence is a tool, so filling it with words would weaken the point.",
+    "",
+    "Filler words like um make a speaker sound unsure and spoil the pause."
+   ]
   },
   {
    "id": "cm-140",
@@ -2084,7 +2918,13 @@
     "Make eye contact with individual people"
    ],
    "answer": 3,
-   "explanation": "Eye contact with individuals makes a talk feel like communication rather than recitation."
+   "explanation": "Eye contact with individuals makes a talk feel like communication rather than recitation.",
+   "whyWrong": [
+    "Staring at one person makes them uncomfortable and ignores everyone else.",
+    "Looking only at notes still avoids the audience.",
+    "Closing his eyes cuts him off from the audience completely.",
+    ""
+   ]
   },
   {
    "id": "cm-141",
@@ -2098,7 +2938,13 @@
     "Standing more rigidly"
    ],
    "answer": 0,
-   "explanation": "A flat, uniform delivery makes even exciting results sound routine, so vary your tone."
+   "explanation": "A flat, uniform delivery makes even exciting results sound routine, so vary your tone.",
+   "whyWrong": [
+    "",
+    "Talking faster would make the big result even easier to miss.",
+    "More slides do not fix a flat voice that makes the news sound routine.",
+    "Standing stiffly makes her seem even less excited, not more."
+   ]
   },
   {
    "id": "cm-142",
@@ -2112,7 +2958,13 @@
     "Mumble past it to avoid concern"
    ],
    "answer": 0,
-   "explanation": "Slowing down and stating a limitation plainly is more credible than mumbling past it, and it shows accountability."
+   "explanation": "Slowing down and stating a limitation plainly is more credible than mumbling past it, and it shows accountability.",
+   "whyWrong": [
+    "",
+    "Leaving it out hides a real weakness the client needs to know about.",
+    "Rushing it at the end hides the problem and looks like he is avoiding it.",
+    "Mumbling past a problem makes him look less honest and less trustworthy."
+   ]
   },
   {
    "id": "cm-143",
@@ -2126,7 +2978,13 @@
     "Fix them only in writing"
    ],
    "answer": 0,
-   "explanation": "Pick one delivery habit per presentation. Trying to fix everything at once usually fixes nothing."
+   "explanation": "Pick one delivery habit per presentation. Trying to fix everything at once usually fixes nothing.",
+   "whyWrong": [
+    "",
+    "Trying to fix all five at once usually means none of them improves.",
+    "Ignoring feedback wastes the chance to get better.",
+    "These are speaking habits, so practising them only in writing will not help."
+   ]
   },
   {
    "id": "cm-144",
@@ -2140,7 +2998,13 @@
     "As personal attacks"
    ],
    "answer": 0,
-   "explanation": "Questions are not an interruption. In technical reviews they are often the real point."
+   "explanation": "Questions are not an interruption. In technical reviews they are often the real point.",
+   "whyWrong": [
+    "",
+    "Questions show the panel is engaged and checking the work, not that the talk failed.",
+    "Holding questions to the end blocks the very checking a technical review is for.",
+    "The panel is testing the work, not attacking him personally."
+   ]
   },
   {
    "id": "cm-145",
@@ -2154,7 +3018,13 @@
     "The model just follows the data, so it is objective and cannot be unfair to anyone."
    ],
    "answer": 0,
-   "explanation": "A strong answer describes the subgroup testing, what was found, and what is being monitored. Claiming data is objective is the course's weak answer."
+   "explanation": "A strong answer describes the subgroup testing, what was found, and what is being monitored. Claiming data is objective is the course's weak answer.",
+   "whyWrong": [
+    "",
+    "AI can absolutely be biased, so this claim is false and weak.",
+    "Bias is a fair and important question, so dodging it looks like hiding something.",
+    "Data can carry unfairness from the past, so following the data does not make a model fair."
+   ]
   },
   {
    "id": "cm-146",
@@ -2168,7 +3038,13 @@
     "Guess a figure that sounds reasonable."
    ],
    "answer": 0,
-   "explanation": "Bluffing damages credibility far more than an honest, I don't know, but here's how I'd find out."
+   "explanation": "Bluffing damages credibility far more than an honest, I don't know, but here's how I'd find out.",
+   "whyWrong": [
+    "",
+    "Changing the subject looks like dodging and harms trust.",
+    "Brushing off a board member's question is rude and dismissive.",
+    "A made-up figure is bluffing, and getting caught would wreck his credibility."
+   ]
   },
   {
    "id": "cm-147",
@@ -2182,7 +3058,13 @@
     "So she can add them to the slides as text"
    ],
    "answer": 1,
-   "explanation": "Preparing genuine answers to the three toughest questions, including unwelcome ones, is a step in handling questions."
+   "explanation": "Preparing genuine answers to the three toughest questions, including unwelcome ones, is a step in handling questions.",
+   "whyWrong": [
+    "Steering away from hard questions is dodging; the point is to be ready to answer them.",
+    "",
+    "Asking the panel to avoid topics looks like hiding problems.",
+    "Turning questions into slide text is not the goal; preparing honest answers is."
+   ]
   },
   {
    "id": "cm-148",
@@ -2196,7 +3078,13 @@
     "Treating limitation questions as attacks"
    ],
    "answer": 3,
-   "explanation": "Questions about limitations are legitimate and expected, not attacks."
+   "explanation": "Questions about limitations are legitimate and expected, not attacks.",
+   "whyWrong": [
+    "Eye contact is not the issue; his defensive arguing is.",
+    "Following up is not mentioned; the problem is how he reacted to a fair question.",
+    "He was defensive and argued, which is the opposite of brief and polite.",
+    ""
+   ]
   },
   {
    "id": "cm-149",
@@ -2210,7 +3098,13 @@
     "Wait for someone else to remember"
    ],
    "answer": 0,
-   "explanation": "Send a follow-up within 24 hours confirming what was decided, what is still open, and what happens next."
+   "explanation": "Send a follow-up within 24 hours confirming what was decided, what is still open, and what happens next.",
+   "whyWrong": [
+    "",
+    "Repeating the whole talk is a waste of time and still leaves no written record.",
+    "Spoken decisions are easily forgotten, so leaving it unwritten is risky.",
+    "Waiting for someone else means nobody owns the follow-up, and details get lost."
+   ]
   },
   {
    "id": "cm-150",
@@ -2224,7 +3118,13 @@
     "Speaking more loudly"
    ],
    "answer": 2,
-   "explanation": "People misremember spoken conversations within days. A written follow-up turns them into a documented record."
+   "explanation": "People misremember spoken conversations within days. A written follow-up turns them into a documented record.",
+   "whyWrong": [
+    "More people in the room means more memories to disagree, not a written record.",
+    "More slides would not record what was agreed after the meeting.",
+    "",
+    "Speaking louder does not stop people forgetting what was said."
+   ]
   },
   {
    "id": "cm-151",
@@ -2238,7 +3138,13 @@
     "Interrupt with his solution"
    ],
    "answer": 0,
-   "explanation": "Active listening means full attention, no rehearsing your reply, and confirming what you heard."
+   "explanation": "Active listening means full attention, no rehearsing your reply, and confirming what you heard.",
+   "whyWrong": [
+    "",
+    "Typing his reply means he is not listening to her, which is the problem.",
+    "Changing the topic ignores what she said instead of checking it.",
+    "Interrupting with a solution before she finishes is the opposite of active listening."
+   ]
   },
   {
    "id": "cm-152",
@@ -2252,7 +3158,13 @@
     "It means the model is guaranteed correct."
    ],
    "answer": 0,
-   "explanation": "The curious non-expert level uses everyday words without jargon. The softmax and loss answers are for technical peers, and guaranteed is false."
+   "explanation": "The curious non-expert level uses everyday words without jargon. The softmax and loss answers are for technical peers, and guaranteed is false.",
+   "whyWrong": [
+    "",
+    "Cross-entropy loss is a technical term a nurse would not follow.",
+    "Softmax and output layer are jargon meant for engineers, not a nurse.",
+    "85 percent confident does not mean guaranteed; it can still be wrong."
+   ]
   },
   {
    "id": "cm-153",
@@ -2266,7 +3178,13 @@
     "Sending the slides with no message"
    ],
    "answer": 2,
-   "explanation": "An open feedback check, such as asking for their understanding of the next step, shows whether the message landed."
+   "explanation": "An open feedback check, such as asking for their understanding of the next step, shows whether the message landed.",
+   "whyWrong": [
+    "Asking louder still lets people stay silent and hide confusion.",
+    "Ending sooner gives even less chance to spot misunderstanding.",
+    "",
+    "Sending slides with no message does not check that anyone understood."
+   ]
   },
   {
    "id": "cm-154",
@@ -2280,7 +3198,13 @@
     "Recommended for experts"
    ],
    "answer": 1,
-   "explanation": "Skipping rehearsal because the content is all in your head is one of the common mistakes listed."
+   "explanation": "Skipping rehearsal because the content is all in your head is one of the common mistakes listed.",
+   "whyWrong": [
+    "Knowing content in your head is not the same as saying it smoothly aloud.",
+    "",
+    "Group pitches need rehearsal even more, so everyone keeps to time.",
+    "Experts also make this mistake; the course does not recommend it for anyone."
+   ]
   },
   {
    "id": "cm-155",
@@ -2294,7 +3218,13 @@
     "The engineer who reads confidently from a script"
    ],
    "answer": 1,
-   "explanation": "Trust is built in real time. Calmly explaining limitations without over promising earns more credibility than sounding confident from a script."
+   "explanation": "Trust is built in real time. Calmly explaining limitations without over promising earns more credibility than sounding confident from a script.",
+   "whyWrong": [
+    "Same content can land differently, because calm honesty builds trust and reading a script does not.",
+    "",
+    "Clients also judge people in meetings, not only through reports.",
+    "Reading from a script can sound rehearsed and less trustworthy than speaking calmly in her own words."
+   ]
   },
   {
    "id": "cm-156",
@@ -2308,7 +3238,13 @@
     "A brief, thoughtful pause, then a calm answer"
    ],
    "answer": 3,
-   "explanation": "A thoughtful pause before a hard question reads very differently from an anxious, rushed response."
+   "explanation": "A thoughtful pause before a hard question reads very differently from an anxious, rushed response.",
+   "whyWrong": [
+    "Refusing to answer looks like hiding the failures.",
+    "Going even faster makes her seem more anxious, not confident.",
+    "Changing the subject looks like dodging the question.",
+    ""
+   ]
   },
   {
    "id": "cm-157",
@@ -2322,7 +3258,13 @@
     "Decisions often happen in the room"
    ],
    "answer": 3,
-   "explanation": "Leadership decisions often happen in the room, so how convincingly you speak can decide the outcome."
+   "explanation": "Leadership decisions often happen in the room, so how convincingly you speak can decide the outcome.",
+   "whyWrong": [
+    "The meeting does not replace the report; both matter, but the decision happens in the room.",
+    "Leadership may read reports, but the final choice is still made in the meeting.",
+    "There is no law about recording spoken words here; that has nothing to do with it.",
+    ""
+   ]
   },
   {
    "id": "cm-158",
@@ -2336,7 +3278,13 @@
     "Still enough to look composed, but not rigid"
    ],
    "answer": 3,
-   "explanation": "Stand still enough to look composed, but not so rigid that you look uncomfortable."
+   "explanation": "Stand still enough to look composed, but not so rigid that you look uncomfortable.",
+   "whyWrong": [
+    "Being rigid like Jason makes a speaker look uncomfortable.",
+    "Constant pacing like Ashley distracts the audience from the message.",
+    "Sitting with crossed arms looks closed off and unwelcoming.",
+    ""
+   ]
   },
   {
    "id": "cm-159",
@@ -2350,7 +3298,13 @@
     "The one who avoids questions"
    ],
    "answer": 0,
-   "explanation": "The engineers trusted with high-stakes work are often those who answer clearly, honestly, and calmly, not the most technically brilliant."
+   "explanation": "The engineers trusted with high-stakes work are often those who answer clearly, honestly, and calmly, not the most technically brilliant.",
+   "whyWrong": [
+    "",
+    "Talking a long time is not the same as answering clearly and honestly.",
+    "Technical brilliance alone does not make someone good under pressure with a regulator.",
+    "Avoiding questions would go badly in a meeting full of unpredictable questions."
+   ]
   },
   {
    "id": "cm-160",
@@ -2364,7 +3318,13 @@
     "Only the data matters in meetings"
    ],
    "answer": 2,
-   "explanation": "In oral communication, tone, pacing, and body language carry meaning that text alone cannot."
+   "explanation": "In oral communication, tone, pacing, and body language carry meaning that text alone cannot.",
+   "whyWrong": [
+    "Her hesitation made people doubt her, so it did not show honesty here.",
+    "The project failed in the meeting, so the written report was not the only thing that counted.",
+    "",
+    "Her data was right but she still lost, so more than data mattered."
+   ]
   }
  ]
 }

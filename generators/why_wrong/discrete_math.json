@@ -1,0 +1,962 @@
+{
+ "dm-001": [
+  "That is 4 to the power 3, which counts functions from students to courses, not the pairs in A x B.",
+  "That adds 3 and 4, but every student is paired with every course, so you multiply to get 12.",
+  "",
+  "That is 3 to the power 4, a power instead of the simple product 3 times 4."
+ ],
+ "dm-002": [
+  "That is 2 to the power 3, using the set sizes as base and power instead of 2 to the power of the 6 pairs.",
+  "That is 3 to the power 2, which counts something else, not subsets of the 6 pairs in A x B.",
+  "",
+  "That is just the number of pairs in A x B, but a relation can be any subset of those 6 pairs, giving 2 to the power 6."
+ ],
+ "dm-003": [
+  "That describes the intersection of A and B, which is a set of elements, not a set of ordered pairs.",
+  "That describes the union of A and B, which mixes elements together and has no ordered pairs at all.",
+  "",
+  "That is the definition of a function, which is only a special kind of relation; a relation may give one input many outputs or none."
+ ],
+ "dm-004": [
+  "That counts every element of A, but a equal to 4 would need b equal to 8, which is not in B.",
+  "That is the size of the whole product A x B, but only pairs where b is twice a belong to the relation.",
+  "That misses one of the three valid pairs (1, 2), (2, 4) and (3, 6).",
+  ""
+ ],
+ "dm-005": [
+  "Relations are sets of ordered pairs, and inside each pair the order is part of the meaning, so it does matter.",
+  "Having the same items does not make ordered pairs equal; (a, b) equals (b, a) only when a and b are the same.",
+  "Order matters for any ordered pair, whether it holds numbers, routes or places.",
+  ""
+ ],
+ "dm-006": [
+  "That pairs S2 with ML and drops S1's second course, so it does not match who studies what.",
+  "",
+  "That is a plain list of names and courses with no pairs, so it does not show who studies which course.",
+  "That flips every pair to (course, student), but the relation goes from students to courses."
+ ],
+ "dm-007": [
+  "Having only three students does not matter; S1 is still sent to two courses, which a function forbids.",
+  "",
+  "Two students sharing the same course is allowed in a function; the problem is one student having two courses.",
+  "Every student appearing is not enough, because S1 appears with two different courses."
+ ],
+ "dm-008": [
+  "That puts the 1 in column 2, as if (2, 2) were in R, but server 2 only links to server 3.",
+  "",
+  "That is row 1, built from (1, 1) and (1, 2), not the row for server 2.",
+  "That adds a 1 in column 2 for a pair (2, 2) that is not in R."
+ ],
+ "dm-009": [
+  "",
+  "That is the number of documents, not the number of 1s, and each 1 is one pair.",
+  "That is the total number of cells in a 4 by 4 matrix, counting the 0s as pairs too.",
+  "That counts the 0s (16 minus 7), but the 0s are the pairs that are missing."
+ ],
+ "dm-010": [
+  "A single 0 cannot say D3 links to everything; it says one link is missing.",
+  "",
+  "A 0 means no link at all; a link would be shown by a 1.",
+  "That reads the cell backwards; row 3 column 1 is about D3 linking to D1, not D1 linking to D3."
+ ],
+ "dm-011": [
+  "That describes a table or matrix, not the arrow diagram of a relation graph.",
+  "",
+  "That swaps the roles; elements are the dots and each pair is an arrow between them.",
+  "Venn circles show sets and overlaps, not ordered pairs between elements."
+ ],
+ "dm-012": [
+  "Every arrow in a relation graph stands for a pair, including a loop, so it is not decoration.",
+  "",
+  "An arrow from St. Mary to St. Ann would join two different nodes, not loop back on St. Ann.",
+  "That would be an arrow leaving St. Ann for St. Mary, but a loop starts and ends at St. Ann."
+ ],
+ "dm-013": [
+  "(2, 1) is about symmetry, not reflexivity; reflexive only needs every (a, a).",
+  "Having a pair that starts with each element is not the rule, and 3 does not even start any pair.",
+  "Two self-pairs are not enough; reflexive needs (3, 3) too because 3 is in A.",
+  ""
+ ],
+ "dm-014": [
+  "",
+  "That only has (a, a) and is missing (b, b) and (c, c).",
+  "That has (a, a) and (b, b) but is missing (c, c).",
+  "That has no self-pairs at all, so none of a, b or c relates to itself."
+ ],
+ "dm-015": [
+  "",
+  "That spots only one missing self-pair, but both (2, 2) and (4, 4) are missing.",
+  "That counts all four self-pairs, forgetting (1, 1) and (3, 3) are already there.",
+  "That treats 4 as already covered or counts a non-self pair; only (2, 2) and (4, 4) are needed."
+ ],
+ "dm-016": [
+  "(1, 3) is not the reverse of any pair in R, so it does not help with symmetry.",
+  "",
+  "(2, 2) is a self-pair and is its own reverse, so it fixes nothing; (2, 3) still lacks (3, 2).",
+  "(3, 3) is a self-pair and does not reverse (2, 3), which is the pair causing the problem."
+ ],
+ "dm-017": [
+  "If a is the parent of b, then b is not the parent of a, so it is not symmetric.",
+  "If a is older than b, b cannot also be older than a, so it is not symmetric.",
+  "Following someone on Instagram does not mean they follow you back, so it is not symmetric.",
+  ""
+ ],
+ "dm-018": [
+  "(2, 1) is the reverse of (1, 2), which matters for symmetry, not transitivity.",
+  "",
+  "(3, 2) is a reverse pair, which is about symmetry, not about following a chain.",
+  "Missing self-pairs break reflexivity, not transitivity."
+ ],
+ "dm-019": [
+  "That runs backwards from Machine Learning to Data Structures, against the direction of the prerequisites.",
+  "That reverses the chain; Python comes before Machine Learning, not the other way around.",
+  "",
+  "That reverses the first link; Python comes before Data Structures, not after."
+ ],
+ "dm-020": [
+  "Nobody is taller than themselves and taller is one-way, so it is neither reflexive nor symmetric.",
+  "",
+  "It is not reflexive because nobody is taller than themselves.",
+  "It is not symmetric because if a is taller than b, b is not taller than a."
+ ],
+ "dm-021": [
+  "That runs the ancestor link backwards; Joseph descends from Nanny, so he cannot be her ancestor.",
+  "That reverses the whole chain; Kezia is the youngest, so she is a descendant, not an ancestor.",
+  "",
+  "Nobody is their own ancestor, and transitivity joins two links into one, it does not make self-pairs."
+ ],
+ "dm-022": [
+  "That just reverses one triple, but isA is not symmetric; a fruit is not an ackee.",
+  "That reverses the chain, but isA is not symmetric; food in general is not an ackee.",
+  "",
+  "That claims reflexivity, which the chain does not give; transitivity joins Ackee to Fruit to Food."
+ ],
+ "dm-023": [
+  "A matrix of numbers is still a way to record a relation, so it is a relation.",
+  "Transitivity is about chains a to b to c, and the size of the value 1 has nothing to do with it.",
+  "",
+  "Symmetry needs S(i, j) to equal S(j, i), which a square shape alone does not show; the diagonal is about self-pairs."
+ ],
+ "dm-024": [
+  "Matching its transpose says nothing about each input having one output, so it does not make a function.",
+  "Identical documents would score 1 everywhere, but the off-diagonal values like 0.2 and 0.3 show they differ.",
+  "",
+  "Transitivity is about chains, and equal mirror values only show the relation works both ways."
+ ],
+ "dm-025": [
+  "It is reflexive too, because every number divides itself.",
+  "",
+  "It is not symmetric, since 2 divides 6 but 6 does not divide 2, and it is reflexive and transitive anyway.",
+  "It fails symmetry, because 2 divides 6 but 6 does not divide 2."
+ ],
+ "dm-026": [
+  "One voter is related to many voters from the same parish, so it is not a function.",
+  "It is also symmetric and transitive, not only reflexive.",
+  "It is transitive too: if a shares a parish with b and b with c, then a shares it with c.",
+  ""
+ ],
+ "dm-027": [
+  "That gives each student their own class, but students from the same parish share one class.",
+  "That counts the pairs of students, 7 times 6 divided by 2, not the parish groups.",
+  "",
+  "That lumps everyone together, but the students come from three different parishes."
+ ],
+ "dm-028": [
+  "That leaves out symmetry, which an equivalence relation also needs.",
+  "",
+  "Onto is a property of functions, not relations, and reflexive is missing.",
+  "One-to-one is a function property, and transitivity is missing."
+ ],
+ "dm-029": [
+  "Each pair has its reverse: (1, 2) with (2, 1), and the self-pairs reverse to themselves.",
+  "",
+  "All three self-pairs (1, 1), (2, 2) and (3, 3) are present, so it is reflexive.",
+  "Every chain, such as 1 to 2 to 1 giving (1, 1), lands on a pair already in R."
+ ],
+ "dm-030": [
+  "",
+  "Any set of ordered pairs from A x A is a relation, no matter how many pairs it has.",
+  "(1, 3) is not a self-pair; all of (1, 1), (2, 2) and (3, 3) are there, so it is reflexive.",
+  "(2, 3) does have its reverse (3, 2) in R, so symmetry holds."
+ ],
+ "dm-031": [
+  "Those days leave remainder 0, but day 4 leaves remainder 1 when divided by 3.",
+  "",
+  "That groups multiples of 4, not days with the same remainder after dividing by 3.",
+  "That lists the even days, which is grouping by 2, not by remainder after dividing by 3."
+ ],
+ "dm-032": [
+  "It is not reflexive, since (1, 1) and (2, 2) are missing, but it is symmetric and transitive.",
+  "",
+  "Symmetry and transitivity hold automatically because there are no pairs to break them.",
+  "It cannot be reflexive because (1, 1) and (2, 2) are missing."
+ ],
+ "dm-033": [
+  "That is the number of pairs in A x A, not the number of subsets of those pairs.",
+  "",
+  "That is 3 to the power 3, but each of the 9 pairs is in or out, giving 2 to the power 9.",
+  "That is 2 to the power 6, using 6 pairs instead of the 9 pairs in A x A."
+ ],
+ "dm-034": [
+  "",
+  "A function has no rule about outputs being above 1000; a 20 dollar price still has a total.",
+  "That describes one-to-one, which is extra; a function only needs one output per input.",
+  "Inputs and outputs can overlap; the only rule is one output for each input."
+ ],
+ "dm-035": [
+  "",
+  "Two inputs sharing the output B is allowed; only one input with two outputs breaks a function.",
+  "The number of pairs is not the reason; what matters is that each input appears exactly once.",
+  "An output being used once or not at all does not matter for being a function."
+ ],
+ "dm-036": [
+  "Grades appearing once is not the test; the test is whether each student gets only one grade.",
+  "Student 2 having one grade is exactly right; the problem is student 1.",
+  "Being a set of ordered pairs makes it a relation, but not every relation is a function.",
+  ""
+ ],
+ "dm-037": [
+  "The range being {a, b} does not fix the problem that account 3 gets no plan at all.",
+  "",
+  "No input having two outputs is not enough; every input must also have one output, and 3 has none.",
+  "Unused outputs like c are allowed; the problem is the missing output for input 3."
+ ],
+ "dm-038": [
+  "That is the codomain; 10 is never produced, so it is not in the range.",
+  "",
+  "That is the domain, the inputs, not the outputs.",
+  "10 is the one value that is never produced, so it cannot be the range."
+ ],
+ "dm-039": [
+  "",
+  "10 is in the codomain but no lesson number gives 10, so it is not in the range.",
+  "The domain is {1, 2, 3, 4}, and 10 is not one of the inputs.",
+  "It is the other way around: 10 is listed in the codomain but never produced."
+ ],
+ "dm-040": [
+  "COVID is the only class that was not output this week, so it is the opposite of the range.",
+  "The X-ray images are the inputs, the domain, not the outputs.",
+  "That is the codomain of all possible classes, but COVID was not actually produced.",
+  ""
+ ],
+ "dm-041": [
+  "",
+  "That is backwards; the codomain can hold values that are never produced, so it can be bigger than the range.",
+  "They are equal only when the function is onto; f(x) = 2x into {2, 4, 6, 8, 10} misses 10.",
+  "The range holds outputs, which live in the codomain, not in the domain of inputs."
+ ],
+ "dm-042": [
+  "Only 45 fails; 80 and 70 both pass, so Pass is produced too.",
+  "Those are the inputs, the domain, not the Pass or Fail outputs.",
+  "",
+  "45 is below 50 and gives Fail, so Fail is produced as well."
+ ],
+ "dm-043": [
+  "That is the domain, the inputs, not the squared outputs.",
+  "That forgets f(0) = 0, so 0 is also an output.",
+  "",
+  "Squaring never gives a negative number, so -4 and -1 cannot be outputs."
+ ],
+ "dm-044": [
+  "Each seat being used once does not stop it being a function; every student still gets exactly one seat.",
+  "Every student having a seat makes it a function; onto is about every seat being used, which is not the point here.",
+  "Many-to-one would mean students sharing seats, but each student has a different seat.",
+  ""
+ ],
+ "dm-045": [
+  "",
+  "Negative numbers are perfectly fine inputs; they are in the given domain.",
+  "f(0) = 0 is a single input with a single output and breaks nothing.",
+  "The range size alone is not the reason; the reason is that -2 and 2 share the output 4."
+ ],
+ "dm-046": [
+  "A bijection also needs one-to-one, but 4 students in 3 groups means two students share a group.",
+  "Two students sharing a group is allowed in a function; each student still has exactly one group.",
+  "",
+  "Every student having a group just makes it a function; one-to-one fails because two students share a group."
+ ],
+ "dm-047": [
+  "",
+  "It is not onto, because 10 in B is never produced.",
+  "It is one-to-one, since different inputs give different doubles, and it is not onto because 10 is missed.",
+  "It is one-to-one, because no two inputs give the same double."
+ ],
+ "dm-048": [
+  "It is also one-to-one, since no two members share a locker.",
+  "It is also onto, since all 30 lockers are used.",
+  "",
+  "Each member gets exactly one locker, so it is a function, not just a relation."
+ ],
+ "dm-049": [
+  "That gets it backwards; with 5 guards and 4 gates, every gate can be filled, but two guards must share one.",
+  "One gate per guard makes it a function, but with 5 guards and only 4 gates two must share.",
+  "",
+  "No choosing helps; 5 guards into 4 gates always forces two guards onto the same gate."
+ ],
+ "dm-050": [
+  "That multiplies 3 by 2, but each of the 3 bulbs picks independently, so it is 2 times 2 times 2.",
+  "",
+  "That adds 3 and 2 instead of raising 2 to the power 3.",
+  "That is 3 to the power 2, with base and power swapped; it should be 2 to the power 3."
+ ],
+ "dm-051": [
+  "That is 5 to the power 3, which lets a guide take more than one group.",
+  "That is the number of ways to pick 3 guides without caring which group gets which, 5 choose 3.",
+  "That multiplies 5 by 3 instead of 5 times 4 times 3.",
+  ""
+ ],
+ "dm-052": [
+  "That adds 3 instead of subtracting it: (11 + 3) divided by 2 = 7.",
+  "",
+  "That divides 11 by 2 but forgets to subtract the 3 first.",
+  "That plugs 11 into f, 2 times 11 plus 3, instead of undoing f."
+ ],
+ "dm-053": [
+  "Not every function reverses; if two inputs share an output, the reverse would give that output two answers.",
+  "Inverses work for any sets, not just numbers; what matters is one-to-one and onto.",
+  "Onto alone is not enough; if two inputs share an output, the reverse is not a function.",
+  ""
+ ],
+ "dm-054": [
+  "That keeps the parcels first and just shuffles the vans, instead of flipping each pair.",
+  "That drops (b, 3), but every pair must be flipped, including (3, b).",
+  "That is R itself, unchanged; the inverse must flip each pair.",
+  ""
+ ],
+ "dm-055": [
+  "",
+  "That is only f(100); it forgets to then double it with g.",
+  "That does the steps in the wrong order, doubling first then adding 50, which is f(g(100)).",
+  "That is only g(100); it forgets to add the 50 delivery first."
+ ],
+ "dm-056": [
+  "That applies f first and then g, which is g(f(100)), the other order.",
+  "That is only f(100), skipping the doubling step.",
+  "That is only g(100), forgetting to add 50 afterwards.",
+  ""
+ ],
+ "dm-057": [
+  "",
+  "That is just R, the first step, without following on to the jerseys.",
+  "That swaps the jerseys; Red leads to Jersey1, so Kemar gets Jersey1.",
+  "That flips each pair so jerseys come first, but the chain starts from the students."
+ ],
+ "dm-058": [
+  "That divides 60 by 2 instead of multiplying, and the input set is the domain, not the codomain.",
+  "That adds 2 and 60 instead of multiplying them.",
+  "",
+  "120 is right, but the range is the set of outputs; the inputs are the domain."
+ ],
+ "dm-059": [
+  "That is backwards; U1 has two interests, so interests is not a function, while seats is.",
+  "Both are sets of pairs linking items, so both are relations.",
+  "interests is not a function because U1 is paired with two different things.",
+  ""
+ ],
+ "dm-060": [
+  "User1 and MovieA each appear twice, so it is not even a function, let alone one-to-one.",
+  "User1 is linked to two movies, so it is not a function.",
+  "",
+  "The pairs go from users to movies, not from movies to movies, and there are no self-pairs."
+ ],
+ "dm-061": [
+  "That is backwards; a function is the special case, so every function is a relation but not the other way round.",
+  "One pair is not enough; a relation is a function only when every input has exactly one output.",
+  "A function is itself a relation, a set of ordered pairs, so they have a lot in common.",
+  ""
+ ],
+ "dm-062": [
+  "Cat being used twice stops one-to-one, but onto only needs every class produced, and all three are.",
+  "",
+  "Every image having one label makes it a function; onto is about every class being used, which is the real reason.",
+  "More images than classes rules out one-to-one, not onto; all three classes still appear."
+ ],
+ "dm-063": [
+  "Every image having an output just makes it a function; one-to-one needs no two images to share a label.",
+  "Range equal to codomain means onto, which is a different property from one-to-one.",
+  "",
+  "Bird being used once is fine; the problem is Cat being used by both I1 and I3."
+ ],
+ "dm-064": [
+  "That jumps to the far nodes D and E before visiting A's own neighbours B and C.",
+  "That follows C deep to E before visiting B, which is depth-first in the other order, not breadth-first.",
+  "That goes deep down B to D before visiting C, which is depth-first search, not breadth-first.",
+  ""
+ ],
+ "dm-065": [
+  "The whole triple is the fact; the relation is only the middle part.",
+  "Trelawny is the object, the last part of the triple.",
+  "",
+  "Usain is the subject, the first part of the triple."
+ ],
+ "dm-066": [
+  "That reverses the first link, which would be about symmetry, not about following the chain.",
+  "That runs the chain backwards from May Pen to Kingston.",
+  "",
+  "That reverses the second link, which is symmetry, not transitivity."
+ ],
+ "dm-067": [
+  "",
+  "That also counts a reverse for (3, 3), but a self-pair is already its own reverse.",
+  "That spots only one missing reverse, but both (2, 1) and (3, 2) are missing.",
+  "R is not yet symmetric, because (1, 2) and (2, 3) have no reverses."
+ ],
+ "dm-068": [
+  "",
+  "It is reflexive too, and it is not symmetric because (1, 3) has no reverse (3, 1).",
+  "It is not symmetric, because (3, 1) is missing.",
+  "It is transitive as well, since every chain such as 1 to 3 to 3 ends in a pair already in R."
+ ],
+ "dm-069": [
+  "That leaves out Ravi from the first elements and AI from the second elements.",
+  "That throws the courses into the domain and leaves Python out of the range.",
+  "",
+  "That swaps them; the first elements are the students and the second elements are the courses."
+ ],
+ "dm-070": [
+  "31 and 34 both give Hot, so two inputs share an output and it is not one-to-one.",
+  "Those are the readings, the inputs, not the Hot or Cool outputs.",
+  "",
+  "Two inputs sharing Hot is allowed; each reading still has exactly one label."
+ ],
+ "dm-071": [
+  "That counts only the pens and forgets the 4 novels.",
+  "That counts only the novels and forgets the 3 pens.",
+  "That multiplies 4 by 3, but she takes a novel OR a pen, not both, so you add.",
+  ""
+ ],
+ "dm-072": [
+  "She has more than one way to travel; there are 3 buses and 2 taxis to choose from.",
+  "That is 3 squared, which counts nothing in this problem; the choices simply add.",
+  "",
+  "That multiplies 3 by 2, but she takes a bus OR a taxi, so you add."
+ ],
+ "dm-073": [
+  "That is 2 to the power 3, not 2 rices times 3 meats.",
+  "That adds 2 and 3, but a lunch is a rice AND a meat, so you multiply.",
+  "That is 3 times 3, counting 3 rices when there are only 2.",
+  ""
+ ],
+ "dm-074": [
+  "",
+  "That multiplies shirts and pants but forgets the 2 pairs of shoes.",
+  "That adds 4, 3 and 2, but an outfit picks one of each, so you multiply.",
+  "That multiplies by an extra 3 somewhere; the correct product is 4 times 3 times 2."
+ ],
+ "dm-075": [
+  "That only counts the 4 digits with no repeats, 10 times 9 times 8 times 7, and ignores the letters.",
+  "",
+  "That counts only the 2 letters, 26 times 26, and forgets the 4 digits.",
+  "That forbids repeats, 26 times 25 times 10 times 9 times 8 times 7, but repetition is allowed."
+ ],
+ "dm-076": [
+  "That is 10 times 9 times 8 times 7, which forbids repeats, but digits may repeat here.",
+  "That multiplies 4 by 10 instead of raising 10 to the power 4.",
+  "That is 10 choose 4, which ignores order and repeats, but a PIN keeps order and allows repeats.",
+  ""
+ ],
+ "dm-077": [
+  "That is 4 factorial, which only rearranges 4 fixed digits instead of choosing from 10.",
+  "That is 10 to the power 4, which allows repeated digits.",
+  "That is 10 choose 4, which ignores order, but 1234 and 4321 are different codes.",
+  ""
+ ],
+ "dm-078": [
+  "",
+  "That is 10 to the power 4, which ignores the rule that the first digit cannot be 0.",
+  "That is 9 to the power 4, banning 0 from every position instead of only the first.",
+  "That is 9 times 9 times 8 times 7, which also forbids repeats, but repeats are allowed."
+ ],
+ "dm-079": [
+  "That counts only the 3 letters, 26 cubed, and forgets the 2 digits.",
+  "",
+  "That is 26 times 25 times 24 times 100, which forbids repeated letters, but repetition is allowed.",
+  "That uses only one letter, 26 times 10 times 10, instead of three."
+ ],
+ "dm-080": [
+  "That multiplies 5, 2 and 4 all together, but a patty OR a combo means you add the patty choices.",
+  "",
+  "That adds 5, 2 and 4, but a combo is a coco bread AND a drink, so those two multiply to 8.",
+  "That multiplies the 5 patties by the 4 drinks, mixing the two separate options."
+ ],
+ "dm-081": [
+  "That adds 5 + 4 + 3 + 2 + 1, but factorial multiplies the numbers.",
+  "",
+  "That is 5 times 4 times 3, stopping early before multiplying by 2 and 1.",
+  "That is 5 times 5, which is 5 squared, not 5 factorial."
+ ],
+ "dm-082": [
+  "There is no reason for 10; zero factorial is defined to be 1.",
+  "It is tempting to multiply by 0, but zero factorial is defined as 1 so the formulas still work.",
+  "Zero factorial is defined, and its value is 1.",
+  ""
+ ],
+ "dm-083": [
+  "That is just seven factorial, forgetting to divide by five factorial.",
+  "That subtracts 5 from 7, but factorials divide down to 7 times 6.",
+  "",
+  "That is four factorial, which has nothing to do with seven factorial over five factorial."
+ ],
+ "dm-084": [
+  "",
+  "That is five factorial, as if there were only 5 students.",
+  "That adds 1 through 6, but lining up multiplies the choices.",
+  "That is 6 times 6, which lets the same student stand in two places."
+ ],
+ "dm-085": [
+  "That is just the number of books, not the number of ways to order them.",
+  "That is 5 times 4 times 3, which only fills 3 spots on the shelf.",
+  "That is 5 times 5, which lets the same book go in two places.",
+  ""
+ ],
+ "dm-086": [
+  "",
+  "That is 10 choose 3, which ignores that president, vice and secretary are different posts.",
+  "That multiplies 10 by 3 instead of 10 times 9 times 8.",
+  "That is 10 to the power 3, which lets one person hold two posts."
+ ],
+ "dm-087": [
+  "That is 8 choose 3, which ignores which runner gets gold, silver or bronze.",
+  "That is 8 to the power 3, which lets one runner win more than one medal.",
+  "That multiplies 8 by 3 instead of 8 times 7 times 6.",
+  ""
+ ],
+ "dm-088": [
+  "",
+  "That is 9 to the power 4, which lets the same song play more than once.",
+  "That multiplies 9 by 4 instead of 9 times 8 times 7 times 6.",
+  "That is 9 choose 4, which ignores the order the songs are played in."
+ ],
+ "dm-089": [
+  "That multiplies 10 by 3, which is not how choosing a group works.",
+  "That is 10 to the power 3, which lets one teacher fill more than one seat.",
+  "",
+  "That is 10 times 9 times 8, which treats the members as different roles; divide by 3 factorial since they are equal."
+ ],
+ "dm-090": [
+  "That is 6 times 5, which counts each pair twice, such as ham-cheese and cheese-ham.",
+  "",
+  "That is 6 times 6, which allows the same topping twice and counts order.",
+  "That multiplies 6 by 2, which is not how choosing a pair works."
+ ],
+ "dm-091": [
+  "That is 8 times 7 times 6, an ordered count of 3 picks, not an unordered choice of 5.",
+  "",
+  "That is 8 times 7 times 6 times 5 times 4, which cares about order, but only which questions matters.",
+  "That multiplies 8 by 5, which is not how choosing a group works."
+ ],
+ "dm-092": [
+  "",
+  "That is 10 P 8, which counts order; choosing does not care about order.",
+  "That is 10 times 9 but forgets to divide by 2 factorial.",
+  "That multiplies 10 by 8, which is not the choose formula."
+ ],
+ "dm-093": [
+  "",
+  "That is 12 times 11, counting each handshake twice, once for each person.",
+  "That is 12 times 12, letting people shake their own hand and counting each pair twice.",
+  "That multiplies 12 by 2 instead of 12 times 11 divided by 2."
+ ],
+ "dm-094": [
+  "That is 6 times 6, letting a school play itself and counting each match twice.",
+  "",
+  "That is just the number of schools, not the number of pairs of schools.",
+  "That is 6 times 5, counting each match twice, once from each school's side."
+ ],
+ "dm-095": [
+  "That is 9 choose 4, which ignores the rule of exactly 2 men and 2 women.",
+  "That adds 4 men and 5 women, which counts people, not committees.",
+  "That multiplies 4 by 5, choosing one man and one woman instead of two of each.",
+  ""
+ ],
+ "dm-096": [
+  "",
+  "That is 4 times 7, picking only one Year 1 student instead of two.",
+  "That is 11 choose 3, which ignores the rule of exactly one Year 2 student.",
+  "That is 10 choose 3, a wrong pool; the right count is 4 ways times 21 ways."
+ ],
+ "dm-097": [
+  "That is 4 times 5 choose 2, which counts exactly one woman and misses teams with two or three women.",
+  "That is all 9 choose 3 committees, forgetting to remove the 10 all-men ones.",
+  "",
+  "That is the number of all-men committees, the ones that must be removed."
+ ],
+ "dm-098": [
+  "That divides by four factorial, but A appears 3 times, so you divide by three factorial.",
+  "That is seven factorial with no division, so it counts the three A's as different letters.",
+  "That divides by two factorial, but A appears 3 times, not 2.",
+  ""
+ ],
+ "dm-099": [
+  "That divides only for the two N's and forgets the three A's.",
+  "",
+  "That divides only for the three A's and forgets the two N's.",
+  "That is six factorial with no division, treating the repeated letters as different."
+ ],
+ "dm-100": [
+  "That is seven factorial with no division, treating the two O's as different.",
+  "That divides by 2 twice, as if two letters repeat, but only O repeats.",
+  "",
+  "That is six factorial, as if the word had 6 letters, but MONTEGO has 7."
+ ],
+ "dm-101": [
+  "",
+  "That is six factorial with no division, treating the two G's and two E's as different.",
+  "That divides by 8, as if three letters repeated twice, but only G and E repeat.",
+  "That divides by 2 only once, fixing the G's or the E's but not both."
+ ],
+ "dm-102": [
+  "That is 8 times 7 times 6, which arranges only 3 letters, not all 8.",
+  "That divides by 4, as if two letters repeated, but only N repeats.",
+  "That is eight factorial with no division, treating the two N's as different.",
+  ""
+ ],
+ "dm-103": [
+  "",
+  "That is 6 times 6, which is not an arrangement count at all.",
+  "That divides only for the 3 black flags and forgets the 2 identical green flags.",
+  "That is six factorial with no division, treating identical flags as different."
+ ],
+ "dm-104": [
+  "That also halves for flipping the table over, but a seating left and right is different, so only fix one person.",
+  "That halves six factorial, but in a circle you fix one person, giving five factorial.",
+  "That is six factorial, the count for a straight row, which counts each circle 6 times over.",
+  ""
+ ],
+ "dm-105": [
+  "That is five factorial, which ignores the rule that Tash and Rohan sit together.",
+  "That treats the pair as a block but forgets they can swap seats inside it, times 2.",
+  "",
+  "That is the count where they are NOT together, 120 minus 48."
+ ],
+ "dm-106": [
+  "That is the number of ways they DO sit together, which must be removed.",
+  "That is all five factorial arrangements, forgetting to remove the 48 where they sit together.",
+  "",
+  "That subtracts only 24, forgetting Tash and Rohan can swap inside their block, so 48 must come off."
+ ],
+ "dm-107": [
+  "That is 6 to the power 4, which allows repeated digits.",
+  "That is 6 choose 4, which ignores order, but 1234 and 4321 are different numbers.",
+  "",
+  "That is four factorial, which only rearranges 4 fixed digits instead of choosing from 6."
+ ],
+ "dm-108": [
+  "",
+  "That is 3 times 4 times 3, which counts numbers ending in 1, 3 or 5, the odd ones.",
+  "That is all 5 times 4 times 3 numbers, ignoring the rule that the number must be even.",
+  "That gives the last digit 4 choices, but only 2 and 4 are even."
+ ],
+ "dm-109": [
+  "That multiplies starters and mains but forgets the 2 desserts.",
+  "That adds 3, 4 and 2, but a meal has one of each, so you multiply.",
+  "",
+  "That doubles the right count; 3 times 4 times 2 is 24, not 48."
+ ],
+ "dm-110": [
+  "That is four factorial, which arranges 4 different items, not repeated heads and tails.",
+  "That is just the number of tosses, not the number of sequences.",
+  "That is 2 to the power 3, as if there were only 3 tosses.",
+  ""
+ ],
+ "dm-111": [
+  "Two water carriers have the same job, so swapping them gives the same pair; order does not matter.",
+  "",
+  "A team sheet is just a group of 11; the order of picking does not change it.",
+  "Sitting out is a group with no roles, so order does not matter."
+ ],
+ "dm-112": [
+  "1st, 2nd and 3rd prizes are different places, so order matters there.",
+  "A speaking order is all about position, so order matters.",
+  "",
+  "A door code 1234 is different from 4321, so order matters."
+ ],
+ "dm-113": [
+  "",
+  "That extra r factorial in the bottom makes it n C r, which ignores order.",
+  "That is n to the power r, which allows the same item to be used again.",
+  "Multiplying by r factorial makes the number bigger, not the count of arrangements."
+ ],
+ "dm-114": [
+  "That is 5 P 3 itself, forgetting to divide by 3 factorial.",
+  "That multiplies 60 by 3 instead of dividing by 3 factorial.",
+  "",
+  "That divides 60 by 3 instead of by 3 factorial, which is 6."
+ ],
+ "dm-115": [
+  "",
+  "That is 38 to the power 6, which allows repeated numbers and counts order.",
+  "That multiplies 38 by 6, which is not a counting formula for choosing.",
+  "That is 38 P 6, which counts each ticket 720 times because order is ignored on a ticket."
+ ],
+ "dm-116": [
+  "That is 10 choose 3, which ignores order and forbids repeats, but both are allowed here.",
+  "That multiplies 10 by 3 instead of 10 times 10 times 10.",
+  "That is 10 times 9 times 8, which forbids repeated digits, but 777 is allowed.",
+  ""
+ ],
+ "dm-117": [
+  "That is 6 choose 3, which leaves Question 1 in the pool when it is already taken.",
+  "",
+  "That is 6 choose 4, which ignores the rule that Question 1 must be answered.",
+  "That is 5 choose 4, picking 4 more questions when Question 1 already fills one of the 4 places."
+ ],
+ "dm-118": [
+  "That multiplies 2 by 8 instead of raising 2 to the power 8.",
+  "That is eight factorial, which arranges 8 different items, not bits that are 0 or 1.",
+  "That is 8 squared, mixing up base and power; it should be 2 to the power 8.",
+  ""
+ ],
+ "dm-119": [
+  "",
+  "That is every 8-bit string, ignoring the rule of exactly three 1s.",
+  "That multiplies 8 by 3, which is not the choose formula.",
+  "That is 8 times 7 times 6, which counts order, but the three 1s look the same."
+ ],
+ "dm-120": [
+  "",
+  "That is all 2 to the power 4 selections, including taking no side, which is not allowed.",
+  "That only counts taking a single side, but she may take several.",
+  "That is four factorial, which arranges the sides in order instead of choosing in or out."
+ ],
+ "dm-121": [
+  "",
+  "That is 36 choose 6, which ignores order and forbids repeats, but both are allowed in a password.",
+  "That is 36 times 35 times 34 times 33 times 32 times 31, which forbids repeats, but repeats are allowed.",
+  "That multiplies 36 by 6 instead of raising 36 to the power 6."
+ ],
+ "dm-122": [
+  "That is 26 times 25 times 1,000, which lets the digits repeat when they must not.",
+  "",
+  "That is far too small; it does not multiply in the full 10 times 9 times 8 for the three digits.",
+  "That is 26 times 26 times 1,000, which lets both letters and digits repeat."
+ ],
+ "dm-123": [
+  "",
+  "That is 10 times 9 times 8, which stops a student winning two prizes, but that is allowed.",
+  "That multiplies 10 by 3 instead of raising 10 to the power 3.",
+  "That is 10 choose 3, which ignores that the prizes are different and forbids repeat winners."
+ ],
+ "dm-124": [
+  "",
+  "That is 10 to the power 3, which lets one student get several vouchers and treats them as different.",
+  "That is 10 times 9 times 8, which treats the identical vouchers as different prizes.",
+  "That multiplies 10 by 3, which is not the choose formula."
+ ],
+ "dm-125": [
+  "",
+  "That is 2 to the power 3, a power instead of 3 roads times 2 roads.",
+  "That is 3 to the power 2, a power instead of 3 roads times 2 roads.",
+  "That adds 3 and 2, but the trip uses a first road AND a second road, so you multiply."
+ ],
+ "dm-126": [
+  "That adds one route too many; there is only 1 direct highway, so it is 6 plus 1.",
+  "That doubles the 6 routes instead of adding the single highway.",
+  "That counts only the routes through Spanish Town and forgets the direct highway.",
+  ""
+ ],
+ "dm-127": [
+  "That is 7 choose 4, which only picks the chairs and ignores who sits where.",
+  "",
+  "That is 7 to the power 4, which lets two students sit on the same chair.",
+  "That is four factorial, which only shuffles the students and ignores the 7 chairs."
+ ],
+ "dm-128": [
+  "That multiplies 30 by 2, which is not the choose formula.",
+  "That is 30 times 30, which lets one student be both reps and counts order.",
+  "That is 30 times 29, which counts each pair twice even though the duties are the same.",
+  ""
+ ],
+ "dm-129": [
+  "That adds 12 and 15, but you pick a head boy AND a head girl, so you multiply.",
+  "",
+  "That is 27 choose 2, which lets both be boys or both be girls.",
+  "That is 27 times 26, which mixes boys and girls together and counts order."
+ ],
+ "dm-130": [
+  "That subtracts 11 from 14, which only counts the players left out, not the ways to choose them.",
+  "That is just the squad size, not the number of possible teams.",
+  "That is 14 times 13 times 12, which counts order, but only the group of players matters.",
+  ""
+ ],
+ "dm-131": [
+  "That counts the teams but forgets to then pick 1 of the 5 as captain.",
+  "",
+  "That multiplies 8 by 5, which is not choosing a team and then a captain.",
+  "That is 8 P 5, which puts all five players in order, not just picks a captain."
+ ],
+ "dm-132": [
+  "That divides ten factorial only by two factorial and forgets the eight factorial.",
+  "That is 10 times 9 but forgets to divide by two factorial.",
+  "",
+  "That divides 10 by 2 and forgets the 9."
+ ],
+ "dm-133": [
+  "",
+  "That is close but wrong; ten factorial is exactly 3,628,800, so the last digits are off by 80.",
+  "That is 10 times 10, which is not ordering 10 stops.",
+  "That adds 1 through 10, but ordering stops multiplies the choices."
+ ],
+ "dm-134": [
+  "7 times 6 is only 42, not 56.",
+  "14 times 13 is 182, not 56; this looks like 56 divided by 4.",
+  "That halves 56, which treats the two posts as the same, but they are different.",
+  ""
+ ],
+ "dm-135": [
+  "That halves 28, but n times (n minus 1) must equal 56, which gives 8.",
+  "",
+  "That repeats the number of ways, 28, not the number of students.",
+  "7 choose 2 is only 21, not 28."
+ ],
+ "dm-136": [
+  "That only arranges the 3 maths books and forgets the science books and the order of the two blocks.",
+  "",
+  "That is five factorial, which ignores the rule that subjects stay together.",
+  "That forgets the two subject blocks can swap places, which doubles the count."
+ ],
+ "dm-137": [
+  "That is six factorial, arranging all 6 letters instead of 3.",
+  "That is 6 choose 3, which ignores order, but PAT and TAP are different codes.",
+  "",
+  "That is 6 to the power 3, which allows repeated letters."
+ ],
+ "dm-138": [
+  "That is 10 times 6, picking only one boy instead of two.",
+  "That is 11 choose 4, which ignores the rule of exactly 2 girls.",
+  "",
+  "That is 10 times 10, using the girls' count 5 choose 2 for the boys as well."
+ ],
+ "dm-139": [
+  "That is backwards; OR adds the choices and AND multiplies them.",
+  "Separate OR choices are added, not multiplied.",
+  "",
+  "Steps done together with AND are multiplied, not added."
+ ],
+ "dm-140": [
+  "Steps one after another use the multiplication principle, not addition.",
+  "Repetition is about how many times an item can be used, not about adding alternatives.",
+  "Order mattering points to permutations, not to the addition principle.",
+  ""
+ ],
+ "dm-141": [
+  "That counts every ID typed, but a set drops the repeated 2 and 3.",
+  "That loses one distinct ID; 1, 2, 3 and 4 are all kept.",
+  "",
+  "That counts only the IDs that were typed twice, 2 and 3, and forgets 1 and 4."
+ ],
+ "dm-142": [
+  "",
+  "Its size is defined; {0} simply has one element.",
+  "0 is the element inside the set, but the set still holds one item, so its size is 1.",
+  "The empty set has nothing in it, while {0} holds the number 0, so they are different."
+ ],
+ "dm-143": [
+  "",
+  "That keeps only the students in one subject, dropping Shanice and Andre who take both.",
+  "That is the intersection, students in both, not everyone in either.",
+  "That is only Kemar, the Python-only student, not the whole union."
+ ],
+ "dm-144": [
+  "That lists the students in only one subject, the opposite of both.",
+  "That is the union, everyone in either subject, not just those in both.",
+  "",
+  "Tash takes Java only, so Tash is not in both."
+ ],
+ "dm-145": [
+  "",
+  "That is the intersection, the customers who bought both, which A minus B removes.",
+  "That keeps everyone in exactly one set, which is the symmetric difference, not A minus B.",
+  "That is B minus A, the juice-only customers, the wrong way round."
+ ],
+ "dm-146": [
+  "The complement is only empty when A is all of U, but the odd numbers are missing from A.",
+  "That is A itself, not what is left outside A.",
+  "That is just the first five numbers of U, not the numbers outside A.",
+  ""
+ ],
+ "dm-147": [
+  "That is the number who like at least one language, not the number who like neither.",
+  "That adds 30 and 25 to get 55, more than 50, but forgets to subtract the 10 counted twice.",
+  "",
+  "That is 25 minus 10, the students who like Java only."
+ ],
+ "dm-148": [
+  "That is everyone surveyed, including those who bought neither.",
+  "",
+  "That subtracts the 30 who bought both twice instead of once.",
+  "That adds the 30 who bought both instead of subtracting them."
+ ],
+ "dm-149": [
+  "That is the number who like both, the overlap, not Python only.",
+  "That is 25 minus 10, the Java-only students.",
+  "That is everyone who likes Python, including the 10 who also like Java.",
+  ""
+ ],
+ "dm-150": [
+  "",
+  "That counts only the single-element subsets and misses the empty set and the bigger ones.",
+  "That leaves out the empty set and the full set {a, b, c}.",
+  "That is 3 squared, but each element is in or out, giving 2 to the power 3."
+ ],
+ "dm-151": [
+  "That includes 0, but here the natural numbers start at 1.",
+  "That includes 5, but 5 is not less than 5.",
+  "5 is not less than 5, so it does not belong at all.",
+  ""
+ ],
+ "dm-152": [
+  "",
+  "That is everyone who does not use both, which still includes people using just one network.",
+  "That is people using Digicel but not Flow, who still use a network.",
+  "That is people using at least one network, the opposite of neither."
+ ],
+ "dm-153": [
+  "{0} has one element, the number 0, so it is not empty.",
+  "There are vowels such as a, e, i, o and u, so the set is not empty.",
+  "Saturday and Sunday are weekend days, so the set is not empty.",
+  ""
+ ],
+ "dm-154": [
+  "That has three elements, but a singleton has exactly one.",
+  "That is the empty set, with no elements, not one.",
+  "",
+  "That has two elements, but a singleton has exactly one."
+ ],
+ "dm-155": [
+  "Set equality is a maths idea and does not depend on any programming language.",
+  "",
+  "Elements have no fixed place in a set, so where 3 is written does not matter.",
+  "Order does not matter in a set; only which elements are in it."
+ ],
+ "dm-156": [
+  "That is A alone, forgetting to add the complement {4, 5, 6}.",
+  "Joining two sets can only give something at least as big as A, never the empty set.",
+  "That is just the complement of A, forgetting A itself.",
+  ""
+ ],
+ "dm-157": [
+  "",
+  "That is the difference, students on team A but not team B.",
+  "That is the union, students on either team, not both.",
+  "That gives the students not on team A, which has nothing to do with being on both teams."
+ ],
+ "dm-158": [
+  "That is the empty set, which has no elements, the opposite of the universal set.",
+  "That describes an intersection, not the universal set.",
+  "U is not every number in existence; it is only what the problem is talking about.",
+  ""
+ ],
+ "dm-159": [
+  "That is only the intersection; it forgets to join it with A.",
+  "",
+  "4 is in B only, so it is not in A or in A intersection B.",
+  "That is A union B, but the question joins A with the intersection, which adds nothing new."
+ ],
+ "dm-160": [
+  "7 is in B and C but not in A, so it is not in all three.",
+  "",
+  "That is the union, students in any club, not in all three.",
+  "3 is in A and B but not in C, so it is not in all three."
+ ]
+}

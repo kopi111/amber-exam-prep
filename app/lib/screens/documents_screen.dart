@@ -1,3 +1,5 @@
+import '../theme/app_theme.dart';
+import '../widgets/colour_parts.dart';
 import 'package:flutter/material.dart';
 
 import '../document_library.dart';
@@ -23,7 +25,12 @@ class _DocumentsScreenState extends State<DocumentsScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: const Text('Course Documents')),
+      appBar: GradientAppBar(
+        gradient: widget.subjectId == null
+            ? const LinearGradient(colors: [AppColours.teal, Color(0xFF3DDC97)])
+            : SubjectStyle.of(widget.subjectId!).gradient,
+        title: const Text('Course Documents'),
+      ),
       body: FutureBuilder<DocumentLibrary>(
         future: _library,
         builder: (context, snapshot) {
@@ -71,33 +78,29 @@ class _DocumentsScreenState extends State<DocumentsScreen> {
     final documents = library.forSubject(subjectId, _search);
     if (documents.isEmpty) return const [];
     return [
-      Padding(
-        padding: const EdgeInsets.fromLTRB(4, 18, 4, 6),
-        child: Text(
-          library.subjectNames[subjectId] ?? subjectId,
-          style: Theme.of(context).textTheme.titleMedium,
-        ),
+      SectionHeading(
+        library.subjectNames[subjectId] ?? subjectId,
+        colour: SubjectStyle.of(subjectId).main,
       ),
-      for (final document in documents) _documentTile(document),
+      for (final document in documents)
+        _documentTile(document, SubjectStyle.of(subjectId)),
     ];
   }
 
   /// This function builds the row for one document.
-  Widget _documentTile(CourseDocument document) {
-    return Card(
-      child: ListTile(
-        leading: Icon(
-          document.hasOriginal ? Icons.picture_as_pdf : Icons.article,
-        ),
-        title: Text(document.title),
-        subtitle: Text(document.source),
-        trailing: const Icon(Icons.chevron_right),
-        onTap: () => Navigator.push(
-          context,
-          MaterialPageRoute(
-            builder: (_) =>
-                DocumentReaderScreen(document: document, search: _search),
-          ),
+  Widget _documentTile(CourseDocument document, SubjectStyle style) {
+    return ColourTile(
+      icon: document.hasOriginal
+          ? Icons.picture_as_pdf_rounded
+          : Icons.article_rounded,
+      gradient: style.gradient,
+      title: document.title,
+      subtitle: document.source,
+      onTap: () => Navigator.push(
+        context,
+        MaterialPageRoute(
+          builder: (_) =>
+              DocumentReaderScreen(document: document, search: _search),
         ),
       ),
     );

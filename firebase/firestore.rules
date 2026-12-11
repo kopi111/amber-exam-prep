@@ -1,0 +1,45 @@
+rules_version = '2';
+// These rules let the Amber quiz game post scores and live progress, nothing else.
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // This function checks a player name is short plain text.
+    function validName(name) {
+      return name is string && name.size() >= 2 && name.size() <= 20;
+    }
+
+    // This function checks the game mode and subject are ones the app uses.
+    function validGame(data) {
+      return data.mode in ['millionaire', 'lives', 'exam']
+        && data.subject is string && data.subject.size() <= 20
+        && data.detail is string && data.detail.size() <= 80;
+    }
+
+    // Finished games: anyone can read the board; a score can be added but never changed or removed.
+    match /scores/{scoreId} {
+      allow read: if true;
+      allow create: if validName(request.resource.data.name)
+        && validGame(request.resource.data)
+        && request.resource.data.score is int
+        && request.resource.data.score >= 0
+        && request.resource.data.score <= 1000000
+        && request.resource.data.player is string
+        && request.resource.data.at == request.time
+        && request.resource.data.keys().hasOnly(['name', 'mode', 'subject', 'score', 'detail', 'player', 'at']);
+      allow update, delete: if false;
+    }
+
+    // Games in progress: one document per player, updated after each answer, removed at the end.
+    match /live/{playerId} {
+      allow read: if true;
+      allow create, update: if validName(request.resource.data.name)
+        && validGame(request.resource.data)
+        && request.resource.data.score is int
+        && request.resource.data.score >= 0
+        && request.resource.data.score <= 1000000
+        && request.resource.data.at == request.time
+        && request.resource.data.keys().hasOnly(['name', 'mode', 'subject', 'score', 'detail', 'at']);
+      allow delete: if true;
+    }
+  }
+}

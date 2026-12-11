@@ -1,0 +1,1082 @@
+{
+ "py-001": [
+  "A rectangle is for a plain process step like a calculation, but this step asks a yes-or-no question.",
+  "A parallelogram is for typing data in or showing it, not for asking whether there is enough money.",
+  "An oval only marks Start and Stop, not a question in the middle of the flowchart.",
+  ""
+ ],
+ "py-002": [
+  "",
+  "An oval only marks where the flowchart starts or stops, not where the user types something in.",
+  "A diamond is for a yes-or-no question, and typing in the length and width asks nothing.",
+  "A rectangle is for working something out, like length times width, not for reading what the user types."
+ ],
+ "py-003": [
+  "A parallelogram is for typing in or showing data, but Start and Stop do neither.",
+  "An arrow only joins symbols to show which way the steps flow; it cannot hold a label like Start.",
+  "",
+  "A diamond is for a yes-or-no question, and Start and Stop ask nothing."
+ ],
+ "py-004": [
+  "An oval only marks Start and Stop, not a sum in the middle of the program.",
+  "A diamond is for a yes-or-no question, but adding and dividing marks is just working something out.",
+  "",
+  "A parallelogram is for typing in or showing data, not for doing the adding and dividing."
+ ],
+ "py-005": [
+  "",
+  "The total shown on screen is what comes out at the end, so it belongs in the Output row.",
+  "The three prices are what goes into the program, so they belong in the Input row.",
+  "The cashier is a person using the program, not a step the program carries out."
+ ],
+ "py-006": [
+  "Her algorithm does take values in; the problem is that it never stops.",
+  "",
+  "Simple wording is not the issue; the steps can be clear and still loop forever.",
+  "Working for many problems is not the issue; the trouble is that it never reaches Stop."
+ ],
+ "py-007": [
+  "That treats the second line like text too, but 10 + 25 without quotes is worked out to 35.",
+  "That works out the first line too, but anything inside quotes is printed exactly as typed.",
+  "",
+  "That swaps the two lines around; the quoted text comes first and the sum comes second."
+ ],
+ "py-008": [
+  "",
+  "Joining two strings puts no space between them, so there is no gap between 12 and 8.",
+  "That would only happen if the inputs were turned into numbers with int(), but input() gives text.",
+  "That assumes float() was used, but input() gives text, so the two strings are just joined."
+ ],
+ "py-009": [
+  "",
+  "Adding the text 1 still mixes up types the wrong way and would just stick 1 on the end of 19.",
+  "That tries to turn the prompt words into a number, which fails, instead of turning the user's answer into one.",
+  "That turns age into a number but then adds the text 1 to it, so it still crashes."
+ ],
+ "py-010": [
+  "",
+  "Two slashes start a comment in Java or C, but Python reads them as floor division and gives an error.",
+  "That is how comments are written in HTML web pages, not in Python.",
+  "Slash-star comments belong to languages like C and Java; Python does not understand them."
+ ],
+ "py-011": [
+  "",
+  "That forgets that a comma in print() puts a space between the two values.",
+  "That prints the variable's name as text, but name has no quotes so Python shows what it holds, Andre.",
+  "print() does not show the quote marks around a string; they only tell Python where the text starts and ends."
+ ],
+ "py-012": [
+  "",
+  "Python does not need semicolons at the end of lines, so that would not fix anything.",
+  "print() works on its own at any time; it does not depend on input() coming first.",
+  "Python treats single and double quotes the same, so the quotes are not the problem."
+ ],
+ "py-013": [
+  "print() never needs a colon; colons go after lines like if and while.",
+  "Hello is not a number here; Python does not know what Hello is at all.",
+  "",
+  "Without quotes Python looks for a variable named Hello, finds none, and stops with an error."
+ ],
+ "py-014": [
+  "ValueError is about a bad value, like int(\"abc\"), but 18 is a perfectly fine number here.",
+  "age is defined on the very first line, so Python knows the name.",
+  "Comparing the number 19 with 18 is allowed, so there is no type mix-up.",
+  ""
+ ],
+ "py-015": [
+  "Reading from the keyboard would be written as INPUT or READ, not with an arrow.",
+  "Showing on the screen would be written as OUTPUT or PRINT, not with an arrow.",
+  "The arrow does not compare anything; comparing would use a sign like greater than.",
+  ""
+ ],
+ "py-016": [
+  "That just grabs c without checking, so it would be wrong whenever b is the biggest, like here.",
+  "Adding and dividing by 3 finds the average, not the largest number.",
+  "Showing largest now would still print 4, because b and c were never checked.",
+  ""
+ ],
+ "py-017": [
+  "That stops after 30 times 9 divided by 5 and forgets to add the 32.",
+  "",
+  "There is no half anywhere in this sum; 54 plus 32 is exactly 86.",
+  "That forgets that the / division always gives a decimal, so Python shows 86.0, not 86."
+ ],
+ "py-018": [
+  "",
+  "That uses normal division, but // drops the decimal part and keeps only the whole number 5.",
+  "That swaps the answers; the full buses, 5, come first and the leftover 4 comes second.",
+  "That rounds up to 6 buses, but // always rounds down to whole buses."
+ ],
+ "py-019": [
+  "That takes away only one hour, but 60 goes into 135 twice, leaving 15 minutes.",
+  "That forgets to divide by 60 at all and treats the minutes as hours.",
+  "That uses normal division, but // keeps only whole hours, so it gives 2, not 2.25.",
+  ""
+ ],
+ "py-020": [
+  "",
+  "That ignores the :.2f, which cuts the display down to two decimal places.",
+  "That rounds to a whole number, but :.2f keeps two decimal places.",
+  "That chops off the extra digits, but :.2f rounds, so 81.666 becomes 81.67."
+ ],
+ "py-021": [
+  "",
+  "The braces are not removed; without the f, everything inside the quotes prints exactly as typed, braces and all.",
+  "That only happens with an f in front of the quote, which Kimberly forgot.",
+  "Braces inside normal text are allowed, so Python runs it fine and just prints them."
+ ],
+ "py-022": [
+  "That uses a forward slash, but the code has a backslash n, and Python turns that into a new line.",
+  "That puts a space where the backslash n is, but backslash n starts a new line instead.",
+  "That shows the backslash n as letters, but Python reads it as a new-line code and never prints it.",
+  ""
+ ],
+ "py-023": [
+  "print() with nothing inside prints nothing at all on that line, not the word None.",
+  "print() has no memory of the last line, so it cannot repeat it.",
+  "",
+  "Empty brackets are allowed for print(), so there is no syntax mistake."
+ ],
+ "py-024": [
+  "",
+  "High-level does not mean hard; Python is actually popular because beginners can read it.",
+  "High-level is about how close the code is to human words, not how strong the computer must be.",
+  "That is the opposite; high-level code is plain words that get translated into binary for you."
+ ],
+ "py-025": [
+  "That adds 10 too early, but the change to 10 happens after the print line has already run.",
+  "That forgets the second line, which adds 2 to a before the print.",
+  "That uses the last value, but print ran before a was set to 10.",
+  ""
+ ],
+ "py-026": [
+  "",
+  "Printing random text gives no useful clues about which sum went wrong.",
+  "Starting over throws away working code and does not find the real mistake.",
+  "Changing types blindly is a guess; these are whole-number prices, so it would not fix a wrong total."
+ ],
+ "py-027": [
+  "The shell works the sum out instead of echoing back what was typed.",
+  "The shell shows the result of an expression straight away; print() is only needed in a saved script.",
+  "2 + 3 is a perfectly valid expression, so there is no syntax mistake.",
+  ""
+ ],
+ "py-028": [
+  "Python scripts end in .py; .python is not the extension Python looks for.",
+  "A .txt file is plain text, so it would not be recognised as a Python script.",
+  "The space in the name causes trouble when running the file from the command line.",
+  ""
+ ],
+ "py-029": [
+  "That glues the digits together like text, but these are numbers, so they are added.",
+  "That drops the .1, but adding a float keeps the decimal part.",
+  "That loses the .1 from 15.1; the answer is 40.1, not a round 40.",
+  ""
+ ],
+ "py-030": [
+  "Floor division still happens before the adding, so only m3 gets divided, just like the bug.",
+  "",
+  "That brackets m3 alone, which is exactly what the buggy line already does.",
+  "That multiplies the total by 3 instead of dividing, giving 720, not the average."
+ ],
+ "py-031": [
+  "19.0 has no quotes around it, so it is a number, not a string.",
+  "Python has no built-in type called decimal for plain numbers with a point; they are floats.",
+  "",
+  "The decimal point makes it a float, even though the part after the point is zero."
+ ],
+ "py-032": [
+  "That adds the first pair too, but x and y are strings, so + just joins them into 73.",
+  "",
+  "That forgets that int() turns the text into numbers, so the second pair is added to 10.",
+  "That swaps the two results; the joined text 73 comes first, then the sum 10."
+ ],
+ "py-033": [
+  "",
+  "int() gives a whole number with no decimal point, so it shows 9, not 9.0.",
+  "That rounds up, but int() simply chops off the decimal part.",
+  "That shows the price unchanged, but int() removes the .99."
+ ],
+ "py-034": [
+  "That forgets that / gives the full answer with decimals, 2.5.",
+  "That forgets that // drops the decimal part, giving 2.",
+  "That swaps the two results; / gives 2.5 first and // gives 2 second.",
+  ""
+ ],
+ "py-035": [
+  "That is normal division, 17 divided by 5, but % gives only the leftover.",
+  "",
+  "3 is how many full groups there are, but % gives the leftover students, which is 2.",
+  "17 does not split evenly by 5, so the remainder cannot be zero."
+ ],
+ "py-036": [
+  "",
+  "That multiplies 2 by 5, but two stars mean power, not times.",
+  "That works out 5 squared, swapping the base and the power.",
+  "That adds 2 and 5, but two stars mean raising to a power."
+ ],
+ "py-037": [
+  "That adds first, but Python multiplies before it adds unless there are brackets.",
+  "That multiplies everything, but there is a plus sign between 2 and 3.",
+  "",
+  "That adds all the numbers, ignoring the times sign."
+ ],
+ "py-038": [
+  "Python does let you multiply text by a whole number; it repeats the text.",
+  "",
+  "Repeating a string adds no spaces between the copies.",
+  "Multiplying a string repeats it; it does not stick the number 3 on the end."
+ ],
+ "py-039": [
+  "",
+  "That counts from 1, but Python counts from 0, so index 2 is M, not A.",
+  "That counts minus 2 as the third letter from the end, but minus 1 is the last, so minus 2 is C.",
+  "That makes both counting mistakes: starting at 1 instead of 0, and miscounting from the end."
+ ],
+ "py-040": [
+  "That forgets the space between Good and morning, which len() counts too.",
+  "That counts one character too many; there are 11 letters and 1 space.",
+  "",
+  "That counts words, but len() counts characters."
+ ],
+ "py-041": [
+  "The lowercase m is in jamaica, so the second check is True.",
+  "That ignores capital letters; capital J is not the same as the lowercase j in jamaica.",
+  "",
+  "Capital J is not in the all-lowercase word, so the first check is False."
+ ],
+ "py-042": [
+  "Strings cannot be changed one letter at a time, so Python stops with an error instead.",
+  "name is defined on the line before, so Python knows it.",
+  "",
+  "Python does not replace the whole string with K; it refuses to change the string at all."
+ ],
+ "py-043": [
+  "if is a Python keyword, so it cannot be used as a variable name.",
+  "A variable name cannot start with a digit.",
+  "A variable name cannot have a space in it.",
+  ""
+ ],
+ "py-044": [
+  "Python has no const keyword, so that line would be a syntax error.",
+  "Two equals signs compare values; they do not store anything.",
+  "Quotes would turn the rate into text, which cannot be used in maths.",
+  ""
+ ],
+ "py-045": [
+  "\"0\" is a string with one character in it, and any non-empty string counts as True.",
+  "",
+  "The number zero counts as False, unlike the string \"0\".",
+  "That mixes them up; the string \"0\" is True and the number 0 is False."
+ ],
+ "py-046": [
+  "",
+  "Putting age in quotes prints the word age, not the number 25 stored in it.",
+  "You cannot subtract a number from text, so that just causes a different error.",
+  "age is already a whole number; the problem is joining it to text, which needs str(), not int()."
+ ],
+ "py-047": [
+  "That starts at index 1, but slicing from 0 includes the very first letter, P.",
+  "",
+  "That stops one letter short; 0 to 4 gives four letters, indexes 0, 1, 2 and 3.",
+  "That includes index 4, but a slice stops just before its end number."
+ ],
+ "py-048": [
+  "upper() changes every letter, not just the first word.",
+  "",
+  "That leaves the text unchanged, but upper() returns it in capital letters.",
+  "That capitalises only first letters, which is what title() does, not upper()."
+ ],
+ "py-049": [
+  "",
+  "Printing a list shows square brackets and quotes, not plain words with spaces.",
+  "That leaves the string in one piece, but split(\",\") cuts it at every comma.",
+  "Round brackets mean a tuple, but split() always gives a list in square brackets."
+ ],
+ "py-050": [
+  "and gives back True or False here, not one of the numbers being compared.",
+  "That only checks the first part; 10 < 5 is False, so and makes the whole thing False.",
+  "The comparisons always give True or False, so the result is never None.",
+  ""
+ ],
+ "py-051": [
+  "x > 5 is True for 7, so the or part is True.",
+  "",
+  "That mixes them up; the or part is True, and not reverses True to False.",
+  "not flips x > 5 from True to False, so the second value cannot be True."
+ ],
+ "py-052": [
+  "That stops after adding 1 and forgets the line that doubles count.",
+  "",
+  "That doubles 5 first and then adds 1, but the lines run in the other order.",
+  "That doubles the old value 5, but count was already 6 by then."
+ ],
+ "py-053": [
+  "",
+  "That copies b into a but forgets that b also gets a's old value at the same time.",
+  "That assumes nothing changed, but the third line swaps the two values.",
+  "That copies a into both, but the swap gives each one the other's value."
+ ],
+ "py-054": [
+  "Python does not keep trailing zeros when it prints a float, so it shows 5.0.",
+  "",
+  "That repeats the text, but float() has already turned it into a number.",
+  "Multiplying a float gives a float, so Python shows 5.0 with the decimal point."
+ ],
+ "py-055": [
+  "",
+  "That keeps only one decimal place, but .2f asks for two.",
+  "That ignores the :.2f, which cuts the display down to two decimal places.",
+  "That rounds up, but the next digit after 3.14 is 1, so it stays 3.14."
+ ],
+ "py-056": [
+  "That is the wrong way round; one equals sign stores and two equals signs compare.",
+  "The first line uses one equals sign, which stores the value instead of comparing.",
+  "",
+  "The second line uses two equals signs, which only checks the value and stores nothing."
+ ],
+ "py-057": [
+  "b has no quotes, so it is the real Boolean True, not text.",
+  "",
+  "a is in quotes, so it is a string, even though the word is True.",
+  "That swaps them; the quoted one is the string and the one without quotes is the Boolean."
+ ],
+ "py-058": [
+  "Repeating a string adds no spaces between the copies.",
+  "That multiplies the number 5 by 3, but \"5\" is in quotes, so it is text.",
+  "That sticks the 3 on the end, but the times sign repeats the text three times instead.",
+  ""
+ ],
+ "py-059": [
+  "That keeps the minus sign and drops the .5, but abs() only removes the sign.",
+  "abs() does not drop the decimal part; it keeps the .5.",
+  "",
+  "That leaves the value unchanged, but abs() removes the minus sign."
+ ],
+ "py-060": [
+  "That doubles only the 5 and adds 10, but the doubling line doubles the whole new value of 15.",
+  "",
+  "That stops after adding 5 and forgets the line that doubles points.",
+  "That doubles 10 first, but the adding happens before the doubling."
+ ],
+ "py-061": [
+  "Grade C only prints if every test fails, but 75 >= 70 is True.",
+  "75 is not at least 80, so the first test fails.",
+  "Once one branch in an if-elif-else chain runs, the rest are skipped, so only one grade prints.",
+  ""
+ ],
+ "py-062": [
+  "Another check for 50 or more does not help; the real problem is the order of the checks.",
+  "",
+  "else has no condition, so it would hand out an A to anyone below 50 too.",
+  "Changing to greater-than does not fix the order; 85 would still pass the 50 check first."
+ ],
+ "py-063": [
+  "65 is not at least 75, so the inner else runs, not Distinction.",
+  "That forgets the inner check; 65 passes the first test, so Pass or Distinction prints before Done.",
+  "",
+  "That forgets Done, which sits outside both ifs and always prints."
+ ],
+ "py-064": [
+  "Neither 67 is below 60 nor 55 below 50, so the CRITICAL test fails.",
+  "",
+  "Only one branch of an if-elif chain can run, so two lines can never print.",
+  "SAFE only prints if both tests fail, but 67 is below 75, so WARNING runs."
+ ],
+ "py-065": [
+  "",
+  "The else branch catches everything left over, so something always prints.",
+  "88 is not below 60 and 62 is not below 50, so CRITICAL does not fit.",
+  "88 is not below 75 and 62 is not below 60, so WARNING does not fit."
+ ],
+ "py-066": [
+  "The if branch is True, so WARNING prints; elif is only skipped because the first test already matched.",
+  "The low values do meet the CRITICAL test, but that check is never reached because WARNING comes first.",
+  "",
+  "In an if-elif chain only the first true branch runs, so both can never print."
+ ],
+ "py-067": [
+  "That forgets the first if, which is also True for 90 and prints Pass.",
+  "",
+  "The two ifs run top to bottom, so Pass prints before Merit.",
+  "That treats the second if like an elif, but separate ifs are each checked."
+ ],
+ "py-068": [
+  "Python does not need brackets around a condition.",
+  "else is optional, so leaving it out is not a syntax error.",
+  "Python does not need semicolons at the end of lines.",
+  ""
+ ],
+ "py-069": [
+  "if can test numbers; the problem is the single equals sign.",
+  "100 is a fine number to compare with; it does not need a decimal point.",
+  "Python uses a colon after if, not a semicolon.",
+  ""
+ ],
+ "py-070": [
+  "not is worked out, so Python prints the result, not the words not False.",
+  "not always gives True or False, never None.",
+  "",
+  "That forgets that not flips the value, turning False into True."
+ ],
+ "py-071": [
+  "That only looks at p and q, but the or r part is True, which makes the whole thing True.",
+  "",
+  "These are True or False values, so the result is True or False, never None.",
+  "Python prints the value, not the letter p; and p is not even what decides the answer."
+ ],
+ "py-072": [
+  "If only one is False the other is True, and one True is enough for or to give True.",
+  "If p is False but q is True, or still gives True.",
+  "",
+  "When both are True, or gives True, not False."
+ ],
+ "py-073": [
+  "That is how many rows are True for or, not for and.",
+  "",
+  "Two rows have one True and one False, and and needs both True, so they give False.",
+  "Only the row where both are True gives True; the other three give False."
+ ],
+ "py-074": [
+  "20 is not above 30, so the indented Too hot line is skipped.",
+  "Too hot is skipped because 20 is not above 30; only Done prints.",
+  "Done is not indented, so it runs no matter what the if decides.",
+  ""
+ ],
+ "py-075": [
+  "",
+  "and needs both parts True, but 17 is not 18 or older.",
+  "True and False values can be used in conditions, so there is no error.",
+  "Only one branch of an if-else ever runs, so both lines can never print."
+ ],
+ "py-076": [
+  "Normal division only gives 0 when the ticket is 0, so this misses every other even number.",
+  "Floor division by 2 equals 1 only for tickets 2 and 3, so it does not test evenness.",
+  "A remainder of 1 means the number is odd, which is the opposite.",
+  ""
+ ],
+ "py-077": [
+  "The or \"YES\" part is always True on its own, so this would accept any answer at all.",
+  "One equals sign stores a value; it cannot be used to compare inside an if.",
+  "int() would crash on a word like yes, because it only turns digit text into numbers.",
+  ""
+ ],
+ "py-078": [
+  "age is set on the first line, so the name is defined.",
+  "18 should stay a number; the real fix is to turn age into a number with int().",
+  "",
+  "ValueError comes from bad values like int(\"abc\"); comparing text with a number gives a TypeError."
+ ],
+ "py-079": [
+  "",
+  "That is True only for negative marks, which are the invalid ones.",
+  "That is the broken check itself; every number is at least 0 or at most 100, so it always says True.",
+  "No number can be both below 0 and above 100, so this is always False."
+ ],
+ "py-080": [
+  "That adds the numbers up, but the program only keeps the biggest one.",
+  "That is just the starting value; 9 is bigger, so largest changes to 9.",
+  "",
+  "7 is checked last, but it is not bigger than 9, so largest stays 9."
+ ],
+ "py-081": [
+  "",
+  "not flips the age test, so it would let in people under 18.",
+  "That chains the comparisons oddly, checking whether 18 equals has_id, which is not the same rule.",
+  "or lets someone in with only one of the two, but the nested ifs need both."
+ ],
+ "py-082": [
+  "6000 is at least 5000, so the discount is taken off.",
+  "The / division makes the answer a float, so Python shows 5400.0, not 5400.",
+  "",
+  "That is just the discount amount, but the program prints the total after taking it off."
+ ],
+ "py-083": [
+  "The else only runs if both tests fail, but 30 is at least 25.",
+  "Only one branch of an if-elif-else chain runs, so only Warm prints.",
+  "30 is not above 32, so the Hot test fails.",
+  ""
+ ],
+ "py-084": [
+  "That gets both wrong; a and b is False so not of it is True, and not a is False.",
+  "",
+  "The first part is True, because a and b is False and not flips it.",
+  "In the second part not only flips a, so it becomes False and False, which is False."
+ ],
+ "py-085": [
+  "The program prints True or False from the test, not the year itself.",
+  "",
+  "1900 divides by 4 but also by 100 and not by 400, so it is not a leap year.",
+  "The comparisons always give True or False, never None."
+ ],
+ "py-086": [
+  "A single if only decides whether one thing happens, not which of four bands to pick.",
+  "",
+  "if-else gives only two choices, but there are four bands.",
+  "A for loop repeats steps; it does not choose between options."
+ ],
+ "py-087": [
+  "Repetition means doing something again and again, but an if just picks a path once.",
+  "Sequence is lines running one after another; an if chooses between them instead.",
+  "Iteration means loops like for and while, not choosing with if.",
+  ""
+ ],
+ "py-088": [
+  "logged_in is False, so the two indented lines are skipped.",
+  "Dashboard is indented under the if too, so it is skipped along with Welcome.",
+  "Goodbye is not indented, so it always runs.",
+  ""
+ ],
+ "py-089": [
+  "",
+  "The code uses greater-than, and 50 is not greater than 50, so Pass is skipped.",
+  "Only one branch of an if-else runs, so both lines cannot print.",
+  "The else catches the case, so Fail is printed."
+ ],
+ "py-090": [
+  "Only one branch of an if-else runs, so both lines cannot print.",
+  "eligible is used as the condition, not printed, so the word False never shows.",
+  "The mark 45 is below 50, so eligible is False and Eligible is skipped.",
+  ""
+ ],
+ "py-091": [
+  "",
+  "That is just the last number, but the loop adds up all five.",
+  "That forgets the 5, but range(1, 6) does include 5 and stops before 6.",
+  "That adds the 6 too, but range stops before its end number."
+ ],
+ "py-092": [
+  "12 is past the stop value of 10, so it is not included.",
+  "That forgets the start value 0, which is the first number in the list.",
+  "",
+  "That drops the 9, but 9 is still below 10, so it is included."
+ ],
+ "py-093": [
+  "That counts up, but the step of minus 1 makes it count down.",
+  "",
+  "That includes 0, but range stops before its end number.",
+  "The step counts down from 5 to 0, so the list is not empty."
+ ],
+ "py-094": [
+  "",
+  "count starts at 1, not 0.",
+  "When count reaches 4 the test 4 <= 3 is False, so 4 is never printed.",
+  "That stops too early; 3 <= 3 is True, so 3 prints."
+ ],
+ "py-095": [
+  "count never changes, so count < 5 stays True forever just the same.",
+  "break before the print would stop the loop at once, so no students would be shown.",
+  "",
+  "An if runs once, so it would print only Student 1 instead of all five."
+ ],
+ "py-096": [
+  "break stops the loop before the print line runs for 4, so 4 never shows, and 1 to 3 do show.",
+  "",
+  "That treats break like continue, but break ends the whole loop instead of skipping one number.",
+  "That prints 4 too, but break runs before the print line when n is 4."
+ ],
+ "py-097": [
+  "That treats continue like break, but continue only skips seat 3 and the loop carries on.",
+  "",
+  "That prints only the skipped seat, which is the opposite of what continue does.",
+  "That ignores the continue line, which skips the print for seat 3."
+ ],
+ "py-098": [
+  "That doubles every product, but i and j only go up to 2, so the biggest product is 2 times 2.",
+  "That only multiplies matching pairs like 1 times 1 and 2 times 2, but the inner loop runs fully each time.",
+  "",
+  "That counts 1 to 4, but the prints are products, and 1 times 2 and 2 times 1 are both 2."
+ ],
+ "py-099": [
+  "That counts only the classes, but each class runs through all 4 periods.",
+  "",
+  "That adds 3 and 4, but nested loops multiply: 3 classes times 4 periods.",
+  "That counts only one class's periods, but the inner loop runs again for every class."
+ ],
+ "py-100": [
+  "",
+  "That joins the prices like text, but they are numbers, so they are added.",
+  "That forgets the loop adds each price to total.",
+  "That keeps only the last price, but += adds every price to the total."
+ ],
+ "py-101": [
+  "That misses 10, but range(1, 11) goes up to and includes 10.",
+  "That counts every number from 1 to 10, not just the even ones.",
+  "",
+  "That adds up the even numbers, but the program adds 1 each time, so it counts them."
+ ],
+ "py-102": [
+  "x never equals 20; it jumps from 9 straight to 27.",
+  "",
+  "9 is still below 20, so the loop runs once more and makes it 27.",
+  "Once x is 27 the test x < 20 fails, so it never gets to 81."
+ ],
+ "py-103": [
+  "That forgets the loop adds 5 and 7 before the 0 stops it.",
+  "",
+  "That keeps only the first price, but 7 is added too before 0 ends the loop.",
+  "That keeps only the second price, but 5 was already added to the total."
+ ],
+ "py-104": [
+  "",
+  "end=\"\" stops print from moving to a new line, so the letters stay on one line.",
+  "end=\"\" puts nothing between the letters, not a space.",
+  "That forgets upper(), which turns each letter into a capital."
+ ],
+ "py-105": [
+  "range(3) gives a sequence of numbers counting up, not just the number 3.",
+  "range with one number starts at 0, not 1, and stops before 3.",
+  "",
+  "That includes 3, but range stops before its end number."
+ ],
+ "py-106": [
+  "",
+  "range(10) starts at 0 and stops at 9, so it never prints 10.",
+  "That starts at 0 and stops at 9, so it prints 0 and misses 10.",
+  "That is the same broken loop, which stops at 9."
+ ],
+ "py-107": [
+  "",
+  "An if-else checks only once, so it cannot keep asking until the right PIN is typed.",
+  "range(3) fixes the number of tries in advance, but here nobody knows how many will be needed.",
+  "Nested for loops repeat a fixed number of times, which does not fit an unknown number of tries."
+ ],
+ "py-108": [
+  "That includes 4, but range(1, 4) stops before 4.",
+  "",
+  "The f-string swaps in the actual values of i and 5 times i, not the letters.",
+  "That starts at 0, but range(1, 4) starts at 1."
+ ],
+ "py-109": [
+  "That prints one star each time, but the star is repeated i times, so each line grows.",
+  "That starts at 2 stars, but i starts at 1, so the first line has one star.",
+  "That counts down, but i goes up from 1 to 3, so the triangle grows.",
+  ""
+ ],
+ "py-110": [
+  "break stops the loop after the match, so there is no third try and only one line prints.",
+  "The first thing typed was wrong, so the match happens on try 2.",
+  "The right PIN came on the second try, and break stops the loop there.",
+  ""
+ ],
+ "py-111": [
+  "That is 5 factorial, but range(1, 5) stops before 5.",
+  "",
+  "result starts at 1, not 0, so the multiplying does not get stuck at 0.",
+  "That adds 1 to 4, but the loop multiplies them."
+ ],
+ "py-112": [
+  "That misses the last pass; when n is 1 the loop still runs and prints minus 1.",
+  "That prints 7, but n is reduced before each print, so 7 never shows.",
+  "",
+  "That prints n before reducing it, but the code takes away 2 first."
+ ],
+ "py-113": [
+  "That counts from 1, but range(len(names)) starts at 0.",
+  "That forgets the index i, which is printed before each name.",
+  "That swaps the names; index 0 is Ana and index 1 is Ben.",
+  ""
+ ],
+ "py-114": [
+  "",
+  "That adds the scores up, but the loop only keeps the biggest one.",
+  "60 comes after 91 but is smaller, so largest does not change to it.",
+  "That is only the starting value; 91 is bigger, so largest changes."
+ ],
+ "py-115": [
+  "",
+  "That counts one too many; 12 would be past the stop value 11.",
+  "That is the last number, not how many numbers there are.",
+  "That misses 10, which is below 11, so it is included."
+ ],
+ "py-116": [
+  "range(4) stops before 4, so i never reaches 4.",
+  "0 is the first value, but i keeps the last value after the loop.",
+  "",
+  "In Python the loop variable is still there after the loop, holding its last value."
+ ],
+ "py-117": [
+  "That describes what continue does in the outer loop, but this break sits in the inner loop.",
+  "break only leaves the loop it is directly in, not both loops.",
+  "break leaves the inner loop; it does not start it over.",
+  ""
+ ],
+ "py-118": [
+  "10 is not below 5, so the loop body never runs and Reorder never prints.",
+  "The loop never runs, and Done sits outside the loop so it does print.",
+  "",
+  "Done is after the loop and always runs."
+ ],
+ "py-119": [
+  "That reverses the digits, but the loop adds them up.",
+  "",
+  "That is the original number, but the loop adds its digits together.",
+  "That stops after two digits, but the loop keeps going until n is 0, adding the 4 as well."
+ ],
+ "py-120": [
+  "That prints the total, but the program divides it by the number of marks.",
+  "Division with / always gives a float, so Python shows 80.0, not 80.",
+  "That is the total as a float, but the program divides it by 3 to get the average.",
+  ""
+ ],
+ "py-121": [
+  "The function has a return line, so it gives back text, not None.",
+  "That prints the word name, but name holds the value passed in, Kemar.",
+  "Python runs the function and prints its result, not the call written out.",
+  ""
+ ],
+ "py-122": [
+  "Hi is printed once by the call; the second print shows what show() gave back, which is None.",
+  "That forgets that calling show() already printed Hi.",
+  "That forgets the second print, which shows None because show() has no return line.",
+  ""
+ ],
+ "py-123": [
+  "12 and 8 are the values sent in when calling, so they are arguments, not parameters.",
+  "That is the wrong way round; the names in the def line are the parameters.",
+  "",
+  "length and width are the names in the def line, so they are parameters, not arguments."
+ ],
+ "py-124": [
+  "That ignores the 3 in the second call, which replaces the default and gives 750.",
+  "qty has a default of 1, so leaving it out is allowed.",
+  "",
+  "The first call gives no qty, so the default 1 is used, giving 250."
+ ],
+ "py-125": [
+  "",
+  "Keyword arguments match by name, so name still gets Andre and age gets 19.",
+  "Keyword arguments can be given in any order because they are matched by name.",
+  "Python prints the values held in name and age, not the words name and age."
+ ],
+ "py-126": [
+  "result only exists inside calc, so the print outside cannot see the 50.",
+  "Python does not give back None for a missing name; it stops with an error.",
+  "",
+  "result is not set to 0 outside the function; outside, it does not exist at all."
+ ],
+ "py-127": [
+  "The global x still holds 5, so it is not None.",
+  "",
+  "The x = 10 inside change makes a new local x, leaving the outside x alone.",
+  "Nothing adds the two values; the inner x is a separate variable."
+ ],
+ "py-128": [
+  "",
+  "global makes the function change the outer count, so it goes up from 0.",
+  "count is a number set to 1, not None.",
+  "global tells Python to use the outer count, so there is no local-variable error."
+ ],
+ "py-129": [
+  "For 5 the test n > 0 is True, so the first call returns positive.",
+  "Both results are in one print call with a comma, so they show on the same line.",
+  "",
+  "For 0 the test n > 0 is False, so the second call returns not positive."
+ ],
+ "py-130": [
+  "That forgets the product; the function gives back both the sum and the product.",
+  "",
+  "The tuple is unpacked into s and p, so they print as two plain numbers without brackets.",
+  "That swaps them; the sum 7 comes first, then the product 12."
+ ],
+ "py-131": [
+  "print is built into Python; nobody had to write it.",
+  "",
+  "len is built into Python; nobody had to write it.",
+  "int is built into Python; nobody had to write it."
+ ],
+ "py-132": [
+  "Multiplying two whole numbers is fine; the real problem is calling area before it exists.",
+  "Python stops on the first line because area has not been defined yet, so 12 never prints.",
+  "Python never gets to run area at all, so it cannot return None.",
+  ""
+ ],
+ "py-133": [
+  "That ignores discount, but Python will not run the function with a value missing.",
+  "",
+  "bill is defined just above the call, so the name is known.",
+  "discount has no default value, so Python does not fill in 0 for it."
+ ],
+ "py-134": [
+  "That adds first and then squares, but each number is squared on its own before adding.",
+  "",
+  "That doubles each number instead of squaring it: 2 times 2 plus 3 times 2.",
+  "That squares 5, but 2 squared plus 3 squared is 4 plus 9."
+ ],
+ "py-135": [
+  "The add call prints 5 first, and then the program crashes instead of printing 10.",
+  "The program does not print None; it crashes trying to multiply None by 2.",
+  "",
+  "add only prints the sum and gives back None, so result times 2 cannot work."
+ ],
+ "py-136": [
+  "Splitting code into functions does not stop mistakes; it just makes them easier to find.",
+  "Functions do not remove the need to read input; get_fees could still use input().",
+  "The functions still use variables and parameters like fees and total.",
+  ""
+ ],
+ "py-137": [
+  "That squares 16, but sqrt finds the square root.",
+  "math.sqrt always gives a float, so Python shows 4.0, not 4.",
+  "",
+  "That is the number put in, but sqrt gives its square root."
+ ],
+ "py-138": [
+  "",
+  "The function changes the same list items points to, so rice is added.",
+  "append adds to the end of the list; it does not replace flour.",
+  "print shows the list itself; it is not None."
+ ],
+ "py-139": [
+  "72 is not at least 80, so A is not returned.",
+  "",
+  "return stops the function at B, so only one letter can come out.",
+  "72 is at least 70, so the function returns B before reaching the last line."
+ ],
+ "py-140": [
+  "That adds 15 instead of 15 percent of 1000, which is 150.",
+  "That is only the tax, but the function adds it to the price.",
+  "The / division makes the answer a float, so Python shows 1150.0.",
+  ""
+ ],
+ "py-141": [
+  "Python uses def to start a function, not the word function.",
+  "That forgets the colon at the end of the def line.",
+  "",
+  "The parameters must go inside brackets after the name."
+ ],
+ "py-142": [
+  "max gives the biggest number, 9, not the first one.",
+  "Jamaica has 7 letters, not 6.",
+  "max gives the biggest number, not the smallest, which is 2.",
+  ""
+ ],
+ "py-143": [
+  "The function's 6 is never stored back into the outer x.",
+  "print(x) shows the outer x, which still holds 3.",
+  "Nothing multiplies 3 by 3; and the outer x is not changed anyway.",
+  ""
+ ],
+ "py-144": [
+  "",
+  "3 is odd, so it does not pass the even test.",
+  "minus 1 is only returned when no even number is found, but 8 is even.",
+  "return stops the function at the first even number, 8, so 10 is never reached."
+ ],
+ "py-145": [
+  "The function has a return line, so it gives back a value, not None.",
+  "17 is not 18 or more, so the check is False.",
+  "The function returns the result of the check, not the age passed in.",
+  ""
+ ],
+ "py-146": [
+  "global is for changing an outer variable; normal local variables do not need it.",
+  "A local variable cannot be seen outside its function.",
+  "A local variable is made fresh on each call and is gone when the function ends.",
+  ""
+ ],
+ "py-147": [
+  "main() calls the function; importing would use the word import.",
+  "It has no hash sign, so it is real code that runs, not a comment.",
+  "",
+  "Calling main() runs it; it does not delete anything."
+ ],
+ "py-148": [
+  "That chops off the extra digits, but round goes up because the next digit is 6.",
+  "",
+  "That keeps two decimal places, but round(average, 1) keeps only one.",
+  "That rounds to a whole number, but the 1 asks for one decimal place."
+ ],
+ "py-149": [
+  "",
+  "That is only the second triangle; the first one's 30.0 is added too.",
+  "Multiplying by 0.5 makes floats, so the sum shows as 34.0.",
+  "That is only the first triangle; the second one's 4.0 is added too."
+ ],
+ "py-150": [
+  "Removing c would break the formula, which needs c to work.",
+  "Without brackets the function is not called; it just shows the function object.",
+  "Returning 25 first would end the function and give 25, not the Fahrenheit value.",
+  ""
+ ],
+ "py-151": [
+  "",
+  "Kingston is at index 0; index 1 is the second item.",
+  "St. Catherine is at index 2, because counting starts at 0.",
+  "Index 1 exists in a list of three items, so there is no IndexError."
+ ],
+ "py-152": [
+  "",
+  "append adds to the end of the list, not the front.",
+  "append adds a separate item; it does not glue the words together.",
+  "That forgets the append line, which adds plantain."
+ ],
+ "py-153": [
+  "That puts a second 1 in, but insert adds the value 2, not the position number.",
+  "That adds 2 to the end like append, but insert puts it at index 1.",
+  "",
+  "That puts 2 at the front, which is index 0, but insert(1, 2) uses index 1."
+ ],
+ "py-154": [
+  "",
+  "remove takes Ben out of the list; it does not keep only Ben.",
+  "That removes Cara instead of Ben.",
+  "That forgets the remove line, which takes Ben out."
+ ],
+ "py-155": [
+  "That removes index 0, but pop(1) removes the item at index 1, which is 20.",
+  "That removes the last item, but pop(1) removes the one at index 1.",
+  "",
+  "pop gives back the removed value, 20, not the index 1."
+ ],
+ "py-156": [
+  "That sorts from biggest to smallest, but sort() goes smallest to biggest by default.",
+  "That forgets the sort line, which reorders the list.",
+  "",
+  "print shows the list itself, which sort changed in place; it is not None."
+ ],
+ "py-157": [
+  "Index 0 does exist in a two-item tuple; the problem is changing it.",
+  "",
+  "Python will not change a tuple at all, so nothing is added to it.",
+  "Tuples cannot be changed, so Python stops with an error instead."
+ ],
+ "py-158": [
+  "(42) without a comma is just a number in brackets, not a tuple.",
+  "The trailing comma in (42,) makes it a one-item tuple.",
+  "",
+  "That swaps them; the one with the comma is the tuple."
+ ],
+ "py-159": [
+  "",
+  "That prints the key, but car[\"brand\"] gives the value stored under it.",
+  "Looking up one key gives just its value, not a small dictionary.",
+  "2020 is stored under year, not brand."
+ ],
+ "py-160": [
+  "get() does not crash on a missing key; that only happens with square brackets.",
+  "get() does not return the key you asked for; it returns the default.",
+  "get() only gives None when no default is given, but here the default is Not Found.",
+  ""
+ ],
+ "py-161": [
+  "",
+  "Python does not make up a 0 for a missing key; it raises an error.",
+  "Square brackets do not give None for a missing key; only get() does that.",
+  "Python does not print the key you asked for; it stops with an error."
+ ],
+ "py-162": [
+  "status is an existing key, so there is no KeyError.",
+  "That forgets the line that replaces pending with active.",
+  "",
+  "A key holds one value; the new value replaces the old one instead of joining it."
+ ],
+ "py-163": [
+  "That drops too many; only the second 102 is a repeat.",
+  "len() counts items; it does not give back one of the values.",
+  "That counts the repeated 102 twice, but a set keeps only one copy.",
+  ""
+ ],
+ "py-164": [
+  "That finds values in only one set, the opposite of intersection.",
+  "That joins both sets, which is union, not intersection.",
+  "",
+  "1 is only in the first set, so it is not shared."
+ ],
+ "py-165": [
+  "4 is only in cricket; difference keeps what is in football but not cricket.",
+  "3 is in both teams, so it is taken out, not kept.",
+  "That joins both sets, which is union, not difference.",
+  ""
+ ],
+ "py-166": [
+  "A list of TRNs alone has no names, so it cannot give you the passenger's name.",
+  "A set of names has no TRNs to look them up by.",
+  "A tuple of names has no TRNs and cannot be searched by TRN.",
+  ""
+ ],
+ "py-167": [
+  "",
+  "A tuple keeps repeats, so St. Ann would be counted twice.",
+  "A list keeps repeats, so St. Ann would be counted twice.",
+  "A string is one piece of text, not a collection that drops repeats."
+ ],
+ "py-168": [
+  "A dictionary can be changed during the run, but these numbers must stay fixed.",
+  "",
+  "A set has no order, so latitude and longitude could get mixed up, and it can be changed.",
+  "A list can be changed during the run, but these numbers must stay fixed."
+ ],
+ "py-169": [
+  "A tuple cannot be changed, so staff could not add or remove people.",
+  "A frozenset cannot be changed, keeps no order and drops repeated names.",
+  "A set keeps no order and drops repeated names like the second Ana.",
+  ""
+ ],
+ "py-170": [
+  "The loop unpacks each pair into item and cost, so no brackets or quotes are printed.",
+  "That forgets cost, which is printed next to each item.",
+  "",
+  "That forgets item, which is printed before each price."
+ ],
+ "py-171": [
+  "That starts at index 0, but the slice starts at index 1.",
+  "",
+  "That includes index 3, but a slice stops before its end number.",
+  "That starts at index 2, but the slice starts at index 1."
+ ],
+ "py-172": [
+  "Minus 1 is allowed and points to the last item, so there is no error.",
+  "Kemar is the first item, index 0; minus 1 counts from the end.",
+  "",
+  "Shanice is second from the end, which is index minus 2."
+ ],
+ "py-173": [
+  "That counts the items in one row, but len(rows) counts the 3 rows.",
+  "",
+  "That counts all the numbers, but len counts only the 3 rows in the outer list.",
+  "That takes the second item of the last row, but [0] means the first item, 5."
+ ],
+ "py-174": [
+  "Division with / always gives a float, so Python shows 80.0.",
+  "",
+  "That is how many marks there are, not the average.",
+  "That is the total, but the program divides it by 3."
+ ],
+ "py-175": [
+  "name is one of the keys, so the first check is True.",
+  "",
+  "That is the wrong way round; in checks keys, so name is True and Bob is False.",
+  "Bob is a value, not a key, and in only checks keys."
+ ],
+ "py-176": [
+  "That counts only one 2, but there are three 2s in the tuple.",
+  "",
+  "That swaps the meanings; count(2) is 3 and the first 3 sits at index 2.",
+  "That counts positions from 1, but index 3 is at position 2 counting from 0."
+ ],
+ "py-177": [
+  "",
+  "That is the id value, but the code asks for the first tag.",
+  "admin belongs to the first user, but users[1] is the second user.",
+  "The final [0] takes the first item out of the list, so no brackets show."
+ ],
+ "py-178": [
+  "",
+  "4 is only added once, by the single append line.",
+  "b = a does not copy; both names share one list, so a changes too.",
+  "append adds 4 to the end; it does not wipe out the other items."
+ ],
+ "py-179": [
+  "A set has no first item, so Python will not pick red or any other.",
+  "The set has three colours, so it is not empty; the problem is that sets have no positions.",
+  "",
+  "A set has no positions, so Python will not pick green or any other."
+ ],
+ "py-180": [
+  "That gives every vote to A, but one vote is for B.",
+  "That counts each name only once, but get(v, 0) + 1 adds up every vote.",
+  "",
+  "print(count) shows the dictionary of totals, not the original votes list."
+ ]
+}

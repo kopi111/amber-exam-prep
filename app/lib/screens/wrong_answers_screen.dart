@@ -1,3 +1,5 @@
+import '../theme/app_theme.dart';
+import '../widgets/colour_parts.dart';
 import 'package:flutter/material.dart';
 
 import '../models.dart';
@@ -56,7 +58,10 @@ class _WrongAnswersScreenState extends State<WrongAnswersScreen> {
   Widget build(BuildContext context) {
     final wrongBySubject = _wrongBySubject;
     return Scaffold(
-      appBar: AppBar(title: const Text('Wrong Answers')),
+      appBar: const GradientAppBar(
+        gradient: LinearGradient(colors: [AppColours.red, AppColours.pink]),
+        title: Text('Wrong Answers'),
+      ),
       body: wrongBySubject == null
           ? const Center(child: CircularProgressIndicator())
           : _body(wrongBySubject),
@@ -97,14 +102,14 @@ class _WrongAnswersScreenState extends State<WrongAnswersScreen> {
         .where((q) => wrong.containsKey(q.id))
         .toList();
     return [
-      Padding(
-        padding: const EdgeInsets.fromLTRB(4, 18, 4, 6),
-        child: Text(
-          '${subject.name} (${questions.length})',
-          style: Theme.of(context).textTheme.titleMedium,
-        ),
+      SectionHeading(
+        '${subject.name} (${questions.length})',
+        colour: SubjectStyle.of(subject.id).main,
       ),
       FilledButton.icon(
+        style: FilledButton.styleFrom(
+          backgroundColor: SubjectStyle.of(subject.id).main,
+        ),
         onPressed: () => _retry(subject, wrong.keys.toSet()),
         icon: const Icon(Icons.replay),
         label: Text('Retry these ${questions.length}'),

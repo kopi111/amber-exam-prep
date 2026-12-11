@@ -98,7 +98,13 @@
     "81"
    ],
    "answer": 2,
-   "explanation": "The Cartesian product pairs every element of A with every element of B, so it has 3 times 4 = 12 ordered pairs."
+   "explanation": "The Cartesian product pairs every element of A with every element of B, so it has 3 times 4 = 12 ordered pairs.",
+   "whyWrong": [
+    "That is 4 to the power 3, which counts functions from students to courses, not the pairs in A x B.",
+    "That adds 3 and 4, but every student is paired with every course, so you multiply to get 12.",
+    "",
+    "That is 3 to the power 4, a power instead of the simple product 3 times 4."
+   ]
   },
   {
    "id": "dm-002",
@@ -112,7 +118,13 @@
     "6"
    ],
    "answer": 2,
-   "explanation": "A x B has 2 times 3 = 6 pairs, and a relation is any subset of those pairs, so there are 2 to the power 6 = 64 relations."
+   "explanation": "A x B has 2 times 3 = 6 pairs, and a relation is any subset of those pairs, so there are 2 to the power 6 = 64 relations.",
+   "whyWrong": [
+    "That is 2 to the power 3, using the set sizes as base and power instead of 2 to the power of the 6 pairs.",
+    "That is 3 to the power 2, which counts something else, not subsets of the 6 pairs in A x B.",
+    "",
+    "That is just the number of pairs in A x B, but a relation can be any subset of those 6 pairs, giving 2 to the power 6."
+   ]
   },
   {
    "id": "dm-003",
@@ -126,7 +138,13 @@
     "A rule that sends every element of A to exactly one element of B"
    ],
    "answer": 2,
-   "explanation": "A relation R from A to B is any subset of A x B. The rule with exactly one output per input describes a function, which is a special kind of relation."
+   "explanation": "A relation R from A to B is any subset of A x B. The rule with exactly one output per input describes a function, which is a special kind of relation.",
+   "whyWrong": [
+    "That describes the intersection of A and B, which is a set of elements, not a set of ordered pairs.",
+    "That describes the union of A and B, which mixes elements together and has no ordered pairs at all.",
+    "",
+    "That is the definition of a function, which is only a special kind of relation; a relation may give one input many outputs or none."
+   ]
   },
   {
    "id": "dm-004",
@@ -140,7 +158,13 @@
     "3"
    ],
    "answer": 3,
-   "explanation": "The pairs are (1, 2), (2, 4) and (3, 6). The value 4 would need 8, which is not in B, so there are 3 pairs."
+   "explanation": "The pairs are (1, 2), (2, 4) and (3, 6). The value 4 would need 8, which is not in B, so there are 3 pairs.",
+   "whyWrong": [
+    "That counts every element of A, but a equal to 4 would need b equal to 8, which is not in B.",
+    "That is the size of the whole product A x B, but only pairs where b is twice a belong to the relation.",
+    "That misses one of the three valid pairs (1, 2), (2, 4) and (3, 6).",
+    ""
+   ]
   },
   {
    "id": "dm-005",
@@ -154,7 +178,13 @@
     "The first and second positions have different meanings, so (a, b) and (b, a) are different in general"
    ],
    "answer": 3,
-   "explanation": "An ordered pair gives the direction of the relationship. Swapping the positions changes the meaning, so (a, b) is not equal to (b, a) in general."
+   "explanation": "An ordered pair gives the direction of the relationship. Swapping the positions changes the meaning, so (a, b) is not equal to (b, a) in general.",
+   "whyWrong": [
+    "Relations are sets of ordered pairs, and inside each pair the order is part of the meaning, so it does matter.",
+    "Having the same items does not make ordered pairs equal; (a, b) equals (b, a) only when a and b are the same.",
+    "Order matters for any ordered pair, whether it holds numbers, routes or places.",
+    ""
+   ]
   },
   {
    "id": "dm-006",
@@ -168,7 +198,13 @@
     "{(AI, S1), (ML, S1), (AI, S2), (DBMS, S3)}"
    ],
    "answer": 1,
-   "explanation": "Each ordered pair is (student, course), and S1 appears twice because S1 studies two courses."
+   "explanation": "Each ordered pair is (student, course), and S1 appears twice because S1 studies two courses.",
+   "whyWrong": [
+    "That pairs S2 with ML and drops S1's second course, so it does not match who studies what.",
+    "",
+    "That is a plain list of names and courses with no pairs, so it does not show who studies which course.",
+    "That flips every pair to (course, student), but the relation goes from students to courses."
+   ]
   },
   {
    "id": "dm-007",
@@ -182,7 +218,13 @@
     "Yes, because every student appears in the relation"
    ],
    "answer": 1,
-   "explanation": "A function needs exactly one output for each input. S1 maps to both AI and ML, so this is a relation but not a function. Two students sharing AI is allowed."
+   "explanation": "A function needs exactly one output for each input. S1 maps to both AI and ML, so this is a relation but not a function. Two students sharing AI is allowed.",
+   "whyWrong": [
+    "Having only three students does not matter; S1 is still sent to two courses, which a function forbids.",
+    "",
+    "Two students sharing the same course is allowed in a function; the problem is one student having two courses.",
+    "Every student appearing is not enough, because S1 appears with two different courses."
+   ]
   },
   {
    "id": "dm-008",
@@ -196,7 +238,13 @@
     "0 1 1"
    ],
    "answer": 1,
-   "explanation": "Row 2 records pairs starting with 2. Only (2, 3) is present, so the row is 0, 0, 1."
+   "explanation": "Row 2 records pairs starting with 2. Only (2, 3) is present, so the row is 0, 0, 1.",
+   "whyWrong": [
+    "That puts the 1 in column 2, as if (2, 2) were in R, but server 2 only links to server 3.",
+    "",
+    "That is row 1, built from (1, 1) and (1, 2), not the row for server 2.",
+    "That adds a 1 in column 2 for a pair (2, 2) that is not in R."
+   ]
   },
   {
    "id": "dm-009",
@@ -210,7 +258,13 @@
     "9"
    ],
    "answer": 0,
-   "explanation": "Each 1 in a relation matrix stands for one ordered pair that is present, so seven 1s means seven pairs."
+   "explanation": "Each 1 in a relation matrix stands for one ordered pair that is present, so seven 1s means seven pairs.",
+   "whyWrong": [
+    "",
+    "That is the number of documents, not the number of 1s, and each 1 is one pair.",
+    "That is the total number of cells in a 4 by 4 matrix, counting the 0s as pairs too.",
+    "That counts the 0s (16 minus 7), but the 0s are the pairs that are missing."
+   ]
   },
   {
    "id": "dm-010",
@@ -224,7 +278,13 @@
     "Document D1 does not link to document D3"
    ],
    "answer": 1,
-   "explanation": "Row 3, column 1 checks the pair (D3, D1). A value of 0 means that relationship does not exist."
+   "explanation": "Row 3, column 1 checks the pair (D3, D1). A value of 0 means that relationship does not exist.",
+   "whyWrong": [
+    "A single 0 cannot say D3 links to everything; it says one link is missing.",
+    "",
+    "A 0 means no link at all; a link would be shown by a 1.",
+    "That reads the cell backwards; row 3 column 1 is about D3 linking to D1, not D1 linking to D3."
+   ]
   },
   {
    "id": "dm-011",
@@ -238,7 +298,13 @@
     "Elements become circles of a Venn diagram"
    ],
    "answer": 1,
-   "explanation": "In a relation graph each element is a node, and each ordered pair (a, b) is drawn as an arrow from a to b."
+   "explanation": "In a relation graph each element is a node, and each ordered pair (a, b) is drawn as an arrow from a to b.",
+   "whyWrong": [
+    "That describes a table or matrix, not the arrow diagram of a relation graph.",
+    "",
+    "That swaps the roles; elements are the dots and each pair is an arrow between them.",
+    "Venn circles show sets and overlaps, not ordered pairs between elements."
+   ]
   },
   {
    "id": "dm-012",
@@ -252,7 +318,13 @@
     "(St. Ann, St. Mary)"
    ],
    "answer": 1,
-   "explanation": "A self-loop on a node a stands for the pair (a, a), which is exactly what reflexivity checks for."
+   "explanation": "A self-loop on a node a stands for the pair (a, a), which is exactly what reflexivity checks for.",
+   "whyWrong": [
+    "Every arrow in a relation graph stands for a pair, including a loop, so it is not decoration.",
+    "",
+    "An arrow from St. Mary to St. Ann would join two different nodes, not loop back on St. Ann.",
+    "That would be an arrow leaving St. Ann for St. Mary, but a loop starts and ends at St. Ann."
+   ]
   },
   {
    "id": "dm-013",
@@ -266,7 +338,13 @@
     "No, because (3, 3) is missing"
    ],
    "answer": 3,
-   "explanation": "Reflexive needs (a, a) for every a in A. The pair (3, 3) is missing, and one missing self-pair is enough to show R is not reflexive."
+   "explanation": "Reflexive needs (a, a) for every a in A. The pair (3, 3) is missing, and one missing self-pair is enough to show R is not reflexive.",
+   "whyWrong": [
+    "(2, 1) is about symmetry, not reflexivity; reflexive only needs every (a, a).",
+    "Having a pair that starts with each element is not the rule, and 3 does not even start any pair.",
+    "Two self-pairs are not enough; reflexive needs (3, 3) too because 3 is in A.",
+    ""
+   ]
   },
   {
    "id": "dm-014",
@@ -280,7 +358,13 @@
     "{(a, b), (b, c), (c, a)}"
    ],
    "answer": 0,
-   "explanation": "A reflexive relation must contain (a, a), (b, b) and (c, c). Extra pairs such as (a, b) are allowed."
+   "explanation": "A reflexive relation must contain (a, a), (b, b) and (c, c). Extra pairs such as (a, b) are allowed.",
+   "whyWrong": [
+    "",
+    "That only has (a, a) and is missing (b, b) and (c, c).",
+    "That has (a, a) and (b, b) but is missing (c, c).",
+    "That has no self-pairs at all, so none of a, b or c relates to itself."
+   ]
   },
   {
    "id": "dm-015",
@@ -294,7 +378,13 @@
     "3"
    ],
    "answer": 0,
-   "explanation": "The self-pairs (2, 2) and (4, 4) are missing, while (1, 1) and (3, 3) are already there, so 2 pairs are needed."
+   "explanation": "The self-pairs (2, 2) and (4, 4) are missing, while (1, 1) and (3, 3) are already there, so 2 pairs are needed.",
+   "whyWrong": [
+    "",
+    "That spots only one missing self-pair, but both (2, 2) and (4, 4) are missing.",
+    "That counts all four self-pairs, forgetting (1, 1) and (3, 3) are already there.",
+    "That treats 4 as already covered or counts a non-self pair; only (2, 2) and (4, 4) are needed."
+   ]
   },
   {
    "id": "dm-016",
@@ -308,7 +398,13 @@
     "(3, 3)"
    ],
    "answer": 1,
-   "explanation": "Symmetric means every pair has its reverse. (1, 2) and (2, 1) are both there, but (2, 3) needs (3, 2)."
+   "explanation": "Symmetric means every pair has its reverse. (1, 2) and (2, 1) are both there, but (2, 3) needs (3, 2).",
+   "whyWrong": [
+    "(1, 3) is not the reverse of any pair in R, so it does not help with symmetry.",
+    "",
+    "(2, 2) is a self-pair and is its own reverse, so it fixes nothing; (2, 3) still lacks (3, 2).",
+    "(3, 3) is a self-pair and does not reverse (2, 3), which is the pair causing the problem."
+   ]
   },
   {
    "id": "dm-017",
@@ -322,7 +418,13 @@
     "'is a cousin of'"
    ],
    "answer": 3,
-   "explanation": "If a is a cousin of b then b is a cousin of a, so the reverse always holds. Following someone does not mean they follow you back."
+   "explanation": "If a is a cousin of b then b is a cousin of a, so the reverse always holds. Following someone does not mean they follow you back.",
+   "whyWrong": [
+    "If a is the parent of b, then b is not the parent of a, so it is not symmetric.",
+    "If a is older than b, b cannot also be older than a, so it is not symmetric.",
+    "Following someone on Instagram does not mean they follow you back, so it is not symmetric.",
+    ""
+   ]
   },
   {
    "id": "dm-018",
@@ -336,7 +438,13 @@
     "(1, 1), (2, 2) and (3, 3) are missing"
    ],
    "answer": 1,
-   "explanation": "Transitive needs: if (a, b) and (b, c) are in R then (a, c) is in R. The chain 1 to 2 to 3 requires (1, 3), which is absent."
+   "explanation": "Transitive needs: if (a, b) and (b, c) are in R then (a, c) is in R. The chain 1 to 2 to 3 requires (1, 3), which is absent.",
+   "whyWrong": [
+    "(2, 1) is the reverse of (1, 2), which matters for symmetry, not transitivity.",
+    "",
+    "(3, 2) is a reverse pair, which is about symmetry, not about following a chain.",
+    "Missing self-pairs break reflexivity, not transitivity."
+   ]
   },
   {
    "id": "dm-019",
@@ -350,7 +458,13 @@
     "(Data Structures, Python)"
    ],
    "answer": 2,
-   "explanation": "From (Python, Data Structures) and (Data Structures, Machine Learning), transitivity requires (Python, Machine Learning)."
+   "explanation": "From (Python, Data Structures) and (Data Structures, Machine Learning), transitivity requires (Python, Machine Learning).",
+   "whyWrong": [
+    "That runs backwards from Machine Learning to Data Structures, against the direction of the prerequisites.",
+    "That reverses the chain; Python comes before Machine Learning, not the other way around.",
+    "",
+    "That reverses the first link; Python comes before Data Structures, not after."
+   ]
   },
   {
    "id": "dm-020",
@@ -364,7 +478,13 @@
     "Symmetric and transitive only"
    ],
    "answer": 1,
-   "explanation": "No one is taller than themselves, so it is not reflexive. If a is taller than b, b is not taller than a. But taller than taller means taller, so it is transitive."
+   "explanation": "No one is taller than themselves, so it is not reflexive. If a is taller than b, b is not taller than a. But taller than taller means taller, so it is transitive.",
+   "whyWrong": [
+    "Nobody is taller than themselves and taller is one-way, so it is neither reflexive nor symmetric.",
+    "",
+    "It is not reflexive because nobody is taller than themselves.",
+    "It is not symmetric because if a is taller than b, b is not taller than a."
+   ]
   },
   {
    "id": "dm-021",
@@ -378,7 +498,13 @@
     "Kezia is an ancestor of herself"
    ],
    "answer": 2,
-   "explanation": "Transitive means a to b and b to c gives a to c, so Nanny is an ancestor of Kezia."
+   "explanation": "Transitive means a to b and b to c gives a to c, so Nanny is an ancestor of Kezia.",
+   "whyWrong": [
+    "That runs the ancestor link backwards; Joseph descends from Nanny, so he cannot be her ancestor.",
+    "That reverses the whole chain; Kezia is the youngest, so she is a descendant, not an ancestor.",
+    "",
+    "Nobody is their own ancestor, and transitivity joins two links into one, it does not make self-pairs."
+   ]
   },
   {
    "id": "dm-022",
@@ -392,7 +518,13 @@
     "(Ackee, isA, Ackee), because isA is reflexive"
    ],
    "answer": 2,
-   "explanation": "Following the chain Ackee to Fruit to Food, the transitive property lets the system infer that Ackee is a Food, just like Brain Cancer is a Disease in the notes."
+   "explanation": "Following the chain Ackee to Fruit to Food, the transitive property lets the system infer that Ackee is a Food, just like Brain Cancer is a Disease in the notes.",
+   "whyWrong": [
+    "That just reverses one triple, but isA is not symmetric; a fruit is not an ackee.",
+    "That reverses the chain, but isA is not symmetric; food in general is not an ackee.",
+    "",
+    "That claims reflexivity, which the chain does not give; transitivity joins Ackee to Fruit to Food."
+   ]
   },
   {
    "id": "dm-023",
@@ -406,7 +538,13 @@
     "Symmetric, because the matrix is square"
    ],
    "answer": 2,
-   "explanation": "The diagonal entry S(i, i) compares a photo with itself. All 1s means every element is related to itself, which is reflexivity."
+   "explanation": "The diagonal entry S(i, i) compares a photo with itself. All 1s means every element is related to itself, which is reflexivity.",
+   "whyWrong": [
+    "A matrix of numbers is still a way to record a relation, so it is a relation.",
+    "Transitivity is about chains a to b to c, and the size of the value 1 has nothing to do with it.",
+    "",
+    "Symmetry needs S(i, j) to equal S(j, i), which a square shape alone does not show; the diagonal is about self-pairs."
+   ]
   },
   {
    "id": "dm-024",
@@ -420,7 +558,13 @@
     "The similarity relation is transitive"
    ],
    "answer": 2,
-   "explanation": "When S equals its transpose, the value from Di to Dj equals the value from Dj to Di, so every relationship works in both directions."
+   "explanation": "When S equals its transpose, the value from Di to Dj equals the value from Dj to Di, so every relationship works in both directions.",
+   "whyWrong": [
+    "Matching its transpose says nothing about each input having one output, so it does not make a function.",
+    "Identical documents would score 1 everywhere, but the off-diagonal values like 0.2 and 0.3 show they differ.",
+    "",
+    "Transitivity is about chains, and equal mirror values only show the relation works both ways."
+   ]
   },
   {
    "id": "dm-025",
@@ -434,7 +578,13 @@
     "Reflexive, symmetric and transitive"
    ],
    "answer": 1,
-   "explanation": "Every number divides itself, and if a divides b and b divides c then a divides c. But 2 divides 6 while 6 does not divide 2, so it is not symmetric."
+   "explanation": "Every number divides itself, and if a divides b and b divides c then a divides c. But 2 divides 6 while 6 does not divide 2, so it is not symmetric.",
+   "whyWrong": [
+    "It is reflexive too, because every number divides itself.",
+    "",
+    "It is not symmetric, since 2 divides 6 but 6 does not divide 2, and it is reflexive and transitive anyway.",
+    "It fails symmetry, because 2 divides 6 but 6 does not divide 2."
+   ]
   },
   {
    "id": "dm-026",
@@ -448,7 +598,13 @@
     "It is an equivalence relation: reflexive, symmetric and transitive"
    ],
    "answer": 3,
-   "explanation": "Everyone lives in their own parish, the relation works both ways, and same-as-same means same. All three properties hold, so it is an equivalence relation."
+   "explanation": "Everyone lives in their own parish, the relation works both ways, and same-as-same means same. All three properties hold, so it is an equivalence relation.",
+   "whyWrong": [
+    "One voter is related to many voters from the same parish, so it is not a function.",
+    "It is also symmetric and transitive, not only reflexive.",
+    "It is transitive too: if a shares a parish with b and b with c, then a shares it with c.",
+    ""
+   ]
   },
   {
    "id": "dm-027",
@@ -462,7 +618,13 @@
     "1"
    ],
    "answer": 2,
-   "explanation": "An equivalence relation splits the set into groups of related elements. Students from the same parish form one class, so there are 3 classes."
+   "explanation": "An equivalence relation splits the set into groups of related elements. Students from the same parish form one class, so there are 3 classes.",
+   "whyWrong": [
+    "That gives each student their own class, but students from the same parish share one class.",
+    "That counts the pairs of students, 7 times 6 divided by 2, not the parish groups.",
+    "",
+    "That lumps everyone together, but the students come from three different parishes."
+   ]
   },
   {
    "id": "dm-028",
@@ -476,7 +638,13 @@
     "Reflexive, symmetric and one-to-one"
    ],
    "answer": 1,
-   "explanation": "An equivalence relation must be reflexive, symmetric and transitive all at once."
+   "explanation": "An equivalence relation must be reflexive, symmetric and transitive all at once.",
+   "whyWrong": [
+    "That leaves out symmetry, which an equivalence relation also needs.",
+    "",
+    "Onto is a property of functions, not relations, and reflexive is missing.",
+    "One-to-one is a function property, and transitivity is missing."
+   ]
   },
   {
    "id": "dm-029",
@@ -490,7 +658,13 @@
     "No, it is not transitive"
    ],
    "answer": 1,
-   "explanation": "All three self-pairs are present, (1, 2) has its reverse, and every chain such as 1 to 2 to 1 ends at a pair already in R."
+   "explanation": "All three self-pairs are present, (1, 2) has its reverse, and every chain such as 1 to 2 to 1 ends at a pair already in R.",
+   "whyWrong": [
+    "Each pair has its reverse: (1, 2) with (2, 1), and the self-pairs reverse to themselves.",
+    "",
+    "All three self-pairs (1, 1), (2, 2) and (3, 3) are present, so it is reflexive.",
+    "Every chain, such as 1 to 2 to 1 giving (1, 1), lands on a pair already in R."
+   ]
   },
   {
    "id": "dm-030",
@@ -504,7 +678,13 @@
     "It is not symmetric, because (2, 3) has no reverse"
    ],
    "answer": 0,
-   "explanation": "R is reflexive and symmetric, but the chain 1 to 2 to 3 needs (1, 3), which is missing, so transitivity fails."
+   "explanation": "R is reflexive and symmetric, but the chain 1 to 2 to 3 needs (1, 3), which is missing, so transitivity fails.",
+   "whyWrong": [
+    "",
+    "Any set of ordered pairs from A x A is a relation, no matter how many pairs it has.",
+    "(1, 3) is not a self-pair; all of (1, 1), (2, 2) and (3, 3) are there, so it is reflexive.",
+    "(2, 3) does have its reverse (3, 2) in R, so symmetry holds."
+   ]
   },
   {
    "id": "dm-031",
@@ -518,7 +698,13 @@
     "{2, 4, 6, 8}"
    ],
    "answer": 1,
-   "explanation": "Day 4 leaves remainder 1 when divided by 3. The days with remainder 1 are 1, 4 and 7."
+   "explanation": "Day 4 leaves remainder 1 when divided by 3. The days with remainder 1 are 1, 4 and 7.",
+   "whyWrong": [
+    "Those days leave remainder 0, but day 4 leaves remainder 1 when divided by 3.",
+    "",
+    "That groups multiples of 4, not days with the same remainder after dividing by 3.",
+    "That lists the even days, which is grouping by 2, not by remainder after dividing by 3."
+   ]
   },
   {
    "id": "dm-032",
@@ -532,7 +718,13 @@
     "It is reflexive, symmetric and transitive"
    ],
    "answer": 1,
-   "explanation": "There are no pairs to break symmetry or transitivity, so both hold automatically. But (1, 1) and (2, 2) are missing, so it is not reflexive."
+   "explanation": "There are no pairs to break symmetry or transitivity, so both hold automatically. But (1, 1) and (2, 2) are missing, so it is not reflexive.",
+   "whyWrong": [
+    "It is not reflexive, since (1, 1) and (2, 2) are missing, but it is symmetric and transitive.",
+    "",
+    "Symmetry and transitivity hold automatically because there are no pairs to break them.",
+    "It cannot be reflexive because (1, 1) and (2, 2) are missing."
+   ]
   },
   {
    "id": "dm-033",
@@ -546,7 +738,13 @@
     "64"
    ],
    "answer": 1,
-   "explanation": "A x A has 3 times 3 = 9 pairs, and each pair is either in or out, so there are 2 to the power 9 = 512 relations."
+   "explanation": "A x A has 3 times 3 = 9 pairs, and each pair is either in or out, so there are 2 to the power 9 = 512 relations.",
+   "whyWrong": [
+    "That is the number of pairs in A x A, not the number of subsets of those pairs.",
+    "",
+    "That is 3 to the power 3, but each of the 9 pairs is in or out, giving 2 to the power 9.",
+    "That is 2 to the power 6, using 6 pairs instead of the 9 pairs in A x A."
+   ]
   },
   {
    "id": "dm-034",
@@ -560,7 +758,13 @@
     "Every price must be different from every total"
    ],
    "answer": 0,
-   "explanation": "A function maps each input to exactly one output. For any price there is only one total."
+   "explanation": "A function maps each input to exactly one output. For any price there is only one total.",
+   "whyWrong": [
+    "",
+    "A function has no rule about outputs being above 1000; a 20 dollar price still has a total.",
+    "That describes one-to-one, which is extra; a function only needs one output per input.",
+    "Inputs and outputs can overlap; the only rule is one output for each input."
+   ]
   },
   {
    "id": "dm-035",
@@ -574,7 +778,13 @@
     "No, because A is used only once"
    ],
    "answer": 0,
-   "explanation": "Each of 1, 2 and 3 appears once as an input. Two inputs having the same output is perfectly valid for a function."
+   "explanation": "Each of 1, 2 and 3 appears once as an input. Two inputs having the same output is perfectly valid for a function.",
+   "whyWrong": [
+    "",
+    "Two inputs sharing the output B is allowed; only one input with two outputs breaks a function.",
+    "The number of pairs is not the reason; what matters is that each input appears exactly once.",
+    "An output being used once or not at all does not matter for being a function."
+   ]
   },
   {
    "id": "dm-036",
@@ -588,7 +798,13 @@
     "No, because student 1 has two different grades"
    ],
    "answer": 3,
-   "explanation": "Input 1 is connected to both A and B. A function needs exactly one output per input, so R is a relation but not a function."
+   "explanation": "Input 1 is connected to both A and B. A function needs exactly one output per input, so R is a relation but not a function.",
+   "whyWrong": [
+    "Grades appearing once is not the test; the test is whether each student gets only one grade.",
+    "Student 2 having one grade is exactly right; the problem is student 1.",
+    "Being a set of ordered pairs makes it a relation, but not every relation is a function.",
+    ""
+   ]
   },
   {
    "id": "dm-037",
@@ -602,7 +818,13 @@
     "No, because c is never used"
    ],
    "answer": 1,
-   "explanation": "For a function from A to B, every element of A must have exactly one output. Account 3 has none."
+   "explanation": "For a function from A to B, every element of A must have exactly one output. Account 3 has none.",
+   "whyWrong": [
+    "The range being {a, b} does not fix the problem that account 3 gets no plan at all.",
+    "",
+    "No input having two outputs is not enough; every input must also have one output, and 3 has none.",
+    "Unused outputs like c are allowed; the problem is the missing output for input 3."
+   ]
   },
   {
    "id": "dm-038",
@@ -616,7 +838,13 @@
     "{10}"
    ],
    "answer": 1,
-   "explanation": "The range is the set of outputs actually produced: f(1) = 2, f(2) = 4, f(3) = 6 and f(4) = 8."
+   "explanation": "The range is the set of outputs actually produced: f(1) = 2, f(2) = 4, f(3) = 6 and f(4) = 8.",
+   "whyWrong": [
+    "That is the codomain; 10 is never produced, so it is not in the range.",
+    "",
+    "That is the domain, the inputs, not the outputs.",
+    "10 is the one value that is never produced, so it cannot be the range."
+   ]
   },
   {
    "id": "dm-039",
@@ -630,7 +858,13 @@
     "10 is in the range but not in the codomain"
    ],
    "answer": 0,
-   "explanation": "The codomain lists possible outputs, including 10. The range only contains outputs actually produced, and no input gives 10."
+   "explanation": "The codomain lists possible outputs, including 10. The range only contains outputs actually produced, and no input gives 10.",
+   "whyWrong": [
+    "",
+    "10 is in the codomain but no lesson number gives 10, so it is not in the range.",
+    "The domain is {1, 2, 3, 4}, and 10 is not one of the inputs.",
+    "It is the other way around: 10 is listed in the codomain but never produced."
+   ]
   },
   {
    "id": "dm-040",
@@ -644,7 +878,13 @@
     "{Normal, Pneumonia}"
    ],
    "answer": 3,
-   "explanation": "The codomain is all possible classes. The range is only the outputs actually produced, which are Normal and Pneumonia."
+   "explanation": "The codomain is all possible classes. The range is only the outputs actually produced, which are Normal and Pneumonia.",
+   "whyWrong": [
+    "COVID is the only class that was not output this week, so it is the opposite of the range.",
+    "The X-ray images are the inputs, the domain, not the outputs.",
+    "That is the codomain of all possible classes, but COVID was not actually produced.",
+    ""
+   ]
   },
   {
    "id": "dm-041",
@@ -658,7 +898,13 @@
     "The range is a subset of the domain"
    ],
    "answer": 0,
-   "explanation": "Every output actually produced must be one of the possible outputs, so the range is a subset of the codomain. It may be smaller."
+   "explanation": "Every output actually produced must be one of the possible outputs, so the range is a subset of the codomain. It may be smaller.",
+   "whyWrong": [
+    "",
+    "That is backwards; the codomain can hold values that are never produced, so it can be bigger than the range.",
+    "They are equal only when the function is onto; f(x) = 2x into {2, 4, 6, 8, 10} misses 10.",
+    "The range holds outputs, which live in the codomain, not in the domain of inputs."
+   ]
   },
   {
    "id": "dm-042",
@@ -672,7 +918,13 @@
     "{Pass}"
    ],
    "answer": 2,
-   "explanation": "80 and 70 give Pass and 45 gives Fail, so both outputs are actually produced."
+   "explanation": "80 and 70 give Pass and 45 gives Fail, so both outputs are actually produced.",
+   "whyWrong": [
+    "Only 45 fails; 80 and 70 both pass, so Pass is produced too.",
+    "Those are the inputs, the domain, not the Pass or Fail outputs.",
+    "",
+    "45 is below 50 and gives Fail, so Fail is produced as well."
+   ]
   },
   {
    "id": "dm-043",
@@ -686,7 +938,13 @@
     "{-4, -1, 0, 1, 4}"
    ],
    "answer": 2,
-   "explanation": "f(-2) = f(2) = 4, f(-1) = f(1) = 1 and f(0) = 0, so the outputs produced are 0, 1 and 4."
+   "explanation": "f(-2) = f(2) = 4, f(-1) = f(1) = 1 and f(0) = 0, so the outputs produced are 0, 1 and 4.",
+   "whyWrong": [
+    "That is the domain, the inputs, not the squared outputs.",
+    "That forgets f(0) = 0, so 0 is also an output.",
+    "",
+    "Squaring never gives a negative number, so -4 and -1 cannot be outputs."
+   ]
   },
   {
    "id": "dm-044",
@@ -700,7 +958,13 @@
     "One-to-one (injective), because different inputs give different outputs"
    ],
    "answer": 3,
-   "explanation": "A function is one-to-one when no two different inputs share an output. Each student has a different seat."
+   "explanation": "A function is one-to-one when no two different inputs share an output. Each student has a different seat.",
+   "whyWrong": [
+    "Each seat being used once does not stop it being a function; every student still gets exactly one seat.",
+    "Every student having a seat makes it a function; onto is about every seat being used, which is not the point here.",
+    "Many-to-one would mean students sharing seats, but each student has a different seat.",
+    ""
+   ]
   },
   {
    "id": "dm-045",
@@ -714,7 +978,13 @@
     "Because the range has three elements"
    ],
    "answer": 0,
-   "explanation": "One-to-one means different inputs always give different outputs. Here -2 and 2 both give 4."
+   "explanation": "One-to-one means different inputs always give different outputs. Here -2 and 2 both give 4.",
+   "whyWrong": [
+    "",
+    "Negative numbers are perfectly fine inputs; they are in the given domain.",
+    "f(0) = 0 is a single input with a single output and breaks nothing.",
+    "The range size alone is not the reason; the reason is that -2 and 2 share the output 4."
+   ]
   },
   {
    "id": "dm-046",
@@ -728,7 +998,13 @@
     "It is one-to-one, because every student has a group"
    ],
    "answer": 2,
-   "explanation": "Onto means every element of the codomain is the output of at least one input, so the range equals the codomain. It cannot be one-to-one, since 4 students share 3 groups."
+   "explanation": "Onto means every element of the codomain is the output of at least one input, so the range equals the codomain. It cannot be one-to-one, since 4 students share 3 groups.",
+   "whyWrong": [
+    "A bijection also needs one-to-one, but 4 students in 3 groups means two students share a group.",
+    "Two students sharing a group is allowed in a function; each student still has exactly one group.",
+    "",
+    "Every student having a group just makes it a function; one-to-one fails because two students share a group."
+   ]
   },
   {
    "id": "dm-047",
@@ -742,7 +1018,13 @@
     "Neither one-to-one nor onto"
    ],
    "answer": 0,
-   "explanation": "Different inputs give different outputs, so it is one-to-one. But 10 in B is never produced, so it is not onto."
+   "explanation": "Different inputs give different outputs, so it is one-to-one. But 10 in B is never produced, so it is not onto.",
+   "whyWrong": [
+    "",
+    "It is not onto, because 10 in B is never produced.",
+    "It is one-to-one, since different inputs give different doubles, and it is not onto because 10 is missed.",
+    "It is one-to-one, because no two inputs give the same double."
+   ]
   },
   {
    "id": "dm-048",
@@ -756,7 +1038,13 @@
     "A relation that is not a function"
    ],
    "answer": 2,
-   "explanation": "No two members share a locker (one-to-one) and every locker is used (onto). A function that is both is a bijection."
+   "explanation": "No two members share a locker (one-to-one) and every locker is used (onto). A function that is both is a bijection.",
+   "whyWrong": [
+    "It is also one-to-one, since no two members share a locker.",
+    "It is also onto, since all 30 lockers are used.",
+    "",
+    "Each member gets exactly one locker, so it is a function, not just a relation."
+   ]
   },
   {
    "id": "dm-049",
@@ -770,7 +1058,13 @@
     "Yes, if the guards are chosen carefully"
    ],
    "answer": 2,
-   "explanation": "There are more inputs (5) than outputs (4), so two guards must map to the same gate. A one-to-one function is impossible."
+   "explanation": "There are more inputs (5) than outputs (4), so two guards must map to the same gate. A one-to-one function is impossible.",
+   "whyWrong": [
+    "That gets it backwards; with 5 guards and 4 gates, every gate can be filled, but two guards must share one.",
+    "One gate per guard makes it a function, but with 5 guards and only 4 gates two must share.",
+    "",
+    "No choosing helps; 5 guards into 4 gates always forces two guards onto the same gate."
+   ]
   },
   {
    "id": "dm-050",
@@ -784,7 +1078,13 @@
     "9"
    ],
    "answer": 1,
-   "explanation": "Each of the 3 inputs independently picks one of 2 outputs, so there are 2 times 2 times 2 = 8 functions."
+   "explanation": "Each of the 3 inputs independently picks one of 2 outputs, so there are 2 times 2 times 2 = 8 functions.",
+   "whyWrong": [
+    "That multiplies 3 by 2, but each of the 3 bulbs picks independently, so it is 2 times 2 times 2.",
+    "",
+    "That adds 3 and 2 instead of raising 2 to the power 3.",
+    "That is 3 to the power 2, with base and power swapped; it should be 2 to the power 3."
+   ]
   },
   {
    "id": "dm-051",
@@ -798,7 +1098,13 @@
     "60"
    ],
    "answer": 3,
-   "explanation": "The first group has 5 choices, the next 4, the next 3: 5 times 4 times 3 = 60."
+   "explanation": "The first group has 5 choices, the next 4, the next 3: 5 times 4 times 3 = 60.",
+   "whyWrong": [
+    "That is 5 to the power 3, which lets a guide take more than one group.",
+    "That is the number of ways to pick 3 guides without caring which group gets which, 5 choose 3.",
+    "That multiplies 5 by 3 instead of 5 times 4 times 3.",
+    ""
+   ]
   },
   {
    "id": "dm-052",
@@ -812,7 +1118,13 @@
     "25"
    ],
    "answer": 1,
-   "explanation": "Solve 2x + 3 = 11: subtract 3 to get 2x = 8, then x = 4."
+   "explanation": "Solve 2x + 3 = 11: subtract 3 to get 2x = 8, then x = 4.",
+   "whyWrong": [
+    "That adds 3 instead of subtracting it: (11 + 3) divided by 2 = 7.",
+    "",
+    "That divides 11 by 2 but forgets to subtract the 3 first.",
+    "That plugs 11 into f, 2 times 11 plus 3, instead of undoing f."
+   ]
   },
   {
    "id": "dm-053",
@@ -826,7 +1138,13 @@
     "Only when f is a bijection (one-to-one and onto)"
    ],
    "answer": 3,
-   "explanation": "The inverse must be a function from B to A, so every element of B needs exactly one input. That requires f to be one-to-one and onto."
+   "explanation": "The inverse must be a function from B to A, so every element of B needs exactly one input. That requires f to be one-to-one and onto.",
+   "whyWrong": [
+    "Not every function reverses; if two inputs share an output, the reverse would give that output two answers.",
+    "Inverses work for any sets, not just numbers; what matters is one-to-one and onto.",
+    "Onto alone is not enough; if two inputs share an output, the reverse is not a function.",
+    ""
+   ]
   },
   {
    "id": "dm-054",
@@ -840,7 +1158,13 @@
     "{(a, 1), (b, 2), (b, 3)}"
    ],
    "answer": 3,
-   "explanation": "The inverse relation reverses every ordered pair. Note it is not a function, since b goes to both 2 and 3."
+   "explanation": "The inverse relation reverses every ordered pair. Note it is not a function, since b goes to both 2 and 3.",
+   "whyWrong": [
+    "That keeps the parcels first and just shuffles the vans, instead of flipping each pair.",
+    "That drops (b, 3), but every pair must be flipped, including (3, b).",
+    "That is R itself, unchanged; the inverse must flip each pair.",
+    ""
+   ]
   },
   {
    "id": "dm-055",
@@ -854,7 +1178,13 @@
     "200"
    ],
    "answer": 0,
-   "explanation": "First f(100) = 150, then g(150) = 300. Doing g first would give f(g(100)) = 250, which is the classic order mistake."
+   "explanation": "First f(100) = 150, then g(150) = 300. Doing g first would give f(g(100)) = 250, which is the classic order mistake.",
+   "whyWrong": [
+    "",
+    "That is only f(100); it forgets to then double it with g.",
+    "That does the steps in the wrong order, doubling first then adding 50, which is f(g(100)).",
+    "That is only g(100); it forgets to add the 50 delivery first."
+   ]
   },
   {
    "id": "dm-056",
@@ -868,7 +1198,13 @@
     "250"
    ],
    "answer": 3,
-   "explanation": "Apply g first: g(100) = 200, then f(200) = 250. Since g(f(100)) = 300, composition order matters."
+   "explanation": "Apply g first: g(100) = 200, then f(200) = 250. Since g(f(100)) = 300, composition order matters.",
+   "whyWrong": [
+    "That applies f first and then g, which is g(f(100)), the other order.",
+    "That is only f(100), skipping the doubling step.",
+    "That is only g(100), forgetting to add 50 afterwards.",
+    ""
+   ]
   },
   {
    "id": "dm-057",
@@ -882,7 +1218,13 @@
     "{(Jersey1, Kemar), (Jersey2, Shanice)}"
    ],
    "answer": 0,
-   "explanation": "Follow each chain: Kemar to Red to Jersey1, and Shanice to Blue to Jersey2."
+   "explanation": "Follow each chain: Kemar to Red to Jersey1, and Shanice to Blue to Jersey2.",
+   "whyWrong": [
+    "",
+    "That is just R, the first step, without following on to the jerseys.",
+    "That swaps the jerseys; Red leads to Jersey1, so Kemar gets Jersey1.",
+    "That flips each pair so jerseys come first, but the chain starts from the students."
+   ]
   },
   {
    "id": "dm-058",
@@ -896,7 +1238,13 @@
     "120, and the set of inputs is the range"
    ],
    "answer": 2,
-   "explanation": "2 times 60 = 120. The set of allowed inputs (hours) is the domain."
+   "explanation": "2 times 60 = 120. The set of allowed inputs (hours) is the domain.",
+   "whyWrong": [
+    "That divides 60 by 2 instead of multiplying, and the input set is the domain, not the codomain.",
+    "That adds 2 and 60 instead of multiplying them.",
+    "",
+    "120 is right, but the range is the set of outputs; the inputs are the domain."
+   ]
   },
   {
    "id": "dm-059",
@@ -910,7 +1258,13 @@
     "seats represents a function, while interests is a relation that is not a function"
    ],
    "answer": 3,
-   "explanation": "In seats every key has one value, which is a function. In interests U1 has two outputs, so it is only a relation."
+   "explanation": "In seats every key has one value, which is a function. In interests U1 has two outputs, so it is only a relation.",
+   "whyWrong": [
+    "That is backwards; U1 has two interests, so interests is not a function, while seats is.",
+    "Both are sets of pairs linking items, so both are relations.",
+    "interests is not a function because U1 is paired with two different things.",
+    ""
+   ]
   },
   {
    "id": "dm-060",
@@ -924,7 +1278,13 @@
     "A reflexive relation on movies"
    ],
    "answer": 2,
-   "explanation": "User1 is linked to two movies, so it is not a function. The two kinds of nodes, users and movies, form a bipartite graph."
+   "explanation": "User1 is linked to two movies, so it is not a function. The two kinds of nodes, users and movies, form a bipartite graph.",
+   "whyWrong": [
+    "User1 and MovieA each appear twice, so it is not even a function, let alone one-to-one.",
+    "User1 is linked to two movies, so it is not a function.",
+    "",
+    "The pairs go from users to movies, not from movies to movies, and there are no self-pairs."
+   ]
   },
   {
    "id": "dm-061",
@@ -938,7 +1298,13 @@
     "Every function is a relation, but not every relation is a function"
    ],
    "answer": 3,
-   "explanation": "A function is a special relation in which every input has exactly one output. Many relations break that rule."
+   "explanation": "A function is a special relation in which every input has exactly one output. Many relations break that rule.",
+   "whyWrong": [
+    "That is backwards; a function is the special case, so every function is a relation but not the other way round.",
+    "One pair is not enough; a relation is a function only when every input has exactly one output.",
+    "A function is itself a relation, a set of ordered pairs, so they have a lot in common.",
+    ""
+   ]
   },
   {
    "id": "dm-062",
@@ -952,7 +1318,13 @@
     "No, because there are more images than classes"
    ],
    "answer": 1,
-   "explanation": "Onto means every element of the codomain is produced. Cat, Dog and Bird all appear as outputs."
+   "explanation": "Onto means every element of the codomain is produced. Cat, Dog and Bird all appear as outputs.",
+   "whyWrong": [
+    "Cat being used twice stops one-to-one, but onto only needs every class produced, and all three are.",
+    "",
+    "Every image having one label makes it a function; onto is about every class being used, which is the real reason.",
+    "More images than classes rules out one-to-one, not onto; all three classes still appear."
+   ]
   },
   {
    "id": "dm-063",
@@ -966,7 +1338,13 @@
     "No, because Bird is used only once"
    ],
    "answer": 2,
-   "explanation": "One-to-one needs different inputs to have different outputs. I1 and I3 share Cat, so it fails."
+   "explanation": "One-to-one needs different inputs to have different outputs. I1 and I3 share Cat, so it fails.",
+   "whyWrong": [
+    "Every image having an output just makes it a function; one-to-one needs no two images to share a label.",
+    "Range equal to codomain means onto, which is a different property from one-to-one.",
+    "",
+    "Bird being used once is fine; the problem is Cat being used by both I1 and I3."
+   ]
   },
   {
    "id": "dm-064",
@@ -980,7 +1358,13 @@
     "A, B, C, D, E"
    ],
    "answer": 3,
-   "explanation": "BFS visits all neighbours of A first (B, C), then their neighbours (D, E). A, B, D, C, E is the depth-first order."
+   "explanation": "BFS visits all neighbours of A first (B, C), then their neighbours (D, E). A, B, D, C, E is the depth-first order.",
+   "whyWrong": [
+    "That jumps to the far nodes D and E before visiting A's own neighbours B and C.",
+    "That follows C deep to E before visiting B, which is depth-first in the other order, not breadth-first.",
+    "That goes deep down B to D before visiting C, which is depth-first search, not breadth-first.",
+    ""
+   ]
   },
   {
    "id": "dm-065",
@@ -994,7 +1378,13 @@
     "Usain"
    ],
    "answer": 2,
-   "explanation": "A triple is written subject, relation, object. Usain is the subject, bornIn is the relation and Trelawny is the object."
+   "explanation": "A triple is written subject, relation, object. Usain is the subject, bornIn is the relation and Trelawny is the object.",
+   "whyWrong": [
+    "The whole triple is the fact; the relation is only the middle part.",
+    "Trelawny is the object, the last part of the triple.",
+    "",
+    "Usain is the subject, the first part of the triple."
+   ]
   },
   {
    "id": "dm-066",
@@ -1008,7 +1398,13 @@
     "(May Pen, Spanish Town)"
    ],
    "answer": 2,
-   "explanation": "Kingston reaches Spanish Town and Spanish Town reaches May Pen, so transitivity needs Kingston to reach May Pen."
+   "explanation": "Kingston reaches Spanish Town and Spanish Town reaches May Pen, so transitivity needs Kingston to reach May Pen.",
+   "whyWrong": [
+    "That reverses the first link, which would be about symmetry, not about following the chain.",
+    "That runs the chain backwards from May Pen to Kingston.",
+    "",
+    "That reverses the second link, which is symmetry, not transitivity."
+   ]
   },
   {
    "id": "dm-067",
@@ -1022,7 +1418,13 @@
     "0"
    ],
    "answer": 0,
-   "explanation": "The reverses (2, 1) and (3, 2) are missing. (3, 3) is its own reverse, so 2 pairs are needed."
+   "explanation": "The reverses (2, 1) and (3, 2) are missing. (3, 3) is its own reverse, so 2 pairs are needed.",
+   "whyWrong": [
+    "",
+    "That also counts a reverse for (3, 3), but a self-pair is already its own reverse.",
+    "That spots only one missing reverse, but both (2, 1) and (3, 2) are missing.",
+    "R is not yet symmetric, because (1, 2) and (2, 3) have no reverses."
+   ]
   },
   {
    "id": "dm-068",
@@ -1036,7 +1438,13 @@
     "Reflexive only"
    ],
    "answer": 0,
-   "explanation": "All self-pairs are present, and every chain ends in a pair already in R. But (1, 3) has no reverse (3, 1), so it is not symmetric."
+   "explanation": "All self-pairs are present, and every chain ends in a pair already in R. But (1, 3) has no reverse (3, 1), so it is not symmetric.",
+   "whyWrong": [
+    "",
+    "It is reflexive too, and it is not symmetric because (1, 3) has no reverse (3, 1).",
+    "It is not symmetric, because (3, 1) is missing.",
+    "It is transitive as well, since every chain such as 1 to 3 to 3 ends in a pair already in R."
+   ]
   },
   {
    "id": "dm-069",
@@ -1050,7 +1458,13 @@
     "Domain {Python, AI}, range {Anu, Ravi}"
    ],
    "answer": 2,
-   "explanation": "The domain of a relation is the set of first elements and the range is the set of second elements actually used."
+   "explanation": "The domain of a relation is the set of first elements and the range is the set of second elements actually used.",
+   "whyWrong": [
+    "That leaves out Ravi from the first elements and AI from the second elements.",
+    "That throws the courses into the domain and leaves Python out of the range.",
+    "",
+    "That swaps them; the first elements are the students and the second elements are the courses."
+   ]
   },
   {
    "id": "dm-070",
@@ -1064,7 +1478,13 @@
     "It is not a function because Hot appears twice"
    ],
    "answer": 2,
-   "explanation": "Each reading gives exactly one label, so it is a function. 25 gives Cool, 31 and 34 give Hot, so the range is {Hot, Cool}."
+   "explanation": "Each reading gives exactly one label, so it is a function. 25 gives Cool, 31 and 34 give Hot, so the range is {Hot, Cool}.",
+   "whyWrong": [
+    "31 and 34 both give Hot, so two inputs share an output and it is not one-to-one.",
+    "Those are the readings, the inputs, not the Hot or Cool outputs.",
+    "",
+    "Two inputs sharing Hot is allowed; each reading still has exactly one label."
+   ]
   },
   {
    "id": "dm-071",
@@ -1078,7 +1498,13 @@
     "7"
    ],
    "answer": 3,
-   "explanation": "She picks a novel OR a pen, so use the addition principle: 4 + 3 = 7."
+   "explanation": "She picks a novel OR a pen, so use the addition principle: 4 + 3 = 7.",
+   "whyWrong": [
+    "That counts only the pens and forgets the 4 novels.",
+    "That counts only the novels and forgets the 3 pens.",
+    "That multiplies 4 by 3, but she takes a novel OR a pen, not both, so you add.",
+    ""
+   ]
   },
   {
    "id": "dm-072",
@@ -1092,7 +1518,13 @@
     "6"
    ],
    "answer": 2,
-   "explanation": "Bus OR taxi is a single choice from separate groups, so add: 3 + 2 = 5."
+   "explanation": "Bus OR taxi is a single choice from separate groups, so add: 3 + 2 = 5.",
+   "whyWrong": [
+    "She has more than one way to travel; there are 3 buses and 2 taxis to choose from.",
+    "That is 3 squared, which counts nothing in this problem; the choices simply add.",
+    "",
+    "That multiplies 3 by 2, but she takes a bus OR a taxi, so you add."
+   ]
   },
   {
    "id": "dm-073",
@@ -1106,7 +1538,13 @@
     "6"
    ],
    "answer": 3,
-   "explanation": "One rice AND one meat is a two-step choice, so multiply: 2 times 3 = 6."
+   "explanation": "One rice AND one meat is a two-step choice, so multiply: 2 times 3 = 6.",
+   "whyWrong": [
+    "That is 2 to the power 3, not 2 rices times 3 meats.",
+    "That adds 2 and 3, but a lunch is a rice AND a meat, so you multiply.",
+    "That is 3 times 3, counting 3 rices when there are only 2.",
+    ""
+   ]
   },
   {
    "id": "dm-074",
@@ -1120,7 +1558,13 @@
     "36"
    ],
    "answer": 0,
-   "explanation": "Three steps, so multiply: 4 times 3 times 2 = 24."
+   "explanation": "Three steps, so multiply: 4 times 3 times 2 = 24.",
+   "whyWrong": [
+    "",
+    "That multiplies shirts and pants but forgets the 2 pairs of shoes.",
+    "That adds 4, 3 and 2, but an outfit picks one of each, so you multiply.",
+    "That multiplies by an extra 3 somewhere; the correct product is 4 times 3 times 2."
+   ]
   },
   {
    "id": "dm-075",
@@ -1134,7 +1578,13 @@
     "3,276,000"
    ],
    "answer": 1,
-   "explanation": "Multiply the choices for each position: 26 times 26 times 10 times 10 times 10 times 10 = 6,760,000."
+   "explanation": "Multiply the choices for each position: 26 times 26 times 10 times 10 times 10 times 10 = 6,760,000.",
+   "whyWrong": [
+    "That only counts the 4 digits with no repeats, 10 times 9 times 8 times 7, and ignores the letters.",
+    "",
+    "That counts only the 2 letters, 26 times 26, and forgets the 4 digits.",
+    "That forbids repeats, 26 times 25 times 10 times 9 times 8 times 7, but repetition is allowed."
+   ]
   },
   {
    "id": "dm-076",
@@ -1148,7 +1598,13 @@
     "10,000"
    ],
    "answer": 3,
-   "explanation": "Each of the 4 positions has 10 choices: 10 to the power 4 = 10,000."
+   "explanation": "Each of the 4 positions has 10 choices: 10 to the power 4 = 10,000.",
+   "whyWrong": [
+    "That is 10 times 9 times 8 times 7, which forbids repeats, but digits may repeat here.",
+    "That multiplies 4 by 10 instead of raising 10 to the power 4.",
+    "That is 10 choose 4, which ignores order and repeats, but a PIN keeps order and allows repeats.",
+    ""
+   ]
   },
   {
    "id": "dm-077",
@@ -1162,7 +1618,13 @@
     "5,040"
    ],
    "answer": 3,
-   "explanation": "Order matters and there is no repetition, so 10 times 9 times 8 times 7 = 10 P 4 = 5,040."
+   "explanation": "Order matters and there is no repetition, so 10 times 9 times 8 times 7 = 10 P 4 = 5,040.",
+   "whyWrong": [
+    "That is 4 factorial, which only rearranges 4 fixed digits instead of choosing from 10.",
+    "That is 10 to the power 4, which allows repeated digits.",
+    "That is 10 choose 4, which ignores order, but 1234 and 4321 are different codes.",
+    ""
+   ]
   },
   {
    "id": "dm-078",
@@ -1176,7 +1638,13 @@
     "4,536"
    ],
    "answer": 0,
-   "explanation": "The first digit has 9 choices and each of the other three has 10: 9 times 1,000 = 9,000."
+   "explanation": "The first digit has 9 choices and each of the other three has 10: 9 times 1,000 = 9,000.",
+   "whyWrong": [
+    "",
+    "That is 10 to the power 4, which ignores the rule that the first digit cannot be 0.",
+    "That is 9 to the power 4, banning 0 from every position instead of only the first.",
+    "That is 9 times 9 times 8 times 7, which also forbids repeats, but repeats are allowed."
+   ]
   },
   {
    "id": "dm-079",
@@ -1190,7 +1658,13 @@
     "2,600"
    ],
    "answer": 1,
-   "explanation": "26 times 26 times 26 times 10 times 10 = 1,757,600."
+   "explanation": "26 times 26 times 26 times 10 times 10 = 1,757,600.",
+   "whyWrong": [
+    "That counts only the 3 letters, 26 cubed, and forgets the 2 digits.",
+    "",
+    "That is 26 times 25 times 24 times 100, which forbids repeated letters, but repetition is allowed.",
+    "That uses only one letter, 26 times 10 times 10, instead of three."
+   ]
   },
   {
    "id": "dm-080",
@@ -1204,7 +1678,13 @@
     "20"
    ],
    "answer": 1,
-   "explanation": "The combo is 2 times 4 = 8 choices. Patty OR combo means add: 5 + 8 = 13."
+   "explanation": "The combo is 2 times 4 = 8 choices. Patty OR combo means add: 5 + 8 = 13.",
+   "whyWrong": [
+    "That multiplies 5, 2 and 4 all together, but a patty OR a combo means you add the patty choices.",
+    "",
+    "That adds 5, 2 and 4, but a combo is a coco bread AND a drink, so those two multiply to 8.",
+    "That multiplies the 5 patties by the 4 drinks, mixing the two separate options."
+   ]
   },
   {
    "id": "dm-081",
@@ -1218,7 +1698,13 @@
     "25"
    ],
    "answer": 1,
-   "explanation": "Five factorial is 5 times 4 times 3 times 2 times 1 = 120."
+   "explanation": "Five factorial is 5 times 4 times 3 times 2 times 1 = 120.",
+   "whyWrong": [
+    "That adds 5 + 4 + 3 + 2 + 1, but factorial multiplies the numbers.",
+    "",
+    "That is 5 times 4 times 3, stopping early before multiplying by 2 and 1.",
+    "That is 5 times 5, which is 5 squared, not 5 factorial."
+   ]
   },
   {
    "id": "dm-082",
@@ -1232,7 +1718,13 @@
     "1"
    ],
    "answer": 3,
-   "explanation": "By definition zero factorial equals 1. This keeps formulas such as n P n = n factorial divided by zero factorial correct."
+   "explanation": "By definition zero factorial equals 1. This keeps formulas such as n P n = n factorial divided by zero factorial correct.",
+   "whyWrong": [
+    "There is no reason for 10; zero factorial is defined to be 1.",
+    "It is tempting to multiply by 0, but zero factorial is defined as 1 so the formulas still work.",
+    "Zero factorial is defined, and its value is 1.",
+    ""
+   ]
   },
   {
    "id": "dm-083",
@@ -1246,7 +1738,13 @@
     "24"
    ],
    "answer": 2,
-   "explanation": "Seven factorial over five factorial cancels to 7 times 6 = 42."
+   "explanation": "Seven factorial over five factorial cancels to 7 times 6 = 42.",
+   "whyWrong": [
+    "That is just seven factorial, forgetting to divide by five factorial.",
+    "That subtracts 5 from 7, but factorials divide down to 7 times 6.",
+    "",
+    "That is four factorial, which has nothing to do with seven factorial over five factorial."
+   ]
   },
   {
    "id": "dm-084",
@@ -1260,7 +1758,13 @@
     "36"
    ],
    "answer": 0,
-   "explanation": "All 6 are arranged in order: six factorial = 720."
+   "explanation": "All 6 are arranged in order: six factorial = 720.",
+   "whyWrong": [
+    "",
+    "That is five factorial, as if there were only 5 students.",
+    "That adds 1 through 6, but lining up multiplies the choices.",
+    "That is 6 times 6, which lets the same student stand in two places."
+   ]
   },
   {
    "id": "dm-085",
@@ -1274,7 +1778,13 @@
     "120"
    ],
    "answer": 3,
-   "explanation": "Five factorial = 5 times 4 times 3 times 2 times 1 = 120."
+   "explanation": "Five factorial = 5 times 4 times 3 times 2 times 1 = 120.",
+   "whyWrong": [
+    "That is just the number of books, not the number of ways to order them.",
+    "That is 5 times 4 times 3, which only fills 3 spots on the shelf.",
+    "That is 5 times 5, which lets the same book go in two places.",
+    ""
+   ]
   },
   {
    "id": "dm-086",
@@ -1288,7 +1798,13 @@
     "1,000"
    ],
    "answer": 0,
-   "explanation": "The posts are different, so order matters: 10 P 3 = 10 times 9 times 8 = 720. Using 10 C 3 = 120 ignores the different roles."
+   "explanation": "The posts are different, so order matters: 10 P 3 = 10 times 9 times 8 = 720. Using 10 C 3 = 120 ignores the different roles.",
+   "whyWrong": [
+    "",
+    "That is 10 choose 3, which ignores that president, vice and secretary are different posts.",
+    "That multiplies 10 by 3 instead of 10 times 9 times 8.",
+    "That is 10 to the power 3, which lets one person hold two posts."
+   ]
   },
   {
    "id": "dm-087",
@@ -1302,7 +1818,13 @@
     "336"
    ],
    "answer": 3,
-   "explanation": "Order matters, so 8 P 3 = 8 times 7 times 6 = 336. 8 C 3 = 56 would ignore which medal is which."
+   "explanation": "Order matters, so 8 P 3 = 8 times 7 times 6 = 336. 8 C 3 = 56 would ignore which medal is which.",
+   "whyWrong": [
+    "That is 8 choose 3, which ignores which runner gets gold, silver or bronze.",
+    "That is 8 to the power 3, which lets one runner win more than one medal.",
+    "That multiplies 8 by 3 instead of 8 times 7 times 6.",
+    ""
+   ]
   },
   {
    "id": "dm-088",
@@ -1316,7 +1838,13 @@
     "126"
    ],
    "answer": 0,
-   "explanation": "Order matters with no repeats: 9 P 4 = 9 times 8 times 7 times 6 = 3,024."
+   "explanation": "Order matters with no repeats: 9 P 4 = 9 times 8 times 7 times 6 = 3,024.",
+   "whyWrong": [
+    "",
+    "That is 9 to the power 4, which lets the same song play more than once.",
+    "That multiplies 9 by 4 instead of 9 times 8 times 7 times 6.",
+    "That is 9 choose 4, which ignores the order the songs are played in."
+   ]
   },
   {
    "id": "dm-089",
@@ -1330,7 +1858,13 @@
     "720"
    ],
    "answer": 2,
-   "explanation": "Order does not matter, so use 10 C 3 = 720 divided by 3 factorial = 120."
+   "explanation": "Order does not matter, so use 10 C 3 = 720 divided by 3 factorial = 120.",
+   "whyWrong": [
+    "That multiplies 10 by 3, which is not how choosing a group works.",
+    "That is 10 to the power 3, which lets one teacher fill more than one seat.",
+    "",
+    "That is 10 times 9 times 8, which treats the members as different roles; divide by 3 factorial since they are equal."
+   ]
   },
   {
    "id": "dm-090",
@@ -1344,7 +1878,13 @@
     "12"
    ],
    "answer": 1,
-   "explanation": "The order of toppings does not matter: 6 C 2 = 15. 6 P 2 = 30 counts each pair twice."
+   "explanation": "The order of toppings does not matter: 6 C 2 = 15. 6 P 2 = 30 counts each pair twice.",
+   "whyWrong": [
+    "That is 6 times 5, which counts each pair twice, such as ham-cheese and cheese-ham.",
+    "",
+    "That is 6 times 6, which allows the same topping twice and counts order.",
+    "That multiplies 6 by 2, which is not how choosing a pair works."
+   ]
   },
   {
    "id": "dm-091",
@@ -1358,7 +1898,13 @@
     "40"
    ],
    "answer": 1,
-   "explanation": "Only which questions are chosen matters, so 8 C 5 = 56."
+   "explanation": "Only which questions are chosen matters, so 8 C 5 = 56.",
+   "whyWrong": [
+    "That is 8 times 7 times 6, an ordered count of 3 picks, not an unordered choice of 5.",
+    "",
+    "That is 8 times 7 times 6 times 5 times 4, which cares about order, but only which questions matters.",
+    "That multiplies 8 by 5, which is not how choosing a group works."
+   ]
   },
   {
    "id": "dm-092",
@@ -1372,7 +1918,13 @@
     "80"
    ],
    "answer": 0,
-   "explanation": "10 C 8 equals 10 C 2, since choosing 8 to take is the same as choosing 2 to leave: 10 times 9 over 2 = 45."
+   "explanation": "10 C 8 equals 10 C 2, since choosing 8 to take is the same as choosing 2 to leave: 10 times 9 over 2 = 45.",
+   "whyWrong": [
+    "",
+    "That is 10 P 8, which counts order; choosing does not care about order.",
+    "That is 10 times 9 but forgets to divide by 2 factorial.",
+    "That multiplies 10 by 8, which is not the choose formula."
+   ]
   },
   {
    "id": "dm-093",
@@ -1386,7 +1938,13 @@
     "24"
    ],
    "answer": 0,
-   "explanation": "Each handshake is a pair of people with no order: 12 C 2 = 66. Using 12 P 2 = 132 double counts."
+   "explanation": "Each handshake is a pair of people with no order: 12 C 2 = 66. Using 12 P 2 = 132 double counts.",
+   "whyWrong": [
+    "",
+    "That is 12 times 11, counting each handshake twice, once for each person.",
+    "That is 12 times 12, letting people shake their own hand and counting each pair twice.",
+    "That multiplies 12 by 2 instead of 12 times 11 divided by 2."
+   ]
   },
   {
    "id": "dm-094",
@@ -1400,7 +1958,13 @@
     "30"
    ],
    "answer": 1,
-   "explanation": "A match is an unordered pair of schools: 6 C 2 = 15."
+   "explanation": "A match is an unordered pair of schools: 6 C 2 = 15.",
+   "whyWrong": [
+    "That is 6 times 6, letting a school play itself and counting each match twice.",
+    "",
+    "That is just the number of schools, not the number of pairs of schools.",
+    "That is 6 times 5, counting each match twice, once from each school's side."
+   ]
   },
   {
    "id": "dm-095",
@@ -1414,7 +1978,13 @@
     "60"
    ],
    "answer": 3,
-   "explanation": "Choose the men AND the women: 4 C 2 times 5 C 2 = 6 times 10 = 60."
+   "explanation": "Choose the men AND the women: 4 C 2 times 5 C 2 = 6 times 10 = 60.",
+   "whyWrong": [
+    "That is 9 choose 4, which ignores the rule of exactly 2 men and 2 women.",
+    "That adds 4 men and 5 women, which counts people, not committees.",
+    "That multiplies 4 by 5, choosing one man and one woman instead of two of each.",
+    ""
+   ]
   },
   {
    "id": "dm-096",
@@ -1428,7 +1998,13 @@
     "120"
    ],
    "answer": 0,
-   "explanation": "Choose 1 of 4 Year 2 students AND 2 of 7 Year 1 students: 4 times 21 = 84."
+   "explanation": "Choose 1 of 4 Year 2 students AND 2 of 7 Year 1 students: 4 times 21 = 84.",
+   "whyWrong": [
+    "",
+    "That is 4 times 7, picking only one Year 1 student instead of two.",
+    "That is 11 choose 3, which ignores the rule of exactly one Year 2 student.",
+    "That is 10 choose 3, a wrong pool; the right count is 4 ways times 21 ways."
+   ]
   },
   {
    "id": "dm-097",
@@ -1442,7 +2018,13 @@
     "10"
    ],
    "answer": 2,
-   "explanation": "Total 9 C 3 = 84, minus all-men committees 5 C 3 = 10, gives 74."
+   "explanation": "Total 9 C 3 = 84, minus all-men committees 5 C 3 = 10, gives 74.",
+   "whyWrong": [
+    "That is 4 times 5 choose 2, which counts exactly one woman and misses teams with two or three women.",
+    "That is all 9 choose 3 committees, forgetting to remove the 10 all-men ones.",
+    "",
+    "That is the number of all-men committees, the ones that must be removed."
+   ]
   },
   {
    "id": "dm-098",
@@ -1456,7 +2038,13 @@
     "840"
    ],
    "answer": 3,
-   "explanation": "7 letters with A repeated 3 times: seven factorial divided by three factorial = 840."
+   "explanation": "7 letters with A repeated 3 times: seven factorial divided by three factorial = 840.",
+   "whyWrong": [
+    "That divides by four factorial, but A appears 3 times, so you divide by three factorial.",
+    "That is seven factorial with no division, so it counts the three A's as different letters.",
+    "That divides by two factorial, but A appears 3 times, not 2.",
+    ""
+   ]
   },
   {
    "id": "dm-099",
@@ -1470,7 +2058,13 @@
     "720"
    ],
    "answer": 1,
-   "explanation": "6 letters with A three times and N twice: six factorial divided by (three factorial times two factorial) = 60."
+   "explanation": "6 letters with A three times and N twice: six factorial divided by (three factorial times two factorial) = 60.",
+   "whyWrong": [
+    "That divides only for the two N's and forgets the three A's.",
+    "",
+    "That divides only for the three A's and forgets the two N's.",
+    "That is six factorial with no division, treating the repeated letters as different."
+   ]
   },
   {
    "id": "dm-100",
@@ -1484,7 +2078,13 @@
     "720"
    ],
    "answer": 2,
-   "explanation": "7 letters with O appearing twice: seven factorial divided by two factorial = 2,520."
+   "explanation": "7 letters with O appearing twice: seven factorial divided by two factorial = 2,520.",
+   "whyWrong": [
+    "That is seven factorial with no division, treating the two O's as different.",
+    "That divides by 2 twice, as if two letters repeat, but only O repeats.",
+    "",
+    "That is six factorial, as if the word had 6 letters, but MONTEGO has 7."
+   ]
   },
   {
    "id": "dm-101",
@@ -1498,7 +2098,13 @@
     "360"
    ],
    "answer": 0,
-   "explanation": "6 letters with G twice and E twice: six factorial divided by (two factorial times two factorial) = 180."
+   "explanation": "6 letters with G twice and E twice: six factorial divided by (two factorial times two factorial) = 180.",
+   "whyWrong": [
+    "",
+    "That is six factorial with no division, treating the two G's and two E's as different.",
+    "That divides by 8, as if three letters repeated twice, but only G and E repeat.",
+    "That divides by 2 only once, fixing the G's or the E's but not both."
+   ]
   },
   {
    "id": "dm-102",
@@ -1512,7 +2118,13 @@
     "20,160"
    ],
    "answer": 3,
-   "explanation": "8 letters with N appearing twice: eight factorial divided by two factorial = 20,160."
+   "explanation": "8 letters with N appearing twice: eight factorial divided by two factorial = 20,160.",
+   "whyWrong": [
+    "That is 8 times 7 times 6, which arranges only 3 letters, not all 8.",
+    "That divides by 4, as if two letters repeated, but only N repeats.",
+    "That is eight factorial with no division, treating the two N's as different.",
+    ""
+   ]
   },
   {
    "id": "dm-103",
@@ -1526,7 +2138,13 @@
     "720"
    ],
    "answer": 0,
-   "explanation": "Divide by the repeats: six factorial divided by (three factorial times two factorial times one factorial) = 60."
+   "explanation": "Divide by the repeats: six factorial divided by (three factorial times two factorial times one factorial) = 60.",
+   "whyWrong": [
+    "",
+    "That is 6 times 6, which is not an arrangement count at all.",
+    "That divides only for the 3 black flags and forgets the 2 identical green flags.",
+    "That is six factorial with no division, treating identical flags as different."
+   ]
   },
   {
    "id": "dm-104",
@@ -1540,7 +2158,13 @@
     "120"
    ],
    "answer": 3,
-   "explanation": "For a circle, fix one person and arrange the rest: (6 minus 1) factorial = 120."
+   "explanation": "For a circle, fix one person and arrange the rest: (6 minus 1) factorial = 120.",
+   "whyWrong": [
+    "That also halves for flipping the table over, but a seating left and right is different, so only fix one person.",
+    "That halves six factorial, but in a circle you fix one person, giving five factorial.",
+    "That is six factorial, the count for a straight row, which counts each circle 6 times over.",
+    ""
+   ]
   },
   {
    "id": "dm-105",
@@ -1554,7 +2178,13 @@
     "72"
    ],
    "answer": 2,
-   "explanation": "Treat Tash and Rohan as one block: 4 factorial = 24, times 2 for the order inside the block = 48."
+   "explanation": "Treat Tash and Rohan as one block: 4 factorial = 24, times 2 for the order inside the block = 48.",
+   "whyWrong": [
+    "That is five factorial, which ignores the rule that Tash and Rohan sit together.",
+    "That treats the pair as a block but forgets they can swap seats inside it, times 2.",
+    "",
+    "That is the count where they are NOT together, 120 minus 48."
+   ]
   },
   {
    "id": "dm-106",
@@ -1568,7 +2198,13 @@
     "96"
    ],
    "answer": 2,
-   "explanation": "Total 5 factorial = 120 minus the 48 arrangements where they sit together = 72."
+   "explanation": "Total 5 factorial = 120 minus the 48 arrangements where they sit together = 72.",
+   "whyWrong": [
+    "That is the number of ways they DO sit together, which must be removed.",
+    "That is all five factorial arrangements, forgetting to remove the 48 where they sit together.",
+    "",
+    "That subtracts only 24, forgetting Tash and Rohan can swap inside their block, so 48 must come off."
+   ]
   },
   {
    "id": "dm-107",
@@ -1582,7 +2218,13 @@
     "24"
    ],
    "answer": 2,
-   "explanation": "Order matters with no repetition: 6 P 4 = 6 times 5 times 4 times 3 = 360."
+   "explanation": "Order matters with no repetition: 6 P 4 = 6 times 5 times 4 times 3 = 360.",
+   "whyWrong": [
+    "That is 6 to the power 4, which allows repeated digits.",
+    "That is 6 choose 4, which ignores order, but 1234 and 4321 are different numbers.",
+    "",
+    "That is four factorial, which only rearranges 4 fixed digits instead of choosing from 6."
+   ]
   },
   {
    "id": "dm-108",
@@ -1596,7 +2238,13 @@
     "48"
    ],
    "answer": 0,
-   "explanation": "The last digit must be 2 or 4 (2 choices), then 4 choices and 3 choices for the others: 2 times 4 times 3 = 24."
+   "explanation": "The last digit must be 2 or 4 (2 choices), then 4 choices and 3 choices for the others: 2 times 4 times 3 = 24.",
+   "whyWrong": [
+    "",
+    "That is 3 times 4 times 3, which counts numbers ending in 1, 3 or 5, the odd ones.",
+    "That is all 5 times 4 times 3 numbers, ignoring the rule that the number must be even.",
+    "That gives the last digit 4 choices, but only 2 and 4 are even."
+   ]
   },
   {
    "id": "dm-109",
@@ -1610,7 +2258,13 @@
     "48"
    ],
    "answer": 2,
-   "explanation": "Starter AND main AND dessert: 3 times 4 times 2 = 24."
+   "explanation": "Starter AND main AND dessert: 3 times 4 times 2 = 24.",
+   "whyWrong": [
+    "That multiplies starters and mains but forgets the 2 desserts.",
+    "That adds 3, 4 and 2, but a meal has one of each, so you multiply.",
+    "",
+    "That doubles the right count; 3 times 4 times 2 is 24, not 48."
+   ]
   },
   {
    "id": "dm-110",
@@ -1624,7 +2278,13 @@
     "16"
    ],
    "answer": 3,
-   "explanation": "Each toss has 2 outcomes: 2 times 2 times 2 times 2 = 16."
+   "explanation": "Each toss has 2 outcomes: 2 times 2 times 2 times 2 = 16.",
+   "whyWrong": [
+    "That is four factorial, which arranges 4 different items, not repeated heads and tails.",
+    "That is just the number of tosses, not the number of sequences.",
+    "That is 2 to the power 3, as if there were only 3 tosses.",
+    ""
+   ]
   },
   {
    "id": "dm-111",
@@ -1638,7 +2298,13 @@
     "Choosing 3 players to sit out a match"
    ],
    "answer": 1,
-   "explanation": "Captain and vice-captain are different roles, so swapping the two people gives a different result. The others are just groups."
+   "explanation": "Captain and vice-captain are different roles, so swapping the two people gives a different result. The others are just groups.",
+   "whyWrong": [
+    "Two water carriers have the same job, so swapping them gives the same pair; order does not matter.",
+    "",
+    "A team sheet is just a group of 11; the order of picking does not change it.",
+    "Sitting out is a group with no roles, so order does not matter."
+   ]
   },
   {
    "id": "dm-112",
@@ -1652,7 +2318,13 @@
     "Setting a 4-digit door code"
    ],
    "answer": 2,
-   "explanation": "Only who attends matters, not the order, so it is a combination. Prizes, codes and speaking order all depend on position."
+   "explanation": "Only who attends matters, not the order, so it is a combination. Prizes, codes and speaking order all depend on position.",
+   "whyWrong": [
+    "1st, 2nd and 3rd prizes are different places, so order matters there.",
+    "A speaking order is all about position, so order matters.",
+    "",
+    "A door code 1234 is different from 4321, so order matters."
+   ]
   },
   {
    "id": "dm-113",
@@ -1666,7 +2338,13 @@
     "n factorial times r factorial"
    ],
    "answer": 0,
-   "explanation": "n P r = n factorial over (n minus r) factorial. Dividing also by r factorial gives n C r, which ignores order."
+   "explanation": "n P r = n factorial over (n minus r) factorial. Dividing also by r factorial gives n C r, which ignores order.",
+   "whyWrong": [
+    "",
+    "That extra r factorial in the bottom makes it n C r, which ignores order.",
+    "That is n to the power r, which allows the same item to be used again.",
+    "Multiplying by r factorial makes the number bigger, not the count of arrangements."
+   ]
   },
   {
    "id": "dm-114",
@@ -1680,7 +2358,13 @@
     "20"
    ],
    "answer": 2,
-   "explanation": "n C r = n P r divided by r factorial, so 60 divided by 6 = 10."
+   "explanation": "n C r = n P r divided by r factorial, so 60 divided by 6 = 10.",
+   "whyWrong": [
+    "That is 5 P 3 itself, forgetting to divide by 3 factorial.",
+    "That multiplies 60 by 3 instead of dividing by 3 factorial.",
+    "",
+    "That divides 60 by 3 instead of by 3 factorial, which is 6."
+   ]
   },
   {
    "id": "dm-115",
@@ -1694,7 +2378,13 @@
     "1,987,690,320"
    ],
    "answer": 0,
-   "explanation": "Order does not matter, so use 38 C 6 = 2,760,681. Using 38 P 6 would count each ticket 720 times."
+   "explanation": "Order does not matter, so use 38 C 6 = 2,760,681. Using 38 P 6 would count each ticket 720 times.",
+   "whyWrong": [
+    "",
+    "That is 38 to the power 6, which allows repeated numbers and counts order.",
+    "That multiplies 38 by 6, which is not a counting formula for choosing.",
+    "That is 38 P 6, which counts each ticket 720 times because order is ignored on a ticket."
+   ]
   },
   {
    "id": "dm-116",
@@ -1708,7 +2398,13 @@
     "1,000"
    ],
    "answer": 3,
-   "explanation": "Each of the 3 positions has 10 choices: 10 times 10 times 10 = 1,000."
+   "explanation": "Each of the 3 positions has 10 choices: 10 times 10 times 10 = 1,000.",
+   "whyWrong": [
+    "That is 10 choose 3, which ignores order and forbids repeats, but both are allowed here.",
+    "That multiplies 10 by 3 instead of 10 times 10 times 10.",
+    "That is 10 times 9 times 8, which forbids repeated digits, but 777 is allowed.",
+    ""
+   ]
   },
   {
    "id": "dm-117",
@@ -1722,7 +2418,13 @@
     "5"
    ],
    "answer": 1,
-   "explanation": "Question 1 is fixed, so choose the other 3 from the remaining 5: 5 C 3 = 10."
+   "explanation": "Question 1 is fixed, so choose the other 3 from the remaining 5: 5 C 3 = 10.",
+   "whyWrong": [
+    "That is 6 choose 3, which leaves Question 1 in the pool when it is already taken.",
+    "",
+    "That is 6 choose 4, which ignores the rule that Question 1 must be answered.",
+    "That is 5 choose 4, picking 4 more questions when Question 1 already fills one of the 4 places."
+   ]
   },
   {
    "id": "dm-118",
@@ -1736,7 +2438,13 @@
     "256"
    ],
    "answer": 3,
-   "explanation": "Each of the 8 positions has 2 choices: 2 to the power 8 = 256."
+   "explanation": "Each of the 8 positions has 2 choices: 2 to the power 8 = 256.",
+   "whyWrong": [
+    "That multiplies 2 by 8 instead of raising 2 to the power 8.",
+    "That is eight factorial, which arranges 8 different items, not bits that are 0 or 1.",
+    "That is 8 squared, mixing up base and power; it should be 2 to the power 8.",
+    ""
+   ]
   },
   {
    "id": "dm-119",
@@ -1750,7 +2458,13 @@
     "336"
    ],
    "answer": 0,
-   "explanation": "Choose which 3 of the 8 positions hold a 1: 8 C 3 = 56."
+   "explanation": "Choose which 3 of the 8 positions hold a 1: 8 C 3 = 56.",
+   "whyWrong": [
+    "",
+    "That is every 8-bit string, ignoring the rule of exactly three 1s.",
+    "That multiplies 8 by 3, which is not the choose formula.",
+    "That is 8 times 7 times 6, which counts order, but the three 1s look the same."
+   ]
   },
   {
    "id": "dm-120",
@@ -1764,7 +2478,13 @@
     "24"
    ],
    "answer": 0,
-   "explanation": "Each side is in or out: 2 to the power 4 = 16, minus the empty selection = 15."
+   "explanation": "Each side is in or out: 2 to the power 4 = 16, minus the empty selection = 15.",
+   "whyWrong": [
+    "",
+    "That is all 2 to the power 4 selections, including taking no side, which is not allowed.",
+    "That only counts taking a single side, but she may take several.",
+    "That is four factorial, which arranges the sides in order instead of choosing in or out."
+   ]
   },
   {
    "id": "dm-121",
@@ -1778,7 +2498,13 @@
     "216"
    ],
    "answer": 0,
-   "explanation": "There are 26 + 10 = 36 choices per character, so 36 to the power 6 = 2,176,782,336."
+   "explanation": "There are 26 + 10 = 36 choices per character, so 36 to the power 6 = 2,176,782,336.",
+   "whyWrong": [
+    "",
+    "That is 36 choose 6, which ignores order and forbids repeats, but both are allowed in a password.",
+    "That is 36 times 35 times 34 times 33 times 32 times 31, which forbids repeats, but repeats are allowed.",
+    "That multiplies 36 by 6 instead of raising 36 to the power 6."
+   ]
   },
   {
    "id": "dm-122",
@@ -1792,7 +2518,13 @@
     "676,000"
    ],
    "answer": 1,
-   "explanation": "26 times 25 for the letters AND 10 times 9 times 8 for the digits = 468,000."
+   "explanation": "26 times 25 for the letters AND 10 times 9 times 8 for the digits = 468,000.",
+   "whyWrong": [
+    "That is 26 times 25 times 1,000, which lets the digits repeat when they must not.",
+    "",
+    "That is far too small; it does not multiply in the full 10 times 9 times 8 for the three digits.",
+    "That is 26 times 26 times 1,000, which lets both letters and digits repeat."
+   ]
   },
   {
    "id": "dm-123",
@@ -1806,7 +2538,13 @@
     "120"
    ],
    "answer": 0,
-   "explanation": "Each prize independently goes to any of 10 students: 10 to the power 3 = 1,000."
+   "explanation": "Each prize independently goes to any of 10 students: 10 to the power 3 = 1,000.",
+   "whyWrong": [
+    "",
+    "That is 10 times 9 times 8, which stops a student winning two prizes, but that is allowed.",
+    "That multiplies 10 by 3 instead of raising 10 to the power 3.",
+    "That is 10 choose 3, which ignores that the prizes are different and forbids repeat winners."
+   ]
   },
   {
    "id": "dm-124",
@@ -1820,7 +2558,13 @@
     "30"
    ],
    "answer": 0,
-   "explanation": "The vouchers are identical, so only which students get them matters: 10 C 3 = 120."
+   "explanation": "The vouchers are identical, so only which students get them matters: 10 C 3 = 120.",
+   "whyWrong": [
+    "",
+    "That is 10 to the power 3, which lets one student get several vouchers and treats them as different.",
+    "That is 10 times 9 times 8, which treats the identical vouchers as different prizes.",
+    "That multiplies 10 by 3, which is not the choose formula."
+   ]
   },
   {
    "id": "dm-125",
@@ -1834,7 +2578,13 @@
     "5"
    ],
    "answer": 0,
-   "explanation": "Road to Spanish Town AND road to May Pen: 3 times 2 = 6."
+   "explanation": "Road to Spanish Town AND road to May Pen: 3 times 2 = 6.",
+   "whyWrong": [
+    "",
+    "That is 2 to the power 3, a power instead of 3 roads times 2 roads.",
+    "That is 3 to the power 2, a power instead of 3 roads times 2 roads.",
+    "That adds 3 and 2, but the trip uses a first road AND a second road, so you multiply."
+   ]
   },
   {
    "id": "dm-126",
@@ -1848,7 +2598,13 @@
     "7"
    ],
    "answer": 3,
-   "explanation": "Through Spanish Town gives 3 times 2 = 6 routes, OR the direct highway gives 1: 6 + 1 = 7."
+   "explanation": "Through Spanish Town gives 3 times 2 = 6 routes, OR the direct highway gives 1: 6 + 1 = 7.",
+   "whyWrong": [
+    "That adds one route too many; there is only 1 direct highway, so it is 6 plus 1.",
+    "That doubles the 6 routes instead of adding the single highway.",
+    "That counts only the routes through Spanish Town and forgets the direct highway.",
+    ""
+   ]
   },
   {
    "id": "dm-127",
@@ -1862,7 +2618,13 @@
     "24"
    ],
    "answer": 1,
-   "explanation": "Order matters: 7 P 4 = 7 times 6 times 5 times 4 = 840."
+   "explanation": "Order matters: 7 P 4 = 7 times 6 times 5 times 4 = 840.",
+   "whyWrong": [
+    "That is 7 choose 4, which only picks the chairs and ignores who sits where.",
+    "",
+    "That is 7 to the power 4, which lets two students sit on the same chair.",
+    "That is four factorial, which only shuffles the students and ignores the 7 chairs."
+   ]
   },
   {
    "id": "dm-128",
@@ -1876,7 +2638,13 @@
     "435"
    ],
    "answer": 3,
-   "explanation": "The two roles are identical, so order does not matter: 30 C 2 = 435."
+   "explanation": "The two roles are identical, so order does not matter: 30 C 2 = 435.",
+   "whyWrong": [
+    "That multiplies 30 by 2, which is not the choose formula.",
+    "That is 30 times 30, which lets one student be both reps and counts order.",
+    "That is 30 times 29, which counts each pair twice even though the duties are the same.",
+    ""
+   ]
   },
   {
    "id": "dm-129",
@@ -1890,7 +2658,13 @@
     "702"
    ],
    "answer": 1,
-   "explanation": "Head boy AND head girl: 12 times 15 = 180."
+   "explanation": "Head boy AND head girl: 12 times 15 = 180.",
+   "whyWrong": [
+    "That adds 12 and 15, but you pick a head boy AND a head girl, so you multiply.",
+    "",
+    "That is 27 choose 2, which lets both be boys or both be girls.",
+    "That is 27 times 26, which mixes boys and girls together and counts order."
+   ]
   },
   {
    "id": "dm-130",
@@ -1904,7 +2678,13 @@
     "364"
    ],
    "answer": 3,
-   "explanation": "Only the group matters: 14 C 11 = 14 C 3 = 364."
+   "explanation": "Only the group matters: 14 C 11 = 14 C 3 = 364.",
+   "whyWrong": [
+    "That subtracts 11 from 14, which only counts the players left out, not the ways to choose them.",
+    "That is just the squad size, not the number of possible teams.",
+    "That is 14 times 13 times 12, which counts order, but only the group of players matters.",
+    ""
+   ]
   },
   {
    "id": "dm-131",
@@ -1918,7 +2698,13 @@
     "6,720"
    ],
    "answer": 1,
-   "explanation": "Choose the team, 8 C 5 = 56, AND then the captain from the 5: 56 times 5 = 280."
+   "explanation": "Choose the team, 8 C 5 = 56, AND then the captain from the 5: 56 times 5 = 280.",
+   "whyWrong": [
+    "That counts the teams but forgets to then pick 1 of the 5 as captain.",
+    "",
+    "That multiplies 8 by 5, which is not choosing a team and then a captain.",
+    "That is 8 P 5, which puts all five players in order, not just picks a captain."
+   ]
   },
   {
    "id": "dm-132",
@@ -1932,7 +2718,13 @@
     "5"
    ],
    "answer": 2,
-   "explanation": "Ten factorial over eight factorial is 10 times 9 = 90. Divide by two factorial = 2 to get 45."
+   "explanation": "Ten factorial over eight factorial is 10 times 9 = 90. Divide by two factorial = 2 to get 45.",
+   "whyWrong": [
+    "That divides ten factorial only by two factorial and forgets the eight factorial.",
+    "That is 10 times 9 but forgets to divide by two factorial.",
+    "",
+    "That divides 10 by 2 and forgets the 9."
+   ]
   },
   {
    "id": "dm-133",
@@ -1946,7 +2738,13 @@
     "55"
    ],
    "answer": 0,
-   "explanation": "All 10 stops are arranged in order: ten factorial = 3,628,800."
+   "explanation": "All 10 stops are arranged in order: ten factorial = 3,628,800.",
+   "whyWrong": [
+    "",
+    "That is close but wrong; ten factorial is exactly 3,628,800, so the last digits are off by 80.",
+    "That is 10 times 10, which is not ordering 10 stops.",
+    "That adds 1 through 10, but ordering stops multiplies the choices."
+   ]
   },
   {
    "id": "dm-134",
@@ -1960,7 +2758,13 @@
     "8"
    ],
    "answer": 3,
-   "explanation": "n P 2 = n times (n minus 1) = 56, and 8 times 7 = 56, so n = 8."
+   "explanation": "n P 2 = n times (n minus 1) = 56, and 8 times 7 = 56, so n = 8.",
+   "whyWrong": [
+    "7 times 6 is only 42, not 56.",
+    "14 times 13 is 182, not 56; this looks like 56 divided by 4.",
+    "That halves 56, which treats the two posts as the same, but they are different.",
+    ""
+   ]
   },
   {
    "id": "dm-135",
@@ -1974,7 +2778,13 @@
     "7"
    ],
    "answer": 1,
-   "explanation": "n C 2 = n times (n minus 1) divided by 2 = 28, so n times (n minus 1) = 56, giving n = 8."
+   "explanation": "n C 2 = n times (n minus 1) divided by 2 = 28, so n times (n minus 1) = 56, giving n = 8.",
+   "whyWrong": [
+    "That halves 28, but n times (n minus 1) must equal 56, which gives 8.",
+    "",
+    "That repeats the number of ways, 28, not the number of students.",
+    "7 choose 2 is only 21, not 28."
+   ]
   },
   {
    "id": "dm-136",
@@ -1988,7 +2798,13 @@
     "12"
    ],
    "answer": 1,
-   "explanation": "Arrange the 2 subject blocks (2 factorial) AND the maths books (3 factorial) AND the science books (2 factorial): 2 times 6 times 2 = 24."
+   "explanation": "Arrange the 2 subject blocks (2 factorial) AND the maths books (3 factorial) AND the science books (2 factorial): 2 times 6 times 2 = 24.",
+   "whyWrong": [
+    "That only arranges the 3 maths books and forgets the science books and the order of the two blocks.",
+    "",
+    "That is five factorial, which ignores the rule that subjects stay together.",
+    "That forgets the two subject blocks can swap places, which doubles the count."
+   ]
   },
   {
    "id": "dm-137",
@@ -2002,7 +2818,13 @@
     "216"
    ],
    "answer": 2,
-   "explanation": "Order matters with no repeats: 6 P 3 = 6 times 5 times 4 = 120."
+   "explanation": "Order matters with no repeats: 6 P 3 = 6 times 5 times 4 = 120.",
+   "whyWrong": [
+    "That is six factorial, arranging all 6 letters instead of 3.",
+    "That is 6 choose 3, which ignores order, but PAT and TAP are different codes.",
+    "",
+    "That is 6 to the power 3, which allows repeated letters."
+   ]
   },
   {
    "id": "dm-138",
@@ -2016,7 +2838,13 @@
     "100"
    ],
    "answer": 2,
-   "explanation": "Choose 2 of 5 girls AND 2 of 6 boys: 10 times 15 = 150."
+   "explanation": "Choose 2 of 5 girls AND 2 of 6 boys: 10 times 15 = 150.",
+   "whyWrong": [
+    "That is 10 times 6, picking only one boy instead of two.",
+    "That is 11 choose 4, which ignores the rule of exactly 2 girls.",
+    "",
+    "That is 10 times 10, using the girls' count 5 choose 2 for the boys as well."
+   ]
   },
   {
    "id": "dm-139",
@@ -2030,7 +2858,13 @@
     "Always add the choices"
    ],
    "answer": 2,
-   "explanation": "The addition principle is used for separate alternatives (OR). The multiplication principle is used for steps done together (AND)."
+   "explanation": "The addition principle is used for separate alternatives (OR). The multiplication principle is used for steps done together (AND).",
+   "whyWrong": [
+    "That is backwards; OR adds the choices and AND multiplies them.",
+    "Separate OR choices are added, not multiplied.",
+    "",
+    "Steps done together with AND are multiplied, not added."
+   ]
   },
   {
    "id": "dm-140",
@@ -2044,7 +2878,13 @@
     "When the alternatives are mutually exclusive, so only one option is chosen"
    ],
    "answer": 3,
-   "explanation": "The addition principle needs separate, non-overlapping alternatives. Steps done one after another use multiplication."
+   "explanation": "The addition principle needs separate, non-overlapping alternatives. Steps done one after another use multiplication.",
+   "whyWrong": [
+    "Steps one after another use the multiplication principle, not addition.",
+    "Repetition is about how many times an item can be used, not about adding alternatives.",
+    "Order mattering points to permutations, not to the addition principle.",
+    ""
+   ]
   },
   {
    "id": "dm-141",
@@ -2058,7 +2898,13 @@
     "2"
    ],
    "answer": 2,
-   "explanation": "A set keeps only distinct elements, so it becomes {1, 2, 3, 4}, which has 4 elements."
+   "explanation": "A set keeps only distinct elements, so it becomes {1, 2, 3, 4}, which has 4 elements.",
+   "whyWrong": [
+    "That counts every ID typed, but a set drops the repeated 2 and 3.",
+    "That loses one distinct ID; 1, 2, 3 and 4 are all kept.",
+    "",
+    "That counts only the IDs that were typed twice, 2 and 3, and forgets 1 and 4."
+   ]
   },
   {
    "id": "dm-142",
@@ -2072,7 +2918,13 @@
     "It equals the empty set"
    ],
    "answer": 0,
-   "explanation": "{0} contains one element, the number 0. The empty set has cardinality 0, so they are different."
+   "explanation": "{0} contains one element, the number 0. The empty set has cardinality 0, so they are different.",
+   "whyWrong": [
+    "",
+    "Its size is defined; {0} simply has one element.",
+    "0 is the element inside the set, but the set still holds one item, so its size is 1.",
+    "The empty set has nothing in it, while {0} holds the number 0, so they are different."
+   ]
   },
   {
    "id": "dm-143",
@@ -2086,7 +2938,13 @@
     "{Kemar}"
    ],
    "answer": 0,
-   "explanation": "Union means OR: everyone in P or J or both, with each name written once."
+   "explanation": "Union means OR: everyone in P or J or both, with each name written once.",
+   "whyWrong": [
+    "",
+    "That keeps only the students in one subject, dropping Shanice and Andre who take both.",
+    "That is the intersection, students in both, not everyone in either.",
+    "That is only Kemar, the Python-only student, not the whole union."
+   ]
   },
   {
    "id": "dm-144",
@@ -2100,7 +2958,13 @@
     "{Tash}"
    ],
    "answer": 2,
-   "explanation": "Intersection means AND: only the names in both sets."
+   "explanation": "Intersection means AND: only the names in both sets.",
+   "whyWrong": [
+    "That lists the students in only one subject, the opposite of both.",
+    "That is the union, everyone in either subject, not just those in both.",
+    "",
+    "Tash takes Java only, so Tash is not in both."
+   ]
   },
   {
    "id": "dm-145",
@@ -2114,7 +2978,13 @@
     "{6, 7}"
    ],
    "answer": 0,
-   "explanation": "A minus B means in A BUT NOT in B. Removing 4 and 5 leaves {1, 2, 3}. B minus A would be {6, 7}."
+   "explanation": "A minus B means in A BUT NOT in B. Removing 4 and 5 leaves {1, 2, 3}. B minus A would be {6, 7}.",
+   "whyWrong": [
+    "",
+    "That is the intersection, the customers who bought both, which A minus B removes.",
+    "That keeps everyone in exactly one set, which is the symmetric difference, not A minus B.",
+    "That is B minus A, the juice-only customers, the wrong way round."
+   ]
   },
   {
    "id": "dm-146",
@@ -2128,7 +2998,13 @@
     "{1, 3, 5, 7, 9}"
    ],
    "answer": 3,
-   "explanation": "The complement is everything in U that is not in A, which is U minus A."
+   "explanation": "The complement is everything in U that is not in A, which is U minus A.",
+   "whyWrong": [
+    "The complement is only empty when A is all of U, but the odd numbers are missing from A.",
+    "That is A itself, not what is left outside A.",
+    "That is just the first five numbers of U, not the numbers outside A.",
+    ""
+   ]
   },
   {
    "id": "dm-147",
@@ -2142,7 +3018,13 @@
     "15"
    ],
    "answer": 2,
-   "explanation": "At least one = 30 + 25 minus 10 = 45. Neither = 50 minus 45 = 5."
+   "explanation": "At least one = 30 + 25 minus 10 = 45. Neither = 50 minus 45 = 5.",
+   "whyWrong": [
+    "That is the number who like at least one language, not the number who like neither.",
+    "That adds 30 and 25 to get 55, more than 50, but forgets to subtract the 10 counted twice.",
+    "",
+    "That is 25 minus 10, the students who like Java only."
+   ]
   },
   {
    "id": "dm-148",
@@ -2156,7 +3038,13 @@
     "150"
    ],
    "answer": 1,
-   "explanation": "Use n(A union B) = n(A) + n(B) minus n(A intersection B) = 70 + 50 minus 30 = 90."
+   "explanation": "Use n(A union B) = n(A) + n(B) minus n(A intersection B) = 70 + 50 minus 30 = 90.",
+   "whyWrong": [
+    "That is everyone surveyed, including those who bought neither.",
+    "",
+    "That subtracts the 30 who bought both twice instead of once.",
+    "That adds the 30 who bought both instead of subtracting them."
+   ]
   },
   {
    "id": "dm-149",
@@ -2170,7 +3058,13 @@
     "20"
    ],
    "answer": 3,
-   "explanation": "Python only = Python minus both = 30 minus 10 = 20."
+   "explanation": "Python only = Python minus both = 30 minus 10 = 20.",
+   "whyWrong": [
+    "That is the number who like both, the overlap, not Python only.",
+    "That is 25 minus 10, the Java-only students.",
+    "That is everyone who likes Python, including the 10 who also like Java.",
+    ""
+   ]
   },
   {
    "id": "dm-150",
@@ -2184,7 +3078,13 @@
     "9"
    ],
    "answer": 0,
-   "explanation": "Each element is either in or out of a subset: 2 to the power 3 = 8, including the empty set and the set itself."
+   "explanation": "Each element is either in or out of a subset: 2 to the power 3 = 8, including the empty set and the set itself.",
+   "whyWrong": [
+    "",
+    "That counts only the single-element subsets and misses the empty set and the bigger ones.",
+    "That leaves out the empty set and the full set {a, b, c}.",
+    "That is 3 squared, but each element is in or out, giving 2 to the power 3."
+   ]
   },
   {
    "id": "dm-151",
@@ -2198,7 +3098,13 @@
     "{1, 2, 3, 4}"
    ],
    "answer": 3,
-   "explanation": "Natural numbers less than 5 are 1, 2, 3 and 4. 5 is not less than 5."
+   "explanation": "Natural numbers less than 5 are 1, 2, 3 and 4. 5 is not less than 5.",
+   "whyWrong": [
+    "That includes 0, but here the natural numbers start at 1.",
+    "That includes 5, but 5 is not less than 5.",
+    "5 is not less than 5, so it does not belong at all.",
+    ""
+   ]
   },
   {
    "id": "dm-152",
@@ -2212,7 +3118,13 @@
     "A union B"
    ],
    "answer": 0,
-   "explanation": "By De Morgan's law, not (A or B) equals not A and not B."
+   "explanation": "By De Morgan's law, not (A or B) equals not A and not B.",
+   "whyWrong": [
+    "",
+    "That is everyone who does not use both, which still includes people using just one network.",
+    "That is people using Digicel but not Flow, who still use a network.",
+    "That is people using at least one network, the opposite of neither."
+   ]
   },
   {
    "id": "dm-153",
@@ -2226,7 +3138,13 @@
     "The set of months with 32 days"
    ],
    "answer": 3,
-   "explanation": "No month has 32 days, so the set has no elements. {0} has one element."
+   "explanation": "No month has 32 days, so the set has no elements. {0} has one element.",
+   "whyWrong": [
+    "{0} has one element, the number 0, so it is not empty.",
+    "There are vowels such as a, e, i, o and u, so the set is not empty.",
+    "Saturday and Sunday are weekend days, so the set is not empty.",
+    ""
+   ]
   },
   {
    "id": "dm-154",
@@ -2240,7 +3158,13 @@
     "{1, 2}"
    ],
    "answer": 2,
-   "explanation": "A singleton set has exactly one element."
+   "explanation": "A singleton set has exactly one element.",
+   "whyWrong": [
+    "That has three elements, but a singleton has exactly one.",
+    "That is the empty set, with no elements, not one.",
+    "",
+    "That has two elements, but a singleton has exactly one."
+   ]
   },
   {
    "id": "dm-155",
@@ -2254,7 +3178,13 @@
     "No, because the order is different"
    ],
    "answer": 1,
-   "explanation": "Order does not matter in a set, so A = B."
+   "explanation": "Order does not matter in a set, so A = B.",
+   "whyWrong": [
+    "Set equality is a maths idea and does not depend on any programming language.",
+    "",
+    "Elements have no fixed place in a set, so where 3 is written does not matter.",
+    "Order does not matter in a set; only which elements are in it."
+   ]
   },
   {
    "id": "dm-156",
@@ -2268,7 +3198,13 @@
     "{1, 2, 3, 4, 5, 6}, which is U"
    ],
    "answer": 3,
-   "explanation": "The complement of A is {4, 5, 6}. Together with A it gives the whole universal set U."
+   "explanation": "The complement of A is {4, 5, 6}. Together with A it gives the whole universal set U.",
+   "whyWrong": [
+    "That is A alone, forgetting to add the complement {4, 5, 6}.",
+    "Joining two sets can only give something at least as big as A, never the empty set.",
+    "That is just the complement of A, forgetting A itself.",
+    ""
+   ]
   },
   {
    "id": "dm-157",
@@ -2282,7 +3218,13 @@
     "U - A"
    ],
    "answer": 0,
-   "explanation": "In Python, & gives the intersection (AND), | gives the union, and - gives the difference."
+   "explanation": "In Python, & gives the intersection (AND), | gives the union, and - gives the difference.",
+   "whyWrong": [
+    "",
+    "That is the difference, students on team A but not team B.",
+    "That is the union, students on either team, not both.",
+    "That gives the students not on team A, which has nothing to do with being on both teams."
+   ]
   },
   {
    "id": "dm-158",
@@ -2296,7 +3238,13 @@
     "The set of all elements being considered in the problem"
    ],
    "answer": 3,
-   "explanation": "The universal set U contains everything under discussion, such as all students in the class."
+   "explanation": "The universal set U contains everything under discussion, such as all students in the class.",
+   "whyWrong": [
+    "That is the empty set, which has no elements, the opposite of the universal set.",
+    "That describes an intersection, not the universal set.",
+    "U is not every number in existence; it is only what the problem is talking about.",
+    ""
+   ]
   },
   {
    "id": "dm-159",
@@ -2310,7 +3258,13 @@
     "{1, 2, 3, 4}"
    ],
    "answer": 1,
-   "explanation": "A intersection B = {2, 3}, and joining it with A gives back A. This is the absorption law."
+   "explanation": "A intersection B = {2, 3}, and joining it with A gives back A. This is the absorption law.",
+   "whyWrong": [
+    "That is only the intersection; it forgets to join it with A.",
+    "",
+    "4 is in B only, so it is not in A or in A intersection B.",
+    "That is A union B, but the question joins A with the intersection, which adds nothing new."
+   ]
   },
   {
    "id": "dm-160",
@@ -2324,7 +3278,13 @@
     "{3, 4, 5}"
    ],
    "answer": 1,
-   "explanation": "Only 4 and 5 appear in A, B and C."
+   "explanation": "Only 4 and 5 appear in A, B and C.",
+   "whyWrong": [
+    "7 is in B and C but not in A, so it is not in all three.",
+    "",
+    "That is the union, students in any club, not in all three.",
+    "3 is in A and B but not in C, so it is not in all three."
+   ]
   }
  ]
 }

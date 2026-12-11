@@ -1,3 +1,5 @@
+import '../theme/app_theme.dart';
+import '../widgets/colour_parts.dart';
 import 'package:flutter/material.dart';
 
 import '../key_points.dart';
@@ -21,7 +23,10 @@ class _KeyPointsSubjectsScreenState extends State<KeyPointsSubjectsScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: const Text('Key Points to Know')),
+      appBar: const GradientAppBar(
+        gradient: LinearGradient(colors: [AppColours.orange, AppColours.amber]),
+        title: Text('Key Points to Know'),
+      ),
       body: FutureBuilder<List<KeyPointSubject>>(
         future: _subjects,
         builder: (context, snapshot) {
@@ -44,19 +49,17 @@ class _KeyPointsSubjectsScreenState extends State<KeyPointsSubjectsScreen> {
 
   /// This function builds the row for one subject.
   Widget _subjectTile(KeyPointSubject subject) {
-    return Card(
-      child: ListTile(
-        leading: const Icon(Icons.lightbulb),
-        title: Text(subject.name),
-        subtitle: Text(
+    final style = SubjectStyle.of(subject.subjectId);
+    return ColourTile(
+      icon: style.icon,
+      gradient: style.gradient,
+      title: subject.name,
+      subtitle:
           '${subject.pointCount} key points · ${subject.topics.length} topics',
-        ),
-        trailing: const Icon(Icons.chevron_right),
-        onTap: () => Navigator.push(
-          context,
-          MaterialPageRoute(
-            builder: (_) => KeyPointsScreen(subjectId: subject.subjectId),
-          ),
+      onTap: () => Navigator.push(
+        context,
+        MaterialPageRoute(
+          builder: (_) => KeyPointsScreen(subjectId: subject.subjectId),
         ),
       ),
     );

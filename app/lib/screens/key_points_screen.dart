@@ -1,3 +1,5 @@
+import '../theme/app_theme.dart';
+import '../widgets/colour_parts.dart';
 import 'package:flutter/material.dart';
 import '../widgets/speed_button.dart';
 
@@ -108,7 +110,8 @@ class _KeyPointsScreenState extends State<KeyPointsScreen> {
       for (final topic in subject.topics) ...topic.pointsOfKind(_kind),
     ];
     return Scaffold(
-      appBar: AppBar(
+      appBar: GradientAppBar(
+        gradient: SubjectStyle.of(widget.subjectId).gradient,
         title: Text('Key Points · ${subject.name}'),
         actions: const [SpeedButton()],
       ),

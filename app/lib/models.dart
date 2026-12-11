@@ -115,6 +115,7 @@ class Question {
   final String explanation;
   final String code;
   final List<String> walkthrough;
+  final List<String> whyWrong;
 
   const Question({
     required this.id,
@@ -126,6 +127,7 @@ class Question {
     required this.explanation,
     this.code = '',
     this.walkthrough = const [],
+    this.whyWrong = const [],
   });
 
   /// This function builds a question from JSON.
@@ -140,8 +142,15 @@ class Question {
       explanation: (json['explanation'] ?? '') as String,
       code: (json['code'] ?? '') as String,
       walkthrough: List<String>.from((json['walkthrough'] ?? const []) as List),
+      whyWrong: List<String>.from((json['whyWrong'] ?? const []) as List),
     );
   }
+}
+
+/// This function returns why one wrong option does not fit, or an empty string if not written.
+extension WhyWrong on Question {
+  String whyOptionIsWrong(int index) =>
+      index >= 0 && index < whyWrong.length ? whyWrong[index] : '';
 }
 
 /// This class is a ready-to-sit test: a title and its questions.

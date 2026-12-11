@@ -438,6 +438,12 @@
     "The if line asks a yes or no question: is money greater than or equal to price?",
     "In a flowchart, that question is drawn as a diamond with a Yes arrow and a No arrow.",
     "Here two hundred is not at least two hundred and fifty, so the No path runs and Not enough money is printed."
+   ],
+   "whyWrong": [
+    "A rectangle is for a plain process step like a calculation, but this step asks a yes-or-no question.",
+    "A parallelogram is for typing data in or showing it, not for asking whether there is enough money.",
+    "An oval only marks Start and Stop, not a question in the middle of the flowchart.",
+    ""
    ]
   },
   {
@@ -459,6 +465,12 @@
     "In a flowchart, reading these values is drawn as a parallelogram, the input and output shape.",
     "The third line multiplies them, which is a process step drawn as a rectangle.",
     "The print line shows Area equals ninety six point zero, another parallelogram step."
+   ],
+   "whyWrong": [
+    "",
+    "An oval only marks where the flowchart starts or stops, not where the user types something in.",
+    "A diamond is for a yes-or-no question, and typing in the length and width asks nothing.",
+    "A rectangle is for working something out, like length times width, not for reading what the user types."
    ]
   },
   {
@@ -480,6 +492,12 @@
     "The two assignments and the multiplication are process steps, drawn as rectangles.",
     "The print line is an output step, drawn as a parallelogram.",
     "The START and STOP terminators around the whole program are drawn as ovals."
+   ],
+   "whyWrong": [
+    "A parallelogram is for typing in or showing data, but Start and Stop do neither.",
+    "An arrow only joins symbols to show which way the steps flow; it cannot hold a label like Start.",
+    "",
+    "A diamond is for a yes-or-no question, and Start and Stop ask nothing."
    ]
   },
   {
@@ -500,6 +518,12 @@
     "The first line stores the three marks: seventy, eighty and ninety.",
     "The second line adds the marks and divides by three. This calculation is the process step, drawn as a rectangle.",
     "The last line displays Average colon eighty point zero, which is an output step drawn as a parallelogram."
+   ],
+   "whyWrong": [
+    "An oval only marks Start and Stop, not a sum in the middle of the program.",
+    "A diamond is for a yes-or-no question, but adding and dividing marks is just working something out.",
+    "",
+    "A parallelogram is for typing in or showing data, not for doing the adding and dividing."
    ]
   },
   {
@@ -520,6 +544,12 @@
     "The three price lines are the input: two fifty, one seventy five and three hundred.",
     "The total line adds the prices together. That addition is the processing.",
     "The print line shows Total bill seven hundred and twenty five, which is the output."
+   ],
+   "whyWrong": [
+    "",
+    "The total shown on screen is what comes out at the end, so it belongs in the Output row.",
+    "The three prices are what goes into the program, so they belong in the Input row.",
+    "The cashier is a person using the program, not a step the program carries out."
    ]
   },
   {
@@ -541,6 +571,12 @@
     "The while line repeats only while count is less than three, and count goes up by one on every pass.",
     "After three passes the condition becomes False, the loop ends, and Stop is printed.",
     "Shanice's version had no such exit, so it never finished, which breaks finiteness."
+   ],
+   "whyWrong": [
+    "Her algorithm does take values in; the problem is that it never stops.",
+    "",
+    "Simple wording is not the issue; the steps can be clear and still loop forever.",
+    "Working for many problems is not the issue; the trouble is that it never reaches Stop."
    ]
   },
   {
@@ -561,6 +597,12 @@
     "The first print has quotation marks around ten plus twenty five, so it is a string and is shown exactly as typed.",
     "The second print has no quotation marks, so Python first calculates ten plus twenty five, which is thirty five.",
     "Each print starts a new line, so the output is the text on one line and thirty five on the next."
+   ],
+   "whyWrong": [
+    "That treats the second line like text too, but 10 + 25 without quotes is worked out to 35.",
+    "That works out the first line too, but anything inside quotes is printed exactly as typed.",
+    "",
+    "That swaps the two lines around; the quoted text comes first and the sum comes second."
    ]
   },
   {
@@ -582,6 +624,12 @@
     "The second input line stores the text eight in b.",
     "Because both values are strings, the plus sign joins them instead of adding.",
     "So the program prints one two eight, written as one hundred and twenty eight."
+   ],
+   "whyWrong": [
+    "",
+    "Joining two strings puts no space between them, so there is no gap between 12 and 8.",
+    "That would only happen if the inputs were turned into numbers with int(), but input() gives text.",
+    "That assumes float() was used, but input() gives text, so the two strings are just joined."
    ]
   },
   {
@@ -603,6 +651,12 @@
     "The second line tries to add the number one to that string.",
     "Python cannot add a string and an integer, so it stops with a TypeError.",
     "Wrapping the input call in int turns the text into the number nineteen, and then age plus one gives twenty."
+   ],
+   "whyWrong": [
+    "",
+    "Adding the text 1 still mixes up types the wrong way and would just stick 1 on the end of 19.",
+    "That tries to turn the prompt words into a number, which fails, instead of turning the user's answer into one.",
+    "That turns age into a number but then adds the text 1 to it, so it still crashes."
    ]
   },
   {
@@ -624,6 +678,12 @@
     "A comment above them would explain the purpose of the code to a human reader.",
     "In Python a comment starts with the hash symbol, and Python ignores the rest of that line.",
     "Double slashes and slash star are comment styles from other languages and would cause an error here."
+   ],
+   "whyWrong": [
+    "",
+    "Two slashes start a comment in Java or C, but Python reads them as floor division and gives an error.",
+    "That is how comments are written in HTML web pages, not in Python.",
+    "Slash-star comments belong to languages like C and Java; Python does not understand them."
    ]
   },
   {
@@ -644,6 +704,12 @@
     "The first line stores the text Andre in the variable name.",
     "The print line has two values separated by a comma: the label Name colon and the variable.",
     "print puts one space between the values and replaces name with its value, so it shows Name colon space Andre."
+   ],
+   "whyWrong": [
+    "",
+    "That forgets that a comma in print() puts a space between the two values.",
+    "That prints the variable's name as text, but name has no quotes so Python shows what it holds, Andre.",
+    "print() does not show the quote marks around a string; they only tell Python where the text starts and ends."
    ]
   },
   {
@@ -664,6 +730,12 @@
     "The only line calls Print with a capital P.",
     "Python is case-sensitive, so it looks for something called Print, which does not exist.",
     "It stops with a NameError. Changing it to lowercase print fixes the program."
+   ],
+   "whyWrong": [
+    "",
+    "Python does not need semicolons at the end of lines, so that would not fix anything.",
+    "print() works on its own at any time; it does not depend on input() coming first.",
+    "Python treats single and double quotes the same, so the quotes are not the problem."
    ]
   },
   {
@@ -684,6 +756,12 @@
     "The line passes Hello to print without quotation marks.",
     "Without quotes Python treats Hello as the name of a variable.",
     "No variable called Hello was created, so Python raises a NameError. Writing it in quotes makes it a string."
+   ],
+   "whyWrong": [
+    "print() never needs a colon; colons go after lines like if and while.",
+    "Hello is not a number here; Python does not know what Hello is at all.",
+    "",
+    "Without quotes Python looks for a variable named Hello, finds none, and stops with an error."
    ]
   },
   {
@@ -705,6 +783,12 @@
     "The if line ends with a colon, so Python expects the next line to be indented.",
     "The print line starts at the left edge, so Python cannot tell it belongs to the if.",
     "Python refuses to run the program and reports an IndentationError."
+   ],
+   "whyWrong": [
+    "ValueError is about a bad value, like int(\"abc\"), but 18 is a perfectly fine number here.",
+    "age is defined on the very first line, so Python knows the name.",
+    "Comparing the number 19 with 18 is allowed, so there is no type mix-up.",
+    ""
    ]
   },
   {
@@ -726,6 +810,12 @@
     "first and second are given the values five and seven.",
     "The third line adds them and stores twelve in sum value, which is what the left arrow means in pseudocode.",
     "The print line shows twelve."
+   ],
+   "whyWrong": [
+    "Reading from the keyboard would be written as INPUT or READ, not with an arrow.",
+    "Showing on the screen would be written as OUTPUT or PRINT, not with an arrow.",
+    "The arrow does not compare anything; comparing would use a sign like greater than.",
+    ""
    ]
   },
   {
@@ -747,6 +837,12 @@
     "largest starts as a, which is four.",
     "Nothing has compared b or c yet, so printing now would show four, which is wrong.",
     "The next step must ask whether b is greater than largest, and if so store b in largest."
+   ],
+   "whyWrong": [
+    "That just grabs c without checking, so it would be wrong whenever b is the biggest, like here.",
+    "Adding and dividing by 3 finds the average, not the largest number.",
+    "Showing largest now would still print 4, because b and c were never checked.",
+    ""
    ]
   },
   {
@@ -767,6 +863,12 @@
     "celsius is set to thirty.",
     "Thirty times nine is two hundred and seventy, and dividing by five gives fifty four point zero, a float because of the single slash.",
     "Adding thirty two gives eighty six point zero, which is printed."
+   ],
+   "whyWrong": [
+    "That stops after 30 times 9 divided by 5 and forgets to add the 32.",
+    "",
+    "There is no half anywhere in this sum; 54 plus 32 is exactly 86.",
+    "That forgets that the / division always gives a decimal, so Python shows 86.0, not 86."
    ]
   },
   {
@@ -788,6 +890,12 @@
     "Twenty nine double slash five is floor division, which gives the whole number five.",
     "Twenty nine percent five is the remainder, four.",
     "print shows both values with a space between them: five four."
+   ],
+   "whyWrong": [
+    "",
+    "That uses normal division, but // drops the decimal part and keeps only the whole number 5.",
+    "That swaps the answers; the full buses, 5, come first and the leftover 4 comes second.",
+    "That rounds up to 6 buses, but // always rounds down to whole buses."
    ]
   },
   {
@@ -809,6 +917,12 @@
     "One thirty five double slash sixty gives two whole hours.",
     "One thirty five percent sixty gives the fifteen minutes left over.",
     "print joins all four values with spaces, so it shows two h fifteen m."
+   ],
+   "whyWrong": [
+    "That takes away only one hour, but 60 goes into 135 twice, leaving 15 minutes.",
+    "That forgets to divide by 60 at all and treats the minutes as hours.",
+    "That uses normal division, but // keeps only whole hours, so it gives 2, not 2.25.",
+    ""
    ]
   },
   {
@@ -829,6 +943,12 @@
     "The first line divides two hundred and forty five by three, giving eighty one point six six six and so on.",
     "The f-string puts the average inside curly braces with colon point two f.",
     "That format rounds the display to two decimal places, so the output is Average colon eighty one point six seven."
+   ],
+   "whyWrong": [
+    "",
+    "That ignores the :.2f, which cuts the display down to two decimal places.",
+    "That rounds to a whole number, but :.2f keeps two decimal places.",
+    "That chops off the extra digits, but :.2f rounds, so 81.666 becomes 81.67."
    ]
   },
   {
@@ -849,6 +969,12 @@
     "The first line stores Aaliyah Brown in name.",
     "The print line has curly braces but no letter f before the opening quote.",
     "Without the f, Python treats the braces as normal characters, so it prints Student colon, then name in curly braces, exactly as typed."
+   ],
+   "whyWrong": [
+    "",
+    "The braces are not removed; without the f, everything inside the quotes prints exactly as typed, braces and all.",
+    "That only happens with an f in front of the quote, which Kimberly forgot.",
+    "Braces inside normal text are allowed, so Python runs it fine and just prints them."
    ]
   },
   {
@@ -869,6 +995,12 @@
     "There is a single print statement with one string.",
     "Inside the string, backslash n is the newline escape sequence.",
     "Python prints STUDENT REPORT, moves to a new line at the backslash n, and then prints Name colon Devon."
+   ],
+   "whyWrong": [
+    "That uses a forward slash, but the code has a backslash n, and Python turns that into a new line.",
+    "That puts a space where the backslash n is, but backslash n starts a new line instead.",
+    "That shows the backslash n as letters, but Python reads it as a new-line code and never prints it.",
+    ""
    ]
   },
   {
@@ -889,6 +1021,12 @@
     "The first print shows Name colon Shanice.",
     "The second line is print with empty brackets, which outputs nothing but a newline.",
     "So there is a blank line before Age colon nineteen is printed."
+   ],
+   "whyWrong": [
+    "print() with nothing inside prints nothing at all on that line, not the word None.",
+    "print() has no memory of the last line, so it cannot repeat it.",
+    "",
+    "Empty brackets are allowed for print(), so there is no syntax mistake."
    ]
   },
   {
@@ -909,6 +1047,12 @@
     "This one readable line is a complete Python program.",
     "You do not need to write any binary or machine instructions yourself.",
     "The Python interpreter translates the statement for the computer, which is why Python is called a high-level language."
+   ],
+   "whyWrong": [
+    "",
+    "High-level does not mean hard; Python is actually popular because beginners can read it.",
+    "High-level is about how close the code is to human words, not how strong the computer must be.",
+    "That is the opposite; high-level code is plain words that get translated into binary for you."
    ]
   },
   {
@@ -930,6 +1074,12 @@
     "The second line adds two, so a becomes seven.",
     "The print runs next and shows seven.",
     "Only after printing is a changed to ten, so that change never appears in the output."
+   ],
+   "whyWrong": [
+    "That adds 10 too early, but the change to 10 happens after the print line has already run.",
+    "That forgets the second line, which adds 2 to a before the print.",
+    "That uses the last value, but print ran before a was set to 10.",
+    ""
    ]
   },
   {
@@ -950,6 +1100,12 @@
     "The program uses known test values: two fifty, one seventy five and three hundred.",
     "Working it out by hand, the correct total should be seven hundred and twenty five.",
     "The program prints seven twenty five, so the calculation is confirmed. If the numbers did not match, Rohan would know the bug is in the total line."
+   ],
+   "whyWrong": [
+    "",
+    "Printing random text gives no useful clues about which sum went wrong.",
+    "Starting over throws away working code and does not find the real mistake.",
+    "Changing types blindly is a guess; these are whole-number prices, so it would not fix a wrong total."
    ]
   },
   {
@@ -970,6 +1126,12 @@
     "In a saved script, this print statement is needed to show the result of two plus three.",
     "At the interactive shell, shown by three greater-than signs, you can type just two plus three.",
     "The shell evaluates the expression and displays five straight away, without print."
+   ],
+   "whyWrong": [
+    "The shell works the sum out instead of echoing back what was typed.",
+    "The shell shows the result of an expression straight away; print() is only needed in a saved script.",
+    "2 + 3 is a perfectly valid expression, so there is no syntax mistake.",
+    ""
    ]
   },
   {
@@ -990,6 +1152,12 @@
     "This is the rectangle program Odane wants to keep.",
     "Saved as a script, it can be run again at any time.",
     "Python script files end with dot p y, and using an underscore instead of a space keeps the file name easy to run."
+   ],
+   "whyWrong": [
+    "Python scripts end in .py; .python is not the extension Python looks for.",
+    "A .txt file is plain text, so it would not be recognised as a Python script.",
+    "The space in the name causes trouble when running the file from the command line.",
+    ""
    ]
   },
   {
@@ -1010,6 +1178,12 @@
     "a holds fifteen point one, a float, and b holds twenty five, an integer.",
     "Adding a float and an integer gives a float, so a plus b is forty point one.",
     "print shows Total colon forty point one. The decimal part is not dropped."
+   ],
+   "whyWrong": [
+    "That glues the digits together like text, but these are numbers, so they are added.",
+    "That drops the .1, but adding a float keeps the decimal part.",
+    "That loses the .1 from 15.1; the answer is 40.1, not a round 40.",
+    ""
    ]
   },
   {
@@ -1031,6 +1205,12 @@
     "In the second line, division happens before addition, so only m3 is divided by three, giving thirty.",
     "Seventy plus eighty plus thirty is one hundred and eighty, so the program prints one eighty point zero.",
     "Putting brackets around the three marks makes Python add them first and then divide, giving eighty point zero."
+   ],
+   "whyWrong": [
+    "Floor division still happens before the adding, so only m3 gets divided, just like the bug.",
+    "",
+    "That brackets m3 alone, which is exactly what the buggy line already does.",
+    "That multiplies the total by 3 instead of dividing, giving 720, not the average."
    ]
   },
   {
@@ -1051,6 +1231,12 @@
     "height is assigned nineteen point zero, which is written with a decimal point.",
     "type of height asks Python what kind of value it is.",
     "Any number with a decimal point is a float, so Python prints class float."
+   ],
+   "whyWrong": [
+    "19.0 has no quotes around it, so it is a number, not a string.",
+    "Python has no built-in type called decimal for plain numbers with a point; they are floats.",
+    "",
+    "The decimal point makes it a float, even though the part after the point is zero."
    ]
   },
   {
@@ -1072,6 +1258,12 @@
     "x plus y joins the strings to give seven three.",
     "int of x plus int of y converts them to numbers first, so seven plus three gives ten.",
     "print shows both results: seventy three, then ten."
+   ],
+   "whyWrong": [
+    "That adds the first pair too, but x and y are strings, so + just joins them into 73.",
+    "",
+    "That forgets that int() turns the text into numbers, so the second pair is added to 10.",
+    "That swaps the two results; the joined text 73 comes first, then the sum 10."
    ]
   },
   {
@@ -1092,6 +1284,12 @@
     "price holds nine point nine nine.",
     "int of price converts the float to an integer by cutting off the decimal part.",
     "It does not round up, so the output is nine."
+   ],
+   "whyWrong": [
+    "",
+    "int() gives a whole number with no decimal point, so it shows 9, not 9.0.",
+    "That rounds up, but int() simply chops off the decimal part.",
+    "That shows the price unchanged, but int() removes the .99."
    ]
   },
   {
@@ -1113,6 +1311,12 @@
     "Ten divided by four with a single slash is true division, giving two point five.",
     "Ten double slash four is floor division, which keeps only the whole part, two.",
     "print shows two point five and two."
+   ],
+   "whyWrong": [
+    "That forgets that / gives the full answer with decimals, 2.5.",
+    "That forgets that // drops the decimal part, giving 2.",
+    "That swaps the two results; / gives 2.5 first and // gives 2 second.",
+    ""
    ]
   },
   {
@@ -1133,6 +1337,12 @@
     "Seventeen divided by five is three groups with some left over.",
     "The percent sign is the modulus operator, which gives that remainder.",
     "Three times five is fifteen, and seventeen minus fifteen is two, so it prints two."
+   ],
+   "whyWrong": [
+    "That is normal division, 17 divided by 5, but % gives only the leftover.",
+    "",
+    "3 is how many full groups there are, but % gives the leftover students, which is 2.",
+    "17 does not split evenly by 5, so the remainder cannot be zero."
    ]
   },
   {
@@ -1153,6 +1363,12 @@
     "base is two and exponent is five.",
     "The double star means raise to the power.",
     "Two times two times two times two times two is thirty two, which is printed."
+   ],
+   "whyWrong": [
+    "",
+    "That multiplies 2 by 5, but two stars mean power, not times.",
+    "That works out 5 squared, swapping the base and the power.",
+    "That adds 2 and 5, but two stars mean raising to a power."
    ]
   },
   {
@@ -1173,6 +1389,12 @@
     "The expression mixes plus and times.",
     "Multiplication is done first, so three times four is twelve.",
     "Then two plus twelve gives fourteen, which is printed."
+   ],
+   "whyWrong": [
+    "That adds first, but Python multiplies before it adds unless there are brackets.",
+    "That multiplies everything, but there is a plus sign between 2 and 3.",
+    "",
+    "That adds all the numbers, ignoring the times sign."
    ]
   },
   {
@@ -1193,6 +1415,12 @@
     "symbol holds the string a b.",
     "The star operator with a string repeats it, here three times.",
     "No spaces are added, so the output is a b a b a b."
+   ],
+   "whyWrong": [
+    "Python does let you multiply text by a whole number; it repeats the text.",
+    "",
+    "Repeating a string adds no spaces between the copies.",
+    "Multiplying a string repeats it; it does not stick the number 3 on the end."
    ]
   },
   {
@@ -1214,6 +1442,12 @@
     "word of two is the third letter, M, because counting starts at zero.",
     "word of minus two counts from the end: minus one is A, minus two is C.",
     "print shows M and C separated by a space."
+   ],
+   "whyWrong": [
+    "",
+    "That counts from 1, but Python counts from 0, so index 2 is M, not A.",
+    "That counts minus 2 as the third letter from the end, but minus 1 is the last, so minus 2 is C.",
+    "That makes both counting mistakes: starting at 1 instead of 0, and miscounting from the end."
    ]
   },
   {
@@ -1234,6 +1468,12 @@
     "message holds the words Good morning.",
     "len counts every character: four letters in Good, one space, and seven letters in morning.",
     "Four plus one plus seven is twelve, which is printed."
+   ],
+   "whyWrong": [
+    "That forgets the space between Good and morning, which len() counts too.",
+    "That counts one character too many; there are 11 letters and 1 space.",
+    "",
+    "That counts words, but len() counts characters."
    ]
   },
   {
@@ -1255,6 +1495,12 @@
     "Capital J in place checks for an uppercase J, which is not there, so it gives False.",
     "Lowercase m in place is found, so it gives True.",
     "print shows False True."
+   ],
+   "whyWrong": [
+    "The lowercase m is in jamaica, so the second check is True.",
+    "That ignores capital letters; capital J is not the same as the lowercase j in jamaica.",
+    "",
+    "Capital J is not in the all-lowercase word, so the first check is False."
    ]
   },
   {
@@ -1276,6 +1522,12 @@
     "The second line tries to replace the character at index zero with K.",
     "Strings are immutable, which means they cannot be changed in place, so Python raises a TypeError.",
     "The fix is to assign a whole new string, such as Kanelle, to name."
+   ],
+   "whyWrong": [
+    "Strings cannot be changed one letter at a time, so Python stops with an error instead.",
+    "name is defined on the line before, so Python knows it.",
+    "",
+    "Python does not replace the whole string with K; it refuses to change the string at all."
    ]
   },
   {
@@ -1296,6 +1548,12 @@
     "Both names in this program follow the rules: lowercase words, joined by underscores, starting with a letter.",
     "The program stores Aaliyah and fifty eight and prints them.",
     "A valid name must not start with a digit, contain a space, or be a keyword such as if."
+   ],
+   "whyWrong": [
+    "if is a Python keyword, so it cannot be used as a variable name.",
+    "A variable name cannot start with a digit.",
+    "A variable name cannot have a space in it.",
+    ""
    ]
   },
   {
@@ -1317,6 +1575,12 @@
     "The tax rate zero point one five is typed directly into the calculation, so its meaning is hidden.",
     "It prints one thousand one hundred and fifty point zero.",
     "Storing the rate in a name written in capitals, such as G C T underscore RATE, shows other programmers it is a constant that should not change."
+   ],
+   "whyWrong": [
+    "Python has no const keyword, so that line would be a syntax error.",
+    "Two equals signs compare values; they do not store anything.",
+    "Quotes would turn the rate into text, which cannot be used in maths.",
+    ""
    ]
   },
   {
@@ -1338,6 +1602,12 @@
     "It is not empty, it contains one character, so the result is True.",
     "bool of the number zero gives False, because zero counts as false.",
     "print shows True False."
+   ],
+   "whyWrong": [
+    "\"0\" is a string with one character in it, and any non-empty string counts as True.",
+    "",
+    "The number zero counts as False, unlike the string \"0\".",
+    "That mixes them up; the string \"0\" is True and the number 0 is False."
    ]
   },
   {
@@ -1359,6 +1629,12 @@
     "The print line tries to join the string Age is with the integer using plus.",
     "Python cannot join text and a number, so it raises a TypeError.",
     "str of age turns twenty five into text, and then the join works."
+   ],
+   "whyWrong": [
+    "",
+    "Putting age in quotes prints the word age, not the number 25 stored in it.",
+    "You cannot subtract a number from text, so that just causes a different error.",
+    "age is already a whole number; the problem is joining it to text, which needs str(), not int()."
    ]
   },
   {
@@ -1379,6 +1655,12 @@
     "phrase holds Programming.",
     "The slice zero to four starts at index zero and stops just before index four.",
     "It takes P, r, o and g, so the output is Prog."
+   ],
+   "whyWrong": [
+    "That starts at index 1, but slicing from 0 includes the very first letter, P.",
+    "",
+    "That stops one letter short; 0 to 4 gives four letters, indexes 0, 1, 2 and 3.",
+    "That includes index 4, but a slice stops just before its end number."
    ]
   },
   {
@@ -1399,6 +1681,12 @@
     "town holds ocho rios in lowercase.",
     "The upper method returns a copy with every letter in capitals.",
     "So it prints OCHO RIOS."
+   ],
+   "whyWrong": [
+    "upper() changes every letter, not just the first word.",
+    "",
+    "That leaves the text unchanged, but upper() returns it in capital letters.",
+    "That capitalises only first letters, which is what title() does, not upper()."
    ]
   },
   {
@@ -1419,6 +1707,12 @@
     "order holds three foods separated by commas.",
     "split with a comma cuts the string at each comma.",
     "It returns a list of three strings, ackee, saltfish and breadfruit, which is printed with square brackets."
+   ],
+   "whyWrong": [
+    "",
+    "Printing a list shows square brackets and quotes, not plain words with spaces.",
+    "That leaves the string in one piece, but split(\",\") cuts it at every comma.",
+    "Round brackets mean a tuple, but split() always gives a list in square brackets."
    ]
   },
   {
@@ -1439,6 +1733,12 @@
     "Five greater than two is True.",
     "Ten less than five is False.",
     "and needs both sides to be True, so True and False gives False, which is stored in check and printed."
+   ],
+   "whyWrong": [
+    "and gives back True or False here, not one of the numbers being compared.",
+    "That only checks the first part; 10 < 5 is False, so and makes the whole thing False.",
+    "The comparisons always give True or False, so the result is never None.",
+    ""
    ]
   },
   {
@@ -1460,6 +1760,12 @@
     "x greater than five is True, so the or expression is True whatever the second part is.",
     "not x greater than five reverses True to False.",
     "print shows True False."
+   ],
+   "whyWrong": [
+    "x > 5 is True for 7, so the or part is True.",
+    "",
+    "That mixes them up; the or part is True, and not reverses True to False.",
+    "not flips x > 5 from True to False, so the second value cannot be True."
    ]
   },
   {
@@ -1480,6 +1786,12 @@
     "count starts at five.",
     "count equals count plus one makes it six.",
     "count equals count times two makes it twelve, which is printed."
+   ],
+   "whyWrong": [
+    "That stops after adding 1 and forgets the line that doubles count.",
+    "",
+    "That doubles 5 first and then adds 1, but the lines run in the other order.",
+    "That doubles the old value 5, but count was already 6 by then."
    ]
   },
   {
@@ -1501,6 +1813,12 @@
     "The line a comma b equals b comma a works out the right side first, giving twenty and ten.",
     "Those values are then stored in a and b, so they swap.",
     "print shows twenty ten."
+   ],
+   "whyWrong": [
+    "",
+    "That copies b into a but forgets that b also gets a's old value at the same time.",
+    "That assumes nothing changed, but the third line swaps the two values.",
+    "That copies a into both, but the swap gives each one the other's value."
    ]
   },
   {
@@ -1521,6 +1839,12 @@
     "float of the text two point five zero gives the number two point five.",
     "Multiplying by two gives five point zero, still a float.",
     "Python shows it as five point zero, without extra zeros."
+   ],
+   "whyWrong": [
+    "Python does not keep trailing zeros when it prints a float, so it shows 5.0.",
+    "",
+    "That repeats the text, but float() has already turned it into a number.",
+    "Multiplying a float gives a float, so Python shows 5.0 with the decimal point."
    ]
   },
   {
@@ -1541,6 +1865,12 @@
     "pi val holds three point one four one five nine.",
     "In the f-string, colon point two f shows the value with two decimal places.",
     "So it prints Pi colon three point one four."
+   ],
+   "whyWrong": [
+    "",
+    "That keeps only one decimal place, but .2f asks for two.",
+    "That ignores the :.2f, which cuts the display down to two decimal places.",
+    "That rounds up, but the next digit after 3.14 is 1, so it stays 3.14."
    ]
   },
   {
@@ -1561,6 +1891,12 @@
     "The first line uses one equals sign, which stores sixty in grade.",
     "The second line uses a double equals sign, which compares grade with sixty.",
     "Because grade is sixty, the comparison gives True, and True is printed."
+   ],
+   "whyWrong": [
+    "That is the wrong way round; one equals sign stores and two equals signs compare.",
+    "The first line uses one equals sign, which stores the value instead of comparing.",
+    "",
+    "The second line uses two equals signs, which only checks the value and stores nothing."
    ]
   },
   {
@@ -1581,6 +1917,12 @@
     "a holds the word True inside quotation marks, so it is a string.",
     "b holds True without quotation marks, so it is a Boolean.",
     "type shows class str for a and class bool for b."
+   ],
+   "whyWrong": [
+    "b has no quotes, so it is the real Boolean True, not text.",
+    "",
+    "a is in quotes, so it is a string, even though the word is True.",
+    "That swaps them; the quoted one is the string and the one without quotes is the Boolean."
    ]
   },
   {
@@ -1601,6 +1943,12 @@
     "The five is in quotation marks, so it is a string.",
     "The star operator repeats the string three times.",
     "code becomes five five five, which is printed."
+   ],
+   "whyWrong": [
+    "Repeating a string adds no spaces between the copies.",
+    "That multiplies the number 5 by 3, but \"5\" is in quotes, so it is text.",
+    "That sticks the 3 on the end, but the times sign repeats the text three times instead.",
+    ""
    ]
   },
   {
@@ -1621,6 +1969,12 @@
     "loss holds minus ten point five.",
     "abs gives the absolute value, the distance from zero, which is never negative.",
     "So it prints ten point five."
+   ],
+   "whyWrong": [
+    "That keeps the minus sign and drops the .5, but abs() only removes the sign.",
+    "abs() does not drop the decimal part; it keeps the .5.",
+    "",
+    "That leaves the value unchanged, but abs() removes the minus sign."
    ]
   },
   {
@@ -1641,6 +1995,12 @@
     "points starts at ten.",
     "plus equals five adds five, so points becomes fifteen.",
     "times equals two doubles it, so points becomes thirty, which is printed."
+   ],
+   "whyWrong": [
+    "That doubles only the 5 and adds 10, but the doubling line doubles the whole new value of 15.",
+    "",
+    "That stops after adding 5 and forgets the line that doubles points.",
+    "That doubles 10 first, but the adding happens before the doubling."
    ]
   },
   {
@@ -1662,6 +2022,12 @@
     "The if asks whether seventy five is at least eighty. It is not, so Grade A is skipped.",
     "The elif asks whether seventy five is at least seventy. It is, so Grade B is printed.",
     "Once one block runs, the rest of the chain, including else, is skipped."
+   ],
+   "whyWrong": [
+    "Grade C only prints if every test fails, but 75 >= 70 is True.",
+    "75 is not at least 80, so the first test fails.",
+    "Once one branch in an if-elif-else chain runs, the rest are skipped, so only one grade prints.",
+    ""
    ]
   },
   {
@@ -1683,6 +2049,12 @@
     "The first test asks whether eighty five is at least fifty. It is, so D is printed.",
     "The elif for A is never checked, because the chain stops at the first True condition.",
     "Testing mark greater than or equal to eighty first lets high marks reach A before the lower test catches them."
+   ],
+   "whyWrong": [
+    "Another check for 50 or more does not help; the real problem is the order of the checks.",
+    "",
+    "else has no condition, so it would hand out an A to anyone below 50 too.",
+    "Changing to greater-than does not fix the order; 85 would still pass the 50 check first."
    ]
   },
   {
@@ -1704,6 +2076,12 @@
     "The outer if asks whether sixty five is at least fifty. It is, so Python goes inside.",
     "The inner if asks whether sixty five is at least seventy five. It is not, so the inner else prints Pass.",
     "The last line is not indented under any if, so Done always prints."
+   ],
+   "whyWrong": [
+    "65 is not at least 75, so the inner else runs, not Distinction.",
+    "That forgets the inner check; 65 passes the first test, so Pass or Distinction prints before Done.",
+    "",
+    "That forgets Done, which sits outside both ifs and always prints."
    ]
   },
   {
@@ -1725,6 +2103,12 @@
     "The first test asks whether att is below sixty or grade is below fifty. Both are False, so it is not CRITICAL.",
     "The elif asks whether att is below seventy five or grade is below sixty. Sixty seven is below seventy five, so it is True.",
     "WARNING is printed and the else is skipped."
+   ],
+   "whyWrong": [
+    "Neither 67 is below 60 nor 55 below 50, so the CRITICAL test fails.",
+    "",
+    "Only one branch of an if-elif chain can run, so two lines can never print.",
+    "SAFE only prints if both tests fail, but 67 is below 75, so WARNING runs."
    ]
   },
   {
@@ -1746,6 +2130,12 @@
     "Neither is below the CRITICAL limits of sixty and fifty.",
     "Neither is below the WARNING limits of seventy five and sixty.",
     "Both tests are False, so the else block prints SAFE."
+   ],
+   "whyWrong": [
+    "",
+    "The else branch catches everything left over, so something always prints.",
+    "88 is not below 60 and 62 is not below 50, so CRITICAL does not fit.",
+    "88 is not below 75 and 62 is not below 60, so WARNING does not fit."
    ]
   },
   {
@@ -1767,6 +2157,12 @@
     "The first test asks whether att is below seventy five or grade below sixty. That is True, so WARNING prints.",
     "The elif for CRITICAL is never checked, even though her values meet it.",
     "The narrower, more serious CRITICAL rule must come first in the chain."
+   ],
+   "whyWrong": [
+    "The if branch is True, so WARNING prints; elif is only skipped because the first test already matched.",
+    "The low values do meet the CRITICAL test, but that check is never reached because WARNING comes first.",
+    "",
+    "In an if-elif chain only the first true branch runs, so both can never print."
    ]
   },
   {
@@ -1788,6 +2184,12 @@
     "The first if asks whether ninety is at least fifty. True, so Pass prints.",
     "The second if is a separate statement, not an elif, so it is also checked.",
     "Ninety is at least eighty, so Merit prints too."
+   ],
+   "whyWrong": [
+    "That forgets the first if, which is also True for 90 and prints Pass.",
+    "",
+    "The two ifs run top to bottom, so Pass prints before Merit.",
+    "That treats the second if like an elif, but separate ifs are each checked."
    ]
   },
   {
@@ -1809,6 +2211,12 @@
     "The if line has no colon at the end.",
     "Python requires a colon before an indented block, so it stops with a SyntaxError.",
     "Adding a colon after eighteen fixes it."
+   ],
+   "whyWrong": [
+    "Python does not need brackets around a condition.",
+    "else is optional, so leaving it out is not a syntax error.",
+    "Python does not need semicolons at the end of lines.",
+    ""
    ]
   },
   {
@@ -1830,6 +2238,12 @@
     "The if line also uses one equals sign, which means store, not compare.",
     "Python does not allow an assignment inside an if condition this way, so it reports a SyntaxError.",
     "Writing score double equals one hundred compares the values."
+   ],
+   "whyWrong": [
+    "if can test numbers; the problem is the single equals sign.",
+    "100 is a fine number to compare with; it does not need a decimal point.",
+    "Python uses a colon after if, not a semicolon.",
+    ""
    ]
   },
   {
@@ -1850,6 +2264,12 @@
     "is banned is set to False.",
     "not reverses a Boolean, so not False becomes True, which is stored in allowed.",
     "print shows Allowed colon True."
+   ],
+   "whyWrong": [
+    "not is worked out, so Python prints the result, not the words not False.",
+    "not always gives True or False, never None.",
+    "",
+    "That forgets that not flips the value, turning False into True."
    ]
   },
   {
@@ -1870,6 +2290,12 @@
     "p is False, q is True and r is True.",
     "The brackets are worked out first: False and True gives False.",
     "Then False or True gives True, which is printed."
+   ],
+   "whyWrong": [
+    "That only looks at p and q, but the or r part is True, which makes the whole thing True.",
+    "",
+    "These are True or False values, so the result is True or False, never None.",
+    "Python prints the value, not the letter p; and p is not even what decides the answer."
    ]
   },
   {
@@ -1890,6 +2316,12 @@
     "The outer loop gives p the values True and then False, and the inner loop does the same for q.",
     "Each line prints p, q, and the result of p or q.",
     "Only the last row, where both are False, shows False. Every other row shows True."
+   ],
+   "whyWrong": [
+    "If only one is False the other is True, and one True is enough for or to give True.",
+    "If p is False but q is True, or still gives True.",
+    "",
+    "When both are True, or gives True, not False."
    ]
   },
   {
@@ -1910,6 +2342,12 @@
     "The two loops print all four combinations of p and q.",
     "The third value on each line is p and q.",
     "Only the first row, where both are True, gives True. The other three rows give False."
+   ],
+   "whyWrong": [
+    "That is how many rows are True for or, not for and.",
+    "",
+    "Two rows have one True and one False, and and needs both True, so they give False.",
+    "Only the row where both are True gives True; the other three give False."
    ]
   },
   {
@@ -1930,6 +2368,12 @@
     "temp is twenty.",
     "The if asks whether twenty is greater than thirty. It is not, so the indented print is skipped.",
     "The last print is not indented, so it runs anyway and shows Done."
+   ],
+   "whyWrong": [
+    "20 is not above 30, so the indented Too hot line is skipped.",
+    "Too hot is skipped because 20 is not above 30; only Done prints.",
+    "Done is not indented, so it runs no matter what the if decides.",
+    ""
    ]
   },
   {
@@ -1951,6 +2395,12 @@
     "The condition needs age at least eighteen and has license.",
     "Seventeen is not at least eighteen, so the and gives False.",
     "The else block runs and prints You cannot drive."
+   ],
+   "whyWrong": [
+    "",
+    "and needs both parts True, but 17 is not 18 or older.",
+    "True and False values can be used in conditions, so there is no error.",
+    "Only one branch of an if-else ever runs, so both lines can never print."
    ]
   },
   {
@@ -1972,6 +2422,12 @@
     "Each line prints the ticket and its remainder after dividing by two, using the percent sign.",
     "Fourteen leaves remainder zero and fifteen leaves remainder one.",
     "So an even ticket is one where ticket percent two double equals zero."
+   ],
+   "whyWrong": [
+    "Normal division only gives 0 when the ticket is 0, so this misses every other even number.",
+    "Floor division by 2 equals 1 only for tickets 2 and 3, so it does not test evenness.",
+    "A remainder of 1 means the number is odd, which is the opposite.",
+    ""
    ]
   },
   {
@@ -1993,6 +2449,12 @@
     "The if compares it with lowercase yes using the double equals sign.",
     "Capital Yes is not equal to lowercase yes, so the else prints Stopped.",
     "Adding dot lower after input turns Yes into yes first, so the test would pass."
+   ],
+   "whyWrong": [
+    "The or \"YES\" part is always True on its own, so this would accept any answer at all.",
+    "One equals sign stores a value; it cannot be used to compare inside an if.",
+    "int() would crash on a word like yes, because it only turns digit text into numbers.",
+    ""
    ]
   },
   {
@@ -2014,6 +2476,12 @@
     "The if tries to check whether that string is greater than or equal to the number eighteen.",
     "Python cannot compare a string with an integer this way, so it raises a TypeError.",
     "Using int around input converts the text into a number first."
+   ],
+   "whyWrong": [
+    "age is set on the first line, so the name is defined.",
+    "18 should stay a number; the real fix is to turn age into a number with int().",
+    "",
+    "ValueError comes from bad values like int(\"abc\"); comparing text with a number gives a TypeError."
    ]
   },
   {
@@ -2035,6 +2503,12 @@
     "The expression asks whether mark is at least zero, or at most one hundred.",
     "The first part is True, so or gives True and the bad mark is accepted.",
     "A chained comparison, zero less than or equal to mark less than or equal to one hundred, needs both limits to hold."
+   ],
+   "whyWrong": [
+    "",
+    "That is True only for negative marks, which are the invalid ones.",
+    "That is the broken check itself; every number is at least 0 or at most 100, so it always says True.",
+    "No number can be both below 0 and above 100, so this is always False."
    ]
   },
   {
@@ -2056,6 +2530,12 @@
     "The first if asks whether nine is greater than four. It is, so largest becomes nine.",
     "The second if asks whether seven is greater than nine. It is not, so largest stays nine.",
     "The program prints nine."
+   ],
+   "whyWrong": [
+    "That adds the numbers up, but the program only keeps the biggest one.",
+    "That is just the starting value; 9 is bigger, so largest changes to 9.",
+    "",
+    "7 is checked last, but it is not bigger than 9, so largest stays 9."
    ]
   },
   {
@@ -2077,6 +2557,12 @@
     "The outer if checks age, and only if that is True does the inner if check has id.",
     "Both are True, so Enter is printed.",
     "Because both must be True, the same decision can be written as one if with and."
+   ],
+   "whyWrong": [
+    "",
+    "not flips the age test, so it would let in people under 18.",
+    "That chains the comparisons oddly, checking whether 18 equals has_id, which is not the same rule.",
+    "or lets someone in with only one of the two, but the nested ifs need both."
    ]
   },
   {
@@ -2098,6 +2584,12 @@
     "The if asks whether six thousand is at least five thousand. It is, so the discount line runs.",
     "Six thousand times ten divided by one hundred is six hundred point zero, and six thousand minus that is five thousand four hundred point zero.",
     "The single slash makes the result a float, so it prints five four zero zero point zero."
+   ],
+   "whyWrong": [
+    "6000 is at least 5000, so the discount is taken off.",
+    "The / division makes the answer a float, so Python shows 5400.0, not 5400.",
+    "",
+    "That is just the discount amount, but the program prints the total after taking it off."
    ]
   },
   {
@@ -2118,6 +2610,12 @@
     "temp is thirty.",
     "Thirty greater than thirty two is False, so Hot is skipped.",
     "Thirty greater than or equal to twenty five is True, so Warm is printed and the else is skipped."
+   ],
+   "whyWrong": [
+    "The else only runs if both tests fail, but 30 is at least 25.",
+    "Only one branch of an if-elif-else chain runs, so only Warm prints.",
+    "30 is not above 32, so the Hot test fails.",
+    ""
    ]
   },
   {
@@ -2139,6 +2637,12 @@
     "In the first expression the brackets come first: True and False is False, and not False is True.",
     "In the second expression not applies only to a, giving False, and False and False is False.",
     "print shows True False."
+   ],
+   "whyWrong": [
+    "That gets both wrong; a and b is False so not of it is True, and not a is False.",
+    "",
+    "The first part is True, because a and b is False and not flips it.",
+    "In the second part not only flips a, so it becomes False and False, which is False."
    ]
   },
   {
@@ -2160,6 +2664,12 @@
     "Nineteen hundred divides by four, but it also divides by one hundred, so the first bracket is False.",
     "Nineteen hundred does not divide by four hundred, so the last part is False too.",
     "False or False gives False, which is printed."
+   ],
+   "whyWrong": [
+    "The program prints True or False from the test, not the year itself.",
+    "",
+    "1900 divides by 4 but also by 100 and not by 400, so it is not a leap year.",
+    "The comparisons always give True or False, never None."
    ]
   },
   {
@@ -2181,6 +2691,12 @@
     "The chain tests the bands from highest to lowest and stops at the first True condition.",
     "Six fifty is not at least seven fifty, but it is at least six hundred, so Band B prints.",
     "Choosing one band out of several is exactly what if, elif, else is for."
+   ],
+   "whyWrong": [
+    "A single if only decides whether one thing happens, not which of four bands to pick.",
+    "",
+    "if-else gives only two choices, but there are four bands.",
+    "A for loop repeats steps; it does not choose between options."
    ]
   },
   {
@@ -2201,6 +2717,12 @@
     "age is sixteen.",
     "The if checks whether sixteen is at least eighteen, which is False, so the else prints Minor.",
     "Choosing one of two paths like this is selection. Sequence is running lines in order, and iteration is repeating with loops."
+   ],
+   "whyWrong": [
+    "Repetition means doing something again and again, but an if just picks a path once.",
+    "Sequence is lines running one after another; an if chooses between them instead.",
+    "Iteration means loops like for and while, not choosing with if.",
+    ""
    ]
   },
   {
@@ -2222,6 +2744,12 @@
     "The two indented prints belong to the if, so both are skipped.",
     "The last print is at the same level as the if, so it is outside the block and always runs.",
     "Only Goodbye is printed."
+   ],
+   "whyWrong": [
+    "logged_in is False, so the two indented lines are skipped.",
+    "Dashboard is indented under the if too, so it is skipped along with Welcome.",
+    "Goodbye is not indented, so it always runs.",
+    ""
    ]
   },
   {
@@ -2243,6 +2771,12 @@
     "The condition uses greater than, not greater than or equal.",
     "Fifty greater than fifty is False, so the else prints Fail.",
     "To include fifty as a pass, the condition should be mark greater than or equal to fifty."
+   ],
+   "whyWrong": [
+    "",
+    "The code uses greater-than, and 50 is not greater than 50, so Pass is skipped.",
+    "Only one branch of an if-else runs, so both lines cannot print.",
+    "The else catches the case, so Fail is printed."
    ]
   },
   {
@@ -2264,6 +2798,12 @@
     "eligible stores the result of age at least eighteen and mark at least fifty.",
     "Age passes but mark does not, so eligible is False.",
     "The if uses the Boolean directly, so the else prints Not eligible."
+   ],
+   "whyWrong": [
+    "Only one branch of an if-else runs, so both lines cannot print.",
+    "eligible is used as the condition, not printed, so the word False never shows.",
+    "The mark 45 is below 50, so eligible is False and Eligible is skipped.",
+    ""
    ]
   },
   {
@@ -2285,6 +2825,12 @@
     "range of one to six gives one, two, three, four and five.",
     "Each pass adds n to total: one, three, six, ten, fifteen.",
     "After the loop, fifteen is printed."
+   ],
+   "whyWrong": [
+    "",
+    "That is just the last number, but the loop adds up all five.",
+    "That forgets the 5, but range(1, 6) does include 5 and stops before 6.",
+    "That adds the 6 too, but range stops before its end number."
    ]
   },
   {
@@ -2305,6 +2851,12 @@
     "range of zero to ten in steps of three starts at zero.",
     "It adds three each time: zero, three, six, nine.",
     "Twelve would pass the stop value of ten, so it stops at nine, and list shows the four numbers."
+   ],
+   "whyWrong": [
+    "12 is past the stop value of 10, so it is not included.",
+    "That forgets the start value 0, which is the first number in the list.",
+    "",
+    "That drops the 9, but 9 is still below 10, so it is included."
    ]
   },
   {
@@ -2325,6 +2877,12 @@
     "range of five to zero with a step of minus one counts down.",
     "It gives five, four, three, two and one.",
     "The stop value zero is never included."
+   ],
+   "whyWrong": [
+    "That counts up, but the step of minus 1 makes it count down.",
+    "",
+    "That includes 0, but range stops before its end number.",
+    "The step counts down from 5 to 0, so the list is not empty."
    ]
   },
   {
@@ -2346,6 +2904,12 @@
     "The while checks count less than or equal to three. One passes, so one is printed and count becomes two.",
     "The same happens for two and three.",
     "When count becomes four the condition is False and the loop ends."
+   ],
+   "whyWrong": [
+    "",
+    "count starts at 1, not 0.",
+    "When count reaches 4 the test 4 <= 3 is False, so 4 is never printed.",
+    "That stops too early; 3 <= 3 is True, so 3 prints."
    ]
   },
   {
@@ -2367,6 +2931,12 @@
     "The while condition count less than or equal to five is True.",
     "The body prints a line but never changes count, so the condition stays True forever.",
     "Adding count equals count plus one inside the loop lets count reach six and stop the loop. Do not run this version, because it never ends."
+   ],
+   "whyWrong": [
+    "count never changes, so count < 5 stays True forever just the same.",
+    "break before the print would stop the loop at once, so no students would be shown.",
+    "",
+    "An if runs once, so it would print only Student 1 instead of all five."
    ]
   },
   {
@@ -2388,6 +2958,12 @@
     "For one, two and three, the if is False, so each is printed.",
     "When n is four, break ends the loop immediately, before the print.",
     "So the output is one, two, three."
+   ],
+   "whyWrong": [
+    "break stops the loop before the print line runs for 4, so 4 never shows, and 1 to 3 do show.",
+    "",
+    "That treats break like continue, but break ends the whole loop instead of skipping one number.",
+    "That prints 4 too, but break runs before the print line when n is 4."
    ]
   },
   {
@@ -2408,6 +2984,12 @@
     "seat takes the values one to five.",
     "When seat is three, continue skips the print and jumps to the next value.",
     "Every other seat is printed, so the output is one, two, four, five."
+   ],
+   "whyWrong": [
+    "That treats continue like break, but continue only skips seat 3 and the loop carries on.",
+    "",
+    "That prints only the skipped seat, which is the opposite of what continue does.",
+    "That ignores the continue line, which skips the print for seat 3."
    ]
   },
   {
@@ -2428,6 +3010,12 @@
     "The outer loop runs with i equal to one and then two.",
     "For each i, the inner loop runs j as one and then two.",
     "When i is one it prints one and two. When i is two it prints two and four."
+   ],
+   "whyWrong": [
+    "That doubles every product, but i and j only go up to 2, so the biggest product is 2 times 2.",
+    "That only multiplies matching pairs like 1 times 1 and 2 times 2, but the inner loop runs fully each time.",
+    "",
+    "That counts 1 to 4, but the prints are products, and 1 times 2 and 2 times 1 are both 2."
    ]
   },
   {
@@ -2448,6 +3036,12 @@
     "The outer loop runs three times, once for each class.",
     "For every class, the inner loop runs four times, once for each period.",
     "So the inner print runs three times four, which is twelve times."
+   ],
+   "whyWrong": [
+    "That counts only the classes, but each class runs through all 4 periods.",
+    "",
+    "That adds 3 and 4, but nested loops multiply: 3 classes times 4 periods.",
+    "That counts only one class's periods, but the inner loop runs again for every class."
    ]
   },
   {
@@ -2469,6 +3063,12 @@
     "The loop takes each price: two fifty, one seventy five, three hundred.",
     "total grows to two fifty, then four twenty five, then seven twenty five.",
     "print shows Total colon seven twenty five."
+   ],
+   "whyWrong": [
+    "",
+    "That joins the prices like text, but they are numbers, so they are added.",
+    "That forgets the loop adds each price to total.",
+    "That keeps only the last price, but += adds every price to the total."
    ]
   },
   {
@@ -2490,6 +3090,12 @@
     "The loop checks the numbers one to ten.",
     "Each time n percent two is zero, the number is even and count goes up by one.",
     "Two, four, six, eight and ten are even, so five is printed."
+   ],
+   "whyWrong": [
+    "That misses 10, but range(1, 11) goes up to and includes 10.",
+    "That counts every number from 1 to 10, not just the even ones.",
+    "",
+    "That adds up the even numbers, but the program adds 1 each time, so it counts them."
    ]
   },
   {
@@ -2511,6 +3117,12 @@
     "While x is less than twenty, x is multiplied by three: it becomes three, then nine, then twenty seven.",
     "When x is twenty seven, x less than twenty is False, so the loop stops.",
     "print shows twenty seven."
+   ],
+   "whyWrong": [
+    "x never equals 20; it jumps from 9 straight to 27.",
+    "",
+    "9 is still below 20, so the loop runs once more and makes it 27.",
+    "Once x is 27 the test x < 20 fails, so it never gets to 81."
    ]
   },
   {
@@ -2532,6 +3144,12 @@
     "Five is not zero, so it is added and the next input, seven, is read.",
     "Seven is added, making twelve, and then zero is read.",
     "Zero is the sentinel, so the loop stops without adding it, and twelve is printed."
+   ],
+   "whyWrong": [
+    "That forgets the loop adds 5 and 7 before the 0 stops it.",
+    "",
+    "That keeps only the first price, but 7 is added too before 0 ends the loop.",
+    "That keeps only the second price, but 5 was already added to the total."
    ]
   },
   {
@@ -2552,6 +3170,12 @@
     "The for loop takes each character of a b c in turn.",
     "upper turns each one into a capital letter.",
     "end equals empty quotes stops print from starting a new line, so the letters appear together as A B C."
+   ],
+   "whyWrong": [
+    "",
+    "end=\"\" stops print from moving to a new line, so the letters stay on one line.",
+    "end=\"\" puts nothing between the letters, not a space.",
+    "That forgets upper(), which turns each letter into a capital."
    ]
   },
   {
@@ -2572,6 +3196,12 @@
     "range with one argument, three, starts at zero.",
     "It stops before three, so it gives zero, one and two.",
     "list shows them in square brackets."
+   ],
+   "whyWrong": [
+    "range(3) gives a sequence of numbers counting up, not just the number 3.",
+    "range with one number starts at 0, not 1, and stops before 3.",
+    "",
+    "That includes 3, but range stops before its end number."
    ]
   },
   {
@@ -2592,6 +3222,12 @@
     "This loop uses range of one to ten.",
     "The stop value is never included, so it prints one to nine only.",
     "To include ten, the stop value must be eleven."
+   ],
+   "whyWrong": [
+    "",
+    "range(10) starts at 0 and stops at 9, so it never prints 10.",
+    "That starts at 0 and stops at 9, so it prints 0 and misses 10.",
+    "That is the same broken loop, which stops at 9."
    ]
   },
   {
@@ -2613,6 +3249,12 @@
     "The while loop keeps going as long as pin is not equal to the correct PIN.",
     "Each pass takes the next attempt and adds one to i.",
     "It stops on the third try. Because the number of tries is not known in advance, a while loop is the natural choice."
+   ],
+   "whyWrong": [
+    "",
+    "An if-else checks only once, so it cannot keep asking until the right PIN is typed.",
+    "range(3) fixes the number of tries in advance, but here nobody knows how many will be needed.",
+    "Nested for loops repeat a fixed number of times, which does not fit an unknown number of tries."
    ]
   },
   {
@@ -2633,6 +3275,12 @@
     "range of one to four gives one, two and three.",
     "On each pass the f-string inserts i and five times i.",
     "So three lines print: five times one is five, five times two is ten, five times three is fifteen."
+   ],
+   "whyWrong": [
+    "That includes 4, but range(1, 4) stops before 4.",
+    "",
+    "The f-string swaps in the actual values of i and 5 times i, not the letters.",
+    "That starts at 0, but range(1, 4) starts at 1."
    ]
   },
   {
@@ -2653,6 +3301,12 @@
     "range of one to four gives i as one, two and three.",
     "The star string is repeated i times.",
     "The lines have one, two and three stars."
+   ],
+   "whyWrong": [
+    "That prints one star each time, but the star is repeated i times, so each line grows.",
+    "That starts at 2 stars, but i starts at 1, so the first line has one star.",
+    "That counts down, but i goes up from 1 to 3, so the triangle grows.",
+    ""
    ]
   },
   {
@@ -2674,6 +3328,12 @@
     "On attempt one the user types wrong, which does not match, so the loop continues.",
     "On attempt two the user types secret, so Access on try two is printed.",
     "break then ends the loop, so there is no third attempt."
+   ],
+   "whyWrong": [
+    "break stops the loop after the match, so there is no third try and only one line prints.",
+    "The first thing typed was wrong, so the match happens on try 2.",
+    "The right PIN came on the second try, and break stops the loop there.",
+    ""
    ]
   },
   {
@@ -2695,6 +3355,12 @@
     "range of one to five gives one, two, three and four.",
     "result is multiplied by each: one, two, six, twenty four.",
     "Twenty four is printed."
+   ],
+   "whyWrong": [
+    "That is 5 factorial, but range(1, 5) stops before 5.",
+    "",
+    "result starts at 1, not 0, so the multiplying does not get stuck at 0.",
+    "That adds 1 to 4, but the loop multiplies them."
    ]
   },
   {
@@ -2716,6 +3382,12 @@
     "Inside the loop, two is subtracted before printing, so five is printed, then three, then one.",
     "When n is one the condition n greater than zero is still True, so it becomes minus one and is printed.",
     "Now minus one is not greater than zero, so the loop stops."
+   ],
+   "whyWrong": [
+    "That misses the last pass; when n is 1 the loop still runs and prints minus 1.",
+    "That prints 7, but n is reduced before each print, so 7 never shows.",
+    "",
+    "That prints n before reducing it, but the code takes away 2 first."
    ]
   },
   {
@@ -2736,6 +3408,12 @@
     "names has two items, Ana and Ben.",
     "len of names is two, so range gives the indexes zero and one.",
     "Each pass prints the index and the name at that index: zero Ana, then one Ben."
+   ],
+   "whyWrong": [
+    "That counts from 1, but range(len(names)) starts at 0.",
+    "That forgets the index i, which is printed before each name.",
+    "That swaps the names; index 0 is Ana and index 1 is Ben.",
+    ""
    ]
   },
   {
@@ -2757,6 +3435,12 @@
     "The loop compares each score with largest.",
     "Ninety one is bigger, so largest becomes ninety one. Sixty is not bigger.",
     "Ninety one is printed."
+   ],
+   "whyWrong": [
+    "",
+    "That adds the scores up, but the loop only keeps the biggest one.",
+    "60 comes after 91 but is smaller, so largest does not change to it.",
+    "That is only the starting value; 91 is bigger, so largest changes."
    ]
   },
   {
@@ -2777,6 +3461,12 @@
     "range of two to eleven in steps of two starts at two.",
     "It gives two, four, six, eight and ten, one per line.",
     "Eleven is the stop value and is never reached, so there are five numbers."
+   ],
+   "whyWrong": [
+    "",
+    "That counts one too many; 12 would be past the stop value 11.",
+    "That is the last number, not how many numbers there are.",
+    "That misses 10, which is below 11, so it is included."
    ]
   },
   {
@@ -2797,6 +3487,12 @@
     "range of four gives zero, one, two and three.",
     "pass means do nothing, so the loop just runs.",
     "After the loop, i keeps its last value, three, which is printed."
+   ],
+   "whyWrong": [
+    "range(4) stops before 4, so i never reaches 4.",
+    "0 is the first value, but i keeps the last value after the loop.",
+    "",
+    "In Python the loop variable is still there after the loop, holding its last value."
    ]
   },
   {
@@ -2818,6 +3514,12 @@
     "For each row, the inner loop starts with seat one and prints it.",
     "When seat is two, break leaves only the inner loop.",
     "The outer loop carries on with the next row, so the output is row one seat one, then row two seat one."
+   ],
+   "whyWrong": [
+    "That describes what continue does in the outer loop, but this break sits in the inner loop.",
+    "break only leaves the loop it is directly in, not both loops.",
+    "break leaves the inner loop; it does not start it over.",
+    ""
    ]
   },
   {
@@ -2839,6 +3541,12 @@
     "The while asks whether ten is less than five. It is False straight away.",
     "The loop body never runs, so Reorder is never printed.",
     "The line after the loop prints Done."
+   ],
+   "whyWrong": [
+    "10 is not below 5, so the loop body never runs and Reorder never prints.",
+    "The loop never runs, and Done sits outside the loop so it does print.",
+    "",
+    "Done is after the loop and always runs."
    ]
   },
   {
@@ -2860,6 +3568,12 @@
     "n percent ten takes the last digit, two, and n double slash ten removes it, leaving forty seven.",
     "Next seven is added and n becomes four, then four is added and n becomes zero.",
     "Two plus seven plus four is thirteen, which is printed."
+   ],
+   "whyWrong": [
+    "That reverses the digits, but the loop adds them up.",
+    "",
+    "That is the original number, but the loop adds its digits together.",
+    "That stops after two digits, but the loop keeps going until n is 0, adding the 4 as well."
    ]
   },
   {
@@ -2880,6 +3594,12 @@
     "marks holds seventy, eighty and ninety, and total starts at zero.",
     "The loop adds each mark, so total becomes two hundred and forty.",
     "len of marks is three, and two forty divided by three is eighty point zero, which is printed."
+   ],
+   "whyWrong": [
+    "That prints the total, but the program divides it by the number of marks.",
+    "Division with / always gives a float, so Python shows 80.0, not 80.",
+    "That is the total as a float, but the program divides it by 3 to get the average.",
+    ""
    ]
   },
   {
@@ -2901,6 +3621,12 @@
     "The return line joins Hello and a space with name and sends the result back.",
     "The call greet of Kemar passes Kemar into name, so the function returns Hello Kemar.",
     "print displays the returned text."
+   ],
+   "whyWrong": [
+    "The function has a return line, so it gives back text, not None.",
+    "That prints the word name, but name holds the value passed in, Kemar.",
+    "Python runs the function and prints its result, not the call written out.",
+    ""
    ]
   },
   {
@@ -2922,6 +3648,12 @@
     "x equals show calls the function, so Hi is printed.",
     "A function with no return gives back None, so x holds None.",
     "The last line prints None."
+   ],
+   "whyWrong": [
+    "Hi is printed once by the call; the second print shows what show() gave back, which is None.",
+    "That forgets that calling show() already printed Hi.",
+    "That forgets the second print, which shows None because show() has no return line.",
+    ""
    ]
   },
   {
@@ -2942,6 +3674,12 @@
     "def area has two parameters, length and width, listed in the brackets.",
     "The call area of twelve and eight passes two arguments, the actual values.",
     "Twelve goes into length and eight into width, so the function returns ninety six, which is printed."
+   ],
+   "whyWrong": [
+    "12 and 8 are the values sent in when calling, so they are arguments, not parameters.",
+    "That is the wrong way round; the names in the def line are the parameters.",
+    "",
+    "length and width are the names in the def line, so they are parameters, not arguments."
    ]
   },
   {
@@ -2963,6 +3701,12 @@
     "total of two fifty leaves out qty, so the default one is used and the result is two fifty.",
     "total of two fifty and three replaces the default with three, giving seven fifty.",
     "print shows both: two fifty and seven fifty."
+   ],
+   "whyWrong": [
+    "That ignores the 3 in the second call, which replaces the default and gives 750.",
+    "qty has a default of 1, so leaving it out is allowed.",
+    "",
+    "The first call gives no qty, so the default 1 is used, giving 250."
    ]
   },
   {
@@ -2984,6 +3728,12 @@
     "The call uses keyword arguments, age equals nineteen and name equals Andre.",
     "Keyword arguments are matched by name, not by position, so name is Andre and age is nineteen.",
     "The function prints Andre is nineteen."
+   ],
+   "whyWrong": [
+    "",
+    "Keyword arguments match by name, so name still gets Andre and age gets 19.",
+    "Keyword arguments can be given in any order because they are matched by name.",
+    "Python prints the values held in name and age, not the words name and age."
    ]
   },
   {
@@ -3005,6 +3755,12 @@
     "The call calc runs the function, and when it ends, result disappears.",
     "The last line tries to print result outside the function, where it does not exist.",
     "Python raises a NameError. Returning the value and storing it would fix this."
+   ],
+   "whyWrong": [
+    "result only exists inside calc, so the print outside cannot see the 50.",
+    "Python does not give back None for a missing name; it stops with an error.",
+    "",
+    "result is not set to 0 outside the function; outside, it does not exist at all."
    ]
   },
   {
@@ -3026,6 +3782,12 @@
     "Inside change, x equals ten creates a new local x, separate from the global one.",
     "Calling change does not touch the global x.",
     "So the last line prints five."
+   ],
+   "whyWrong": [
+    "The global x still holds 5, so it is not None.",
+    "",
+    "The x = 10 inside change makes a new local x, leaving the outside x alone.",
+    "Nothing adds the two values; the inner x is a separate variable."
    ]
   },
   {
@@ -3047,6 +3809,12 @@
     "Inside visit, the global keyword tells Python to use that same count.",
     "count equals count plus one changes the global value to one.",
     "After the call, print shows one."
+   ],
+   "whyWrong": [
+    "",
+    "global makes the function change the outer count, so it goes up from 0.",
+    "count is a number set to 1, not None.",
+    "global tells Python to use the outer count, so there is no local-variable error."
    ]
   },
   {
@@ -3067,6 +3835,12 @@
     "check of five: five greater than zero is True, so the function returns positive and stops.",
     "check of zero: the if is False, so Python reaches the second return and gives not positive.",
     "print shows both results on one line."
+   ],
+   "whyWrong": [
+    "For 5 the test n > 0 is True, so the first call returns positive.",
+    "Both results are in one print call with a comma, so they show on the same line.",
+    "",
+    "For 0 the test n > 0 is False, so the second call returns not positive."
    ]
   },
   {
@@ -3088,6 +3862,12 @@
     "For three and four, that is seven and twelve, packed together as a tuple.",
     "s comma p equals unpacks them, so s is seven and p is twelve.",
     "print shows seven twelve."
+   ],
+   "whyWrong": [
+    "That forgets the product; the function gives back both the sum and the product.",
+    "",
+    "The tuple is unpacked into s and p, so they print as two plain numbers without brackets.",
+    "That swaps them; the sum 7 comes first, then the product 12."
    ]
   },
   {
@@ -3108,6 +3888,12 @@
     "The program uses len, print and int, which come built into Python.",
     "calculate average is created by the programmer with def, so it is user-defined.",
     "It returns two hundred and forty divided by three, eighty point zero, and int turns that into eighty."
+   ],
+   "whyWrong": [
+    "print is built into Python; nobody had to write it.",
+    "",
+    "len is built into Python; nobody had to write it.",
+    "int is built into Python; nobody had to write it."
    ]
   },
   {
@@ -3128,6 +3914,12 @@
     "The first line calls area before Python has reached the def.",
     "Python runs from top to bottom, so at that moment area does not exist yet.",
     "It raises a NameError. Moving the def above the call fixes it."
+   ],
+   "whyWrong": [
+    "Multiplying two whole numbers is fine; the real problem is calling area before it exists.",
+    "Python stops on the first line because area has not been defined yet, so 12 never prints.",
+    "Python never gets to run area at all, so it cannot return None.",
+    ""
    ]
   },
   {
@@ -3148,6 +3940,12 @@
     "def bill needs three arguments: price, quantity and discount.",
     "The call passes only five hundred and two.",
     "discount has no default value, so Python raises a TypeError saying an argument is missing."
+   ],
+   "whyWrong": [
+    "That ignores discount, but Python will not run the function with a value missing.",
+    "",
+    "bill is defined just above the call, so the name is known.",
+    "discount has no default value, so Python does not fill in 0 for it."
    ]
   },
   {
@@ -3168,6 +3966,12 @@
     "square returns a number times itself.",
     "sum squares calls square of two, which is four, and square of three, which is nine.",
     "It returns four plus nine, thirteen, which is printed."
+   ],
+   "whyWrong": [
+    "That adds first and then squares, but each number is squared on its own before adding.",
+    "",
+    "That doubles each number instead of squaring it: 2 times 2 plus 3 times 2.",
+    "That squares 5, but 2 squared plus 3 squared is 4 plus 9."
    ]
   },
   {
@@ -3189,6 +3993,12 @@
     "add has no return line, so result holds None.",
     "The last line tries None times two, which is not allowed.",
     "Python raises a TypeError after printing five. Changing print to return inside add fixes it."
+   ],
+   "whyWrong": [
+    "The add call prints 5 first, and then the program crashes instead of printing 10.",
+    "The program does not print None; it crashes trying to multiply None by 2.",
+    "",
+    "add only prints the sum and gives back None, so result times 2 cannot work."
    ]
   },
   {
@@ -3210,6 +4020,12 @@
     "total fees adds them with sum, giving eight thousand.",
     "print receipt displays the total.",
     "Each function has one job, so each can be tested and reused on its own."
+   ],
+   "whyWrong": [
+    "Splitting code into functions does not stop mistakes; it just makes them easier to find.",
+    "Functions do not remove the need to read input; get_fees could still use input().",
+    "The functions still use variables and parameters like fees and total.",
+    ""
    ]
   },
   {
@@ -3230,6 +4046,12 @@
     "import math loads the math module.",
     "math dot sqrt of sixteen finds the square root, four.",
     "sqrt always returns a float, so it prints four point zero."
+   ],
+   "whyWrong": [
+    "That squares 16, but sqrt finds the square root.",
+    "math.sqrt always gives a float, so Python shows 4.0, not 4.",
+    "",
+    "That is the number put in, but sqrt gives its square root."
    ]
   },
   {
@@ -3251,6 +4073,12 @@
     "items starts as a list holding flour.",
     "Passing items gives the function the same list object, not a copy.",
     "So after the call, items holds flour and rice."
+   ],
+   "whyWrong": [
+    "",
+    "The function changes the same list items points to, so rice is added.",
+    "append adds to the end of the list; it does not replace flour.",
+    "print shows the list itself; it is not None."
    ]
   },
   {
@@ -3272,6 +4100,12 @@
     "The elif checks seventy two greater than or equal to seventy, which is True, so it returns B.",
     "return ends the function at once, so the final return C never runs.",
     "print shows B."
+   ],
+   "whyWrong": [
+    "72 is not at least 80, so A is not returned.",
+    "",
+    "return stops the function at B, so only one letter can come out.",
+    "72 is at least 70, so the function returns B before reaching the last line."
    ]
   },
   {
@@ -3292,6 +4126,12 @@
     "with gct receives a price of one thousand.",
     "One thousand times fifteen divided by one hundred is one hundred and fifty point zero.",
     "Adding that to one thousand gives one thousand one hundred and fifty point zero, which is returned and printed."
+   ],
+   "whyWrong": [
+    "That adds 15 instead of 15 percent of 1000, which is 150.",
+    "That is only the tax, but the function adds it to the price.",
+    "The / division makes the answer a float, so Python shows 1150.0.",
+    ""
    ]
   },
   {
@@ -3313,6 +4153,12 @@
     "Its body is indented and returns two times length plus width.",
     "Calling it with ten and six prints thirty two.",
     "An area function must start the same way: def, name, parameters in brackets, and a colon."
+   ],
+   "whyWrong": [
+    "Python uses def to start a function, not the word function.",
+    "That forgets the colon at the end of the def line.",
+    "",
+    "The parameters must go inside brackets after the name."
    ]
   },
   {
@@ -3333,6 +4179,12 @@
     "len of Jamaica counts seven characters.",
     "max of four, nine and two returns the largest, nine.",
     "print shows seven nine."
+   ],
+   "whyWrong": [
+    "max gives the biggest number, 9, not the first one.",
+    "Jamaica has 7 letters, not 6.",
+    "max gives the biggest number, not the smallest, which is 2.",
+    ""
    ]
   },
   {
@@ -3354,6 +4206,12 @@
     "double receives three, sets its own local x to six, and returns six.",
     "The returned six is not stored anywhere.",
     "The outer x is unchanged, so three is printed."
+   ],
+   "whyWrong": [
+    "The function's 6 is never stored back into the outer x.",
+    "print(x) shows the outer x, which still holds 3.",
+    "Nothing multiplies 3 by 3; and the outer x is not changed anyway.",
+    ""
    ]
   },
   {
@@ -3375,6 +4233,12 @@
     "Three and seven are odd, so nothing happens.",
     "Eight percent two is zero, so the function returns eight immediately.",
     "Ten is never checked, and eight is printed."
+   ],
+   "whyWrong": [
+    "",
+    "3 is odd, so it does not pass the even test.",
+    "minus 1 is only returned when no even number is found, but 8 is even.",
+    "return stops the function at the first even number, 8, so 10 is never reached."
    ]
   },
   {
@@ -3395,6 +4259,12 @@
     "is adult returns the result of age greater than or equal to eighteen.",
     "For seventeen, that comparison is False.",
     "So False is returned and printed."
+   ],
+   "whyWrong": [
+    "The function has a return line, so it gives back a value, not None.",
+    "17 is not 18 or more, so the check is False.",
+    "The function returns the result of the check, not the age passed in.",
+    ""
    ]
   },
   {
@@ -3415,6 +4285,12 @@
     "Inside calc, result is set to fifty and printed, so inside colon fifty appears.",
     "result is a local variable that belongs to calc.",
     "When the function finishes, result no longer exists, so it cannot be used outside."
+   ],
+   "whyWrong": [
+    "global is for changing an outer variable; normal local variables do not need it.",
+    "A local variable cannot be seen outside its function.",
+    "A local variable is made fresh on each call and is gone when the function ends.",
+    ""
    ]
   },
   {
@@ -3435,6 +4311,12 @@
     "def main creates a function but does not run it.",
     "The last line, main with brackets, calls the function.",
     "Only then does the print inside main run and show Fees program started."
+   ],
+   "whyWrong": [
+    "main() calls the function; importing would use the word import.",
+    "It has no hash sign, so it is real code that runs, not a comment.",
+    "",
+    "Calling main() runs it; it does not delete anything."
    ]
   },
   {
@@ -3455,6 +4337,12 @@
     "average holds eighty one point six six six.",
     "round with one as the second argument keeps one decimal place.",
     "The next digit is six, so it rounds up to eighty one point seven."
+   ],
+   "whyWrong": [
+    "That chops off the extra digits, but round goes up because the next digit is 6.",
+    "",
+    "That keeps two decimal places, but round(average, 1) keeps only one.",
+    "That rounds to a whole number, but the 1 asks for one decimal place."
    ]
   },
   {
@@ -3475,6 +4363,12 @@
     "tri area returns zero point five times base times height.",
     "tri area of ten and six is thirty point zero, and tri area of four and two is four point zero.",
     "Adding them gives thirty four point zero, which is printed."
+   ],
+   "whyWrong": [
+    "",
+    "That is only the second triangle; the first one's 30.0 is added too.",
+    "Multiplying by 0.5 makes floats, so the sum shows as 34.0.",
+    "That is only the first triangle; the second one's 4.0 is added too."
    ]
   },
   {
@@ -3496,6 +4390,12 @@
     "The call to f with empty brackets gives no value for c.",
     "Python raises a TypeError for the missing argument.",
     "Calling to f of twenty five would return seventy seven point zero."
+   ],
+   "whyWrong": [
+    "Removing c would break the formula, which needs c to work.",
+    "Without brackets the function is not called; it just shows the function object.",
+    "Returning 25 first would end the function and give 25, not the Fahrenheit value.",
+    ""
    ]
   },
   {
@@ -3516,6 +4416,12 @@
     "parishes is a list of three strings.",
     "Indexes start at zero, so Kingston is zero, St. Andrew is one and St. Catherine is two.",
     "parishes of one is St. Andrew, which is printed."
+   ],
+   "whyWrong": [
+    "",
+    "Kingston is at index 0; index 1 is the second item.",
+    "St. Catherine is at index 2, because counting starts at 0.",
+    "Index 1 exists in a list of three items, so there is no IndexError."
    ]
   },
   {
@@ -3536,6 +4442,12 @@
     "basket starts with one item, yam.",
     "append adds plantain to the end.",
     "The list now holds yam and plantain, in that order."
+   ],
+   "whyWrong": [
+    "",
+    "append adds to the end of the list, not the front.",
+    "append adds a separate item; it does not glue the words together.",
+    "That forgets the append line, which adds plantain."
    ]
   },
   {
@@ -3556,6 +4468,12 @@
     "items holds one, three and four.",
     "insert with one and two puts the value two at index one.",
     "Three and four shift right, giving one, two, three, four."
+   ],
+   "whyWrong": [
+    "That puts a second 1 in, but insert adds the value 2, not the position number.",
+    "That adds 2 to the end like append, but insert puts it at index 1.",
+    "",
+    "That puts 2 at the front, which is index 0, but insert(1, 2) uses index 1."
    ]
   },
   {
@@ -3576,6 +4494,12 @@
     "class list holds Ana, Ben and Cara.",
     "remove of Ben deletes the first item equal to Ben.",
     "The list printed is Ana and Cara."
+   ],
+   "whyWrong": [
+    "",
+    "remove takes Ben out of the list; it does not keep only Ben.",
+    "That removes Cara instead of Ben.",
+    "That forgets the remove line, which takes Ben out."
    ]
   },
   {
@@ -3596,6 +4520,12 @@
     "items holds ten, twenty and thirty.",
     "pop of one removes the item at index one, which is twenty, and returns it into popped.",
     "items is now ten and thirty, and print shows the list then twenty."
+   ],
+   "whyWrong": [
+    "That removes index 0, but pop(1) removes the item at index 1, which is 20.",
+    "That removes the last item, but pop(1) removes the one at index 1.",
+    "",
+    "pop gives back the removed value, 20, not the index 1."
    ]
   },
   {
@@ -3616,6 +4546,12 @@
     "scores holds four, one, three and two.",
     "sort rearranges the same list in ascending order.",
     "print shows one, two, three, four."
+   ],
+   "whyWrong": [
+    "That sorts from biggest to smallest, but sort() goes smallest to biggest by default.",
+    "That forgets the sort line, which reorders the list.",
+    "",
+    "print shows the list itself, which sort changed in place; it is not None."
    ]
   },
   {
@@ -3636,6 +4572,12 @@
     "point is a tuple holding four and five.",
     "The second line tries to change the item at index zero to nine.",
     "Tuples are immutable, so Python raises a TypeError."
+   ],
+   "whyWrong": [
+    "Index 0 does exist in a two-item tuple; the problem is changing it.",
+    "",
+    "Python will not change a tuple at all, so nothing is added to it.",
+    "Tuples cannot be changed, so Python stops with an error instead."
    ]
   },
   {
@@ -3656,6 +4598,12 @@
     "a equals forty two in brackets. The brackets only group, so a is an integer.",
     "b has a comma after forty two, which makes a one-item tuple.",
     "type shows class int for a and class tuple for b."
+   ],
+   "whyWrong": [
+    "(42) without a comma is just a number in brackets, not a tuple.",
+    "The trailing comma in (42,) makes it a one-item tuple.",
+    "",
+    "That swaps them; the one with the comma is the tuple."
    ]
   },
   {
@@ -3676,6 +4624,12 @@
     "car is a dictionary with two keys, brand and year.",
     "car with the key brand in square brackets looks up that key's value.",
     "So Toyota is printed."
+   ],
+   "whyWrong": [
+    "",
+    "That prints the key, but car[\"brand\"] gives the value stored under it.",
+    "Looking up one key gives just its value, not a small dictionary.",
+    "2020 is stored under year, not brand."
    ]
   },
   {
@@ -3696,6 +4650,12 @@
     "data has one key, a.",
     "get looks for the key b, which is missing.",
     "Instead of crashing, get returns the default value given, Not Found."
+   ],
+   "whyWrong": [
+    "get() does not crash on a missing key; that only happens with square brackets.",
+    "get() does not return the key you asked for; it returns the default.",
+    "get() only gives None when no default is given, but here the default is Not Found.",
+    ""
    ]
   },
   {
@@ -3716,6 +4676,12 @@
     "prices has only one key, bread.",
     "Square brackets with the key milk look for a key that does not exist.",
     "Python raises a KeyError. The get method would avoid the crash."
+   ],
+   "whyWrong": [
+    "",
+    "Python does not make up a 0 for a missing key; it raises an error.",
+    "Square brackets do not give None for a missing key; only get() does that.",
+    "Python does not print the key you asked for; it stops with an error."
    ]
   },
   {
@@ -3736,6 +4702,12 @@
     "profile starts with status set to pending.",
     "Assigning to the existing key status replaces its value with active.",
     "Looking up status now prints active."
+   ],
+   "whyWrong": [
+    "status is an existing key, so there is no KeyError.",
+    "That forgets the line that replaces pending with active.",
+    "",
+    "A key holds one value; the new value replaces the old one instead of joining it."
    ]
   },
   {
@@ -3756,6 +4728,12 @@
     "ids is a set written with one zero two twice.",
     "A set keeps only unique values, so the duplicate is dropped.",
     "There are three different IDs, so len prints three."
+   ],
+   "whyWrong": [
+    "That drops too many; only the second 102 is a repeat.",
+    "len() counts items; it does not give back one of the values.",
+    "That counts the repeated 102 twice, but a set keeps only one copy.",
+    ""
    ]
   },
   {
@@ -3776,6 +4754,12 @@
     "s1 holds one, two, three and s2 holds two, three, four.",
     "intersection keeps only the values in both sets.",
     "Two and three are shared, so it prints the set two, three."
+   ],
+   "whyWrong": [
+    "That finds values in only one set, the opposite of intersection.",
+    "That joins both sets, which is union, not intersection.",
+    "",
+    "1 is only in the first set, so it is not shared."
    ]
   },
   {
@@ -3796,6 +4780,12 @@
     "football holds one, two, three and cricket holds three, four.",
     "difference keeps values in football that are not in cricket.",
     "Three is in both, so it is removed, leaving one and two."
+   ],
+   "whyWrong": [
+    "4 is only in cricket; difference keeps what is in football but not cricket.",
+    "3 is in both teams, so it is taken out, not kept.",
+    "That joins both sets, which is union, not difference.",
+    ""
    ]
   },
   {
@@ -3816,6 +4806,12 @@
     "passengers is a dictionary. Each key is a TRN and each value is a name.",
     "Square brackets with a TRN look up that passenger's name directly.",
     "Here it prints Shanice Brown. A dictionary is built for this kind of fast lookup by a unique key."
+   ],
+   "whyWrong": [
+    "A list of TRNs alone has no names, so it cannot give you the passenger's name.",
+    "A set of names has no TRNs to look them up by.",
+    "A tuple of names has no TRNs and cannot be searched by TRN.",
+    ""
    ]
   },
   {
@@ -3837,6 +4833,12 @@
     "add is called for St. Ann twice and Kingston once.",
     "The set ignores the repeat, so len shows two parishes.",
     "That automatic removal of duplicates is why a set suits this job."
+   ],
+   "whyWrong": [
+    "",
+    "A tuple keeps repeats, so St. Ann would be counted twice.",
+    "A list keeps repeats, so St. Ann would be counted twice.",
+    "A string is one piece of text, not a collection that drops repeats."
    ]
   },
   {
@@ -3857,6 +4859,12 @@
     "office is a tuple holding a latitude and a longitude.",
     "The second line unpacks the tuple into lat and lon.",
     "print shows the two numbers. Because a tuple cannot be changed, the location stays fixed."
+   ],
+   "whyWrong": [
+    "A dictionary can be changed during the run, but these numbers must stay fixed.",
+    "",
+    "A set has no order, so latitude and longitude could get mixed up, and it can be changed.",
+    "A list can be changed during the run, but these numbers must stay fixed."
    ]
   },
   {
@@ -3878,6 +4886,12 @@
     "append adds a new patient to the end.",
     "pop of zero removes the first patient, Ana, when she is seen.",
     "The list prints the remaining patients in order, so a list fits a changing, ordered queue."
+   ],
+   "whyWrong": [
+    "A tuple cannot be changed, so staff could not add or remove people.",
+    "A frozenset cannot be changed, keeps no order and drops repeated names.",
+    "A set keeps no order and drops repeated names like the second Ana.",
+    ""
    ]
   },
   {
@@ -3898,6 +4912,12 @@
     "prices is a dictionary of two items and their costs.",
     "items gives each key and value pair, and the loop unpacks them into item and cost.",
     "Each pass prints one pair: patty two fifty, then coco bread one twenty."
+   ],
+   "whyWrong": [
+    "The loop unpacks each pair into item and cost, so no brackets or quotes are printed.",
+    "That forgets cost, which is printed next to each item.",
+    "",
+    "That forgets item, which is printed before each price."
    ]
   },
   {
@@ -3918,6 +4938,12 @@
     "books holds A, B, C and D at indexes zero to three.",
     "The slice one to three starts at index one and stops before index three.",
     "So it gives B and C in a new list."
+   ],
+   "whyWrong": [
+    "That starts at index 0, but the slice starts at index 1.",
+    "",
+    "That includes index 3, but a slice stops before its end number.",
+    "That starts at index 2, but the slice starts at index 1."
    ]
   },
   {
@@ -3938,6 +4964,12 @@
     "names holds three names.",
     "Index minus one always means the last item.",
     "So Tyrese is printed."
+   ],
+   "whyWrong": [
+    "Minus 1 is allowed and points to the last item, so there is no error.",
+    "Kemar is the first item, index 0; minus 1 counts from the end.",
+    "",
+    "Shanice is second from the end, which is index minus 2."
    ]
   },
   {
@@ -3959,6 +4991,12 @@
     "len of rows counts the three inner lists.",
     "rows of two is the third row, five and six, and index zero of it is five.",
     "print shows three five."
+   ],
+   "whyWrong": [
+    "That counts the items in one row, but len(rows) counts the 3 rows.",
+    "",
+    "That counts all the numbers, but len counts only the 3 rows in the outer list.",
+    "That takes the second item of the last row, but [0] means the first item, 5."
    ]
   },
   {
@@ -3979,6 +5017,12 @@
     "marks holds eighty, seventy five and eighty five.",
     "sum adds them to two hundred and forty, and len counts three.",
     "Two forty divided by three with a single slash is eighty point zero."
+   ],
+   "whyWrong": [
+    "Division with / always gives a float, so Python shows 80.0.",
+    "",
+    "That is how many marks there are, not the average.",
+    "That is the total, but the program divides it by 3."
    ]
   },
   {
@@ -3999,6 +5043,12 @@
     "user is a dictionary with keys name and age.",
     "The in operator on a dictionary checks the keys.",
     "name is a key, so the first result is True. Bob is only a value, so the second is False."
+   ],
+   "whyWrong": [
+    "name is one of the keys, so the first check is True.",
+    "",
+    "That is the wrong way round; in checks keys, so name is True and Bob is False.",
+    "Bob is a value, not a key, and in only checks keys."
    ]
   },
   {
@@ -4020,6 +5070,12 @@
     "count of two finds three twos.",
     "index of three finds the first three at position two.",
     "print shows three two."
+   ],
+   "whyWrong": [
+    "That counts only one 2, but there are three 2s in the tuple.",
+    "",
+    "That swaps the meanings; count(2) is 3 and the first 3 sits at index 2.",
+    "That counts positions from 1, but index 3 is at position 2 counting from 0."
    ]
   },
   {
@@ -4040,6 +5096,12 @@
     "users is a list of two dictionaries.",
     "users of one is the second dictionary, with id two.",
     "Its tags key holds a list with user, and index zero of that list is user, which is printed."
+   ],
+   "whyWrong": [
+    "",
+    "That is the id value, but the code asks for the first tag.",
+    "admin belongs to the first user, but users[1] is the second user.",
+    "The final [0] takes the first item out of the list, so no brackets show."
    ]
   },
   {
@@ -4061,6 +5123,12 @@
     "b equals a does not copy the list; b and a now name the same list.",
     "Appending four through b changes that one list.",
     "So printing a shows one, two, three, four."
+   ],
+   "whyWrong": [
+    "",
+    "4 is only added once, by the single append line.",
+    "b = a does not copy; both names share one list, so a changes too.",
+    "append adds 4 to the end; it does not wipe out the other items."
    ]
   },
   {
@@ -4081,6 +5149,12 @@
     "colours is a set of three strings.",
     "colours of zero tries to get the item at position zero.",
     "Sets have no positions, so Python raises a TypeError."
+   ],
+   "whyWrong": [
+    "A set has no first item, so Python will not pick red or any other.",
+    "The set has three colours, so it is not empty; the problem is that sets have no positions.",
+    "",
+    "A set has no positions, so Python will not pick green or any other."
    ]
   },
   {
@@ -4102,6 +5176,12 @@
     "For each vote, get returns the current count or zero if the candidate is new, and one is added.",
     "A gets three votes and B gets one.",
     "The dictionary printed is A colon three, B colon one."
+   ],
+   "whyWrong": [
+    "That gives every vote to A, but one vote is for B.",
+    "That counts each name only once, but get(v, 0) + 1 adds up every vote.",
+    "",
+    "print(count) shows the dictionary of totals, not the original votes list."
    ]
   }
  ]

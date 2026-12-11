@@ -110,7 +110,13 @@
     "The state space"
    ],
    "answer": 0,
-   "explanation": "The initial state is where the search begins, which is the passenger's current location. The airport is the goal state, not the starting point."
+   "explanation": "The initial state is where the search begins, which is the passenger's current location. The airport is the goal state, not the starting point.",
+   "whyWrong": [
+    "",
+    "The goal state is where the trip should end, which is the airport, not Half Way Tree where the passenger is now.",
+    "Path cost is the total distance or time of a route, not a place on the map.",
+    "The state space is the whole map of every junction, not just one spot like Half Way Tree."
+   ]
   },
   {
    "id": "ai-002",
@@ -124,7 +130,13 @@
     "The solution path"
    ],
    "answer": 2,
-   "explanation": "The state space is the set of all reachable states together with the actions that connect them. A solution path is only one route through that space."
+   "explanation": "The state space is the set of all reachable states together with the actions that connect them. A solution path is only one route through that space.",
+   "whyWrong": [
+    "A heuristic is a guess of how far a junction is from the goal, but the developer is listing every junction and road.",
+    "A goal test only checks whether a junction is the destination; it does not list every place the car can reach.",
+    "",
+    "A solution path is just one route through the map, but the developer listed every junction and road."
+   ]
   },
   {
    "id": "ai-003",
@@ -138,7 +150,13 @@
     "The path cost of that route"
    ],
    "answer": 3,
-   "explanation": "Path cost is the sum of the step costs along a route, here measured in minutes. A heuristic is only an estimate of the remaining cost, not the cost already travelled."
+   "explanation": "Path cost is the sum of the step costs along a route, here measured in minutes. A heuristic is only an estimate of the remaining cost, not the cost already travelled.",
+   "whyWrong": [
+    "The branching factor is how many choices each junction offers, not the minutes added up along a route.",
+    "Depth counts how many roads were taken, which is two here, not the thirteen minutes of travel.",
+    "A heuristic only guesses the time still left to go, but these thirteen minutes were actually driven.",
+    ""
+   ]
   },
   {
    "id": "ai-004",
@@ -152,7 +170,13 @@
     "It accepts routes that reach the Hostel without visiting the Library"
    ],
    "answer": 3,
-   "explanation": "A goal test must capture every requirement. Checking only the Hostel would accept a shorter route that skips the Library pickup, so the state must also record whether the Library was visited."
+   "explanation": "A goal test must capture every requirement. Checking only the Hostel would accept a shorter route that skips the Library pickup, so the state must also record whether the Library was visited.",
+   "whyWrong": [
+    "Checking only the Hostel does not cause endless revisits; it just stops too early on a route that skips the Library.",
+    "The problem can still be solved; the goal test is simply too loose, not impossible to meet.",
+    "A goal test has nothing to do with whether the search uses a stack or a queue.",
+    ""
+   ]
   },
   {
    "id": "ai-005",
@@ -166,7 +190,13 @@
     "One snapshot of the world at a moment in the search"
    ],
    "answer": 3,
-   "explanation": "A state is a single snapshot of the situation, such as being at the Cafeteria before visiting the Library. The state space is the whole collection of such snapshots."
+   "explanation": "A state is a single snapshot of the situation, such as being at the Cafeteria before visiting the Library. The state space is the whole collection of such snapshots.",
+   "whyWrong": [
+    "One pair describes a single moment, while the full graph would contain every possible pair.",
+    "A route is a list of many moves, but this pair only says where the shuttle is right now.",
+    "An estimate rule is the heuristic, but this pair just records location and Library status.",
+    ""
+   ]
   },
   {
    "id": "ai-006",
@@ -180,7 +210,13 @@
     "Depth-first search with random order"
    ],
    "answer": 0,
-   "explanation": "Breadth-first search explores level by level, so when every step costs the same, the first time it reaches the goal it has used the fewest steps. Depth-first search may find a long path first."
+   "explanation": "Breadth-first search explores level by level, so when every step costs the same, the first time it reaches the goal it has used the fewest steps. Depth-first search may find a long path first.",
+   "whyWrong": [
+    "",
+    "Depth-first search dives down one path and can find a long route before a short one.",
+    "Greedy best-first search is an informed method using a heuristic, and it does not promise the fewest steps.",
+    "Shuffling the order does not fix depth-first search; it can still find a long path first."
+   ]
   },
   {
    "id": "ai-007",
@@ -194,7 +230,13 @@
     "A dictionary of visited nodes only"
    ],
    "answer": 2,
-   "explanation": "Breadth-first search expands the oldest discovered node first, which is exactly what a first-in, first-out queue provides. A stack would make it behave like depth-first search."
+   "explanation": "Breadth-first search expands the oldest discovered node first, which is exactly what a first-in, first-out queue provides. A stack would make it behave like depth-first search.",
+   "whyWrong": [
+    "A stack takes the newest node first, which turns the search into depth-first search.",
+    "Sorting by heuristic values is what greedy or A star search does, not breadth-first search.",
+    "",
+    "A visited dictionary remembers finished nodes, but it does not hold the waiting nodes in order."
+   ]
   },
   {
    "id": "ai-008",
@@ -208,7 +250,13 @@
     "A hash table of goal states"
    ],
    "answer": 2,
-   "explanation": "Depth-first search always continues from the newest node, which is last in, first out. Recursion achieves the same thing through the call stack."
+   "explanation": "Depth-first search always continues from the newest node, which is last in, first out. Recursion achieves the same thing through the call stack.",
+   "whyWrong": [
+    "A first-in, first-out queue takes the oldest folder first, which gives breadth-first search.",
+    "A priority queue by path cost gives uniform cost search, not depth-first search.",
+    "",
+    "A hash table of goals only helps check for the goal; it does not decide which folder to explore next."
+   ]
   },
   {
    "id": "ai-009",
@@ -222,7 +270,13 @@
     "Route One, because it has the lower total cost"
    ],
    "answer": 0,
-   "explanation": "Breadth-first search finds the shallowest goal, which is Route One with two hops, even though it costs eighteen units. Route Two costs only eight units, so breadth-first search is not optimal when step costs differ."
+   "explanation": "Breadth-first search finds the shallowest goal, which is Route One with two hops, even though it costs eighteen units. Route Two costs only eight units, so breadth-first search is not optimal when step costs differ.",
+   "whyWrong": [
+    "",
+    "Breadth-first search does not look at energy at all, so the lower energy of Route Two does not attract it.",
+    "Having more hops makes Route Two deeper, so breadth-first search reaches it later, not first.",
+    "Route One actually costs eighteen units, which is higher than Route Two's eight, so cost is not the reason."
+   ]
   },
   {
    "id": "ai-010",
@@ -236,7 +290,13 @@
     "Route One, with a total cost of nine units"
    ],
    "answer": 2,
-   "explanation": "Uniform cost search always expands the node with the lowest path cost so far, so it reaches the goal through Route Two at a cost of eight before Route One's cost of eighteen is ever completed."
+   "explanation": "Uniform cost search always expands the node with the lowest path cost so far, so it reaches the goal through Route Two at a cost of eight before Route One's cost of eighteen is ever completed.",
+   "whyWrong": [
+    "Route One costs eighteen, more than Route Two's eight, so uniform cost search would not pick it.",
+    "Four is the number of hops on Route Two, not its cost; two times four hops gives eight units.",
+    "",
+    "Nine is just one hop of Route One; its full cost is nine plus nine, which is eighteen."
+   ]
   },
   {
    "id": "ai-011",
@@ -250,7 +310,13 @@
     "Greedy search, expanding the node nearest the goal"
    ],
    "answer": 1,
-   "explanation": "With unequal costs and no heuristic, uniform cost search is the uninformed method that guarantees the cheapest path. Breadth-first search only guarantees the fewest steps."
+   "explanation": "With unequal costs and no heuristic, uniform cost search is the uninformed method that guarantees the cheapest path. Breadth-first search only guarantees the fewest steps.",
+   "whyWrong": [
+    "Breadth-first search finds the fewest roads, not the cheapest travel time when roads differ.",
+    "",
+    "Depth-first search dives down any path and gives no promise of the cheapest route.",
+    "Greedy search needs a distance estimate, and the firm has no reliable estimate to give it."
+   ]
   },
   {
    "id": "ai-012",
@@ -264,7 +330,13 @@
     "Stop Y, because its total cost so far is larger"
    ],
    "answer": 1,
-   "explanation": "Greedy best-first search looks only at the heuristic, the estimated distance to the goal. Stop Y's estimate of five beats Stop X's estimate of eight, regardless of the cost already spent."
+   "explanation": "Greedy best-first search looks only at the heuristic, the estimated distance to the goal. Stop Y's estimate of five beats Stop X's estimate of eight, regardless of the cost already spent.",
+   "whyWrong": [
+    "Greedy best-first search ignores the cost so far and looks only at the estimated time left.",
+    "",
+    "Adding cost so far and estimate together is what A star does, not greedy best-first search.",
+    "A larger cost so far is never a reason to pick a stop, and greedy search ignores that cost anyway."
+   ]
   },
   {
    "id": "ai-013",
@@ -278,7 +350,13 @@
     "Stop Y, with a heuristic of only five"
    ],
    "answer": 0,
-   "explanation": "A star adds the cost so far to the heuristic. Stop X scores six plus fourteen, which is twenty, while Stop Y scores eleven plus five, which is sixteen, so Stop Y is lower and is expanded first."
+   "explanation": "A star adds the cost so far to the heuristic. Stop X scores six plus fourteen, which is twenty, while Stop Y scores eleven plus five, which is sixteen, so Stop Y is lower and is expanded first.",
+   "whyWrong": [
+    "",
+    "Six plus fourteen is twenty, which is higher than Stop Y's sixteen, and A star picks the lowest score.",
+    "Looking only at cost so far is uniform cost search; A star also adds the heuristic.",
+    "Looking only at the heuristic is greedy search; A star adds cost so far to it."
+   ]
   },
   {
    "id": "ai-014",
@@ -292,7 +370,13 @@
     "It needs a stack and therefore uses more memory"
    ],
    "answer": 0,
-   "explanation": "Greedy search uses only the estimated distance to the goal, so it can choose a node that was very expensive to reach. A star fixes this by adding the cost so far."
+   "explanation": "Greedy search uses only the estimated distance to the goal, so it can choose a node that was very expensive to reach. A star fixes this by adding the cost so far.",
+   "whyWrong": [
+    "",
+    "Greedy search does use a heuristic; that is exactly how it judged the junction to be close to the beach.",
+    "Exploring every node level by level is breadth-first search, not greedy search.",
+    "Greedy search uses a priority queue, not a stack, and memory is not the problem shown here."
+   ]
   },
   {
    "id": "ai-015",
@@ -306,7 +390,13 @@
     "It ignores the roads, so it works only for drones"
    ],
    "answer": 1,
-   "explanation": "An admissible heuristic never overestimates the real remaining cost, and straight-line distance cannot be longer than the road distance. With an admissible heuristic, A star is guaranteed to find the optimal route."
+   "explanation": "An admissible heuristic never overestimates the real remaining cost, and straight-line distance cannot be longer than the road distance. With an admissible heuristic, A star is guaranteed to find the optimal route.",
+   "whyWrong": [
+    "Straight-line distance is usually shorter than the road distance, so it is not equal to the true cost.",
+    "",
+    "Straight-line distance never overestimates, and overestimating would actually break A star's guarantee.",
+    "Ignoring the roads is fine for an estimate; it still works for cars because it never guesses too high."
+   ]
   },
   {
    "id": "ai-016",
@@ -320,7 +410,13 @@
     "A star may no longer be guaranteed to find the optimal path"
    ],
    "answer": 3,
-   "explanation": "When a heuristic overestimates, it is no longer admissible, and A star can skip the truly cheapest route. Admissibility is what guarantees optimality."
+   "explanation": "When a heuristic overestimates, it is no longer admissible, and A star can skip the truly cheapest route. Admissibility is what guarantees optimality.",
+   "whyWrong": [
+    "A star keeps using its priority queue and cost so far, so it does not become depth-first search.",
+    "A star still adds the cost so far; only the heuristic part has become too large.",
+    "A bigger heuristic usually makes A star explore fewer nodes, not every single one.",
+    ""
+   ]
   },
   {
    "id": "ai-017",
@@ -334,7 +430,13 @@
     "Depth-first search without backtracking"
    ],
    "answer": 0,
-   "explanation": "Because the map has a cycle, tree search would revisit the same rooms repeatedly. Graph search records visited states so each room is expanded only once."
+   "explanation": "Because the map has a cycle, tree search would revisit the same rooms repeatedly. Graph search records visited states so each room is expanded only once.",
+   "whyWrong": [
+    "",
+    "Tree search with no memory would walk round the loop of rooms forever.",
+    "Restarting at every room still remembers nothing, so the loop problem remains.",
+    "Depth-first search without backtracking can get stuck going round the loop with no way out."
+   ]
   },
   {
    "id": "ai-018",
@@ -348,7 +450,13 @@
     "The queue has run out of nodes to explore"
    ],
    "answer": 0,
-   "explanation": "A cycle such as A to B to A makes a memoryless search repeat forever and never reach the goal. A visited set stops this by skipping states already expanded."
+   "explanation": "A cycle such as A to B to A makes a memoryless search repeat forever and never reach the goal. A visited set stops this by skipping states already expanded.",
+   "whyWrong": [
+    "",
+    "Going back and forth between A and B is not finding any path; the goal is never reached.",
+    "No heuristic is mentioned here; the repeat happens because the search has no memory of visited roads.",
+    "The queue is not empty; it keeps getting refilled with A and B again and again."
+   ]
   },
   {
    "id": "ai-019",
@@ -362,7 +470,13 @@
     "The transition model"
    ],
    "answer": 1,
-   "explanation": "The visited, or explored, set records states already expanded so they are not processed again. The frontier holds nodes discovered but not yet expanded."
+   "explanation": "The visited, or explored, set records states already expanded so they are not processed again. The frontier holds nodes discovered but not yet expanded.",
+   "whyWrong": [
+    "The frontier holds nodes found but not yet expanded, not the ones already finished.",
+    "",
+    "A heuristic table stores distance guesses, not a record of states already expanded.",
+    "The transition model describes what each action does, not which states were already explored."
+   ]
   },
   {
    "id": "ai-020",
@@ -376,7 +490,13 @@
     "It is neither, so search cannot be applied"
    ],
    "answer": 1,
-   "explanation": "In a tree each node has exactly one parent. A node with two parents means the structure is a graph, so the same state can be reached by different paths."
+   "explanation": "In a tree each node has exactly one parent. A node with two parents means the structure is a graph, so the same state can be reached by different paths.",
+   "whyWrong": [
+    "In a tree every node has exactly one parent, but D has two, so it cannot be a tree.",
+    "",
+    "Being a leaf does not matter; a node with two parents already breaks the tree rule.",
+    "Search works perfectly well on graphs; it just needs a visited set to handle repeats."
+   ]
   },
   {
    "id": "ai-021",
@@ -390,7 +510,13 @@
     "Breadth-first search, because it never backtracks"
    ],
    "answer": 0,
-   "explanation": "Depth-first search keeps only the current path and its unexplored siblings, so its memory use is small. Breadth-first search must store an entire frontier level, which grows very quickly."
+   "explanation": "Depth-first search keeps only the current path and its unexplored siblings, so its memory use is small. Breadth-first search must store an entire frontier level, which grows very quickly.",
+   "whyWrong": [
+    "",
+    "Storing a whole level at once is exactly what uses lots of memory, the thing the robot lacks.",
+    "Uniform cost search keeps a big frontier too, and no method can simply ignore memory limits.",
+    "Breadth-first search does not backtrack, but its huge frontier still overflows the small memory."
+   ]
   },
   {
    "id": "ai-022",
@@ -404,7 +530,13 @@
     "The goal test is checked too often"
    ],
    "answer": 0,
-   "explanation": "Breadth-first search stores roughly the branching factor raised to the depth of nodes, which here is ten to the power of eight. Memory, not time alone, is its main weakness."
+   "explanation": "Breadth-first search stores roughly the branching factor raised to the depth of nodes, which here is ten to the power of eight. Memory, not time alone, is its main weakness.",
+   "whyWrong": [
+    "",
+    "Breadth-first search uses a queue, not a stack, and an empty frontier would end the search rather than crash it.",
+    "Breadth-first search uses no heuristic, so there is nothing to overestimate.",
+    "Checking the goal is a quick test; it is the millions of stored nodes that eat the memory."
+   ]
   },
   {
    "id": "ai-023",
@@ -418,7 +550,13 @@
     "A, B, C, D, E, F, G"
    ],
    "answer": 3,
-   "explanation": "Breadth-first search visits level by level: first A, then B and C, then D, E, F and G. The order A, B, D, E, C, F, G is depth-first."
+   "explanation": "Breadth-first search visits level by level: first A, then B and C, then D, E, F and G. The order A, B, D, E, C, F, G is depth-first.",
+   "whyWrong": [
+    "Going down B's children before visiting C is depth-first order, not level by level.",
+    "This goes right to left, but the children are added left to right.",
+    "This lists the bottom nodes first, but the search starts at the root A.",
+    ""
+   ]
   },
   {
    "id": "ai-024",
@@ -432,7 +570,13 @@
     "A, B, C, F, G, D, E"
    ],
    "answer": 0,
-   "explanation": "Depth-first search follows one branch to the bottom before backtracking: A, then B, then D, back to B for E, then back to A for C, F and G."
+   "explanation": "Depth-first search follows one branch to the bottom before backtracking: A, then B, then D, back to B for E, then back to A for C, F and G.",
+   "whyWrong": [
+    "",
+    "Visiting B and C before their children is level by level, which is breadth-first order.",
+    "This starts down the C branch, but children are explored left to right, so B comes first.",
+    "Visiting C right after B skips B's children, which depth-first search would explore first."
+   ]
   },
   {
    "id": "ai-025",
@@ -446,7 +590,13 @@
     "R2, R5, R3"
    ],
    "answer": 2,
-   "explanation": "Visiting L adds R1 and R2. Visiting R1 removes it from the front and adds R3 and R4 at the back, leaving R2, R3 and R4."
+   "explanation": "Visiting L adds R1 and R2. Visiting R1 removes it from the front and adds R3 and R4 at the back, leaving R2, R3 and R4.",
+   "whyWrong": [
+    "R2 has not been visited yet, so it is still waiting at the front of the queue.",
+    "R1 was already visited and removed from the queue, so it cannot still be in it.",
+    "",
+    "R5 is only added when R2 is visited, which has not happened yet."
+   ]
   },
   {
    "id": "ai-026",
@@ -460,7 +610,13 @@
     "Backtracking"
    ],
    "answer": 3,
-   "explanation": "Backtracking is when depth-first search reaches a dead end and returns to the most recent node that still has unexplored branches."
+   "explanation": "Backtracking is when depth-first search reaches a dead end and returns to the most recent node that still has unexplored branches.",
+   "whyWrong": [
+    "Pruning cuts off branches using an estimate, but here the search simply goes back after a dead end.",
+    "Goal testing checks if a node is the target; it is not the act of going back up.",
+    "Level expansion is breadth-first behaviour, while this step happens in depth-first search.",
+    ""
+   ]
   },
   {
    "id": "ai-027",
@@ -474,7 +630,13 @@
     "A star search with a heuristic"
    ],
    "answer": 1,
-   "explanation": "Going as deep as possible and then backing up at a dead end is the signature of depth-first search."
+   "explanation": "Going as deep as possible and then backing up at a dead end is the signature of depth-first search.",
+   "whyWrong": [
+    "Breadth-first search checks every nearby spot first instead of running down one corridor to a dead end.",
+    "",
+    "Uniform cost search picks the cheapest path so far, with no running to dead ends and back.",
+    "A star needs a distance estimate to guide it, and nothing like that is described here."
+   ]
   },
   {
    "id": "ai-028",
@@ -488,7 +650,13 @@
     "Breadth-first search, checking all near rooms first"
    ],
    "answer": 3,
-   "explanation": "Breadth-first search checks every room one step away before going further, so a nearby person is found by the shortest route. Depth-first search might travel far away first."
+   "explanation": "Breadth-first search checks every room one step away before going further, so a nearby person is found by the shortest route. Depth-first search might travel far away first.",
+   "whyWrong": [
+    "Following one corridor to its end could take the team far away from the nearby rooms.",
+    "Saving memory is not the concern here; speed in finding a nearby person matters more.",
+    "Greedy search needs an estimate of where the person is, and here there is none.",
+    ""
+   ]
   },
   {
    "id": "ai-029",
@@ -502,7 +670,13 @@
     "Depth-first search, following the tunnel to its end"
    ],
    "answer": 3,
-   "explanation": "When the target is likely deep and memory is limited, depth-first search heads straight down the path while storing only the current route."
+   "explanation": "When the target is likely deep and memory is limited, depth-first search heads straight down the path while storing only the current route.",
+   "whyWrong": [
+    "Checking every level in turn wastes time and memory when the miner is at the far end.",
+    "Steps in a tunnel are not free, and uniform cost search still keeps a large frontier.",
+    "Breadth-first search does need a queue, and that growing queue is what uses memory.",
+    ""
+   ]
   },
   {
    "id": "ai-030",
@@ -516,7 +690,13 @@
     "Two"
    ],
    "answer": 2,
-   "explanation": "There are two possible locations times two states for the left room times two states for the right room, which gives eight states."
+   "explanation": "There are two possible locations times two states for the left room times two states for the right room, which gives eight states.",
+   "whyWrong": [
+    "Four counts only the clean or dirty combinations and forgets the cleaner can be in either room.",
+    "Six does not match any way of combining two locations with two rooms that are each clean or dirty.",
+    "",
+    "Two only counts where the cleaner is and ignores whether each room is clean or dirty."
+   ]
   },
   {
    "id": "ai-031",
@@ -530,7 +710,13 @@
     "The cleaner in the Right room with both rooms clean is also a goal"
    ],
    "answer": 3,
-   "explanation": "The goal only requires both rooms to be clean; the cleaner's location does not matter. So there are two goal states, one for each location."
+   "explanation": "The goal only requires both rooms to be clean; the cleaner's location does not matter. So there are two goal states, one for each location.",
+   "whyWrong": [
+    "A dirty room would fail the goal, which needs both rooms clean.",
+    "The goal says nothing about which room the cleaner ends in.",
+    "There is a goal, both rooms clean, so goal states do exist.",
+    ""
+   ]
   },
   {
    "id": "ai-032",
@@ -544,7 +730,13 @@
     "Heuristic nodes of the tree"
    ],
    "answer": 0,
-   "explanation": "The starting arrangement is the root node, and states reached by one move from a node are its child nodes."
+   "explanation": "The starting arrangement is the root node, and states reached by one move from a node are its child nodes.",
+   "whyWrong": [
+    "",
+    "Leaf nodes are at the bottom with no children, but these arrangements sit just below the top.",
+    "The root is at the top and has no parent, so nothing below it is its parent.",
+    "There is no such thing as heuristic nodes; a heuristic is a score, not a kind of node."
+   ]
   },
   {
    "id": "ai-033",
@@ -558,7 +750,13 @@
     "A more accurate heuristic value"
    ],
    "answer": 0,
-   "explanation": "Expanding repeated states duplicates all the work beneath them, and in large puzzles this duplication grows very quickly. Graph search avoids it with a visited set."
+   "explanation": "Expanding repeated states duplicates all the work beneath them, and in large puzzles this duplication grows very quickly. Graph search avoids it with a visited set.",
+   "whyWrong": [
+    "",
+    "Repeating work does not make the answer shorter; it just wastes time.",
+    "Expanding repeats adds more nodes, so the frontier gets bigger, not smaller.",
+    "The heuristic is unchanged by repeats; repeating work does not make guesses more accurate."
+   ]
   },
   {
    "id": "ai-034",
@@ -572,7 +770,13 @@
     "It labels each road as busy or quiet"
    ],
    "answer": 0,
-   "explanation": "In the notes, machine learning predicts and search decides. The model estimates travel times, and search compares the options to select Route A."
+   "explanation": "In the notes, machine learning predicts and search decides. The model estimates travel times, and search compares the options to select Route A.",
+   "whyWrong": [
+    "",
+    "Learning traffic patterns is the machine learning model's job, not the search part's.",
+    "Collecting GPS readings is data gathering, which happens before any search.",
+    "Labelling roads as busy or quiet is a prediction task for the model, not for search."
+   ]
   },
   {
    "id": "ai-035",
@@ -586,7 +790,13 @@
     "Data cleaning"
    ],
    "answer": 2,
-   "explanation": "Machine learning tells the car what is happening, such as a pedestrian ahead. Search and planning then explore the possible actions and select the safest one."
+   "explanation": "Machine learning tells the car what is happening, such as a pedestrian ahead. Search and planning then explore the possible actions and select the safest one.",
+   "whyWrong": [
+    "Perception only tells the car a pedestrian is there; it does not weigh up stop, turn or continue.",
+    "Sensor hardware gathers raw readings but does not compare future outcomes of actions.",
+    "",
+    "Data cleaning tidies data for training; it does not choose actions on the road."
+   ]
   },
   {
    "id": "ai-036",
@@ -600,7 +810,13 @@
     "Search or plan, sense, act, predict, decide, generate actions"
    ],
    "answer": 1,
-   "explanation": "The cycle begins with sensing the world, then predicting with machine learning, generating possible actions, searching or planning, deciding and finally acting, after which new sensor data arrives."
+   "explanation": "The cycle begins with sensing the world, then predicting with machine learning, generating possible actions, searching or planning, deciding and finally acting, after which new sensor data arrives.",
+   "whyWrong": [
+    "The car cannot act before it has sensed anything, so starting with act is backwards.",
+    "",
+    "The car must sense the world before it can predict anything, so starting with predict is out of order.",
+    "Planning before sensing means the car would plan without knowing what is around it."
+   ]
   },
   {
    "id": "ai-037",
@@ -614,7 +830,13 @@
     "A game tree of possible future positions"
    ],
    "answer": 3,
-   "explanation": "Game playing is search: the program explores a tree of moves and replies. An evaluation model then estimates which positions are promising."
+   "explanation": "Game playing is search: the program explores a tree of moves and replies. An evaluation model then estimates which positions are promising.",
+   "whyWrong": [
+    "A knowledge graph stores facts and links between them, not moves and replies leading to future boards.",
+    "A training dataset holds past games, but this program is looking ahead at games not yet played.",
+    "A semantic network links ideas like piece names, not possible future board positions.",
+    ""
+   ]
   },
   {
    "id": "ai-038",
@@ -628,7 +850,13 @@
     "A visited set"
    ],
    "answer": 2,
-   "explanation": "An evaluation function estimates how good a position is when the search cannot reach the end. Search explores, and the evaluation function judges which possibilities are promising."
+   "explanation": "An evaluation function estimates how good a position is when the search cannot reach the end. Search explores, and the evaluation function judges which possibilities are promising.",
+   "whyWrong": [
+    "A transition model says what a move does to the board, not how good the result looks.",
+    "A goal test only says if the game is won or over; it does not score unfinished positions.",
+    "",
+    "A visited set remembers positions already explored; it gives no score."
+   ]
   },
   {
    "id": "ai-039",
@@ -642,7 +870,13 @@
     "Depth-first search that keeps no memory of earlier users"
    ],
    "answer": 1,
-   "explanation": "A social network is a graph with cycles such as A to B to C to A. A visited set prevents exploring the same users again and again."
+   "explanation": "A social network is a graph with cycles such as A to B to C to A. A visited set prevents exploring the same users again and again.",
+   "whyWrong": [
+    "Users have many friends and the network has loops, so it is not a tree.",
+    "",
+    "Predicting ages with regression says nothing about whether two users are linked by friends.",
+    "Without memory the search would go round the friendship loops forever."
+   ]
   },
   {
    "id": "ai-040",
@@ -656,7 +890,13 @@
     "Searching and ranking the candidates to choose the best"
    ],
    "answer": 3,
-   "explanation": "The notes show recommendation as data, then a model scoring candidates, then search or ranking to choose the best recommendations for the user."
+   "explanation": "The notes show recommendation as data, then a model scoring candidates, then search or ranking to choose the best recommendations for the user.",
+   "whyWrong": [
+    "Raw data is collected before the model scores anything, not after.",
+    "Hand-written rules are not part of this pipeline; the model already scored the shows.",
+    "There is no need to retrain the model before using scores it just produced.",
+    ""
+   ]
   },
   {
    "id": "ai-041",
@@ -670,7 +910,13 @@
     "Search and machine learning are really the same technique given two different names"
    ],
    "answer": 0,
-   "explanation": "The notes stress that machine learning helps AI understand or predict, while search helps it explore possibilities. Modern systems frequently combine the two."
+   "explanation": "The notes stress that machine learning helps AI understand or predict, while search helps it explore possibilities. Modern systems frequently combine the two.",
+   "whyWrong": [
+    "",
+    "Many real systems, like route planners and chess engines, still use search, so it has not been replaced everywhere.",
+    "Search in AI means exploring states and actions to make decisions, not just sorting lists of numbers.",
+    "Search explores options while machine learning learns from data, so they are different tools that work together."
+   ]
   },
   {
    "id": "ai-042",
@@ -684,7 +930,13 @@
     "Both approaches are forms of uninformed search"
    ],
    "answer": 2,
-   "explanation": "AI search explores a state space using states and actions, such as breadth-first search or A star. Machine learning learns a model from data, such as a decision tree."
+   "explanation": "AI search explores a state space using states and actions, such as breadth-first search or A star. Machine learning learns a model from data, such as a decision tree.",
+   "whyWrong": [
+    "This swaps them: exploring states to find a path is search, and learning from labelled examples is machine learning.",
+    "Knowledge representation is about storing facts and rules, not exploring paths or learning from examples.",
+    "",
+    "Learning from labelled examples is machine learning, not any kind of search."
+   ]
   },
   {
    "id": "ai-043",
@@ -698,7 +950,13 @@
     "Trying every timetable always gives the worst one"
    ],
    "answer": 2,
-   "explanation": "The number of possible timetables grows explosively with courses, rooms and slots. Search and optimization methods look for a good timetable without checking every combination."
+   "explanation": "The number of possible timetables grows explosively with courses, rooms and slots. Search and optimization methods look for a good timetable without checking every combination.",
+   "whyWrong": [
+    "Many timetables could satisfy the rules; the problem is that there are too many to check one by one.",
+    "Computers store timetable data easily; storage is not the issue.",
+    "",
+    "Trying every option would actually find the best one; it is just far too slow."
+   ]
   },
   {
    "id": "ai-044",
@@ -712,7 +970,13 @@
     "A record of pages already visited"
    ],
    "answer": 3,
-   "explanation": "Web pages form a graph with many cycles. Keeping a visited set stops the crawler from fetching the same pages over and over."
+   "explanation": "Web pages form a graph with many cycles. Keeping a visited set stops the crawler from fetching the same pages over and over.",
+   "whyWrong": [
+    "Page popularity might help choose links, but it does not stop the crawler revisiting pages it has seen.",
+    "Sorting by page length does nothing to stop the crawler going round loops of links.",
+    "Many links point back to old pages, so assuming every link is new is exactly what causes the loops.",
+    ""
+   ]
   },
   {
    "id": "ai-045",
@@ -726,7 +990,13 @@
     "Edges connecting states"
    ],
    "answer": 3,
-   "explanation": "Junctions or locations are the states or nodes, and each road connection is an edge. Taking a road is the action that moves along an edge."
+   "explanation": "Junctions or locations are the states or nodes, and each road connection is an edge. Taking a road is the action that moves along an edge.",
+   "whyWrong": [
+    "Goal states are places you want to reach, not the roads joining places.",
+    "Heuristic values are distance guesses, not the road links on the map.",
+    "The initial state is the single starting point, not the roads between junctions.",
+    ""
+   ]
   },
   {
    "id": "ai-046",
@@ -740,7 +1010,13 @@
     "The goal test applied to each junction"
    ],
    "answer": 2,
-   "explanation": "A solution is the sequence of actions that leads from the initial state to a goal state. The state space contains all possible routes, not just the chosen one."
+   "explanation": "A solution is the sequence of actions that leads from the initial state to a goal state. The state space contains all possible routes, not just the chosen one.",
+   "whyWrong": [
+    "This is just one chosen route, while the state space would include every possible route.",
+    "A heuristic is a single distance guess, not a list of steps to follow.",
+    "",
+    "A goal test is just a yes or no check of each place, not a list of directions."
+   ]
   },
   {
    "id": "ai-047",
@@ -754,7 +1030,13 @@
     "The heuristic function"
    ],
    "answer": 1,
-   "explanation": "The transition model describes the result of performing an action in a state. The path cost function adds up costs, and the goal test checks whether a state is a goal."
+   "explanation": "The transition model describes the result of performing an action in a state. The path cost function adds up costs, and the goal test checks whether a state is a goal.",
+   "whyWrong": [
+    "A path cost function adds up costs, but this function returns the new location.",
+    "",
+    "A goal test only answers whether a location is the destination.",
+    "A heuristic estimates distance to the goal; it does not say where a road leads."
+   ]
   },
   {
    "id": "ai-048",
@@ -768,7 +1050,13 @@
     "Neither can find a plan when all costs are equal"
    ],
    "answer": 2,
-   "explanation": "When every action costs the same, the shallowest solution is also the cheapest, so breadth-first search finds it without needing a priority queue."
+   "explanation": "When every action costs the same, the shallowest solution is also the cheapest, so breadth-first search finds it without needing a priority queue.",
+   "whyWrong": [
+    "The costs here are all equal at one unit each, so the reason given is false.",
+    "Depth-first search may find a long plan first, so it does not guarantee the cheapest one.",
+    "",
+    "Both searches work fine when costs are equal; equal costs actually make it easier."
+   ]
   },
   {
    "id": "ai-049",
@@ -782,7 +1070,13 @@
     "Breadth-first search with a stack"
    ],
    "answer": 2,
-   "explanation": "With a heuristic of zero, A star's score is just the cost so far, which is exactly how uniform cost search orders nodes."
+   "explanation": "With a heuristic of zero, A star's score is just the cost so far, which is exactly how uniform cost search orders nodes.",
+   "whyWrong": [
+    "A star still orders nodes by a score in a priority queue, so it does not dive deep like depth-first search.",
+    "Greedy search uses only the heuristic, but here the heuristic is zero and only cost so far is left.",
+    "",
+    "Breadth-first search uses a queue, and a stack would make it depth-first anyway; neither matches ordering by cost."
+   ]
   },
   {
    "id": "ai-050",
@@ -796,7 +1090,13 @@
     "Uninformed: A star search. Informed: uniform cost search."
    ],
    "answer": 2,
-   "explanation": "Uninformed methods such as breadth-first, depth-first and uniform cost search have no estimate of distance to goal. Informed methods such as greedy and A star use a heuristic."
+   "explanation": "Uninformed methods such as breadth-first, depth-first and uniform cost search have no estimate of distance to goal. Informed methods such as greedy and A star use a heuristic.",
+   "whyWrong": [
+    "A star uses a heuristic, so it is informed, and depth-first search uses none, so it is uninformed.",
+    "Greedy search uses a heuristic, so it is informed, and breadth-first search uses none.",
+    "",
+    "A star is informed because it uses a heuristic, and uniform cost search uses none."
+   ]
   },
   {
    "id": "ai-051",
@@ -810,7 +1110,13 @@
     "Efficiency, because its queue was too short"
    ],
    "answer": 1,
-   "explanation": "A search is complete if it is guaranteed to find a solution when one exists. Without a visited set, depth-first search can loop forever in a cyclic space."
+   "explanation": "A search is complete if it is guaranteed to find a solution when one exists. Without a visited set, depth-first search can loop forever in a cyclic space.",
+   "whyWrong": [
+    "It never returned any route, so it did not find a costly one; the problem is finding nothing at all.",
+    "",
+    "Admissibility is about heuristics, and depth-first search does not use one.",
+    "Depth-first search uses a stack, not a queue, and the real issue is looping forever."
+   ]
   },
   {
    "id": "ai-052",
@@ -824,7 +1130,13 @@
     "Search does both perception and navigation alone"
    ],
    "answer": 1,
-   "explanation": "The camera model detects the target, which is perception. Search then works out the route through the building, which is navigation."
+   "explanation": "The camera model detects the target, which is perception. Search then works out the route through the building, which is navigation.",
+   "whyWrong": [
+    "This swaps the roles: the camera model does the seeing and search plans the route.",
+    "",
+    "The camera model only spots the box; planning the corridors is done by search.",
+    "Search cannot see the box; the camera model has to detect it first."
+   ]
   },
   {
    "id": "ai-053",
@@ -838,7 +1150,13 @@
     "The number of goal states"
    ],
    "answer": 2,
-   "explanation": "The branching factor is the number of children each node generates. The depth is how many levels down the goal sits, which here is four."
+   "explanation": "The branching factor is the number of children each node generates. The depth is how many levels down the goal sits, which here is four.",
+   "whyWrong": [
+    "Path cost is the total of step costs along a route, not how many children each node has.",
+    "The solution depth is four, the level where the goal sits, not three.",
+    "",
+    "Three is the number of children per node, not the number of goals."
+   ]
   },
   {
    "id": "ai-054",
@@ -852,7 +1170,13 @@
     "It produces output without any input from the user"
    ],
    "answer": 2,
-   "explanation": "Traditional programs follow fixed rules from input to output. A search-based system generates possible actions, evaluates them and chooses the best one."
+   "explanation": "Traditional programs follow fixed rules from input to output. A search-based system generates possible actions, evaluates them and chooses the best one.",
+   "whyWrong": [
+    "Using one fixed rule with no options describes the calculator, not the route planner.",
+    "Learning from labelled examples is machine learning; the planner explores options instead.",
+    "",
+    "The planner still needs input, such as start and destination, to work."
+   ]
   },
   {
    "id": "ai-055",
@@ -866,7 +1190,13 @@
     "Greedy search, using only the estimated remaining toll"
    ],
    "answer": 2,
-   "explanation": "A star adds the toll already paid to an admissible estimate of the remaining toll, so it finds the cheapest trip efficiently. Greedy search ignores the toll already paid."
+   "explanation": "A star adds the toll already paid to an admissible estimate of the remaining toll, so it finds the cheapest trip efficiently. Greedy search ignores the toll already paid.",
+   "whyWrong": [
+    "Counting roads ignores the tolls, so the fewest roads may not be the cheapest trip.",
+    "Following one road to its end gives no promise of finding the cheapest trip.",
+    "",
+    "Greedy search ignores the toll already paid, so it can pick a trip that was costly to reach."
+   ]
   },
   {
    "id": "ai-056",
@@ -880,7 +1210,13 @@
     "Data, because it is a raw value without context"
    ],
    "answer": 3,
-   "explanation": "Data is a raw fact or measurement. It becomes information only when context is added, such as soil moisture equals twenty percent."
+   "explanation": "Data is a raw fact or measurement. It becomes information only when context is added, such as soil moisture equals twenty percent.",
+   "whyWrong": [
+    "Coming from a sensor does not give it meaning; without a label or unit it is still just data.",
+    "Knowledge needs a rule, such as when to irrigate, but here there is only a bare number.",
+    "A rule says what to do in a situation, but a lone number describes nothing.",
+    ""
+   ]
   },
   {
    "id": "ai-057",
@@ -894,7 +1230,13 @@
     "A constraint, because it sets a limit on the patient's temperature"
    ],
    "answer": 0,
-   "explanation": "Information is data with meaning and context. The number thirty-eight is now linked to a patient and to body temperature."
+   "explanation": "Information is data with meaning and context. The number thirty-eight is now linked to a patient and to body temperature.",
+   "whyWrong": [
+    "",
+    "It does contain a number, but the number now has a patient and a meaning, so it is more than data.",
+    "Knowledge would need a rule, such as above thirty-seven point five means fever, not just a name.",
+    "A constraint is a limit that must be kept, but this statement just reports a reading."
+   ]
   },
   {
    "id": "ai-058",
@@ -908,7 +1250,13 @@
     "Reason that Keisha is eligible for the merit scholarship"
    ],
    "answer": 3,
-   "explanation": "Knowledge adds rules and relationships to information. Combining the scholarship rule with Keisha's score lets the system reach a new conclusion."
+   "explanation": "Knowledge adds rules and relationships to information. Combining the scholarship rule with Keisha's score lets the system reach a new conclusion.",
+   "whyWrong": [
+    "Adding a rule does not change how accurately the score was measured.",
+    "Storing the raw score was already possible without the scholarship rule.",
+    "Removing data is not what the rule allows; it lets the system draw a new conclusion.",
+    ""
+   ]
   },
   {
    "id": "ai-059",
@@ -922,7 +1270,13 @@
     "Data, knowledge, information, decision"
    ],
    "answer": 1,
-   "explanation": "The raw number is data, adding context makes it information, the IF-THEN rule is knowledge, and switching on the cooler is the decision."
+   "explanation": "The raw number is data, adding context makes it information, the IF-THEN rule is knowledge, and switching on the cooler is the decision.",
+   "whyWrong": [
+    "The bare number thirty-five has no context, so it is data, not information.",
+    "",
+    "The first stage is a bare number, which is data, not knowledge.",
+    "This puts the rule before the sentence with context; the context sentence is information and the rule is knowledge."
+   ]
   },
   {
    "id": "ai-060",
@@ -936,7 +1290,13 @@
     "Constraints"
    ],
    "answer": 0,
-   "explanation": "An entity is an identifiable object, person, place, event or concept. An AI system must know what entities exist before it can reason about them."
+   "explanation": "An entity is an identifiable object, person, place, event or concept. An AI system must know what entities exist before it can reason about them.",
+   "whyWrong": [
+    "",
+    "Quantifiers are words like for all or there exists in logic, not the objects on the road.",
+    "An inference is a new conclusion drawn by reasoning, which comes after identifying the objects.",
+    "Constraints are rules that limit choices, not the things like minibuses and potholes."
+   ]
   },
   {
    "id": "ai-061",
@@ -950,7 +1310,13 @@
     "An attribute"
    ],
    "answer": 1,
-   "explanation": "The notes group examinations, accidents, transactions and registrations as events, because they are things that happen."
+   "explanation": "The notes group examinations, accidents, transactions and registrations as events, because they are things that happen.",
+   "whyWrong": [
+    "A physical entity is a thing you can touch, like a laptop, but an exam is something that happens.",
+    "",
+    "A location is a place like a hall, while the exam is the happening that takes place there.",
+    "An attribute describes an entity, like a date or score, but the exam itself is a thing that happens."
+   ]
   },
   {
    "id": "ai-062",
@@ -964,7 +1330,13 @@
     "A location entity"
    ],
    "answer": 1,
-   "explanation": "Abstract entities are ideas or concepts, such as intelligence, knowledge, security and education. Servers and laptops are physical entities."
+   "explanation": "Abstract entities are ideas or concepts, such as intelligence, knowledge, security and education. Servers and laptops are physical entities.",
+   "whyWrong": [
+    "Security cannot be touched like a server or laptop, so it is not physical.",
+    "",
+    "An event is something that happens, like an attack, but security is an idea.",
+    "A location is a place, and security is not somewhere you can go."
+   ]
   },
   {
    "id": "ai-063",
@@ -978,7 +1350,13 @@
     "Entity, attribute, value"
    ],
    "answer": 3,
-   "explanation": "Each record names an entity, an attribute that describes it and the value of that attribute, which is the entity attribute value model."
+   "explanation": "Each record names an entity, an attribute that describes it and the value of that attribute, which is the entity attribute value model.",
+   "whyWrong": [
+    "Initial state, action and goal describe a search problem, not facts about a car's colour and fuel.",
+    "Condition and conclusion belong to IF-THEN rules, but these records just describe a car.",
+    "Predicates and quantifiers are logic notation, while these records are simple name, property and value triples.",
+    ""
+   ]
   },
   {
    "id": "ai-064",
@@ -992,7 +1370,13 @@
     "Quantifiers in predicate logic"
    ],
    "answer": 0,
-   "explanation": "Attributes describe an entity, and in machine learning they become features, the inputs the model learns from."
+   "explanation": "Attributes describe an entity, and in machine learning they become features, the inputs the model learns from.",
+   "whyWrong": [
+    "",
+    "Labels are the answers a model predicts, while age, attendance and marks are the inputs.",
+    "These numbers come from stored data, not from rules written by an expert.",
+    "Quantifiers belong to logic, not to machine learning inputs."
+   ]
   },
   {
    "id": "ai-065",
@@ -1006,7 +1390,13 @@
     "Wheel is located-in Car, and Dog has-a Animal"
    ],
    "answer": 2,
-   "explanation": "Part-of links a component to the whole, such as a wheel to a car. Is-a links a member to its category, such as a dog to animal."
+   "explanation": "Part-of links a component to the whole, such as a wheel to a car. Is-a links a member to its category, such as a dog to animal.",
+   "whyWrong": [
+    "A wheel is not a kind of car, and a dog is not a piece of an animal; the links are swapped.",
+    "A wheel does not own a car, and a dog is not inside an animal as a place.",
+    "",
+    "A wheel is part of the car rather than a place in it, and a dog is a kind of animal rather than owning one."
+   ]
   },
   {
    "id": "ai-066",
@@ -1020,7 +1410,13 @@
     "A spatial relationship between two entities"
    ],
    "answer": 3,
-   "explanation": "A relationship specifies how entities are connected. Located-in places one location inside another."
+   "explanation": "A relationship specifies how entities are connected. Located-in places one location inside another.",
+   "whyWrong": [
+    "Inheritance passes properties down a category chain like dog is-a mammal, but this places a town inside a parish.",
+    "A numeric attribute would be a number like population, but located-in links two places.",
+    "Nothing here is about rooms or capacity limits.",
+    ""
+   ]
   },
   {
    "id": "ai-067",
@@ -1034,7 +1430,13 @@
     "Inheritance in a concept hierarchy"
    ],
    "answer": 3,
-   "explanation": "Inheritance means a lower-level concept receives properties from higher-level concepts, so information does not have to be repeated."
+   "explanation": "Inheritance means a lower-level concept receives properties from higher-level concepts, so information does not have to be repeated.",
+   "whyWrong": [
+    "Abduction guesses a cause from symptoms, but here a property is passed down from a category.",
+    "Backward chaining works back from a goal using rules, but this conclusion comes from the is-a chain.",
+    "Existential quantification says some dog exists with a property, not that properties pass down categories.",
+    ""
+   ]
   },
   {
    "id": "ai-068",
@@ -1048,7 +1450,13 @@
     "An error, because the key is missing"
    ],
    "answer": 0,
-   "explanation": "The inner lookup turns Dog into Mammal, and the outer lookup turns Mammal into Animal, so the program prints Animal."
+   "explanation": "The inner lookup turns Dog into Mammal, and the outer lookup turns Mammal into Animal, so the program prints Animal.",
+   "whyWrong": [
+    "",
+    "Mammal is the result of only the inner lookup; the outer lookup turns Mammal into Animal.",
+    "Dog is the key you start with, not what comes out after two lookups.",
+    "Both Dog and Mammal are keys in the dictionary, so no lookup fails."
+   ]
   },
   {
    "id": "ai-069",
@@ -1062,7 +1470,13 @@
     "A propositional truth table"
    ],
    "answer": 0,
-   "explanation": "A semantic network represents knowledge as nodes for concepts and labelled links for the relationships between them."
+   "explanation": "A semantic network represents knowledge as nodes for concepts and labelled links for the relationships between them.",
+   "whyWrong": [
+    "",
+    "A decision tree splits data with questions to predict a label; it does not link concepts like owns and is-a.",
+    "A state diagram shows states changing on events, but these circles are concepts with named relationships.",
+    "A truth table lists true and false rows, not circles joined by labelled arrows."
+   ]
   },
   {
    "id": "ai-070",
@@ -1076,7 +1490,13 @@
     "By applying a constraint on room capacity"
    ],
    "answer": 2,
-   "explanation": "Knowledge graphs link entities through relationships, and a question-answering system can follow these links step by step to reach the answer."
+   "explanation": "Knowledge graphs link entities through relationships, and a question-answering system can follow these links step by step to reach the answer.",
+   "whyWrong": [
+    "The answer comes from linked facts, not from learning on grades or attendance.",
+    "The bot follows stored links to a definite answer instead of guessing.",
+    "",
+    "Room capacity has nothing to do with which college offers a subject."
+   ]
   },
   {
    "id": "ai-071",
@@ -1090,7 +1510,13 @@
     "Both facts are dynamic because they are text"
    ],
    "answer": 1,
-   "explanation": "Static facts rarely change, like a city's location. Dynamic facts change over time, like traffic levels."
+   "explanation": "Static facts rarely change, like a city's location. Dynamic facts change over time, like traffic levels.",
+   "whyWrong": [
+    "This is backwards: a city's country does not change, but traffic changes all the time.",
+    "",
+    "Being stored does not make a fact unchanging; traffic still changes over time.",
+    "Being written as text does not make a fact change; Kingston stays in Jamaica."
+   ]
   },
   {
    "id": "ai-072",
@@ -1104,7 +1530,13 @@
     "The word THEN"
    ],
    "answer": 2,
-   "explanation": "The condition is the IF part and the conclusion is the THEN part. Here the condition is soil moisture being low."
+   "explanation": "The condition is the IF part and the conclusion is the THEN part. Here the condition is soil moisture being low.",
+   "whyWrong": [
+    "Activate irrigation comes after THEN, so it is the conclusion, not the condition.",
+    "The whole rule has two parts, and the condition is only the IF part.",
+    "",
+    "THEN is just the word that joins the parts, not the condition itself."
+   ]
   },
   {
    "id": "ai-073",
@@ -1118,7 +1550,13 @@
     "Cooling is not activated, because both conditions are not met"
    ],
    "answer": 3,
-   "explanation": "With AND, every condition must be true. Humidity is not low, so the rule does not fire."
+   "explanation": "With AND, every condition must be true. Humidity is not low, so the rule does not fire.",
+   "whyWrong": [
+    "With AND, one true condition is not enough; both must be true.",
+    "AND gives every condition equal weight, so temperature alone cannot fire the rule.",
+    "A rule that does not fire just gives no action; it does not cause an error.",
+    ""
+   ]
   },
   {
    "id": "ai-074",
@@ -1132,7 +1570,13 @@
     "Both Eligible and Not Eligible"
    ],
    "answer": 2,
-   "explanation": "The AND condition needs both parts to be true. Attendance passes, but marks of forty-five fail the minimum of fifty, so the else branch prints Not Eligible."
+   "explanation": "The AND condition needs both parts to be true. Attendance passes, but marks of forty-five fail the minimum of fifty, so the else branch prints Not Eligible.",
+   "whyWrong": [
+    "Marks of forty-five are below fifty, so the AND check fails and Eligible is not printed.",
+    "The program has an else branch, so it always prints something.",
+    "",
+    "An if-else runs only one branch, so it cannot print both messages."
+   ]
   },
   {
    "id": "ai-075",
@@ -1146,7 +1590,13 @@
     "It raises a syntax error and then stops running"
    ],
    "answer": 1,
-   "explanation": "OR is true when at least one condition is true. High humidity is True, so the message is printed."
+   "explanation": "OR is true when at least one condition is true. High humidity is True, so the message is printed.",
+   "whyWrong": [
+    "OR needs only one true part, and high humidity is True, so a message is printed.",
+    "",
+    "The program prints its message text, not the word False.",
+    "The program is valid code, so there is no syntax error."
+   ]
   },
   {
    "id": "ai-076",
@@ -1160,7 +1610,13 @@
     "Door is open"
    ],
    "answer": 2,
-   "explanation": "NOT reverses a value. Door open is False, so not door open is True, and the message prints."
+   "explanation": "NOT reverses a value. Door open is False, so not door open is True, and the message prints.",
+   "whyWrong": [
+    "Not reverses False to True, so the if body runs and the message prints.",
+    "The program prints the message text, not the value True.",
+    "",
+    "The program only has the message Door is closed, and the door is not open anyway."
+   ]
   },
   {
    "id": "ai-077",
@@ -1174,7 +1630,13 @@
     "A constraint that must be satisfied"
    ],
    "answer": 3,
-   "explanation": "A constraint is a condition or restriction that every valid solution must satisfy. Constraints are central to scheduling and timetabling."
+   "explanation": "A constraint is a condition or restriction that every valid solution must satisfy. Constraints are central to scheduling and timetabling.",
+   "whyWrong": [
+    "A fact states what is true now, but this is a rule every timetable must obey.",
+    "Abduction is guessing the best explanation for something seen, which is not happening here.",
+    "This is about a lecturer's schedule, not a property of a classroom.",
+    ""
+   ]
   },
   {
    "id": "ai-078",
@@ -1188,7 +1650,13 @@
     "Capacity exceeded"
    ],
    "answer": 3,
-   "explanation": "Sixty-five is not less than or equal to sixty, so the constraint fails and the else branch prints Capacity exceeded."
+   "explanation": "Sixty-five is not less than or equal to sixty, so the constraint fails and the else branch prints Capacity exceeded.",
+   "whyWrong": [
+    "Sixty-five students is more than the sixty capacity, so the check fails and this is not printed.",
+    "The program prints a message, not the number of students.",
+    "There is an else branch, so something is always printed.",
+    ""
+   ]
   },
   {
    "id": "ai-079",
@@ -1202,7 +1670,13 @@
     "A quantifier over rooms"
    ],
    "answer": 0,
-   "explanation": "A situation is the current state of the environment, and an event is something that happens and can change that situation."
+   "explanation": "A situation is the current state of the environment, and an event is something that happens and can change that situation.",
+   "whyWrong": [
+    "",
+    "The situation does change here; the light goes from off to on.",
+    "A constraint is a rule that must hold, but a person walking in is something that happens.",
+    "A quantifier is a logic word like for all, not a thing that happens in a room."
+   ]
   },
   {
    "id": "ai-080",
@@ -1216,7 +1690,13 @@
     "Dodge"
    ],
    "answer": 3,
-   "explanation": "In the course's monster diagram, Attack plus the event Enemy Fires leads to Dodge. Losing sight of the enemy leads to Search instead."
+   "explanation": "In the course's monster diagram, Attack plus the event Enemy Fires leads to Dodge. Losing sight of the enemy leads to Search instead.",
+   "whyWrong": [
+    "Idle is the calm resting state, not the reaction to being fired at.",
+    "Melee is close-range fighting, not the response to an enemy firing.",
+    "Search happens when the monster loses sight of the enemy, not when it is fired at.",
+    ""
+   ]
   },
   {
    "id": "ai-081",
@@ -1230,7 +1710,13 @@
     "Dodge"
    ],
    "answer": 0,
-   "explanation": "The diagram shows that when the search times out, the monster goes back to Idle. Seeing the enemy again would send it to Attack."
+   "explanation": "The diagram shows that when the search times out, the monster goes back to Idle. Seeing the enemy again would send it to Attack.",
+   "whyWrong": [
+    "",
+    "The monster only goes to Attack if it sees the enemy again, but here it found nobody.",
+    "Nothing harmed the monster, so there is no reason for it to die.",
+    "Dodge is the reaction to being fired at, and nobody fired during the search."
+   ]
   },
   {
    "id": "ai-082",
@@ -1244,7 +1730,13 @@
     "A quantifier that applies to all states"
    ],
    "answer": 2,
-   "explanation": "A state tells us what the system is currently doing, while a transition tells us how and why it moves to another state."
+   "explanation": "A state tells us what the system is currently doing, while a transition tells us how and why it moves to another state.",
+   "whyWrong": [
+    "The arrows show moves between states, not facts kept forever in a knowledge base.",
+    "Features are model inputs for training, not arrows in a state diagram.",
+    "",
+    "A quantifier is a logic word like for all, not a move from one state to another."
+   ]
   },
   {
    "id": "ai-083",
@@ -1258,7 +1750,13 @@
     "Inferential adequacy"
    ],
    "answer": 0,
-   "explanation": "Representational adequacy means the system can represent all the knowledge the domain requires."
+   "explanation": "Representational adequacy means the system can represent all the knowledge the domain requires.",
+   "whyWrong": [
+    "",
+    "Inferential efficiency is about reasoning quickly, but here they check whether everything can be expressed at all.",
+    "Acquisitional efficiency is about adding new knowledge easily, not whether all needed knowledge can be written down.",
+    "Inferential adequacy is about drawing new conclusions, but here they are checking what can be stored."
+   ]
   },
   {
    "id": "ai-084",
@@ -1272,7 +1770,13 @@
     "Inferential adequacy"
    ],
    "answer": 3,
-   "explanation": "Inferential adequacy is the ability to support reasoning, deriving new knowledge such as Andre having an ID from existing facts and rules."
+   "explanation": "Inferential adequacy is the ability to support reasoning, deriving new knowledge such as Andre having an ID from existing facts and rules.",
+   "whyWrong": [
+    "Representational adequacy is about being able to store the facts, but here they test deriving a new one.",
+    "Acquisitional efficiency is about adding knowledge easily, not about drawing conclusions from it.",
+    "Simply storing facts would not produce the new fact that Andre has an ID.",
+    ""
+   ]
   },
   {
    "id": "ai-085",
@@ -1286,7 +1790,13 @@
     "Inferential efficiency"
    ],
    "answer": 1,
-   "explanation": "Acquisitional efficiency means new knowledge can be added easily. Inferential efficiency is about reaching conclusions without unnecessary computation."
+   "explanation": "Acquisitional efficiency means new knowledge can be added easily. Inferential efficiency is about reaching conclusions without unnecessary computation.",
+   "whyWrong": [
+    "Inferential adequacy is about drawing conclusions, not about how easily new rules can be added.",
+    "",
+    "Representational adequacy asks whether knowledge can be expressed, not how easily it is added later.",
+    "Inferential efficiency is about reasoning quickly, not about adding new rules."
+   ]
   },
   {
    "id": "ai-086",
@@ -1300,7 +1810,13 @@
     "Inferential adequacy"
    ],
    "answer": 0,
-   "explanation": "Inferential efficiency means the system should reach conclusions without unnecessary computation. Its conclusions are correct, so adequacy is not the issue."
+   "explanation": "Inferential efficiency means the system should reach conclusions without unnecessary computation. Its conclusions are correct, so adequacy is not the issue.",
+   "whyWrong": [
+    "",
+    "The system can express what it needs, since its conclusions are correct; the problem is speed.",
+    "Nothing here is about adding new knowledge; the slowness is in reasoning.",
+    "Its conclusions are correct, so it can reason fine; it just wastes time doing it."
+   ]
   },
   {
    "id": "ai-087",
@@ -1314,7 +1830,13 @@
     "Inductive reasoning"
    ],
    "answer": 0,
-   "explanation": "Propositional logic treats each whole statement as a single true or false unit joined by operators such as AND, OR and NOT."
+   "explanation": "Propositional logic treats each whole statement as a single true or false unit joined by operators such as AND, OR and NOT.",
+   "whyWrong": [
+    "",
+    "There is no for all or there exists here, and P and Q are whole statements, not predicates with arguments.",
+    "Fuzzy methods allow partly true values, but here each statement is only true or false.",
+    "Inductive reasoning builds patterns from many examples, but this is a fixed logical rule."
+   ]
   },
   {
    "id": "ai-088",
@@ -1328,7 +1850,13 @@
     "A quantifier meaning for all"
    ],
    "answer": 1,
-   "explanation": "Studies is the predicate, Tanya is the first argument and AI is the second. Predicate logic gives more detail than treating the sentence as one proposition."
+   "explanation": "Studies is the predicate, Tanya is the first argument and AI is the second. Predicate logic gives more detail than treating the sentence as one proposition.",
+   "whyWrong": [
+    "Tanya is the constant naming a person; Studies is the relationship between Tanya and AI.",
+    "",
+    "A variable would be a letter like x for any student, but Studies is a named relationship.",
+    "A quantifier is for all or there exists, and Studies is neither."
+   ]
   },
   {
    "id": "ai-089",
@@ -1342,7 +1870,13 @@
     "A proposition that is always false"
    ],
    "answer": 2,
-   "explanation": "A variable stands for an unknown or general object, so the rule applies to anyone who is a student."
+   "explanation": "A variable stands for an unknown or general object, so the rule applies to anyone who is a student.",
+   "whyWrong": [
+    "A constant would name one person like Tanya, but x is not a specific person.",
+    "Student and HasID are the predicates; x is what they are applied to.",
+    "",
+    "x is not a statement at all, so it cannot be true or false by itself."
+   ]
   },
   {
    "id": "ai-090",
@@ -1356,7 +1890,13 @@
     "A negation that reverses the rule"
    ],
    "answer": 1,
-   "explanation": "The universal quantifier, for all, means the statement holds for every member of the domain."
+   "explanation": "The universal quantifier, for all, means the statement holds for every member of the domain.",
+   "whyWrong": [
+    "At least one is the meaning of there exists, not for all.",
+    "",
+    "For all is a quantifier, not an OR joining two students.",
+    "For all does not reverse anything; negation is the NOT symbol."
+   ]
   },
   {
    "id": "ai-091",
@@ -1370,7 +1910,13 @@
     "Backward chaining"
    ],
    "answer": 1,
-   "explanation": "The existential quantifier means there exists at least one. The universal quantifier would wrongly claim that everyone is a doctor on duty."
+   "explanation": "The existential quantifier means there exists at least one. The universal quantifier would wrongly claim that everyone is a doctor on duty.",
+   "whyWrong": [
+    "The universal quantifier would say every person is a doctor on duty, which is far too strong.",
+    "",
+    "Modus Ponens is a way of drawing a conclusion from a rule, not a way to say something exists.",
+    "Backward chaining is a reasoning strategy, not a way to express at least one."
+   ]
   },
   {
    "id": "ai-092",
@@ -1384,7 +1930,13 @@
     "The user interface"
    ],
    "answer": 0,
-   "explanation": "The knowledge base stores facts and rules, working memory holds current facts, and the inference engine applies the rules to derive conclusions."
+   "explanation": "The knowledge base stores facts and rules, working memory holds current facts, and the inference engine applies the rules to derive conclusions.",
+   "whyWrong": [
+    "",
+    "Working memory only holds the current case's facts; it does not choose rules.",
+    "The knowledge base stores the rules, but it does not decide which ones to use.",
+    "The user interface lets people talk to the system but does not apply any rules."
+   ]
   },
   {
    "id": "ai-093",
@@ -1398,7 +1950,13 @@
     "In the semantic network"
    ],
    "answer": 2,
-   "explanation": "Working memory holds the current facts for the case being processed. The knowledge base holds the general rules."
+   "explanation": "Working memory holds the current facts for the case being processed. The knowledge base holds the general rules.",
+   "whyWrong": [
+    "The inference engine applies rules but does not store the current facts.",
+    "A training dataset is for machine learning, not for holding facts about one live transaction.",
+    "",
+    "A semantic network shows concepts and links, not the temporary facts of one transaction."
+   ]
   },
   {
    "id": "ai-094",
@@ -1412,7 +1970,13 @@
     "Only user passwords and login records"
    ],
    "answer": 1,
-   "explanation": "The notes describe a knowledge base as storing facts, rules, concepts, relationships and constraints."
+   "explanation": "The notes describe a knowledge base as storing facts, rules, concepts, relationships and constraints.",
+   "whyWrong": [
+    "Raw sensor readings are data, but a knowledge base holds facts, rules and relationships.",
+    "",
+    "Neural network weights are learned numbers in a model, not facts and rules in a knowledge base.",
+    "Passwords and login records are security data, not knowledge used for loan decisions."
+   ]
   },
   {
    "id": "ai-095",
@@ -1426,7 +1990,13 @@
     "Existential quantification"
    ],
    "answer": 1,
-   "explanation": "Modus Ponens says: if P implies Q, and P is true, then Q is true. The rule plus the fact gives the conclusion."
+   "explanation": "Modus Ponens says: if P implies Q, and P is true, then Q is true. The rule plus the fact gives the conclusion.",
+   "whyWrong": [
+    "Abduction goes from an observation back to a likely cause, but here the rule is used forwards.",
+    "",
+    "Induction builds a general rule from many cases, but here a rule is already given and applied.",
+    "Existential quantification says something exists; it is not a rule for drawing conclusions."
+   ]
   },
   {
    "id": "ai-096",
@@ -1440,7 +2010,13 @@
     "Inductive reasoning, finding a pattern"
    ],
    "answer": 0,
-   "explanation": "Forward chaining is data-driven: it starts with known facts, fires matching rules and keeps adding new facts until it reaches conclusions."
+   "explanation": "Forward chaining is data-driven: it starts with known facts, fires matching rules and keeps adding new facts until it reaches conclusions.",
+   "whyWrong": [
+    "",
+    "Backward chaining starts from a question, but this starts from a known fact about the soil.",
+    "Abduction looks for the cause of something seen, but here the system goes from facts to actions.",
+    "Induction finds patterns from many examples, but here fixed rules fire one after another."
+   ]
   },
   {
    "id": "ai-097",
@@ -1454,7 +2030,13 @@
     "Breadth-first search over the facts"
    ],
    "answer": 0,
-   "explanation": "Backward chaining is goal-driven: it starts with the question and works backwards to find the facts needed to prove it."
+   "explanation": "Backward chaining is goal-driven: it starts with the question and works backwards to find the facts needed to prove it.",
+   "whyWrong": [
+    "",
+    "Forward chaining would start from Ravi's facts, but here the system starts from the question about access.",
+    "Induction learns patterns from many examples, but this follows rules back from one question.",
+    "Breadth-first search explores levels of a state space, while this traces rules back from a goal."
+   ]
   },
   {
    "id": "ai-098",
@@ -1468,7 +2050,13 @@
     "Both systems should use inductive reasoning only"
    ],
    "answer": 2,
-   "explanation": "The notes say forward chaining is useful for monitoring, while backward chaining suits diagnosis and queries."
+   "explanation": "The notes say forward chaining is useful for monitoring, while backward chaining suits diagnosis and queries.",
+   "whyWrong": [
+    "This is reversed: watching data suits forward chaining and answering a question suits backward chaining.",
+    "Backward chaining waits for a question, so it is a poor fit for constantly watching sensors.",
+    "",
+    "Induction learns patterns from examples; it is not the strategy for monitoring or answering yes or no questions."
+   ]
   },
   {
    "id": "ai-099",
@@ -1482,7 +2070,13 @@
     "No conclusion can be drawn"
    ],
    "answer": 0,
-   "explanation": "The first rule adds HasID of Ravi, and the second rule then adds CanAccessPortal of Ravi."
+   "explanation": "The first rule adds HasID of Ravi, and the second rule then adds CanAccessPortal of Ravi.",
+   "whyWrong": [
+    "",
+    "The facts say Ravi is a student, so concluding he is not is the opposite of what is known.",
+    "The first rule already gives Ravi an ID, so nothing says he needs a new one.",
+    "Both rules match the facts and fire, so a conclusion is reached."
+   ]
   },
   {
    "id": "ai-100",
@@ -1496,7 +2090,13 @@
     "Deductive reasoning, from a general rule to a specific case"
    ],
    "answer": 3,
-   "explanation": "Deduction moves from a general rule to a specific conclusion, and if the rule and fact are true, the conclusion is certain."
+   "explanation": "Deduction moves from a general rule to a specific conclusion, and if the rule and fact are true, the conclusion is certain.",
+   "whyWrong": [
+    "Induction builds a rule from many examples, but here she starts with a rule and applies it.",
+    "Abduction guesses a cause behind something seen, but she is applying a known rule.",
+    "She uses a clear rule and a fact, so this is not guessing.",
+    ""
+   ]
   },
   {
    "id": "ai-101",
@@ -1510,7 +2110,13 @@
     "Deductive reasoning, and the conclusion is impossible"
    ],
    "answer": 0,
-   "explanation": "Induction moves from examples to a general pattern. It is closely related to machine learning, and its conclusions are probabilistic."
+   "explanation": "Induction moves from examples to a general pattern. It is closely related to machine learning, and its conclusions are probabilistic.",
+   "whyWrong": [
+    "",
+    "Deduction starts from a rule and applies it, but here a pattern is built from many students, so it is not guaranteed.",
+    "Abduction guesses a cause for one observation, and it is never certain in every case.",
+    "Building a pattern from examples is not deduction, and the conclusion is quite possible, not impossible."
+   ]
   },
   {
    "id": "ai-102",
@@ -1524,7 +2130,13 @@
     "Abductive reasoning, choosing the most plausible explanation"
    ],
    "answer": 3,
-   "explanation": "Abduction moves from an observation to the most likely explanation. It is not certain, because a burst pipe or a street cleaner could also wet the road."
+   "explanation": "Abduction moves from an observation to the most likely explanation. It is not certain, because a burst pipe or a street cleaner could also wet the road.",
+   "whyWrong": [
+    "There is no certain rule here; a wet road could have other causes like a burst pipe.",
+    "Leroy is explaining one thing he sees now, not building a pattern from many examples.",
+    "Forward chaining fires stored rules in a system, but Leroy is guessing the best explanation for a wet road.",
+    ""
+   ]
   },
   {
    "id": "ai-103",
@@ -1538,7 +2150,13 @@
     "It is a constraint that every server must satisfy"
    ],
    "answer": 1,
-   "explanation": "Abductive reasoning is used in troubleshooting and diagnosis. It suggests the most plausible cause, which still needs to be checked."
+   "explanation": "Abductive reasoning is used in troubleshooting and diagnosis. It suggests the most plausible cause, which still needs to be checked.",
+   "whyWrong": [
+    "The technician has not tested anything, so the guess is not guaranteed; that rules out deduction.",
+    "",
+    "No training data is involved; the technician is guessing a cause from one observation.",
+    "A constraint is a rule that must hold, but this is a guess about why the site is down."
+   ]
   },
   {
    "id": "ai-104",
@@ -1552,7 +2170,13 @@
     "Both teams are using backward chaining"
    ],
    "answer": 2,
-   "explanation": "In rule-based AI the human supplies the rule. In machine learning the algorithm learns the rule from labelled examples."
+   "explanation": "In rule-based AI the human supplies the rule. In machine learning the algorithm learns the rule from labelled examples.",
+   "whyWrong": [
+    "This is reversed: Team One wrote the rule by hand, and Team Two let the model learn it.",
+    "Team One wrote its rule by hand, so only Team Two is learning from data.",
+    "",
+    "Backward chaining works back from a goal through rules, which neither team is doing."
+   ]
   },
   {
    "id": "ai-105",
@@ -1566,7 +2190,13 @@
     "IF marks are at least fifty THEN Fail, regardless of attendance"
    ],
    "answer": 0,
-   "explanation": "Decision trees are machine learning models, but their paths can be read as IF-THEN rules. Both conditions must be satisfied to reach Pass."
+   "explanation": "Decision trees are machine learning models, but their paths can be read as IF-THEN rules. Both conditions must be satisfied to reach Pass.",
+   "whyWrong": [
+    "",
+    "The tree needs both answers to be yes, so OR is too loose.",
+    "This flips the conditions; low attendance and low marks would not lead to Pass.",
+    "This gives Fail for good marks, which is the opposite of what the tree does."
+   ]
   },
   {
    "id": "ai-106",
@@ -1580,7 +2210,13 @@
     "For writing the final model weights"
    ],
    "answer": 1,
-   "explanation": "The notes show logical conditions being used in machine learning pipelines to filter, validate and select records."
+   "explanation": "The notes show logical conditions being used in machine learning pipelines to filter, validate and select records.",
+   "whyWrong": [
+    "Nothing is being proved from a goal; records are simply being kept or dropped.",
+    "",
+    "Abduction explains faults from symptoms, but here the team is just choosing records.",
+    "Model weights are learned during training, not written by filtering records beforehand."
+   ]
   },
   {
    "id": "ai-107",
@@ -1594,7 +2230,13 @@
     "A new existential quantifier"
    ],
    "answer": 2,
-   "explanation": "Using a logical condition to create a new True or False column is feature engineering."
+   "explanation": "Using a logical condition to create a new True or False column is feature engineering.",
+   "whyWrong": [
+    "A label is the answer a model predicts, but high income is a new input made from income.",
+    "An inference engine applies rules in an expert system; a new column is not one.",
+    "",
+    "A quantifier is a logic word like there exists, not a new column in a table."
+   ]
   },
   {
    "id": "ai-108",
@@ -1608,7 +2250,13 @@
     "A semantic network with no predictions"
    ],
    "answer": 0,
-   "explanation": "The model supplies a risk score and the rule-based layer turns it into a decision. Combining both approaches is called hybrid or neuro-symbolic style AI."
+   "explanation": "The model supplies a risk score and the rule-based layer turns it into a decision. Combining both approaches is called hybrid or neuro-symbolic style AI.",
+   "whyWrong": [
+    "",
+    "The fraud score comes from a trained model, so there is a learning part.",
+    "There is a written rule turning the score into an action, so it is not only machine learning.",
+    "The system clearly makes a prediction, a fraud probability, so it is not just a semantic network."
+   ]
   },
   {
    "id": "ai-109",
@@ -1622,7 +2270,13 @@
     "Rules always require machine learning"
    ],
    "answer": 1,
-   "explanation": "The notes list exceptions, uncertainty and incompleteness as limitations. The rule would wrongly conclude that a penguin can fly."
+   "explanation": "The notes list exceptions, uncertainty and incompleteness as limitations. The rule would wrongly conclude that a penguin can fly.",
+   "whyWrong": [
+    "The penguin fact was added fine, so adding facts is not the problem.",
+    "",
+    "The base did store facts about birds and penguins; the trouble is the rule that all birds fly.",
+    "Rules can be written by hand without machine learning; the issue is exceptions."
+   ]
   },
   {
    "id": "ai-110",
@@ -1636,7 +2290,13 @@
     "A generative AI image model"
    ],
    "answer": 0,
-   "explanation": "An expert system captures specialist human knowledge as rules and uses an inference mechanism to evaluate them against the facts."
+   "explanation": "An expert system captures specialist human knowledge as rules and uses an inference mechanism to evaluate them against the facts.",
+   "whyWrong": [
+    "",
+    "Clustering groups unlabelled data without written rules, but this system uses an expert's IF-THEN rule.",
+    "Searching every farm is not happening; the system checks symptoms against a rule.",
+    "No images are being created; the system reasons with a rule about symptoms."
+   ]
   },
   {
    "id": "ai-111",
@@ -1650,7 +2310,13 @@
     "Generative text modelling"
    ],
    "answer": 2,
-   "explanation": "The model learns from labelled historical outcomes and assigns new patients to a category, which is supervised classification."
+   "explanation": "The model learns from labelled historical outcomes and assigns new patients to a category, which is supervised classification.",
+   "whyWrong": [
+    "Clustering finds groups in unlabelled data, but here every record is labelled Yes or No.",
+    "Reinforcement learning learns by trial and reward, not from labelled patient records.",
+    "",
+    "Nothing is being written or generated; the model sorts patients into groups."
+   ]
   },
   {
    "id": "ai-112",
@@ -1664,7 +2330,13 @@
     "Both versions perform speech recognition"
    ],
    "answer": 2,
-   "explanation": "Classification answers what category an image belongs to. Segmentation answers which pixels belong to the abnormal region."
+   "explanation": "Classification answers what category an image belongs to. Segmentation answers which pixels belong to the abnormal region.",
+   "whyWrong": [
+    "This is swapped: answering yes or no is classification, and outlining pixels is segmentation.",
+    "Both versions analyse scans to find tumours, which is more than cleaning data.",
+    "",
+    "These models look at images, not spoken words."
+   ]
   },
   {
    "id": "ai-113",
@@ -1678,7 +2350,13 @@
     "It prioritises cases to support the radiologists' decisions"
    ],
    "answer": 3,
-   "explanation": "The notes stress that AI-assisted triage helps decide what to review first; it does not independently decide the patient's final diagnosis."
+   "explanation": "The notes stress that AI-assisted triage helps decide what to review first; it does not independently decide the patient's final diagnosis.",
+   "whyWrong": [
+    "The radiologists still make the final diagnosis; the AI only decides what to look at first.",
+    "Radiologists still review the scans, so they are not replaced.",
+    "Unflagged X-rays are just lower priority; nothing is deleted from the records.",
+    ""
+   ]
   },
   {
    "id": "ai-114",
@@ -1692,7 +2370,13 @@
     "Translating her speech into text"
    ],
    "answer": 1,
-   "explanation": "Patient monitoring uses AI to analyse continuous signals, such as heart rate or ECG, and raise an alert when the pattern becomes unusual."
+   "explanation": "Patient monitoring uses AI to analyse continuous signals, such as heart rate or ECG, and raise an alert when the pattern becomes unusual.",
+   "whyWrong": [
+    "The watch is watching readings for changes, not making new images.",
+    "",
+    "Grouping friends by age has nothing to do with her heart-rate readings.",
+    "Nothing is being spoken or translated; the watch is reading heart rate."
+   ]
   },
   {
    "id": "ai-115",
@@ -1706,7 +2390,13 @@
     "Manufacturing the drug in the factory"
    ],
    "answer": 1,
-   "explanation": "AI narrows down candidate molecules, but the notes stress it does not replace laboratory validation and clinical research."
+   "explanation": "AI narrows down candidate molecules, but the notes stress it does not replace laboratory validation and clinical research.",
+   "whyWrong": [
+    "Legal approval comes from regulators after trials, not from a prediction model.",
+    "",
+    "The top fifty still go to the lab, so experiments are not replaced.",
+    "Making the drug in a factory is not what the model does; it only ranks molecules."
+   ]
   },
   {
    "id": "ai-116",
@@ -1720,7 +2410,13 @@
     "Personalised or precision medicine"
    ],
    "answer": 3,
-   "explanation": "Personalised medicine uses patient-specific factors to predict how individuals may respond to treatments."
+   "explanation": "Personalised medicine uses patient-specific factors to predict how individuals may respond to treatments.",
+   "whyWrong": [
+    "Bed allocation plans hospital space, not which treatment suits each patient.",
+    "Segmentation outlines regions in images, but here patient data is combined to choose treatment.",
+    "Algorithmic trading is about buying and selling shares, not medicine.",
+    ""
+   ]
   },
   {
    "id": "ai-117",
@@ -1734,7 +2430,13 @@
     "Predictive maintenance"
    ],
    "answer": 1,
-   "explanation": "Virtual health assistants use natural language processing to understand routine questions written in everyday language."
+   "explanation": "Virtual health assistants use natural language processing to understand routine questions written in everyday language.",
+   "whyWrong": [
+    "Computer vision handles images, but here the patient typed a question in words.",
+    "",
+    "Reinforcement learning learns from rewards over time, not by reading typed questions.",
+    "Predictive maintenance forecasts when machines will break, not what a patient is asking."
+   ]
   },
   {
    "id": "ai-118",
@@ -1748,7 +2450,13 @@
     "Face recognition for security"
    ],
    "answer": 0,
-   "explanation": "AI in hospital management uses historical data to estimate future demand, supporting bed allocation and staff scheduling."
+   "explanation": "AI in hospital management uses historical data to estimate future demand, supporting bed allocation and staff scheduling.",
+   "whyWrong": [
+    "",
+    "No medical images are involved; the hospital is predicting patient numbers.",
+    "Screening molecules is drug discovery, not planning staff and beds.",
+    "Face recognition identifies people, not how many will arrive on a day."
+   ]
   },
   {
    "id": "ai-119",
@@ -1762,7 +2470,13 @@
     "It differs sharply from the customer's normal behaviour"
    ],
    "answer": 3,
-   "explanation": "Fraud detection compares new transactions with past behaviour, using amount, location, time and device. A large departure from the normal pattern raises the risk score."
+   "explanation": "Fraud detection compares new transactions with past behaviour, using amount, location, time and device. A large departure from the normal pattern raises the risk score.",
+   "whyWrong": [
+    "The customer already has a history of small local purchases, so this is not the first one.",
+    "It does the opposite; it is far larger and from a stranger place and time than usual.",
+    "Not all overseas purchases are fraud; the risk comes from how unusual it is for this customer.",
+    ""
+   ]
   },
   {
    "id": "ai-120",
@@ -1776,7 +2490,13 @@
     "Fraud is not determined by amount alone, so behaviour patterns matter"
    ],
    "answer": 3,
-   "explanation": "The notes point out that a simple amount threshold misses fraud that depends on behaviour, location, timing and frequency, which machine learning can analyse together."
+   "explanation": "The notes point out that a simple amount threshold misses fraud that depends on behaviour, location, timing and frequency, which machine learning can analyse together.",
+   "whyWrong": [
+    "The rule rejects every big purchase, so it actually rejects too many large legitimate ones, not too few.",
+    "A fixed rule needs no training data at all, since a person simply wrote it.",
+    "A money limit does not need a camera; that has nothing to do with it.",
+    ""
+   ]
   },
   {
    "id": "ai-121",
@@ -1790,7 +2510,13 @@
     "The account is deleted with no review"
    ],
    "answer": 1,
-   "explanation": "A high anomaly score is a risk indication, not proof. The notes stress AI, then risk indication, then human or organisational investigation, then decision."
+   "explanation": "A high anomaly score is a risk indication, not proof. The notes stress AI, then risk indication, then human or organisational investigation, then decision.",
+   "whyWrong": [
+    "A high score is only a warning sign, not proof, so charging the customer right away is unfair.",
+    "",
+    "Ignoring the score throws away a useful warning; it should be checked, not dismissed.",
+    "Deleting an account without any review punishes the customer on a guess."
+   ]
   },
   {
    "id": "ai-122",
@@ -1804,7 +2530,13 @@
     "Using the AI estimate plus policy, regulation and human review"
    ],
    "answer": 3,
-   "explanation": "Credit scoring produces a risk estimate, but the notes say final lending decisions involve institutional policy, regulations and human review."
+   "explanation": "Credit scoring produces a risk estimate, but the notes say final lending decisions involve institutional policy, regulations and human review.",
+   "whyWrong": [
+    "Leaving the decision to the AI alone skips the policy, rules and human checks that lending needs.",
+    "A photo and address say nothing about ability to repay and could lead to unfair bias.",
+    "Random choices ignore the real risk information and are not a fair way to lend.",
+    ""
+   ]
   },
   {
    "id": "ai-123",
@@ -1818,7 +2550,13 @@
     "Markets are fully observable and completely deterministic"
    ],
    "answer": 1,
-   "explanation": "The notes stress that algorithmic trading predictions do not guarantee profit, since markets are influenced by many uncertain variables."
+   "explanation": "The notes stress that algorithmic trading predictions do not guarantee profit, since markets are influenced by many uncertain variables.",
+   "whyWrong": [
+    "Past data never predicts the future exactly, because markets keep changing.",
+    "",
+    "Trading models do use historical data; the problem is that it does not guarantee future results.",
+    "Markets are full of hidden and random factors, so they are neither fully seen nor certain."
+   ]
   },
   {
    "id": "ai-124",
@@ -1832,7 +2570,13 @@
     "Speech synthesis for customer calls"
    ],
    "answer": 1,
-   "explanation": "AI in insurance extracts key fields from claim documents and images so the claim can be forwarded for appropriate review."
+   "explanation": "AI in insurance extracts key fields from claim documents and images so the claim can be forwarded for appropriate review.",
+   "whyWrong": [
+    "No robot is being controlled; the system is reading claim documents.",
+    "",
+    "Nothing is grouping drivers; the system pulls details out of one claim.",
+    "The system reads documents rather than speaking to anyone."
+   ]
   },
   {
    "id": "ai-125",
@@ -1846,7 +2590,13 @@
     "Text-to-speech, then route planning, then segmentation, then storage"
    ],
    "answer": 2,
-   "explanation": "Document processing uses optical character recognition to turn images into text, then natural language processing to extract the required fields into a structured database."
+   "explanation": "Document processing uses optical character recognition to turn images into text, then natural language processing to extract the required fields into a structured database.",
+   "whyWrong": [
+    "This starts with the database, but the forms must be read and turned into text before anything is stored.",
+    "None of these steps read text from scanned forms.",
+    "",
+    "Text-to-speech, route planning and segmentation do not read words off a form."
+   ]
   },
   {
    "id": "ai-126",
@@ -1860,7 +2610,13 @@
     "Only authorised account information should be retrieved and shown"
    ],
    "answer": 3,
-   "explanation": "The notes describe the flow as process the request, authenticate the customer, retrieve authorised account information and respond, protecting sensitive financial data."
+   "explanation": "The notes describe the flow as process the request, authenticate the customer, retrieve authorised account information and respond, protecting sensitive financial data.",
+   "whyWrong": [
+    "Checking identity has nothing to do with how fast a model learns.",
+    "The chatbot can read the typed question either way; identity is checked to protect private data.",
+    "Interest rates do not depend on checking who is asking about a balance.",
+    ""
+   ]
   },
   {
    "id": "ai-127",
@@ -1874,7 +2630,13 @@
     "It perceives its environment and adapts its actions"
    ],
    "answer": 3,
-   "explanation": "Traditional robots follow fixed programs. AI-enabled robots sense the environment, interpret it and adapt their actions."
+   "explanation": "Traditional robots follow fixed programs. AI-enabled robots sense the environment, interpret it and adapt their actions.",
+   "whyWrong": [
+    "Doing a fixed sequence faster is still a fixed program, which is the Factory One robot.",
+    "Bigger motors and arms are hardware, not intelligence.",
+    "Factory Two's robot relies on a camera, which is a sensor.",
+    ""
+   ]
   },
   {
    "id": "ai-128",
@@ -1888,7 +2650,13 @@
     "Generative AI for marketing copy"
    ],
    "answer": 1,
-   "explanation": "Defect detection uses camera images and a computer vision model to separate normal products from defective ones."
+   "explanation": "Defect detection uses camera images and a computer vision model to separate normal products from defective ones.",
+   "whyWrong": [
+    "Nobody is chatting; the system looks at photos of bottles.",
+    "",
+    "No spoken commands are involved, only images of bottles.",
+    "The model sorts bottles from photos; it does not write advertising text."
+   ]
   },
   {
    "id": "ai-129",
@@ -1902,7 +2670,13 @@
     "Reduce the sensor sampling to save storage"
    ],
    "answer": 2,
-   "explanation": "Predictive maintenance learns normal operating patterns and warns when sensor data drifts away from them, before a breakdown occurs."
+   "explanation": "Predictive maintenance learns normal operating patterns and warns when sensor data drifts away from them, before a breakdown occurs.",
+   "whyWrong": [
+    "Waiting for a breakdown defeats the purpose of predicting faults early.",
+    "Closing the whole factory forever is far too extreme for one motor showing an early warning.",
+    "",
+    "Collecting fewer readings would make it harder to spot the rising trend."
+   ]
   },
   {
    "id": "ai-130",
@@ -1916,7 +2690,13 @@
     "A rule-based spam filter"
    ],
    "answer": 0,
-   "explanation": "Collaborative robots are designed to work near people, using AI for human detection, object recognition and force sensing."
+   "explanation": "Collaborative robots are designed to work near people, using AI for human detection, object recognition and force sensing.",
+   "whyWrong": [
+    "",
+    "A fixed welding robot usually works fenced off from people, not side by side with them.",
+    "This robot works on a bench, not flying deliveries around.",
+    "A spam filter is email software, not a physical robot."
+   ]
   },
   {
    "id": "ai-131",
@@ -1930,7 +2710,13 @@
     "Encryption, compression and authentication"
    ],
    "answer": 2,
-   "explanation": "Autonomous warehouse robots combine a map and sensor data for localisation, then path planning and obstacle avoidance to navigate."
+   "explanation": "Autonomous warehouse robots combine a map and sensor data for localisation, then path planning and obstacle avoidance to navigate.",
+   "whyWrong": [
+    "These are image and text tasks, not finding position, planning a route and avoiding a pallet.",
+    "Clustering, labelling and writing text do not help a robot move around a warehouse.",
+    "",
+    "These are data security tasks, not ways for a robot to move."
+   ]
   },
   {
    "id": "ai-132",
@@ -1944,7 +2730,13 @@
     "Rule-based expert reasoning"
    ],
    "answer": 1,
-   "explanation": "Reinforcement learning improves actions through interaction, using rewards and penalties to learn a policy."
+   "explanation": "Reinforcement learning improves actions through interaction, using rewards and penalties to learn a policy.",
+   "whyWrong": [
+    "Supervised learning uses labelled right answers, but here the arm learns from rewards and penalties.",
+    "",
+    "Clustering groups data with no feedback, while here rewards guide the arm.",
+    "No expert wrote rules; the arm improves by trial and error."
+   ]
   },
   {
    "id": "ai-133",
@@ -1958,7 +2750,13 @@
     "It prefers routes with more traffic lights"
    ],
    "answer": 0,
-   "explanation": "Intelligent navigation predicts travel time using traffic data, so a longer road with less traffic can be faster."
+   "explanation": "Intelligent navigation predicts travel time using traffic data, so a longer road with less traffic can be faster.",
+   "whyWrong": [
+    "",
+    "The app does not always pick the longest route; it chose Route B for speed.",
+    "If it ignored traffic it would choose the shorter Route A.",
+    "Traffic lights were not mentioned; the reason is lighter traffic."
+   ]
   },
   {
    "id": "ai-134",
@@ -1972,7 +2770,13 @@
     "Bank statements, loan application forms and credit history"
    ],
    "answer": 2,
-   "explanation": "Traffic prediction combines real-time and historical transport data such as GPS traces, cameras, sensors and weather."
+   "explanation": "Traffic prediction combines real-time and historical transport data such as GPS traces, cameras, sensors and weather.",
+   "whyWrong": [
+    "Hospital data is about patients, not traffic on a road.",
+    "Student grades say nothing about traffic jams.",
+    "",
+    "Banking records are about money, not cars on Washington Boulevard."
+   ]
   },
   {
    "id": "ai-135",
@@ -1986,7 +2790,13 @@
     "Credit scoring"
    ],
    "answer": 2,
-   "explanation": "Sensor fusion combines several sensors into a single understanding of the environment, which then feeds object detection and path planning."
+   "explanation": "Sensor fusion combines several sensors into a single understanding of the environment, which then feeds object detection and path planning.",
+   "whyWrong": [
+    "Nothing is deleted; the readings are joined together.",
+    "Summarising text is a language task, but here sensor readings are combined.",
+    "",
+    "Credit scoring is for loans, not for building a picture of the road."
+   ]
   },
   {
    "id": "ai-136",
@@ -2000,7 +2810,13 @@
     "Generative text models"
    ],
    "answer": 0,
-   "explanation": "Computer vision detects objects such as pedestrians, vehicles and traffic lights in images, which then feeds risk assessment and vehicle response."
+   "explanation": "Computer vision detects objects such as pedestrians, vehicles and traffic lights in images, which then feeds risk assessment and vehicle response.",
+   "whyWrong": [
+    "",
+    "Natural language processing works with words, not camera images.",
+    "A knowledge graph stores linked facts; it does not spot people in pictures.",
+    "Text generators write words and cannot detect a pedestrian in a frame."
+   ]
   },
   {
    "id": "ai-137",
@@ -2014,7 +2830,13 @@
     "Fraud detection on tickets"
    ],
    "answer": 0,
-   "explanation": "Aviation predictive maintenance uses sensor and historical maintenance data in a model to predict failure risk and plan maintenance."
+   "explanation": "Aviation predictive maintenance uses sensor and historical maintenance data in a model to predict failure risk and plan maintenance.",
+   "whyWrong": [
+    "",
+    "Face recognition identifies people, not worn aircraft parts.",
+    "A chatbot talks to passengers and does not study sensor data from aircraft.",
+    "Ticket fraud detection looks at payments, not engine parts."
+   ]
   },
   {
    "id": "ai-138",
@@ -2028,7 +2850,13 @@
     "Repeat regression because it was the first topic taught"
    ],
    "answer": 1,
-   "explanation": "Personalised learning identifies weak areas from performance data and recommends targeted material, here neural networks."
+   "explanation": "Personalised learning identifies weak areas from performance data and recommends targeted material, here neural networks.",
+   "whyWrong": [
+    "Her neural networks score is weak, so jumping to the final exam ignores the gap.",
+    "",
+    "Removing a topic hides the weakness instead of helping her learn it.",
+    "Regression is already her strongest topic at eighty-five percent, so repeating it wastes time."
+   ]
   },
   {
    "id": "ai-139",
@@ -2042,7 +2870,13 @@
     "Show the same five questions again"
    ],
    "answer": 1,
-   "explanation": "Intelligent tutoring systems adjust difficulty to performance, moving up after success and back to foundations after repeated mistakes."
+   "explanation": "Intelligent tutoring systems adjust difficulty to performance, moving up after success and back to foundations after repeated mistakes.",
+   "whyWrong": [
+    "Five right in a row shows she has mastered the basics, so going back would be a step backwards.",
+    "",
+    "Doing well is no reason to block the student from the course.",
+    "Repeating questions she already got right gives no new challenge."
+   ]
   },
   {
    "id": "ai-140",
@@ -2056,7 +2890,13 @@
     "The lecturer is replaced by an AI tutor"
    ],
    "answer": 0,
-   "explanation": "Learning analytics supports the teacher by highlighting common difficulties, so the teacher can respond, rather than replacing the teacher."
+   "explanation": "Learning analytics supports the teacher by highlighting common difficulties, so the teacher can respond, rather than replacing the teacher.",
+   "whyWrong": [
+    "",
+    "Failing everyone punishes students instead of fixing the gap the data showed.",
+    "Deleting the questions hides the problem instead of teaching the topic.",
+    "Analytics is meant to help the lecturer, not to replace them."
+   ]
   },
   {
    "id": "ai-141",
@@ -2070,7 +2910,13 @@
     "Automate objective checks, but keep human review for subjective work"
    ],
    "answer": 3,
-   "explanation": "AI works well for objective tasks such as test-case checking, but the notes say high-stakes or subjective assessment still needs human review."
+   "explanation": "AI works well for objective tasks such as test-case checking, but the notes say high-stakes or subjective assessment still needs human review.",
+   "whyWrong": [
+    "High-stakes essays are subjective, so the guidance says a human must still review them.",
+    "Test cases are exactly the objective checks that automation handles well.",
+    "Running code against tests is a job computers do reliably, so it need not be done only by people.",
+    ""
+   ]
   },
   {
    "id": "ai-142",
@@ -2084,7 +2930,13 @@
     "Raising tuition for students at risk"
    ],
    "answer": 1,
-   "explanation": "The notes say student performance prediction should support early intervention, not simply label students."
+   "explanation": "The notes say student performance prediction should support early intervention, not simply label students.",
+   "whyWrong": [
+    "Publicly labelling students could shame them; the goal is to help them early.",
+    "",
+    "Removing students before classes ignores the chance to help them succeed.",
+    "Charging more to struggling students punishes them instead of supporting them."
+   ]
   },
   {
    "id": "ai-143",
@@ -2098,7 +2950,13 @@
     "Speech recognition, then language processing for intent, then action"
    ],
    "answer": 3,
-   "explanation": "A voice assistant first turns audio into text with speech recognition, then uses natural language processing to detect the intent, then performs the task."
+   "explanation": "A voice assistant first turns audio into text with speech recognition, then uses natural language processing to detect the intent, then performs the task.",
+   "whyWrong": [
+    "Language processing needs text, so the speech must be turned into text first.",
+    "The phone cannot act before it knows what she said and what she wants.",
+    "Text-to-speech makes the phone talk, and face recognition is not needed to set a reminder.",
+    ""
+   ]
   },
   {
    "id": "ai-144",
@@ -2112,7 +2970,13 @@
     "System One does face detection and System Two does face recognition"
    ],
    "answer": 3,
-   "explanation": "Face detection asks: is there a face in this image? Face recognition asks: whose face is this?"
+   "explanation": "Face detection asks: is there a face in this image? Face recognition asks: whose face is this?",
+   "whyWrong": [
+    "This is swapped: finding any face is detection, and matching a face to a guest is recognition.",
+    "System Two names whose face it is, which is recognition, not just detection.",
+    "Both systems look at photos of faces, not at voices.",
+    ""
+   ]
   },
   {
    "id": "ai-145",
@@ -2126,7 +2990,13 @@
     "Segmentation of image pixels"
    ],
    "answer": 1,
-   "explanation": "Spam detection is a classic classification task that extracts features from an email and assigns it to a category."
+   "explanation": "Spam detection is a classic classification task that extracts features from an email and assigns it to a category.",
+   "whyWrong": [
+    "The service is sorting existing emails, not writing new ones.",
+    "",
+    "Optimising delivery routes is about trucks or paths, not judging emails.",
+    "Segmentation outlines regions in images, not sorting emails into folders."
+   ]
   },
   {
    "id": "ai-146",
@@ -2140,7 +3010,13 @@
     "An expert medical system"
    ],
    "answer": 2,
-   "explanation": "Recommendation systems learn from user behaviour and history to predict and suggest content the user is likely to enjoy."
+   "explanation": "Recommendation systems learn from user behaviour and history to predict and suggest content the user is likely to enjoy.",
+   "whyWrong": [
+    "Fraud detection looks for suspicious payments, not songs she might like.",
+    "Speech synthesis makes a computer talk, but the app is suggesting music.",
+    "",
+    "A medical expert system gives health advice, not music suggestions."
+   ]
   },
   {
    "id": "ai-147",
@@ -2154,7 +3030,13 @@
     "Sensors, perception, mapping, path planning, movement and feedback"
    ],
    "answer": 3,
-   "explanation": "The notes describe the robot vacuum as sensing, perceiving the environment, mapping, path planning, moving and using feedback."
+   "explanation": "The notes describe the robot vacuum as sensing, perceiving the environment, mapping, path planning, moving and using feedback.",
+   "whyWrong": [
+    "These are speech and document steps, not how a vacuum finds its way around a room.",
+    "These are banking loan steps, nothing to do with cleaning a floor.",
+    "These are face unlock steps for a door or phone, not a cleaning robot's route.",
+    ""
+   ]
   },
   {
    "id": "ai-148",
@@ -2168,7 +3050,13 @@
     "Send it to students without reading it"
    ],
    "answer": 0,
-   "explanation": "Generative AI can create educational content quickly, but the notes say teachers should still review it, since it can contain errors."
+   "explanation": "Generative AI can create educational content quickly, but the notes say teachers should still review it, since it can contain errors.",
+   "whyWrong": [
+    "",
+    "AI output can contain mistakes, so it is not always correct.",
+    "AI can write questions; the issue is checking them, not deleting them.",
+    "Sending it unread risks passing errors straight to students."
+   ]
   },
   {
    "id": "ai-149",
@@ -2182,7 +3070,13 @@
     "Natural language processing, a recommendation system and generative AI"
    ],
    "answer": 3,
-   "explanation": "Natural language processing understands the request, a recommender chooses activities and generative AI writes the itinerary."
+   "explanation": "Natural language processing understands the request, a recommender chooses activities and generative AI writes the itinerary.",
+   "whyWrong": [
+    "No images, robots or machine faults are involved in planning a holiday from a typed request.",
+    "These are for self-driving cars and robots, not for understanding a tourist and writing a plan.",
+    "These are banking tools for forms, loans and payments, not travel planning.",
+    ""
+   ]
   },
   {
    "id": "ai-150",
@@ -2196,7 +3090,13 @@
     "Sensor failure, and the police decide"
    ],
    "answer": 2,
-   "explanation": "The notes warn that tourism recommendations may be incorrect, outdated or hallucinated and should be checked. The tourist remains the final decision maker."
+   "explanation": "The notes warn that tourism recommendations may be incorrect, outdated or hallucinated and should be checked. The tourist remains the final decision maker.",
+   "whyWrong": [
+    "Recommending a closed tour is clearly not perfect accuracy, and the AI should not decide for the tourist.",
+    "Encryption protects data and is unrelated to the wrong tour advice; the hotel is not the decision maker.",
+    "",
+    "No sensors are involved here, and the police do not decide a tourist's plans."
+   ]
   },
   {
    "id": "ai-151",
@@ -2210,7 +3110,13 @@
     "Computer vision"
    ],
    "answer": 3,
-   "explanation": "The notes on Jamaican agriculture say a smartphone photograph can be analysed by computer vision to identify possible crop diseases."
+   "explanation": "The notes on Jamaican agriculture say a smartphone photograph can be analysed by computer vision to identify possible crop diseases.",
+   "whyWrong": [
+    "Natural language processing works with words, but the app is reading a photo.",
+    "Nobody is speaking; the app looks at a picture of leaves.",
+    "Algorithmic trading is about buying and selling shares, not plant leaves.",
+    ""
+   ]
   },
   {
    "id": "ai-152",
@@ -2224,7 +3130,13 @@
     "Recommendation of songs to listeners"
    ],
    "answer": 1,
-   "explanation": "Energy demand forecasting predicts a future value using historical demand, weather and time data."
+   "explanation": "Energy demand forecasting predicts a future value using historical demand, weather and time data.",
+   "whyWrong": [
+    "No images are being created; the company is estimating a number of power needed.",
+    "",
+    "No photos or faces are involved; the data is power use, weather and time.",
+    "Suggesting songs is a music app task, not forecasting power demand."
+   ]
   },
   {
    "id": "ai-153",
@@ -2238,7 +3150,13 @@
     "Detection, finding an object in an image"
    ],
    "answer": 1,
-   "explanation": "Optimisation searches among many alternatives for an efficient solution, such as the best transport route."
+   "explanation": "Optimisation searches among many alternatives for an efficient solution, such as the best transport route.",
+   "whyWrong": [
+    "Nothing is being sorted into categories; the firm is looking for the best delivery order.",
+    "",
+    "No new text, images or audio are created; the firm is picking the best route.",
+    "No pictures are involved; the task is planning routes, not spotting objects."
+   ]
   },
   {
    "id": "ai-154",
@@ -2252,7 +3170,13 @@
     "Personalisation, because the model is too specific"
    ],
    "answer": 2,
-   "explanation": "When training data does not represent the target population, the model can produce biased results for groups it rarely saw."
+   "explanation": "When training data does not represent the target population, the model can produce biased results for groups it rarely saw.",
+   "whyWrong": [
+    "The problem is not that the model is too simple; it was trained on the wrong mix of patients.",
+    "Speed is not the issue; the model gives poor answers on darker skin.",
+    "",
+    "The model is not too tailored to people; it lacks examples from darker skin."
+   ]
   },
   {
    "id": "ai-155",
@@ -2266,7 +3190,13 @@
     "Bias only affects image models"
    ],
    "answer": 0,
-   "explanation": "AI depends on data quality. Poor-quality training data leads to poor predictions."
+   "explanation": "AI depends on data quality. Poor-quality training data leads to poor predictions.",
+   "whyWrong": [
+    "",
+    "Adding more columns of bad data does not fix errors and duplicates.",
+    "Deep learning also needs clean data; messy data still gives poor results.",
+    "Bias and bad data harm every kind of model, not just image models, and the issue here is messy data."
+   ]
   },
   {
    "id": "ai-156",
@@ -2280,7 +3210,13 @@
     "Personalisation of the user interface"
    ],
    "answer": 2,
-   "explanation": "Some deep learning models are hard to interpret, and in high-impact areas such as lending, users may need to understand why a decision was made."
+   "explanation": "Some deep learning models are hard to interpret, and in high-impact areas such as lending, users may need to understand why a decision was made.",
+   "whyWrong": [
+    "The system is running fine; the problem is that it cannot explain its decision.",
+    "Speed is not the issue; the applicant wants to know why he was refused.",
+    "",
+    "Personalising screens has nothing to do with explaining a loan refusal."
+   ]
   },
   {
    "id": "ai-157",
@@ -2294,7 +3230,13 @@
     "Retraining the model on new data"
    ],
    "answer": 2,
-   "explanation": "The development cycle begins with identifying the problem, then collecting and cleaning data, before selecting and training a model."
+   "explanation": "The development cycle begins with identifying the problem, then collecting and cleaning data, before selecting and training a model.",
+   "whyWrong": [
+    "Deploying comes near the end; you cannot release a model you have not built.",
+    "Monitoring happens after the model is running, not before anything is built.",
+    "",
+    "Retraining needs a model that already exists, so it cannot come first."
+   ]
   },
   {
    "id": "ai-158",
@@ -2308,7 +3250,13 @@
     "Monitoring, then updating or retraining the model"
    ],
    "answer": 3,
-   "explanation": "After deployment, the cycle continues with monitoring performance and updating or retraining the model when it drifts."
+   "explanation": "After deployment, the cycle continues with monitoring performance and updating or retraining the model when it drifts.",
+   "whyWrong": [
+    "Deleting data would leave nothing to retrain on, so it cannot fix falling accuracy.",
+    "Skipping validation means you would not know if the new model is any good.",
+    "Stopping deployment just switches the model off instead of fixing it.",
+    ""
+   ]
   },
   {
    "id": "ai-159",
@@ -2322,7 +3270,13 @@
     "One AI technique can be applied across many different domains"
    ],
    "answer": 3,
-   "explanation": "The notes stress that the same AI technology appears in very different fields, which is why AI is a collection of techniques rather than one application."
+   "explanation": "The notes stress that the same AI technology appears in very different fields, which is why AI is a collection of techniques rather than one application.",
+   "whyWrong": [
+    "All four examples use the same technology, computer vision, so they are not unrelated.",
+    "The examples include factories, cars and phones, not just hospitals.",
+    "Face unlock is itself one of the computer vision examples given.",
+    ""
+   ]
   },
   {
    "id": "ai-160",
@@ -2336,7 +3290,13 @@
     "Generative AI to write a payment poem"
    ],
    "answer": 1,
-   "explanation": "In the notes' daily scenario, the payment step is linked to machine learning anomaly detection that watches for suspicious behaviour."
+   "explanation": "In the notes' daily scenario, the payment step is linked to machine learning anomaly detection that watches for suspicious behaviour.",
+   "whyWrong": [
+    "She pays digitally rather than speaking, and the real AI job here is spotting suspicious payments.",
+    "",
+    "Reading a timetable is not part of the payment step.",
+    "Writing poems has nothing to do with keeping a payment safe."
+   ]
   }
  ]
 }

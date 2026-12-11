@@ -166,7 +166,13 @@
     "Who pays, the commercial question"
    ],
    "answer": 1,
-   "explanation": "Feasibility and legal permission are settled, but whether it is right to build it is a separate ethical question. Legal approval alone does not make a system ethical."
+   "explanation": "Feasibility and legal permission are settled, but whether it is right to build it is a separate ethical question. Legal approval alone does not make a system ethical.",
+   "whyWrong": [
+    "The team already knows it can build the app, so the technical question is answered.",
+    "",
+    "The lawyer already confirmed no law bans it, so the legal question is answered.",
+    "Money is not one of the course framework questions, and it ignores whether the app is right to build."
+   ]
   },
   {
    "id": "et-002",
@@ -180,7 +186,13 @@
     "Clearly illegal, because the policy is too long"
    ],
    "answer": 2,
-   "explanation": "The notes use excess collection permitted by a privacy policy as the classic legal but unethical example. It may also cross into illegality under data minimisation duties."
+   "explanation": "The notes use excess collection permitted by a privacy policy as the classic legal but unethical example. It may also cross into illegality under data minimisation duties.",
+   "whyWrong": [
+    "Nothing here breaks a law, and taking far more data than needed is not ethical either.",
+    "A privacy policy allowing something does not make it right to grab data the service never needs.",
+    "",
+    "Being long or broad does not by itself make a policy illegal; the problem is the extra data taken."
+   ]
   },
   {
    "id": "et-003",
@@ -194,7 +206,13 @@
     "Unethical and harmless at the same time"
    ],
    "answer": 0,
-   "explanation": "Good intentions do not change the law. Unauthorised access is an offence under the Cybercrimes Act 2015, so ethical motives can still create legal problems."
+   "explanation": "Good intentions do not change the law. Unauthorised access is an offence under the Cybercrimes Act 2015, so ethical motives can still create legal problems.",
+   "whyWrong": [
+    "",
+    "Not selling the data does not make it legal; logging in without permission is the offence.",
+    "Jamaican law has no good-motive excuse for unauthorised access; intent does not change the offence.",
+    "This mixes ideas that do not fit; the student meant well, and the real issue is legality."
+   ]
   },
   {
    "id": "et-004",
@@ -208,7 +226,13 @@
     "Ethics and law are identical, so the manager is right"
    ],
    "answer": 0,
-   "explanation": "Law is the enforceable must, while ethics is the should. Many harmful practices are legal, so meeting the law is not the same as acting responsibly."
+   "explanation": "Law is the enforceable must, while ethics is the should. Many harmful practices are legal, so meeting the law is not the same as acting responsibly.",
+   "whyWrong": [
+    "",
+    "Courts enforce law, not ethics, so ethics does not automatically win in court.",
+    "Law applies all the time, not only after an internal review fails.",
+    "Law and ethics are different; many harmful things are legal, so the manager is wrong."
+   ]
   },
   {
    "id": "et-005",
@@ -222,7 +246,13 @@
     "Another name for AI safety testing only"
    ],
    "answer": 1,
-   "explanation": "Responsible AI is the hands-on implementation of ethical principles through governance, risk management and technical controls. It is broader than safety testing and is not itself a law."
+   "explanation": "Responsible AI is the hands-on implementation of ethical principles through governance, risk management and technical controls. It is broader than safety testing and is not itself a law.",
+   "whyWrong": [
+    "That is exactly the slogan view the course rejects; Responsible AI means real controls in practice.",
+    "",
+    "Responsible AI is not a law and does not replace data protection law.",
+    "Safety testing is only one part; Responsible AI also covers ethics, governance and risk management."
+   ]
   },
   {
    "id": "et-006",
@@ -236,7 +266,13 @@
     "No AI-specific statute exists; existing laws like the Data Protection Act apply"
    ],
    "answer": 3,
-   "explanation": "Jamaica has no standalone AI law. AI is regulated through existing laws like the Data Protection Act 2020 and Cybercrimes Act 2015, so it is not unregulated."
+   "explanation": "Jamaica has no standalone AI law. AI is regulated through existing laws like the Data Protection Act 2020 and Cybercrimes Act 2015, so it is not unregulated.",
+   "whyWrong": [
+    "AI is not unregulated; existing laws like the Data Protection Act already apply to it.",
+    "There is no such Act; Jamaica has no AI-specific statute licensing chatbots.",
+    "The UNESCO Recommendation is guidance, not binding law in Jamaica.",
+    ""
+   ]
   },
   {
    "id": "et-007",
@@ -250,7 +286,13 @@
     "The Recommendations are policy direction, not binding law"
    ],
    "answer": 3,
-   "explanation": "The notes separate current law, developing policy and ethical guidelines. The Recommendations are developing policy and create no criminal offences."
+   "explanation": "The notes separate current law, developing policy and ethical guidelines. The Recommendations are developing policy and create no criminal offences.",
+   "whyWrong": [
+    "The EU AI Act does not apply directly to all Jamaican firms, and that is not the error here.",
+    "The real problem is they are not law at all, not who they apply to.",
+    "The date is right; the mistake is calling a policy document a criminal law.",
+    ""
+   ]
   },
   {
    "id": "et-008",
@@ -264,7 +306,13 @@
     "A US standard published by NIST"
    ],
    "answer": 1,
-   "explanation": "The 2021 UNESCO Recommendation was the first global standard on AI ethics, but it is normative guidance, not enforceable law."
+   "explanation": "The 2021 UNESCO Recommendation was the first global standard on AI ethics, but it is normative guidance, not enforceable law.",
+   "whyWrong": [
+    "UNESCO cannot fine companies; its Recommendation is voluntary guidance, not an enforced treaty.",
+    "",
+    "It is a global UNESCO document, not a Jamaican law passed by Parliament.",
+    "That describes the NIST AI RMF, a different framework from a different body."
+   ]
   },
   {
    "id": "et-009",
@@ -278,7 +326,13 @@
     "Govern"
    ],
    "answer": 0,
-   "explanation": "Map identifies the context and risks of a specific system before it is built. Measure comes later, when risks are analysed and tracked."
+   "explanation": "Map identifies the context and risks of a specific system before it is built. Measure comes later, when risks are analysed and tracked.",
+   "whyWrong": [
+    "",
+    "Manage is about treating risks already found, and nothing has been built or tested yet.",
+    "Measure tests and tracks risks after the system exists; here no code is written yet.",
+    "Govern is organisation-wide rules and roles, not planning the context of one tool."
+   ]
   },
   {
    "id": "et-010",
@@ -292,7 +346,13 @@
     "Govern"
    ],
    "answer": 0,
-   "explanation": "Measure analyses and tracks identified risks, including bias and performance across groups. Map is the earlier step of identifying the context and risks."
+   "explanation": "Measure analyses and tracks identified risks, including bias and performance across groups. Map is the earlier step of identifying the context and risks.",
+   "whyWrong": [
+    "",
+    "Manage would be acting to fix the gap; here they are only testing and tracking it.",
+    "Map is the earlier planning step; here the tool is built and being tested.",
+    "Govern sets company-wide policy and roles, not monthly accuracy checks on one tool."
+   ]
   },
   {
    "id": "et-011",
@@ -306,7 +366,13 @@
     "Map"
    ],
    "answer": 2,
-   "explanation": "Govern builds an organisation-wide culture and structure for AI risk management. It is not tied to one system's testing."
+   "explanation": "Govern builds an organisation-wide culture and structure for AI risk management. It is not tied to one system's testing.",
+   "whyWrong": [
+    "Manage is treating specific risks in a system; this is setting rules for the whole organisation.",
+    "Measure is testing a system's risks; the board is setting policy and roles instead.",
+    "",
+    "Map looks at one system's context and risks, not company-wide policy and committees."
+   ]
   },
   {
    "id": "et-012",
@@ -320,7 +386,13 @@
     "Manage"
    ],
    "answer": 3,
-   "explanation": "Manage puts resources into treating identified risks and monitoring them over time. Measure only finds and tracks the risk."
+   "explanation": "Manage puts resources into treating identified risks and monitoring them over time. Measure only finds and tracks the risk.",
+   "whyWrong": [
+    "Measure only finds and tracks the gap; here they are spending money to fix it.",
+    "Map is the planning step before building; the gap is already found here.",
+    "Govern is organisation-wide policy, not funding a fix for one known risk.",
+    ""
+   ]
   },
   {
    "id": "et-013",
@@ -334,7 +406,13 @@
     "No obligation at all, because chatbots always fall in the minimal-risk tier of the Act"
    ],
    "answer": 1,
-   "explanation": "The transparency or limited-risk tier covers disclosure duties such as labelling chatbots and deepfakes. It is not banned and not high risk."
+   "explanation": "The transparency or limited-risk tier covers disclosure duties such as labelling chatbots and deepfakes. It is not banned and not high risk.",
+   "whyWrong": [
+    "A customer-service chatbot is not a banned practice like social scoring.",
+    "",
+    "Credit scoring checks belong to high-risk uses; this is just a service chatbot.",
+    "Chatbots carry a duty to tell users they are talking to an AI, so there is an obligation."
+   ]
   },
   {
    "id": "et-014",
@@ -348,7 +426,13 @@
     "Unacceptable risk, so it is banned"
    ],
    "answer": 0,
-   "explanation": "Credit scoring is listed as high risk under the EU AI Act. It is allowed, but only with strict obligations before deployment."
+   "explanation": "Credit scoring is listed as high risk under the EU AI Act. It is allowed, but only with strict obligations before deployment.",
+   "whyWrong": [
+    "",
+    "Being supervised by a bank regulator does not lower the AI Act tier; credit scoring is listed as high risk.",
+    "Credit scoring decides people's access to money, so it is more than a labelling duty.",
+    "Credit scoring is allowed with strict rules; it is not one of the banned practices."
+   ]
   },
   {
    "id": "et-015",
@@ -362,7 +446,13 @@
     "Minimal risk, largely unregulated"
    ],
    "answer": 0,
-   "explanation": "The top tier of the EU AI Act covers practices banned outright, and social scoring of citizens by public authorities is the classic example."
+   "explanation": "The top tier of the EU AI Act covers practices banned outright, and social scoring of citizens by public authorities is the classic example.",
+   "whyWrong": [
+    "",
+    "Social scoring of citizens is banned outright, not allowed with paperwork.",
+    "A label cannot make social scoring acceptable; it is a banned practice.",
+    "Scoring citizens and cutting their services is the opposite of a harmless minimal-risk use."
+   ]
   },
   {
    "id": "et-016",
@@ -376,7 +466,13 @@
     "Robustness"
    ],
    "answer": 1,
-   "explanation": "Human dignity means treating people as ends in themselves, not just data points. Reducing a patient to a risk score alone is the notes' example of this failure."
+   "explanation": "Human dignity means treating people as ends in themselves, not just data points. Reducing a patient to a risk score alone is the notes' example of this failure.",
+   "whyWrong": [
+    "Accessibility is about people being able to use the system, not about being treated as a number.",
+    "",
+    "Sustainability is about environmental and long-term impact, not how patients are treated.",
+    "Robustness is about the system working reliably; the problem here is people reduced to scores."
+   ]
   },
   {
    "id": "et-017",
@@ -390,7 +486,13 @@
     "Non-maleficence"
    ],
    "answer": 3,
-   "explanation": "Non-maleficence is the baseline duty to avoid harm, such as refusing to deploy a system with a known unresolved problem. Beneficence is the separate duty to actively do good."
+   "explanation": "Non-maleficence is the baseline duty to avoid harm, such as refusing to deploy a system with a known unresolved problem. Beneficence is the separate duty to actively do good.",
+   "whyWrong": [
+    "Beneficence is actively doing good; refusing to ship a harmful bug is about avoiding harm.",
+    "Inclusiveness is about serving all groups fairly, not about holding back a buggy product.",
+    "Sustainability is about long-term and environmental impact, not about a grading bug.",
+    ""
+   ]
   },
   {
    "id": "et-018",
@@ -404,7 +506,13 @@
     "Non-maleficence"
    ],
    "answer": 1,
-   "explanation": "Beneficence means actively aiming to do good, such as designing an AI tutor that genuinely improves learning outcomes. Non-maleficence is only about avoiding harm."
+   "explanation": "Beneficence means actively aiming to do good, such as designing an AI tutor that genuinely improves learning outcomes. Non-maleficence is only about avoiding harm.",
+   "whyWrong": [
+    "Data minimisation is about collecting less data, not about aiming the tutor at real learning.",
+    "",
+    "Human-in-command is about people keeping control of AI, not about designing for learning outcomes.",
+    "Non-maleficence is only avoiding harm; here the firm is actively aiming to do good."
+   ]
   },
   {
    "id": "et-019",
@@ -418,7 +526,13 @@
     "Utilitarianism"
    ],
    "answer": 3,
-   "explanation": "Weighing total benefits against total harms to maximise overall good is utilitarian reasoning. A key weakness is that it can overlook harm to a smaller group."
+   "explanation": "Weighing total benefits against total harms to maximise overall good is utilitarian reasoning. A key weakness is that it can overlook harm to a smaller group.",
+   "whyWrong": [
+    "Virtue ethics asks what a good person would do, not which choice adds up to more benefit.",
+    "Care ethics focuses on relationships and the vulnerable, not on totals of benefit and harm.",
+    "Deontology follows duties and rules regardless of results; the manager is counting results.",
+    ""
+   ]
   },
   {
    "id": "et-020",
@@ -432,7 +546,13 @@
     "Virtue ethics"
    ],
    "answer": 2,
-   "explanation": "Deontology judges actions by duties and rules, regardless of outcomes. A utilitarian would instead weigh the consequences."
+   "explanation": "Deontology judges actions by duties and rules, regardless of outcomes. A utilitarian would instead weigh the consequences.",
+   "whyWrong": [
+    "Justice ethics is about fair distribution between groups, not a duty that is wrong to break in itself.",
+    "A utilitarian would weigh benefits and harms; this officer says results do not matter.",
+    "",
+    "Virtue ethics asks about good character, not about a rule that must never be broken."
+   ]
   },
   {
    "id": "et-021",
@@ -446,7 +566,13 @@
     "Rights-based ethics"
    ],
    "answer": 2,
-   "explanation": "Virtue ethics asks what a person of good character and integrity would do. It focuses on the person's character rather than rules or outcomes."
+   "explanation": "Virtue ethics asks what a person of good character and integrity would do. It focuses on the person's character rather than rules or outcomes.",
+   "whyWrong": [
+    "Deontology asks which duty or rule applies, not what a person of good character would do.",
+    "Utilitarianism adds up benefits and harms, but the trainer is asking about character and pride.",
+    "",
+    "Rights-based ethics asks what people are entitled to, not what kind of person you should be."
+   ]
   },
   {
    "id": "et-022",
@@ -460,7 +586,13 @@
     "Legal positivism"
    ],
    "answer": 0,
-   "explanation": "Care ethics centres relationships, responsibility and protecting the vulnerable. Utilitarianism would look at total outcomes instead."
+   "explanation": "Care ethics centres relationships, responsibility and protecting the vulnerable. Utilitarianism would look at total outcomes instead.",
+   "whyWrong": [
+    "",
+    "Deontology looks at duties and rules, not at the trust in one relationship with a vulnerable member.",
+    "Utilitarianism counts total outcomes for everyone, not care for this one vulnerable farmer.",
+    "Legal positivism is about what the law says, not about trust and protecting the vulnerable."
+   ]
   },
   {
    "id": "et-023",
@@ -474,7 +606,13 @@
     "Justice ethics"
    ],
    "answer": 3,
-   "explanation": "Justice ethics asks whether benefits and burdens are shared fairly between groups. It explains how a model can be accurate yet still unfair."
+   "explanation": "Justice ethics asks whether benefits and burdens are shared fairly between groups. It explains how a model can be accurate yet still unfair.",
+   "whyWrong": [
+    "Care ethics focuses on relationships and the vulnerable, not on fair sharing of burdens between groups.",
+    "Virtue ethics asks about good character, not whether one group carries an unfair burden.",
+    "Utilitarianism could accept the gap if total benefit is high; her point is about fairness between groups.",
+    ""
+   ]
   },
   {
    "id": "et-024",
@@ -488,7 +626,13 @@
     "Virtue ethics"
    ],
    "answer": 0,
-   "explanation": "Rights-based ethics protects entitlements such as the right to an explanation and to contest a decision, even when that is costly."
+   "explanation": "Rights-based ethics protects entitlements such as the right to an explanation and to contest a decision, even when that is costly.",
+   "whyWrong": [
+    "",
+    "Utilitarianism would weigh the cost; she says she is owed this whatever it costs.",
+    "Care ethics is about relationships and protecting the vulnerable, not claiming an entitlement.",
+    "Virtue ethics asks about good character, not what a person is entitled to demand."
+   ]
   },
   {
    "id": "et-025",
@@ -502,7 +646,13 @@
     "Unclear and needing investigation"
    ],
    "answer": 2,
-   "explanation": "The notes classify brainstorming that is allowed by institutional policy as A, legal and ethical. The work and judgement remain hers."
+   "explanation": "The notes classify brainstorming that is allowed by institutional policy as A, legal and ethical. The work and judgement remain hers.",
+   "whyWrong": [
+    "Nothing is unethical here; the policy allows brainstorming and she wrote the essay herself.",
+    "No rule is broken; the course policy explicitly allows AI for ideas.",
+    "",
+    "Nothing is unclear; the policy is known and she followed it."
+   ]
   },
   {
    "id": "et-026",
@@ -516,7 +666,13 @@
     "Ethically neutral, because no one was harmed"
    ],
    "answer": 2,
-   "explanation": "The notes classify this as C. Presenting AI work as your own is dishonest and breaches academic integrity, whatever the tool's terms say."
+   "explanation": "The notes classify this as C. Presenting AI work as your own is dishonest and breaches academic integrity, whatever the tool's terms say.",
+   "whyWrong": [
+    "Being public does not make it ethical to pass off a machine's essay as your own.",
+    "Paying for a tool does not make it honest to claim its writing as your own work.",
+    "",
+    "Academic integrity is harmed, and so are honest students and the school, so it is not neutral."
+   ]
   },
   {
    "id": "et-027",
@@ -530,7 +686,13 @@
     "Legal but unethical, because no human typed the false claim, so no law can apply"
    ],
    "answer": 0,
-   "explanation": "False statements about a real person can engage defamation and data-accuracy duties. The organisation running the chatbot remains answerable."
+   "explanation": "False statements about a real person can engage defamation and data-accuracy duties. The organisation running the chatbot remains answerable.",
+   "whyWrong": [
+    "",
+    "The AI itself may not be sued, but the organisation running it is still answerable for false claims.",
+    "Chatbots do have owners, and the business running it is responsible.",
+    "Laws still apply when a machine writes the words; the operator answers for what it publishes."
+   ]
   },
   {
    "id": "et-028",
@@ -544,7 +706,13 @@
     "Unclear, needing investigation of marketing and disclaimers"
    ],
    "answer": 3,
-   "explanation": "The notes say legal exposure here depends on how the system was marketed and what disclaimers existed, so it needs further investigation."
+   "explanation": "The notes say legal exposure here depends on how the system was marketed and what disclaimers existed, so it needs further investigation.",
+   "whyWrong": [
+    "Nothing shows it is illegal yet, and giving wrong dose advice is not ethical either.",
+    "Whether the developer broke a law depends on the marketing and disclaimers, so it is not automatic.",
+    "Blaming users does not make wrong medical advice acceptable.",
+    ""
+   ]
   },
   {
    "id": "et-029",
@@ -558,7 +726,13 @@
     "A system can be technically successful yet ethically harmful"
    ],
    "answer": 3,
-   "explanation": "The module's central concern is that a system can work exactly as designed and still hurt people. Technical success does not answer the ethical question."
+   "explanation": "The module's central concern is that a system can work exactly as designed and still hurt people. Technical success does not answer the ethical question.",
+   "whyWrong": [
+    "The problem is not data size; the model hit its target and still harmed a community.",
+    "The lesson is not that AI is banned from lending, but that working well is not the same as being fair.",
+    "The model is already accurate; more data would not fix denials based on unfair reasons.",
+    ""
+   ]
   },
   {
    "id": "et-030",
@@ -572,7 +746,13 @@
     "Foreign AI laws never affect Jamaican firms"
    ],
    "answer": 0,
-   "explanation": "The notes stress that the law will change and that tracking it is a professional duty, not an optional interest. Existing laws also already apply."
+   "explanation": "The notes stress that the law will change and that tracking it is a professional duty, not an optional interest. Existing laws also already apply.",
+   "whyWrong": [
+    "",
+    "Existing laws already apply to AI, and professionals must watch for changes before a statute arrives.",
+    "Developers also carry this duty; it is not only for lawyers.",
+    "Foreign laws like the EU AI Act can affect Jamaican firms that serve those markets."
+   ]
   },
   {
    "id": "et-031",
@@ -586,7 +766,13 @@
     "The Cybercrimes Act"
    ],
    "answer": 2,
-   "explanation": "The Electronic Transactions Act 2006, amended in 2023, gives legal recognition to electronic signatures and records."
+   "explanation": "The Electronic Transactions Act 2006, amended in 2023, gives legal recognition to electronic signatures and records.",
+   "whyWrong": [
+    "UNESCO's Recommendation is ethics guidance, not a law on electronic signatures.",
+    "These Recommendations are policy ideas, not a law that makes e-signatures valid.",
+    "",
+    "The Cybercrimes Act covers computer offences like hacking, not whether e-signatures are valid."
+   ]
   },
   {
    "id": "et-032",
@@ -600,7 +786,13 @@
     "Confirmation bias"
    ],
    "answer": 0,
-   "explanation": "The data faithfully records past unfair decisions, and the model reproduces them. That is historical bias, even though nobody told it to discriminate."
+   "explanation": "The data faithfully records past unfair decisions, and the model reproduces them. That is historical bias, even though nobody told it to discriminate.",
+   "whyWrong": [
+    "",
+    "Measurement bias is a flawed stand-in for the thing measured; here the data truly reflects past unfair choices.",
+    "Automation bias is people trusting AI too much; here the problem is in the old data.",
+    "Confirmation bias is a person favouring results they expect; here the model copies past decisions."
+   ]
   },
   {
    "id": "et-033",
@@ -614,7 +806,13 @@
     "Confirmation bias"
    ],
    "answer": 2,
-   "explanation": "Some groups are missing or scarce in the training data, so the model performs worse for them. The Gender Shades research found this pattern in commercial systems."
+   "explanation": "Some groups are missing or scarce in the training data, so the model performs worse for them. The Gender Shades research found this pattern in commercial systems.",
+   "whyWrong": [
+    "Automation bias is people over-trusting AI, not a model trained on too few darker faces.",
+    "Historical bias copies past unfair decisions; here some groups are simply missing from the data.",
+    "",
+    "Confirmation bias is a person favouring expected results, not a gap in the training faces."
+   ]
   },
   {
    "id": "et-034",
@@ -628,7 +826,13 @@
     "Representation bias"
    ],
    "answer": 1,
-   "explanation": "Automation bias is over-trusting AI output just because a computer produced it. It turns human review into a rubber stamp."
+   "explanation": "Automation bias is over-trusting AI output just because a computer produced it. It turns human review into a rubber stamp.",
+   "whyWrong": [
+    "Historical bias lives in old data; here a person is blindly trusting the machine.",
+    "",
+    "Sampling bias is about who got into the data, not about an officer rubber-stamping results.",
+    "Representation bias is about groups missing from data, not over-trusting the AI."
+   ]
   },
   {
    "id": "et-035",
@@ -642,7 +846,13 @@
     "Sampling bias, because too many patients from wealthy areas were included in the data"
    ],
    "answer": 1,
-   "explanation": "The outcome is measured with a flawed proxy, so the label itself is biased. This mirrors the Obermeyer study, where cost underestimated Black patients' needs."
+   "explanation": "The outcome is measured with a flawed proxy, so the label itself is biased. This mirrors the Obermeyer study, where cost underestimated Black patients' needs.",
+   "whyWrong": [
+    "Nothing says doctors blindly trust the tool; the flaw is in what the model measures.",
+    "",
+    "Patients are not interpreting anything; the issue is using spending as a stand-in for sickness.",
+    "The problem is the flawed target, cost, not who was included in the sample."
+   ]
   },
   {
    "id": "et-036",
@@ -656,7 +866,13 @@
     "Confirmation bias"
    ],
    "answer": 1,
-   "explanation": "Sampling bias happens when some groups are under-sampled during collection. The collection method shaped who was included."
+   "explanation": "Sampling bias happens when some groups are under-sampled during collection. The collection method shaped who was included.",
+   "whyWrong": [
+    "Amplification is a model making existing bias worse; this gap came from how data was collected.",
+    "",
+    "Automation bias is people over-trusting AI, not who got left out of a survey.",
+    "Confirmation bias is a person favouring expected results, not a smartphone-only survey."
+   ]
   },
   {
    "id": "et-037",
@@ -670,7 +886,13 @@
     "Confirmation bias"
    ],
    "answer": 3,
-   "explanation": "Confirmation bias is favouring results that match what you already expect. Every result, including unwelcome ones, should be investigated."
+   "explanation": "Confirmation bias is favouring results that match what you already expect. Every result, including unwelcome ones, should be investigated.",
+   "whyWrong": [
+    "Representation bias is about groups missing from data, not a person ignoring unwelcome results.",
+    "Automation bias is trusting the machine too much; she is filtering results to fit her belief.",
+    "Historical bias comes from past unfair data, not from how she reads her tests.",
+    ""
+   ]
   },
   {
    "id": "et-038",
@@ -684,7 +906,13 @@
     "Representation bias in face data"
    ],
    "answer": 2,
-   "explanation": "The system's own decisions become its future training data, so its first assumption is confirmed with no outside check. The Home Office visa tool showed the same loop."
+   "explanation": "The system's own decisions become its future training data, so its first assumption is confirmed with no outside check. The Home Office visa tool showed the same loop.",
+   "whyWrong": [
+    "Residents are not the ones interpreting results; the tool feeds on its own decisions.",
+    "Arrests rise because of extra patrols, so they do not show the true crime rate.",
+    "",
+    "No face data is involved; the issue is patrols creating the data that trains the next model."
+   ]
   },
   {
    "id": "et-039",
@@ -698,7 +926,13 @@
     "Through the data retention schedule"
    ],
    "answer": 1,
-   "explanation": "Labellers' cultural assumptions get baked into the training labels, and the model learns them as fact."
+   "explanation": "Labellers' cultural assumptions get baked into the training labels, and the model learns them as fact.",
+   "whyWrong": [
+    "There are no arrests here; the bias came from how the moderators labelled posts.",
+    "",
+    "Users are not trusting the AI too much; the harmful labels came from the moderators.",
+    "How long data is kept has nothing to do with Patois posts being marked toxic."
+   ]
   },
   {
    "id": "et-040",
@@ -712,7 +946,13 @@
     "Representation bias in tax data"
    ],
    "answer": 2,
-   "explanation": "Choosing catch rate as the only target is not neutral, because it ignores the cost of false accusations. The success metric itself shapes who gets harmed."
+   "explanation": "Choosing catch rate as the only target is not neutral, because it ignores the cost of false accusations. The success metric itself shapes who gets harmed.",
+   "whyWrong": [
+    "Auditors over-trusting the tool is not the issue; the tool was told to chase only catches.",
+    "Nothing suggests the tax laws are biased; the problem is the single success target.",
+    "",
+    "This is not about missing groups in the data, but about ignoring wrongly flagged honest people."
+   ]
   },
   {
    "id": "et-041",
@@ -726,7 +966,13 @@
     "Removing race and gender makes the model illegal under the Data Protection Act"
    ],
    "answer": 0,
-   "explanation": "A proxy variable correlates with a protected characteristic and brings its effect back in. The notes warn against assuming removal of a field solves discrimination."
+   "explanation": "A proxy variable correlates with a protected characteristic and brings its effect back in. The notes warn against assuming removal of a field solves discrimination.",
+   "whyWrong": [
+    "",
+    "Postal district is closely tied to income and race, so it is linked to people.",
+    "Accuracy is not the issue; the worry is discrimination sneaking back through postal district.",
+    "Removing those fields is allowed; the problem is the proxy left behind, not illegality."
+   ]
   },
   {
    "id": "et-042",
@@ -740,7 +986,13 @@
     "The model is fair, because similar accuracy for both groups proves equal treatment"
    ],
    "answer": 1,
-   "explanation": "Similar accuracy does not mean fair outcomes. The 22-point approval gap needs investigating, as accurate and fair are different things."
+   "explanation": "Similar accuracy does not mean fair outcomes. The 22-point approval gap needs investigating, as accurate and fair are different things.",
+   "whyWrong": [
+    "86 and 88 percent are close, so equal accuracy is roughly met, not badly failed.",
+    "",
+    "A 22-point approval gap is exactly the kind of sign that needs a fairness check.",
+    "Similar accuracy does not prove fair treatment; rural people are still approved far less."
+   ]
   },
   {
    "id": "et-043",
@@ -754,7 +1006,13 @@
     "Equal opportunity"
    ],
    "answer": 0,
-   "explanation": "Equal false-positive rate requires each group to be wrongly flagged at the same rate. Being wrongly investigated is a real harm even if the person is later cleared."
+   "explanation": "Equal false-positive rate requires each group to be wrongly flagged at the same rate. Being wrongly investigated is a real harm even if the person is later cleared.",
+   "whyWrong": [
+    "",
+    "Data minimisation is about collecting less data, not about who gets wrongly flagged.",
+    "Overall accuracy is not the point; the gap is in how often honest people are wrongly flagged.",
+    "Equal opportunity is about deserving people getting a yes, not honest people being wrongly flagged."
+   ]
   },
   {
    "id": "et-044",
@@ -768,7 +1026,13 @@
     "Equal opportunity, and it is not met"
    ],
    "answer": 3,
-   "explanation": "Equal opportunity asks whether people who truly deserve the positive outcome receive it at the same rate in each group. A 90 versus 70 gap fails it."
+   "explanation": "Equal opportunity asks whether people who truly deserve the positive outcome receive it at the same rate in each group. A 90 versus 70 gap fails it.",
+   "whyWrong": [
+    "The audit looks only at people who repaid, which tests equal opportunity, not overall accuracy.",
+    "It is the right definition, but a 90 versus 70 gap means it is not met.",
+    "Wrongful flags are not being measured here; only deserving repayers are being looked at.",
+    ""
+   ]
   },
   {
    "id": "et-045",
@@ -782,7 +1046,13 @@
     "Equal opportunity only"
    ],
    "answer": 2,
-   "explanation": "Equal accuracy means the model is right the same proportion of the time for each group. A 15-point accuracy gap fails it directly."
+   "explanation": "Equal accuracy means the model is right the same proportion of the time for each group. A 15-point accuracy gap fails it directly.",
+   "whyWrong": [
+    "The question gives overall correctness, not how often healthy people are wrongly flagged.",
+    "Purpose limitation is a data protection rule about using data only for its stated purpose, not a fairness metric.",
+    "",
+    "Equal opportunity looks only at people who truly need the positive outcome; here overall rightness differs."
+   ]
   },
   {
    "id": "et-046",
@@ -796,7 +1066,13 @@
     "They should drop fairness testing completely"
    ],
    "answer": 1,
-   "explanation": "This is a proven mathematical result, not a failure of effort. Choosing which definition to prioritise is an ethical and legal decision that should be documented."
+   "explanation": "This is a proven mathematical result, not a failure of effort. Choosing which definition to prioritise is an ethical and legal decision that should be documented.",
+   "whyWrong": [
+    "It is a proven maths result, so more effort will not make all three fit together.",
+    "",
+    "Fairness metrics apply to any model that makes decisions about people, including lending.",
+    "The answer is to choose and document which metric matters most, not to stop testing."
+   ]
   },
   {
    "id": "et-047",
@@ -810,7 +1086,13 @@
     "Equal opportunity"
    ],
    "answer": 2,
-   "explanation": "The harm comes from wrongful flags, so equal false-positive rate is the most relevant measure."
+   "explanation": "The harm comes from wrongful flags, so equal false-positive rate is the most relevant measure.",
+   "whyWrong": [
+    "Overall accuracy can look fine while honest people are still wrongly flagged.",
+    "Catch rate counts frauds found and ignores the honest people hurt, which is the complaint.",
+    "",
+    "Equal opportunity is about deserving people getting a yes, not honest people being wrongly investigated."
+   ]
   },
   {
    "id": "et-048",
@@ -824,7 +1106,13 @@
     "Storage limitation"
    ],
    "answer": 1,
-   "explanation": "Equal opportunity is about equal positive outcomes among those who truly deserve them. It focuses on qualified people, not on overall accuracy."
+   "explanation": "Equal opportunity is about equal positive outcomes among those who truly deserve them. It focuses on qualified people, not on overall accuracy.",
+   "whyWrong": [
+    "Overall accuracy does not focus on qualified students being selected at equal rates.",
+    "",
+    "False-positive rate is about people wrongly picked, not qualified students being chosen.",
+    "Storage limitation is a data rule about how long data is kept, not a fairness definition."
+   ]
   },
   {
    "id": "et-049",
@@ -838,7 +1126,13 @@
     "Deleting columns is illegal in Jamaica"
    ],
    "answer": 1,
-   "explanation": "Removing protected characteristics is simple and well meant, but proxy variables can smuggle the same information back in."
+   "explanation": "Removing protected characteristics is simple and well meant, but proxy variables can smuggle the same information back in.",
+   "whyWrong": [
+    "Deleting one column does not remove bias when birthplace and language still carry the same signal.",
+    "",
+    "The model can still be trained fine without the nationality column.",
+    "Deleting a column is not illegal; the weakness is the proxies left in."
+   ]
   },
   {
    "id": "et-050",
@@ -852,7 +1146,13 @@
     "It breaks data protection law"
    ],
    "answer": 0,
-   "explanation": "Diverse data addresses underrepresentation but does nothing about labels that encode biased judgements. It can also be expensive and slow."
+   "explanation": "Diverse data addresses underrepresentation but does nothing about labels that encode biased judgements. It can also be expensive and slow.",
+   "whyWrong": [
+    "",
+    "Collecting lots of new diverse data is usually slow and costly, and cost is not the limit shown.",
+    "More data does not fix labels that already carry managers' biased judgements.",
+    "Collecting diverse data does not by itself break data protection law."
+   ]
   },
   {
    "id": "et-051",
@@ -866,7 +1166,13 @@
     "Constraints remove the need for any further testing once the model has been trained"
    ],
    "answer": 2,
-   "explanation": "Fairness constraints directly target a chosen metric, but you must choose which one and accept trade-offs. Improving one measure can worsen another."
+   "explanation": "Fairness constraints directly target a chosen metric, but you must choose which one and accept trade-offs. Improving one measure can worsen another.",
+   "whyWrong": [
+    "Nothing here is about dataset size; the issue is one fairness fix hurting another measure.",
+    "The constraint was measured, which is how they saw accuracy drop.",
+    "",
+    "Constraints do not end the need for testing; this drop is why testing must continue."
+   ]
   },
   {
    "id": "et-052",
@@ -880,7 +1186,13 @@
     "Human review does not fix bias in who gets flagged"
    ],
    "answer": 3,
-   "explanation": "This mirrors the UK DWP case. If the AI selects one group more often, that group still faces more scrutiny, even if reviewers act fairly."
+   "explanation": "This mirrors the UK DWP case. If the AI selects one group more often, that group still faces more scrutiny, even if reviewers act fairly.",
+   "whyWrong": [
+    "Humans can be biased too, and that is not the weakness pointed at here.",
+    "Reviewing flagged cases is good; the problem is who gets flagged in the first place.",
+    "Reviewing cases does not retrain the AI or fix who it chooses to flag.",
+    ""
+   ]
   },
   {
    "id": "et-053",
@@ -894,7 +1206,13 @@
     "Explanations break the right to contest"
    ],
    "answer": 1,
-   "explanation": "Explainability tools support trust and the right to contest, but for complex models their explanations may only approximate the true reasoning."
+   "explanation": "Explainability tools support trust and the right to contest, but for complex models their explanations may only approximate the true reasoning.",
+   "whyWrong": [
+    "This is the opposite of what happened; the explanations were only approximations.",
+    "",
+    "The tool does not add bias; the problem is its reasons may not match the real logic.",
+    "Explanations help people contest decisions; the issue is they may be inaccurate."
+   ]
   },
   {
    "id": "et-054",
@@ -908,7 +1226,13 @@
     "The data bias cancels out automatically"
    ],
    "answer": 0,
-   "explanation": "Diverse teams catch blind spots, but with biased data and no testing process they will still ship a biased system."
+   "explanation": "Diverse teams catch blind spots, but with biased data and no testing process they will still ship a biased system.",
+   "whyWrong": [
+    "",
+    "Regulators do not excuse a system because its team is diverse.",
+    "A diverse team cannot cancel out biased data if nobody tests for bias.",
+    "Biased data does not fix itself; it gets learned by the model."
+   ]
   },
   {
    "id": "et-055",
@@ -922,7 +1246,13 @@
     "They catch problems early, but depend on their metrics and test data"
    ],
    "answer": 3,
-   "explanation": "Pre-deployment audits catch problems before harm and create a documented record. Their quality depends on the fairness definitions and test data used."
+   "explanation": "Pre-deployment audits catch problems before harm and create a documented record. Their quality depends on the fairness definitions and test data used.",
+   "whyWrong": [
+    "An audit does not take away the telco's legal duties.",
+    "Models can drift after launch, so monitoring is still needed after an audit.",
+    "Audits cost money and do not replace ongoing monitoring.",
+    ""
+   ]
   },
   {
    "id": "et-056",
@@ -936,7 +1266,13 @@
     "Inclusiveness; test and improve across accents before launch"
    ],
    "answer": 3,
-   "explanation": "Inclusiveness means designing for the full range of real users. The notes use Patois testing as their Jamaican example."
+   "explanation": "Inclusiveness means designing for the full range of real users. The notes use Patois testing as their Jamaican example.",
+   "whyWrong": [
+    "Launching a tool that fails many Patois speakers and fixing it later still harms them now.",
+    "Collecting fewer voice samples would make Patois performance worse, not better.",
+    "Deleting recordings sooner does nothing to help the tool understand Patois speakers.",
+    ""
+   ]
   },
   {
    "id": "et-057",
@@ -950,7 +1286,13 @@
     "Bias mitigation after launch, once complaints from excluded users have been collected"
    ],
    "answer": 2,
-   "explanation": "Inclusion asks who have we built this for at the start, instead of who did we accidentally exclude after launch."
+   "explanation": "Inclusion asks who have we built this for at the start, instead of who did we accidentally exclude after launch.",
+   "whyWrong": [
+    "Automation bias is people over-trusting AI, not planning for all users at the start.",
+    "Purpose limitation is about using data only for its stated purpose, not designing for all users.",
+    "",
+    "The team is asking before building, not waiting for complaints after launch."
+   ]
   },
   {
    "id": "et-058",
@@ -964,7 +1306,13 @@
     "Using facial recognition in public at all, which the court said is always unlawful"
    ],
    "answer": 2,
-   "explanation": "In Bridges, the UK Court of Appeal found failing to ask about bias was itself part of the unlawfulness under the Public Sector Equality Duty."
+   "explanation": "In Bridges, the UK Court of Appeal found failing to ask about bias was itself part of the unlawfulness under the Public Sector Equality Duty.",
+   "whyWrong": [
+    "The case was about not checking for bias, not about data being leaked.",
+    "Copyright in photos was not the issue; the failure was not checking for bias.",
+    "",
+    "The court did not ban public facial recognition outright; it faulted the missing bias checks."
+   ]
   },
   {
    "id": "et-059",
@@ -978,7 +1326,13 @@
     "Race was typed directly into the model as an input, alongside nationality and age"
    ],
    "answer": 0,
-   "explanation": "In the UK Home Office case, nationality stood in for race and the loop confirmed its own scores. The government scrapped the tool before a full hearing."
+   "explanation": "In the UK Home Office case, nationality stood in for race and the loop confirmed its own scores. The government scrapped the tool before a full hearing.",
+   "whyWrong": [
+    "",
+    "Keeping data too long was not the complaint; nationality stood in for race.",
+    "Speed was not the issue; the argument was about unfair treatment by nationality.",
+    "Race was not typed in; nationality acted as a stand-in for it."
+   ]
   },
   {
    "id": "et-060",
@@ -992,7 +1346,13 @@
     "The tool must be perfectly accurate"
    ],
    "answer": 1,
-   "explanation": "The COMPAS case showed proxy bias without race as an input. A court later allowed its use only as advisory, not determinative."
+   "explanation": "The COMPAS case showed proxy bias without race as an input. A court later allowed its use only as advisory, not determinative.",
+   "whyWrong": [
+    "This case shows the opposite; bias appeared with no race field at all.",
+    "",
+    "Courts were still allowed to use the tool as advice, so it was not banned.",
+    "Perfect accuracy is not the lesson; it is that proxies can carry bias."
+   ]
   },
   {
    "id": "et-061",
@@ -1006,7 +1366,13 @@
     "Overall accuracy is the only figure that matters when buying a commercial system"
    ],
    "answer": 1,
-   "explanation": "Gender Shades found that aggregate accuracy hid serious subgroup gaps. Results should always be broken down by group."
+   "explanation": "Gender Shades found that aggregate accuracy hid serious subgroup gaps. Results should always be broken down by group.",
+   "whyWrong": [
+    "Independent subgroup tests are exactly how hidden gaps get found, so there is no reason to dismiss them.",
+    "",
+    "Checking results by group is a normal fairness test and does not break privacy law.",
+    "One overall number hid big errors for darker-skinned women, so it is not the only figure that matters."
+   ]
   },
   {
    "id": "et-062",
@@ -1020,7 +1386,13 @@
     "Used a larger neural network"
    ],
    "answer": 0,
-   "explanation": "In the Obermeyer case, cost was a reasonable-sounding proxy that encoded inequity. Validating it against real outcomes would have revealed the gap."
+   "explanation": "In the Obermeyer case, cost was a reasonable-sounding proxy that encoded inequity. Validating it against real outcomes would have revealed the gap.",
+   "whyWrong": [
+    "",
+    "Waiting a year for doctors to notice lets the disadvantaged group be harmed all that time.",
+    "Deleting all patient data would make the tool useless; the fix was checking the proxy.",
+    "A bigger network would still learn the same flawed proxy; size was not the problem."
+   ]
   },
   {
    "id": "et-063",
@@ -1034,7 +1406,13 @@
     "Nobody, because the tool was experimental"
    ],
    "answer": 2,
-   "explanation": "In the Amazon case, accountability sits with the organisation that approved the training approach. Testing by subgroup before deployment would have caught it."
+   "explanation": "In the Amazon case, accountability sits with the organisation that approved the training approach. Testing by subgroup before deployment would have caught it.",
+   "whyWrong": [
+    "Applicants did nothing wrong by listing women's clubs on their CVs.",
+    "An algorithm cannot be held responsible; the company chose to train and approve it.",
+    "",
+    "Calling it experimental does not remove the company's responsibility for what it approved."
+   ]
   },
   {
    "id": "et-064",
@@ -1048,7 +1426,13 @@
     "Remove all women from the training data"
    ],
    "answer": 0,
-   "explanation": "A career break may act as a proxy for gender or caring duties. Understanding the cause comes before choosing a fix."
+   "explanation": "A career break may act as a proxy for gender or caring duties. Understanding the cause comes before choosing a fix.",
+   "whyWrong": [
+    "",
+    "Career breaks may stand in for gender or caring duties, so it could still be unfair and unlawful.",
+    "Hiding it from recruiters does not stop the AI from using it to downgrade people.",
+    "Removing women from the data would make the bias worse, not better."
+   ]
   },
   {
    "id": "et-065",
@@ -1062,7 +1446,13 @@
     "AI does not need to intend discrimination to produce discriminatory outcomes"
    ],
    "answer": 3,
-   "explanation": "Bias comes from data, proxies and design choices, not intent. It hides behind the appearance of objectivity."
+   "explanation": "Bias comes from data, proxies and design choices, not intent. It hides behind the appearance of objectivity.",
+   "whyWrong": [
+    "Unintended bias still matters, and in many places the law looks at the effects.",
+    "Bias usually comes from data and proxies, not from someone writing discriminatory rules.",
+    "Maths can copy unfair patterns from data, so it is not automatically objective.",
+    ""
+   ]
   },
   {
    "id": "et-066",
@@ -1076,7 +1466,13 @@
     "AI decisions are exempt from equality law"
    ],
    "answer": 2,
-   "explanation": "UK law is mostly effects-based. Indirect discrimination through proxies can create liability even without intent."
+   "explanation": "UK law is mostly effects-based. Indirect discrimination through proxies can create liability even without intent.",
+   "whyWrong": [
+    "Proxies can create liability too; age does not need to be a direct input.",
+    "UK law mostly looks at effects, not intent, so lack of intent is not a defence.",
+    "",
+    "AI decisions are covered by equality law like any other hiring decision."
+   ]
   },
   {
    "id": "et-067",
@@ -1090,7 +1486,13 @@
     "Storage limitation"
    ],
    "answer": 0,
-   "explanation": "The notes give this as the Jamaican example of non-discrimination. A proxy such as parish can encode socioeconomic or regional bias."
+   "explanation": "The notes give this as the Jamaican example of non-discrimination. A proxy such as parish can encode socioeconomic or regional bias.",
+   "whyWrong": [
+    "",
+    "E-signatures have nothing to do with rejecting applicants from certain parishes.",
+    "Human-in-command is about people keeping control, not about unfair regional rejections.",
+    "Storage limitation is about how long data is kept, not about unfair treatment."
+   ]
   },
   {
    "id": "et-068",
@@ -1104,7 +1506,13 @@
     "Accuracy"
    ],
    "answer": 0,
-   "explanation": "An attendance AI does not need financial records. Data minimisation means collecting only what is necessary for the purpose."
+   "explanation": "An attendance AI does not need financial records. Data minimisation means collecting only what is necessary for the purpose.",
+   "whyWrong": [
+    "",
+    "Storage limitation is about how long data is kept; the problem is asking for it at all.",
+    "Electronic transactions is a law on e-signatures, not a data protection principle.",
+    "Accuracy is about data being correct; the issue is bank details not being needed."
+   ]
   },
   {
    "id": "et-069",
@@ -1118,7 +1526,13 @@
     "Data minimisation"
    ],
    "answer": 0,
-   "explanation": "Data collected for registration should not be reused for an unrelated purpose like advertising. This is the notes' own purpose limitation example."
+   "explanation": "Data collected for registration should not be reused for an unrelated purpose like advertising. This is the notes' own purpose limitation example.",
+   "whyWrong": [
+    "",
+    "Robustness is about a system working reliably, not reusing emails for advertising.",
+    "The emails are correct, so accuracy is not the problem; the reuse is.",
+    "Collecting emails for registration is needed; the breach is using them for something else."
+   ]
   },
   {
    "id": "et-070",
@@ -1132,7 +1546,13 @@
     "Purpose limitation"
    ],
    "answer": 1,
-   "explanation": "Storage limitation means keeping personal data only as long as justified. Keeping chat logs forever with no reason breaks it."
+   "explanation": "Storage limitation means keeping personal data only as long as justified. Keeping chat logs forever with no reason breaks it.",
+   "whyWrong": [
+    "Nothing says the chats are wrong; the problem is keeping them forever.",
+    "",
+    "The problem is not only legal grounds; it is keeping data with no time limit.",
+    "The chats are not being reused for another purpose; they are just kept forever."
+   ]
   },
   {
    "id": "et-071",
@@ -1146,7 +1566,13 @@
     "Accuracy"
    ],
    "answer": 3,
-   "explanation": "Personal data must be correct and kept up to date. A wrong qualification in a recruitment dataset can produce an unfair result."
+   "explanation": "Personal data must be correct and kept up to date. A wrong qualification in a recruitment dataset can produce an unfair result.",
+   "whyWrong": [
+    "Transparency is about telling people how data is used; here the data itself is wrong.",
+    "The problem is not how long the record is kept, but that it is incorrect.",
+    "The data is used for its proper hiring purpose; it is just wrong.",
+    ""
+   ]
   },
   {
    "id": "et-072",
@@ -1160,7 +1586,13 @@
     "Data reused for a purpose members were not clearly told about"
    ],
    "answer": 3,
-   "explanation": "This breaks transparency and purpose limitation. The notes classify secretly using customer conversations to improve a model as likely illegal and unethical."
+   "explanation": "This breaks transparency and purpose limitation. The notes classify secretly using customer conversations to improve a model as likely illegal and unethical.",
+   "whyWrong": [
+    "Length of the chats is not a data protection issue; the problem is the hidden reuse.",
+    "There is no outright ban like that, and the Cybercrimes Act covers computer offences, not data reuse.",
+    "Plain English is good; the problem is the notice did not clearly say chats would train models.",
+    ""
+   ]
   },
   {
    "id": "et-073",
@@ -1174,7 +1606,13 @@
     "Reporting within 30 days"
    ],
    "answer": 2,
-   "explanation": "The Act requires breach reporting to the Office of the Information Commissioner within 72 hours. Failing to report is a criminal offence carrying up to seven years."
+   "explanation": "The Act requires breach reporting to the Office of the Information Commissioner within 72 hours. Failing to report is a criminal offence carrying up to seven years.",
+   "whyWrong": [
+    "The duty to report does not wait for members to complain.",
+    "The credit union is still responsible even when its contractor caused the breach.",
+    "",
+    "The deadline is 72 hours, not 30 days, so reporting in September was far too late."
+   ]
   },
   {
    "id": "et-074",
@@ -1188,7 +1626,13 @@
     "The Electronic Transactions Registry at the Ministry of Science and Technology"
    ],
    "answer": 2,
-   "explanation": "Under the Data Protection Act 2020, breaches are reported to the Office of the Information Commissioner, the regulator for personal data."
+   "explanation": "Under the Data Protection Act 2020, breaches are reported to the Office of the Information Commissioner, the regulator for personal data.",
+   "whyWrong": [
+    "The AI Task Force gives policy advice; it does not receive data breach reports.",
+    "UNESCO is a global body that writes guidance; it does not take Jamaican breach reports.",
+    "",
+    "That registry is not where breaches go; the data protection regulator is the Information Commissioner."
+   ]
   },
   {
    "id": "et-075",
@@ -1202,7 +1646,13 @@
     "Shortened the text before pasting it"
    ],
    "answer": 0,
-   "explanation": "The notes say never upload confidential customer data to an unapproved AI tool. Deleting the chat later does not undo the disclosure."
+   "explanation": "The notes say never upload confidential customer data to an unapproved AI tool. Deleting the chat later does not undo the disclosure.",
+   "whyWrong": [
+    "",
+    "Hiding the upload with a VPN still sends client data to an unapproved tool.",
+    "Deleting the chat later does not undo sending the data to the tool.",
+    "Shorter text still contains confidential client details given to an unapproved tool."
+   ]
   },
   {
    "id": "et-076",
@@ -1216,7 +1666,13 @@
     "Inferring sensitive information and using it without clear consent"
    ],
    "answer": 3,
-   "explanation": "This is the notes' privacy example. Inferred health information is sensitive, and using it for ads without clear consent breaches privacy."
+   "explanation": "This is the notes' privacy example. Inferred health information is sensitive, and using it for ads without clear consent breaches privacy.",
+   "whyWrong": [
+    "The concern is not accuracy; it is guessing something sensitive and using it without consent.",
+    "Ad prices have nothing to do with the privacy harm to the user.",
+    "Being open source would not make it acceptable to infer pregnancy without consent.",
+    ""
+   ]
   },
   {
    "id": "et-077",
@@ -1230,7 +1686,13 @@
     "Public data, free to share"
    ],
    "answer": 2,
-   "explanation": "Pseudonymisation can be reversed with the key, so the data is still personal. Anonymisation removes the link entirely."
+   "explanation": "Pseudonymisation can be reversed with the key, so the data is still personal. Anonymisation removes the link entirely.",
+   "whyWrong": [
+    "The hospital still holds the key to link codes back to names, so it is not anonymised.",
+    "Replacing names with codes is not encryption, and the data still needs protection.",
+    "",
+    "Patient records are private and still personal, so they are not free to share."
+   ]
   },
   {
    "id": "et-078",
@@ -1244,7 +1706,13 @@
     "Human-in-the-loop"
    ],
    "answer": 1,
-   "explanation": "Privacy by default means the most protective setting applies automatically. Here the user must act to get privacy."
+   "explanation": "Privacy by default means the most protective setting applies automatically. Here the user must act to get privacy.",
+   "whyWrong": [
+    "Purpose limitation is about reusing data for another goal; here the problem is the unsafe default.",
+    "",
+    "Accuracy is about data being correct; the location is correct but shared by default.",
+    "Human-in-the-loop is about people reviewing AI decisions, not app privacy settings."
+   ]
   },
   {
    "id": "et-079",
@@ -1258,7 +1726,13 @@
     "Privacy by design"
    ],
    "answer": 3,
-   "explanation": "Privacy by design builds protections into the system's architecture from the beginning rather than adding them later."
+   "explanation": "Privacy by design builds protections into the system's architecture from the beginning rather than adding them later.",
+   "whyWrong": [
+    "Automation bias is over-trusting AI output, not building privacy into the system.",
+    "This goes beyond default settings; they are building protection into the whole design from the start.",
+    "Equal opportunity testing checks fairness between groups, not how data is stored.",
+    ""
+   ]
   },
   {
    "id": "et-080",
@@ -1272,7 +1746,13 @@
     "Electronic transactions"
    ],
    "answer": 1,
-   "explanation": "Privacy asks whether we should collect or use the information at all. Cybersecurity asks how to protect it from threats."
+   "explanation": "Privacy asks whether we should collect or use the information at all. Cybersecurity asks how to protect it from threats.",
+   "whyWrong": [
+    "Cybersecurity asks how to protect data, not whether it should be collected at all.",
+    "",
+    "Model accuracy is about correct predictions, not whether to gather GPS data.",
+    "Electronic transactions is about e-signatures and records, not collecting student locations."
+   ]
   },
   {
    "id": "et-081",
@@ -1286,7 +1766,13 @@
     "Cybersecurity"
    ],
    "answer": 3,
-   "explanation": "Cybersecurity focuses on confidentiality, integrity, availability and resilience against threats. Privacy concerns whether data should be used at all."
+   "explanation": "Cybersecurity focuses on confidentiality, integrity, availability and resilience against threats. Privacy concerns whether data should be used at all.",
+   "whyWrong": [
+    "Data minimisation is about collecting less data, not firewalls and keeping systems running.",
+    "Privacy asks whether data should be used at all; firewalls and encryption are about protecting it.",
+    "Purpose limitation is about using data only for its stated goal, not defending against attacks.",
+    ""
+   ]
   },
   {
    "id": "et-082",
@@ -1300,7 +1786,13 @@
     "Model development, where the model may memorise sensitive data"
    ],
    "answer": 3,
-   "explanation": "The booklet's check at model development is whether the model could reveal or memorise sensitive information."
+   "explanation": "The booklet's check at model development is whether the model could reveal or memorise sensitive information.",
+   "whyWrong": [
+    "Backups are not what repeat a diagnosis; the model itself might memorise it during training.",
+    "Sign-up forms are not the problem; the risk is the model memorising letters while it learns.",
+    "Giving users logins does not make a model memorise; that happens when the model is built.",
+    ""
+   ]
   },
   {
    "id": "et-083",
@@ -1314,7 +1806,13 @@
     "Inference; whether the new inputs are appropriate and protected"
    ],
    "answer": 3,
-   "explanation": "Inference is when the AI uses new information to produce responses. The check is whether those inputs are appropriate and protected."
+   "explanation": "Inference is when the AI uses new information to produce responses. The check is whether those inputs are appropriate and protected.",
+   "whyWrong": [
+    "Preparation happens before training, but this chatbot is already live and taking new inputs.",
+    "Collection happens before the model is built, not while customers chat with a live bot.",
+    "Training happens before launch; here the chatbot is already answering real customers.",
+    ""
+   ]
   },
   {
    "id": "et-084",
@@ -1328,7 +1826,13 @@
     "One shared password for all staff"
    ],
    "answer": 0,
-   "explanation": "Only authorised staff whose roles require it should see health records. Least privilege limits access to what each role needs."
+   "explanation": "Only authorised staff whose roles require it should see health records. Least privilege limits access to what each role needs.",
+   "whyWrong": [
+    "",
+    "The vendor maintains the system but should not be the only one, and clinicians need records to work.",
+    "Open access lets cleaners and interns read private health records, which is a privacy breach.",
+    "A shared password means anyone can get in and nobody can tell who looked at what."
+   ]
   },
   {
    "id": "et-085",
@@ -1342,7 +1846,13 @@
     "Keep the data, but encrypt it"
    ],
    "answer": 1,
-   "explanation": "Storage limitation requires a justified retention period. The booklet says unsuccessful applicant data should not be kept indefinitely without a reason."
+   "explanation": "Storage limitation requires a justified retention period. The booklet says unsuccessful applicant data should not be kept indefinitely without a reason.",
+   "whyWrong": [
+    "A cheaper server still keeps the data forever, which is the actual problem.",
+    "",
+    "Relying on applicants to remember puts the company's duty on them and leaves most data kept.",
+    "Encryption protects data but does not fix keeping it forever with no reason."
+   ]
   },
   {
    "id": "et-086",
@@ -1356,7 +1866,13 @@
     "Strong authentication and limiting what data the assistant can reach"
    ],
    "answer": 3,
-   "explanation": "The booklet lists manipulation of the AI into revealing information as a banking risk. Authentication and least-privilege access limit what can leak."
+   "explanation": "The booklet lists manipulation of the AI into revealing information as a banking risk. Authentication and least-privilege access limit what can leak.",
+   "whyWrong": [
+    "Keeping chats longer adds risk and does nothing to stop the trick.",
+    "A friendly personality can still be tricked; real limits on data access are needed.",
+    "Removing the privacy notice makes things worse and does nothing to stop the leak.",
+    ""
+   ]
   },
   {
    "id": "et-087",
@@ -1370,7 +1886,13 @@
     "Health data is not personal data"
    ],
    "answer": 2,
-   "explanation": "The booklet flags this exact risk. Health information about a third party is sensitive and needs a proper basis for processing."
+   "explanation": "The booklet flags this exact risk. Health information about a third party is sensitive and needs a proper basis for processing.",
+   "whyWrong": [
+    "Uploads are not anonymous; the report names her father and shows his health.",
+    "Older people have full privacy rights; age does not remove protection.",
+    "",
+    "Health data is personal data, and it is among the most sensitive kinds."
+   ]
   },
   {
    "id": "et-088",
@@ -1384,7 +1906,13 @@
     "The Act was repealed in 2025"
    ],
    "answer": 1,
-   "explanation": "AI does not create a free zone. The Data Protection Act already governs personal data processing regardless of the technology."
+   "explanation": "AI does not create a free zone. The Data Protection Act already governs personal data processing regardless of the technology.",
+   "whyWrong": [
+    "There is no five-year exemption for AI companies.",
+    "",
+    "The Act covers digital personal data too, not just paper records.",
+    "The Act was not repealed; it has been fully enforceable since December 2023."
+   ]
   },
   {
    "id": "et-089",
@@ -1398,7 +1926,13 @@
     "As public data, since members agreed to join"
    ],
    "answer": 0,
-   "explanation": "Biometric and health data are sensitive or special-category data. Exposure causes serious harm, so stronger safeguards apply."
+   "explanation": "Biometric and health data are sensitive or special-category data. Exposure causes serious harm, so stronger safeguards apply.",
+   "whyWrong": [
+    "",
+    "Fingerprints and health conditions identify real people, so they are not just technical logs.",
+    "Biometric and health data are more sensitive than contact details and need stronger safeguards.",
+    "Joining a gym does not make members' fingerprints and health data public."
+   ]
   },
   {
    "id": "et-090",
@@ -1412,7 +1946,13 @@
     "Asking why five times"
    ],
    "answer": 3,
-   "explanation": "Asking why repeatedly tests whether data is really needed, what decision it supports and whether a less intrusive option exists."
+   "explanation": "Asking why repeatedly tests whether data is really needed, what decision it supports and whether a less intrusive option exists.",
+   "whyWrong": [
+    "Human-on-the-loop is about people overseeing AI decisions, not questioning data collection.",
+    "Equal opportunity testing checks fairness between groups, not whether data is needed.",
+    "Stop-check-think is about pausing before an action; the analyst keeps asking why it is needed.",
+    ""
+   ]
   },
   {
    "id": "et-091",
@@ -1426,7 +1966,13 @@
     "Lawfulness and fairness"
    ],
    "answer": 3,
-   "explanation": "The booklet's example is do not secretly collect information simply because the technology allows it. Processing needs a proper and fair basis."
+   "explanation": "The booklet's example is do not secretly collect information simply because the technology allows it. Processing needs a proper and fair basis.",
+   "whyWrong": [
+    "Robustness is about the system working reliably, not about secretly taking data.",
+    "The contact lists may be accurate; the problem is taking them secretly.",
+    "The breach is in collecting secretly, not in how long the data is kept.",
+    ""
+   ]
   },
   {
    "id": "et-092",
@@ -1440,7 +1986,13 @@
     "Inclusiveness"
    ],
    "answer": 2,
-   "explanation": "Accountability means the organisation must be able to demonstrate responsible handling through documents, assessments and policies."
+   "explanation": "Accountability means the organisation must be able to demonstrate responsible handling through documents, assessments and policies.",
+   "whyWrong": [
+    "Accuracy is about data being correct; the bank's failure is having no records to prove its choices.",
+    "Data minimisation is about collecting less; the problem here is no proof of decisions at all.",
+    "",
+    "Inclusiveness is about designing for all users, not keeping records to show the regulator."
+   ]
   },
   {
    "id": "et-093",
@@ -1454,7 +2006,13 @@
     "That AI is involved, why data is used, and how to reach a human"
    ],
    "answer": 3,
-   "explanation": "The booklet says users should be told what is collected, why, whether AI is involved, its limits, who receives the data and how to get human help."
+   "explanation": "The booklet says users should be told what is collected, why, whether AI is involved, its limits, who receives the data and how to get human help.",
+   "whyWrong": [
+    "Customers need to know AI is used and why, not read the source code.",
+    "Engineers' names do not help customers understand how their data is used.",
+    "No AI is perfect, and telling customers not to check is misleading and unsafe.",
+    ""
+   ]
   },
   {
    "id": "et-094",
@@ -1468,7 +2026,13 @@
     "The credit union stays accountable, and the firm also has exposure"
    ],
    "answer": 3,
-   "explanation": "Responsibility is shared along the chain. The credit union chose and oversaw the processor, while the processor failed the security principle."
+   "explanation": "Responsibility is shared along the chain. The credit union chose and oversaw the processor, while the processor failed the security principle.",
+   "whyWrong": [
+    "The credit union chose and oversaw the firm, so it cannot pass all the blame to a contractor.",
+    "The firm left the folder open, so it also carries some responsibility.",
+    "Accidents still have responsible parties; both organisations have duties here.",
+    ""
+   ]
   },
   {
    "id": "et-095",
@@ -1482,7 +2046,13 @@
     "Maximum monitoring of everything, because security always outweighs employee privacy"
    ],
    "answer": 1,
-   "explanation": "The notes list security benefit, privacy, consent, minimisation, proportionality, false positives and accountability. There is no automatic winner."
+   "explanation": "The notes list security benefit, privacy, consent, minimisation, proportionality, false positives and accountability. There is no automatic winner.",
+   "whyWrong": [
+    "Monitoring only junior staff is unfair and does not balance privacy and security.",
+    "",
+    "Privacy does not always win; some monitoring for security can be justified if balanced.",
+    "Security does not always win; reading everything goes too far for staff privacy."
+   ]
   },
   {
    "id": "et-096",
@@ -1496,7 +2066,13 @@
     "Whether the app loads quickly"
    ],
    "answer": 1,
-   "explanation": "This is the privacy versus personalisation dilemma: how much personal data should be used before helpful personalisation turns into surveillance."
+   "explanation": "This is the privacy versus personalisation dilemma: how much personal data should be used before helpful personalisation turns into surveillance.",
+   "whyWrong": [
+    "Copyright is a separate issue; the question is how much personal data to take.",
+    "",
+    "Screen design has nothing to do with collecting location, contacts and audio.",
+    "App speed is not the ethical issue; collecting microphone audio and contacts is."
+   ]
   },
   {
    "id": "et-097",
@@ -1510,7 +2086,13 @@
     "Breach reporting is voluntary under the Act until the Information Commissioner says otherwise"
    ],
    "answer": 2,
-   "explanation": "The notes state the Act has been fully enforceable since December 2023, with a mandatory 72-hour breach report."
+   "explanation": "The notes state the Act has been fully enforceable since December 2023, with a mandatory 72-hour breach report.",
+   "whyWrong": [
+    "The Act is already enforceable now, not starting in 2030.",
+    "Private companies must comply too, not just government bodies.",
+    "",
+    "Breach reporting within 72 hours is mandatory, not voluntary."
+   ]
   },
   {
    "id": "et-098",
@@ -1524,7 +2106,13 @@
     "No concern remains after removing names"
    ],
    "answer": 1,
-   "explanation": "The sample report says keeping only district reduces, but does not eliminate, its power as an identifying or proxy variable."
+   "explanation": "The sample report says keeping only district reduces, but does not eliminate, its power as an identifying or proxy variable.",
+   "whyWrong": [
+    "Postal district can still help pick people out, so the data is not fully anonymous.",
+    "",
+    "Postal district can help identify people and stand in for income or race, so concerns remain.",
+    "Removing names is not enough when other fields can still identify people or act as proxies."
+   ]
   },
   {
    "id": "et-099",
@@ -1538,7 +2126,13 @@
     "Model accuracy only"
    ],
    "answer": 2,
-   "explanation": "Collecting intimate behavioural data on children for scoring goes beyond what the purpose needs. The privacy question comes first: should we collect this at all?"
+   "explanation": "Collecting intimate behavioural data on children for scoring goes beyond what the purpose needs. The privacy question comes first: should we collect this at all?",
+   "whyWrong": [
+    "E-signatures have nothing to do with filming children's emotions.",
+    "Copyright is not the issue; the problem is collecting intimate data on children.",
+    "",
+    "Even a perfectly accurate system would still collect far more than the purpose needs."
+   ]
   },
   {
    "id": "et-100",
@@ -1552,7 +2146,13 @@
     "The CEO should have blamed the data firm instead, since it supplied the training records"
    ],
    "answer": 2,
-   "explanation": "Accountability means a real person or organisation answers, not the algorithm. Spreading roles along the chain does not let the deployer escape."
+   "explanation": "Accountability means a real person or organisation answers, not the algorithm. Spreading roles along the chain does not let the deployer escape.",
+   "whyWrong": [
+    "Algorithms cannot be prosecuted; a real person or organisation must answer.",
+    "The vendor may share blame, but the credit union chose to use the system.",
+    "",
+    "Blaming the data firm is still dodging; the deployer stays accountable."
+   ]
   },
   {
    "id": "et-101",
@@ -1566,7 +2166,13 @@
     "It transfers ethical duty to the regulator"
    ],
    "answer": 0,
-   "explanation": "Contracts allocate legal liability between parties, but they cannot erase the deployer's ethical duty to the people affected."
+   "explanation": "Contracts allocate legal liability between parties, but they cannot erase the deployer's ethical duty to the people affected.",
+   "whyWrong": [
+    "",
+    "The harmed members did nothing wrong, and a contract between two firms cannot make them responsible.",
+    "Contracts only split legal risk between the two firms; they cannot cancel ethical duties.",
+    "The regulator did not sign the contract and does not take on the client's ethical duty."
+   ]
   },
   {
    "id": "et-102",
@@ -1580,7 +2186,13 @@
     "Human-in-command over the system"
    ],
    "answer": 2,
-   "explanation": "Very short reviews and near-total agreement under heavy workload point to rubber-stamping. The oversight looks real but has no substance."
+   "explanation": "Very short reviews and near-total agreement under heavy workload point to rubber-stamping. The oversight looks real but has no substance.",
+   "whyWrong": [
+    "Nearly always agreeing in 40 seconds shows rushing, not proof that the AI is right.",
+    "A person looked, but 40-second checks under heavy load are a rubber stamp, not real oversight.",
+    "",
+    "Human-in-command is power over the whole system; these officers are just clicking through files."
+   ]
   },
   {
    "id": "et-103",
@@ -1594,7 +2206,13 @@
     "Human-in-command"
    ],
    "answer": 2,
-   "explanation": "Human-in-the-loop means a human must approve before the AI's action takes effect."
+   "explanation": "Human-in-the-loop means a human must approve before the AI's action takes effect.",
+   "whyWrong": [
+    "On-the-loop means the AI acts first and a human watches; here a human must sign before anything is final.",
+    "A human must sign each Decline, so it is not fully automated.",
+    "",
+    "Human-in-command is power to switch off or redesign the whole system, not signing each case."
+   ]
   },
   {
    "id": "et-104",
@@ -1608,7 +2226,13 @@
     "No human oversight"
    ],
    "answer": 2,
-   "explanation": "Human-on-the-loop means the AI acts on its own while a human monitors and can intervene."
+   "explanation": "Human-on-the-loop means the AI acts on its own while a human monitors and can intervene.",
+   "whyWrong": [
+    "Human-in-command is power over the whole system's design and use; here a supervisor just samples weekly.",
+    "In-the-loop would need a human to approve each loan first; here the AI acts on its own.",
+    "",
+    "A supervisor watches samples and can pause it, so there is some oversight."
+   ]
   },
   {
    "id": "et-105",
@@ -1622,7 +2246,13 @@
     "Human-on-the-loop"
    ],
    "answer": 0,
-   "explanation": "Human-in-command is the overall authority to override, disable or redesign the system entirely."
+   "explanation": "Human-in-command is the overall authority to override, disable or redesign the system entirely.",
+   "whyWrong": [
+    "",
+    "In-the-loop means approving single decisions; the board is switching off the whole system.",
+    "Automation bias is over-trusting AI; the board is doing the opposite by stopping it.",
+    "On-the-loop is watching the system run and stepping in; the board has power to shut it down entirely."
+   ]
   },
   {
    "id": "et-106",
@@ -1636,7 +2266,13 @@
     "Raise each officer's daily file quota so that more Declines receive at least a quick look"
    ],
    "answer": 2,
-   "explanation": "Genuine oversight needs time, access to the reasons, training and authority to change the outcome. Otherwise it is a rubber stamp."
+   "explanation": "Genuine oversight needs time, access to the reasons, training and authority to change the outcome. Otherwise it is a rubber stamp.",
+   "whyWrong": [
+    "Letting the AI approve itself removes the human review completely.",
+    "Hiding the score and reasons makes the review guesswork, not meaningful.",
+    "",
+    "More files per day means even less time per case, making the rubber stamp worse."
+   ]
   },
   {
    "id": "et-107",
@@ -1650,7 +2286,13 @@
     "Neither has any responsibility"
    ],
    "answer": 0,
-   "explanation": "The notes explain that these often differ. Junior staff may carry real ethical responsibility while legal liability usually sits with the organisation."
+   "explanation": "The notes explain that these often differ. Junior staff may carry real ethical responsibility while legal liability usually sits with the organisation.",
+   "whyWrong": [
+    "",
+    "Ethical and legal responsibility often differ, and a junior analyst rarely carries all of both.",
+    "Legal liability usually sits with the company, not a junior analyst.",
+    "Both carry some responsibility; staying silent about known bias is not blameless."
+   ]
   },
   {
    "id": "et-108",
@@ -1664,7 +2306,13 @@
     "Quietly delete the problem feature himself"
    ],
    "answer": 2,
-   "explanation": "Raising the issue in writing is a start, but it may not be enough. Escalating through proper internal channels with evidence gives decision makers a real chance to act."
+   "explanation": "Raising the issue in writing is a start, but it may not be enough. Escalating through proper internal channels with evidence gives decision makers a real chance to act.",
+   "whyWrong": [
+    "Leaking internal data publicly skips proper channels and may break confidentiality.",
+    "One email may not be enough when people could be harmed; he should escalate.",
+    "",
+    "Changing the system secretly without approval is not a proper fix and hides the problem."
+   ]
   },
   {
    "id": "et-109",
@@ -1678,7 +2326,13 @@
     "Data minimisation, since the letter mentions an AI system without asking consent"
    ],
    "answer": 1,
-   "explanation": "Explainability means saying, in terms a person understands, why a decision was reached. Without reasons, the applicant cannot challenge it."
+   "explanation": "Explainability means saying, in terms a person understands, why a decision was reached. Without reasons, the applicant cannot challenge it.",
+   "whyWrong": [
+    "Robustness is about the system working reliably, not giving reasons to the applicant.",
+    "",
+    "Storage limitation is about how long data is kept, not giving reasons in a letter.",
+    "Telling someone AI was used is not a data minimisation issue; the gap is no reasons."
+   ]
   },
   {
    "id": "et-110",
@@ -1692,7 +2346,13 @@
     "It is a fair summary of how AI works"
    ],
    "answer": 2,
-   "explanation": "Responsible practice requires explaining AI limitations honestly. Claiming objectivity while knowing of a disparity is a transparency failure."
+   "explanation": "Responsible practice requires explaining AI limitations honestly. Claiming objectivity while knowing of a disparity is a transparency failure.",
+   "whyWrong": [
+    "Hiding a known rural gap is the opposite of good transparency.",
+    "No law requires firms to claim their AI is 100 percent objective.",
+    "",
+    "AI can carry bias from data, so calling it perfectly objective is not fair."
+   ]
   },
   {
    "id": "et-111",
@@ -1706,7 +2366,13 @@
     "It breaks storage limitation, because final decisions must be kept on file forever"
    ],
    "answer": 1,
-   "explanation": "People affected by significant automated decisions should be able to seek human review and contest the result. Saying decisions are final shuts that door."
+   "explanation": "People affected by significant automated decisions should be able to seek human review and contest the result. Saying decisions are final shuts that door.",
+   "whyWrong": [
+    "The line reveals nothing secret; the problem is blocking any appeal.",
+    "",
+    "Three words do not make a letter too long; the issue is shutting out review.",
+    "Storage limitation is about not keeping data too long; this line is about blocking appeals."
+   ]
   },
   {
    "id": "et-112",
@@ -1720,7 +2386,13 @@
     "Both are only accountability"
    ],
    "answer": 1,
-   "explanation": "Transparency is openness about how the system works and its use. Explainability is about why a particular decision was reached."
+   "explanation": "Transparency is openness about how the system works and its use. Explainability is about why a particular decision was reached.",
+   "whyWrong": [
+    "Only the per-applicant factors explain a single result; the model card describes the whole system.",
+    "",
+    "This swaps them; the model card is general openness and the factors explain each person's result.",
+    "Both support accountability, but one is transparency and one is explainability."
+   ]
   },
   {
    "id": "et-113",
@@ -1734,7 +2406,13 @@
     "Transparency"
    ],
    "answer": 3,
-   "explanation": "The notes say people should be told when they are assessed by an AI. Hiding automated decision-making behind a generic notice breaks transparency."
+   "explanation": "The notes say people should be told when they are assessed by an AI. Hiding automated decision-making behind a generic notice breaks transparency.",
+   "whyWrong": [
+    "Robustness is about the system working reliably, not telling people AI is being used.",
+    "The failure is not explaining one result; people were never told AI was used at all.",
+    "Sustainability is about long-term and environmental impact, not hiding automated screening.",
+    ""
+   ]
   },
   {
    "id": "et-114",
@@ -1748,7 +2426,13 @@
     "Purpose limitation"
    ],
    "answer": 2,
-   "explanation": "Giving a substantive reason for a specific outcome, not just a score, is explainability."
+   "explanation": "Giving a substantive reason for a specific outcome, not just a score, is explainability.",
+   "whyWrong": [
+    "Data minimisation is about collecting less data, not explaining a grade.",
+    "Human-on-the-loop is monitoring an AI as it runs; the lecturer is explaining why marks were lost.",
+    "",
+    "Purpose limitation is about using data only for its stated goal, not giving reasons for a grade."
+   ]
   },
   {
    "id": "et-115",
@@ -1762,7 +2446,13 @@
     "It is required to protect trade secrets"
    ],
    "answer": 0,
-   "explanation": "Too complex to explain is not a final answer for high-stakes decisions. The sample report chose an explainable tree model for this reason."
+   "explanation": "Too complex to explain is not a final answer for high-stakes decisions. The sample report chose an explainable tree model for this reason.",
+   "whyWrong": [
+    "",
+    "A vendor agreeing does not give the applicant the reason she is owed.",
+    "Higher accuracy does not remove a person's need to understand a high-stakes decision.",
+    "Trade secrets do not require refusing to explain why someone got a high risk score."
+   ]
   },
   {
    "id": "et-116",
@@ -1776,7 +2466,13 @@
     "Data provider"
    ],
    "answer": 3,
-   "explanation": "The data provider supplies the data used to train or tune the model. The overseas vendor that built the model is the model provider."
+   "explanation": "The data provider supplies the data used to train or tune the model. The overseas vendor that built the model is the model provider.",
+   "whyWrong": [
+    "Human operators run and review the system day to day; this firm only supplied data.",
+    "End users use the system's outputs; this firm supplied the training records.",
+    "The model provider builds the model; this firm supplied the data, not the model.",
+    ""
+   ]
   },
   {
    "id": "et-117",
@@ -1790,7 +2486,13 @@
     "Deployer"
    ],
    "answer": 3,
-   "explanation": "The deployer chooses to use the system on real people. That is why it cannot hand accountability to the vendor."
+   "explanation": "The deployer chooses to use the system on real people. That is why it cannot hand accountability to the vendor.",
+   "whyWrong": [
+    "The credit union did not supply training data here; it chose to use the system.",
+    "The vendor built the model; the credit union licensed it.",
+    "End users are people using the outputs; the credit union decided to put it to work on members.",
+    ""
+   ]
   },
   {
    "id": "et-118",
@@ -1804,7 +2506,13 @@
     "Model provider"
    ],
    "answer": 0,
-   "explanation": "Human operators run and oversee the system day to day. Their review is the human-in-the-loop step."
+   "explanation": "Human operators run and oversee the system day to day. Their review is the human-in-the-loop step.",
+   "whyWrong": [
+    "",
+    "Developers build the system; the officers review its recommendations.",
+    "Data providers supply training data; the officers review live decisions.",
+    "Model providers build and sell the model; the officers operate it day to day."
+   ]
   },
   {
    "id": "et-119",
@@ -1818,7 +2526,13 @@
     "The marketing brochure"
    ],
    "answer": 1,
-   "explanation": "Audit trails and oversight logs record who did what and when, so they show whether human review really happened."
+   "explanation": "Audit trails and oversight logs record who did what and when, so they show whether human review really happened.",
+   "whyWrong": [
+    "A privacy notice tells customers about data use; it does not log who reviewed each decision.",
+    "",
+    "Source code shows how the model works, not which officer reviewed each case and when.",
+    "A marketing brochure has no records of who reviewed which decisions."
+   ]
   },
   {
    "id": "et-120",
@@ -1832,7 +2546,13 @@
     "A model card"
    ],
    "answer": 3,
-   "explanation": "A model card is a standardised summary of what a model does and does not do, including training data and limits."
+   "explanation": "A model card is a standardised summary of what a model does and does not do, including training data and limits.",
+   "whyWrong": [
+    "A decline letter goes to one applicant about one result, not a summary of the whole tool.",
+    "A press release is for the public and the media, not a standard summary of limits for auditors.",
+    "A software licence covers legal use rights, not the tool's purpose, data and limits.",
+    ""
+   ]
   },
   {
    "id": "et-121",
@@ -1846,7 +2566,13 @@
     "To demand the AI be deleted"
    ],
    "answer": 2,
-   "explanation": "Article 22 gives a right not to be subject to decisions based solely on automated processing that have legal or similarly significant effects."
+   "explanation": "Article 22 gives a right not to be subject to decisions based solely on automated processing that have legal or similarly significant effects.",
+   "whyWrong": [
+    "Article 22 is about not being judged only by a machine, not about getting the source code.",
+    "Article 22 gives no right to be paid for your data.",
+    "",
+    "Customers cannot demand the AI be deleted; they can refuse a machine-only decision."
+   ]
   },
   {
    "id": "et-122",
@@ -1860,7 +2586,13 @@
     "A ban on all automated decisions, so a human must make every credit decision personally"
    ],
    "answer": 1,
-   "explanation": "The UK rules allow solely automated decisions more widely, but only with documented safeguards of transparency, human review and a right to contest."
+   "explanation": "The UK rules allow solely automated decisions more widely, but only with documented safeguards of transparency, human review and a right to contest.",
+   "whyWrong": [
+    "The UK rules loosened, but safeguards are still required, so it is not unrestricted.",
+    "",
+    "UNESCO has no approval role over UK credit decisions.",
+    "The UK rules allow automated decisions with safeguards; they do not ban them."
+   ]
   },
   {
    "id": "et-123",
@@ -1874,7 +2606,13 @@
     "The university; a flag should trigger human review, not a verdict"
    ],
    "answer": 3,
-   "explanation": "The institution that deployed the tool without an appeals process is responsible. A flag should prompt human review, never act as an automatic verdict."
+   "explanation": "The institution that deployed the tool without an appeals process is responsible. A flag should prompt human review, never act as an automatic verdict.",
+   "whyWrong": [
+    "Students should not be punished by an unchecked flag; the problem is the no-appeal process.",
+    "The university chose to use the tool without appeals, so it cannot blame only the vendor.",
+    "An AI flag cannot be responsible; the people who set up the process are.",
+    ""
+   ]
   },
   {
    "id": "et-124",
@@ -1888,7 +2626,13 @@
     "It is purely the safety driver's fault, because a human was present and should have braked"
    ],
    "answer": 0,
-   "explanation": "The Uber case shows both a classification failure and weak oversight design. Over-reliance on a single human monitor is the lesson."
+   "explanation": "The Uber case shows both a classification failure and weak oversight design. Over-reliance on a single human monitor is the lesson.",
+   "whyWrong": [
+    "",
+    "The car's software failed, but weak human oversight design was also to blame.",
+    "The course does not blame the pedestrian; the failures were in the system and its oversight.",
+    "The driver failed, but building safety around one distracted human was also a design flaw."
+   ]
   },
   {
    "id": "et-125",
@@ -1902,7 +2646,13 @@
     "Make transfers faster to reduce risk"
    ],
    "answer": 1,
-   "explanation": "In the Arup case about US$25 million was lost to deepfakes. Verification should not depend only on recognising someone's face or voice."
+   "explanation": "In the Arup case about US$25 million was lost to deepfakes. Verification should not depend only on recognising someone's face or voice.",
+   "whyWrong": [
+    "Junior staff are easier to pressure, so this makes the scam more likely to work.",
+    "",
+    "Deepfakes can copy a familiar face and voice, so a video call is not proof.",
+    "Speed helps scammers; slowing down to verify is what protects the firm."
+   ]
   },
   {
    "id": "et-126",
@@ -1916,7 +2666,13 @@
     "Improved model accuracy"
    ],
    "answer": 2,
-   "explanation": "Without named ownership, harm happens and no one is positioned to answer. Every deployed system should have a specific accountable owner."
+   "explanation": "Without named ownership, harm happens and no one is positioned to answer. Every deployed system should have a specific accountable owner.",
+   "whyWrong": [
+    "Shared ownership with no named owner means nobody answers, which is the opposite of collaboration.",
+    "Data minimisation is about collecting less data; this problem is about nobody owning the system.",
+    "",
+    "Having no owner does nothing for accuracy; it just leaves nobody to answer for harm."
+   ]
   },
   {
    "id": "et-127",
@@ -1930,7 +2686,13 @@
     "The bank, through its Data Protection Officer"
    ],
    "answer": 3,
-   "explanation": "The notes give this exact example. The institution, not the vendor, remains accountable for its data handling."
+   "explanation": "The notes give this exact example. The institution, not the vendor, remains accountable for its data handling.",
+   "whyWrong": [
+    "The bank chose the vendor and stays accountable for customer data, wherever the AI runs.",
+    "Customers are the people being protected, not the ones who answer to the Commissioner.",
+    "The Task Force advises on policy and does not answer for a bank's data handling.",
+    ""
+   ]
   },
   {
    "id": "et-128",
@@ -1944,7 +2706,13 @@
     "The model's score threshold"
    ],
    "answer": 1,
-   "explanation": "A good letter must also explain how to request review or contest the decision. It should avoid jargon such as score threshold."
+   "explanation": "A good letter must also explain how to request review or contest the decision. It should avoid jargon such as score threshold.",
+   "whyWrong": [
+    "Contract terms between the bank and vendor do not help the member challenge the decision.",
+    "",
+    "An engineer's personal number and the model name are not what the member needs to appeal.",
+    "A score threshold is jargon and does not tell the member how to challenge the result."
+   ]
   },
   {
    "id": "et-129",
@@ -1958,7 +2726,13 @@
     "Your score fell below the model's threshold"
    ],
    "answer": 0,
-   "explanation": "Explainability means terms the person understands. Jargon like feature, threshold or model fails the farmer even if it is accurate."
+   "explanation": "Explainability means terms the person understands. Jargon like feature, threshold or model fails the farmer even if it is accurate.",
+   "whyWrong": [
+    "",
+    "This is pure technical jargon a farmer would not understand.",
+    "SHAP values and features are technical words, which the engineer was asked to avoid.",
+    "Score and threshold are model words that do not tell the farmer the real reason."
+   ]
   },
   {
    "id": "et-130",
@@ -1972,7 +2746,13 @@
     "The members of the public scanned"
    ],
    "answer": 2,
-   "explanation": "The court held the police force, as deployer, responsible for failing its equality and privacy duties."
+   "explanation": "The court held the police force, as deployer, responsible for failing its equality and privacy duties.",
+   "whyWrong": [
+    "Calling it a trial did not protect the force; it was still held responsible.",
+    "The manufacturer was not the one blamed; the police chose to deploy it.",
+    "",
+    "The public were the ones affected, not the ones responsible."
+   ]
   },
   {
    "id": "et-131",
@@ -1986,7 +2766,13 @@
     "Not fully, because bias in who gets flagged remains"
    ],
    "answer": 3,
-   "explanation": "The DWP debate shows human review can create the appearance of accountability while the selection stage stays biased."
+   "explanation": "The DWP debate shows human review can create the appearance of accountability while the selection stage stays biased.",
+   "whyWrong": [
+    "Humans can review AI; the point is that review alone misses biased selection.",
+    "Reviewing each flagged case does not fix who gets flagged in the first place.",
+    "Working faster makes review shallower and does nothing about skewed selection.",
+    ""
+   ]
   },
   {
    "id": "et-132",
@@ -2000,7 +2786,13 @@
     "Can we, technical feasibility"
    ],
    "answer": 0,
-   "explanation": "Who answers is the accountability question in the can we, may we, should we, how do we, who answers framework."
+   "explanation": "Who answers is the accountability question in the can we, may we, should we, how do we, who answers framework.",
+   "whyWrong": [
+    "",
+    "How do we is about building responsibly, not who answers when things go wrong.",
+    "May we asks whether it is legal, not who will respond to harm.",
+    "Can we asks whether it is technically possible, not who answers for harm."
+   ]
   },
   {
    "id": "et-133",
@@ -2014,7 +2806,13 @@
     "To meet the electronic signature rules for documents produced by the system"
    ],
    "answer": 2,
-   "explanation": "These are the course's accountability questions. They make each role in the chain visible so no one can hide behind the algorithm."
+   "explanation": "These are the course's accountability questions. They make each role in the chain visible so no one can hide behind the algorithm.",
+   "whyWrong": [
+    "These questions name people and roles; they do not measure accuracy.",
+    "Licence fees are about cost; these questions are about who is responsible.",
+    "",
+    "E-signature rules have nothing to do with who designed, tested and approved the model."
+   ]
   },
   {
    "id": "et-134",
@@ -2028,7 +2826,13 @@
     "Stop"
    ],
    "answer": 3,
-   "explanation": "Stop asks what we are about to do. Stating the system's purpose clearly comes before checking laws or weighing harms."
+   "explanation": "Stop asks what we are about to do. Stating the system's purpose clearly comes before checking laws or weighing harms.",
+   "whyWrong": [
+    "Monitor happens after launch; the team is only describing what the feature will do.",
+    "Think is weighing who benefits and who is harmed, which comes later.",
+    "Check is listing laws and rules, which comes after stating the purpose.",
+    ""
+   ]
   },
   {
    "id": "et-135",
@@ -2042,7 +2846,13 @@
     "Stop"
    ],
    "answer": 0,
-   "explanation": "Check asks which laws, policies and rules apply."
+   "explanation": "Check asks which laws, policies and rules apply.",
+   "whyWrong": [
+    "",
+    "Decide is choosing whether and how to launch; here they are only listing rules.",
+    "Test is checking how the model performs; listing laws comes before that.",
+    "Stop was stating what they are about to do; this step lists the rules that apply."
+   ]
   },
   {
    "id": "et-136",
@@ -2056,7 +2866,13 @@
     "Check"
    ],
    "answer": 1,
-   "explanation": "Think asks who could benefit and who could be harmed, naming specific groups."
+   "explanation": "Think asks who could benefit and who could be harmed, naming specific groups.",
+   "whyWrong": [
+    "Monitor happens after launch; this is planning who could be helped or hurt.",
+    "",
+    "Test checks the model's actual results; here they are only naming affected groups.",
+    "Check lists laws and policies, not who benefits and who is harmed."
+   ]
   },
   {
    "id": "et-137",
@@ -2070,7 +2886,13 @@
     "Think"
    ],
    "answer": 0,
-   "explanation": "Test asks whether the AI works fairly, safely and reliably, including subgroup performance."
+   "explanation": "Test asks whether the AI works fairly, safely and reliably, including subgroup performance.",
+   "whyWrong": [
+    "",
+    "Decide comes after testing, when the team chooses whether to launch.",
+    "Stop is stating the plan at the start, not checking results by group.",
+    "Think names who could be affected; here they are measuring actual performance."
+   ]
   },
   {
    "id": "et-138",
@@ -2084,7 +2906,13 @@
     "Test"
    ],
    "answer": 1,
-   "explanation": "Decide asks whether deployment is justified and with which safeguards, documented in writing."
+   "explanation": "Decide asks whether deployment is justified and with which safeguards, documented in writing.",
+   "whyWrong": [
+    "Monitor happens after launch; this is the written choice to launch with safeguards.",
+    "",
+    "Check is listing laws and rules, not justifying a launch plan.",
+    "Test is measuring performance; this step uses those results to choose what to do."
+   ]
   },
   {
    "id": "et-139",
@@ -2098,7 +2926,13 @@
     "Think"
    ],
    "answer": 0,
-   "explanation": "Monitor covers what happens after deployment, with a named owner and an ongoing process."
+   "explanation": "Monitor covers what happens after deployment, with a named owner and an ongoing process.",
+   "whyWrong": [
+    "",
+    "Testing happens before launch; this is ongoing review six months after.",
+    "Deciding happened before launch; this is watching the live system.",
+    "Think is naming who could be helped or hurt before building, not monthly reviews."
+   ]
   },
   {
    "id": "et-140",
@@ -2112,7 +2946,13 @@
     "Deploy at once, since overall accuracy is high and the rural gap is only small"
    ],
    "answer": 1,
-   "explanation": "The framework requires testing subgroup performance and documenting safeguards before deciding. A known gap should not be ignored."
+   "explanation": "The framework requires testing subgroup performance and documenting safeguards before deciding. A known gap should not be ignored.",
+   "whyWrong": [
+    "Hiding the result leaves rural patients at risk and breaks transparency.",
+    "",
+    "One gap does not mean banning all AI forever; it means fixing this tool carefully.",
+    "Even a small significant gap can harm rural patients, so it needs checking first."
+   ]
   },
   {
    "id": "et-141",
@@ -2126,7 +2966,13 @@
     "Resign without telling anyone why"
    ],
    "answer": 0,
-   "explanation": "Virtue ethics asks what an honest, courageous professional would do. Knowingly shipping harm to meet a date is not it."
+   "explanation": "Virtue ethics asks what an honest, courageous professional would do. Knowingly shipping harm to meet a date is not it.",
+   "whyWrong": [
+    "",
+    "Deleting the audit hides known harm and is dishonest, the opposite of integrity.",
+    "Leadership signing off does not make it honest to ship known harm and stay silent.",
+    "Quitting silently leaves rural applicants harmed and nobody warned, which is not courageous."
+   ]
   },
   {
    "id": "et-142",
@@ -2140,7 +2986,13 @@
     "Modify first, then reconsider deployment"
    ],
    "answer": 3,
-   "explanation": "Ethics boards choose deploy now, modify first, or investigate further, with reasons. Unresolved risks call for modification first."
+   "explanation": "Ethics boards choose deploy now, modify first, or investigate further, with reasons. Unresolved risks call for modification first.",
+   "whyWrong": [
+    "Boards must give reasons for any verdict, and the privacy risks are still open.",
+    "A good reputation elsewhere does not fix the unaddressed privacy risks in this school.",
+    "Deploying now ignores privacy risks the board has not yet dealt with.",
+    ""
+   ]
   },
   {
    "id": "et-143",
@@ -2154,7 +3006,13 @@
     "The executive summary, written last"
    ],
    "answer": 3,
-   "explanation": "The executive summary is the most-read section and must stand alone. It is written last because it summarises everything else."
+   "explanation": "The executive summary is the most-read section and must stand alone. It is written last because it summarises everything else.",
+   "whyWrong": [
+    "References list sources; a manager cannot decide on funding from them alone.",
+    "Appendices hold extra detail, and they are not what a busy manager reads to decide.",
+    "The methodology is too detailed for a manager to decide from, and it is not meant to stand alone.",
+    ""
+   ]
   },
   {
    "id": "et-144",
@@ -2168,7 +3026,13 @@
     "Mixing results with interpretation"
    ],
    "answer": 3,
-   "explanation": "Results should report the numbers, and the Discussion should interpret them. Mixing the two is the second most common weakness."
+   "explanation": "Results should report the numbers, and the Discussion should interpret them. Mixing the two is the second most common weakness.",
+   "whyWrong": [
+    "The quote has no acronyms; the problem is opinions mixed into the results.",
+    "Missing references is a different problem; this text mixes numbers with opinions.",
+    "Appendices are not mentioned; the issue is interpreting inside the results section.",
+    ""
+   ]
   },
   {
    "id": "et-145",
@@ -2182,7 +3046,13 @@
     "It should be in the appendix"
    ],
    "answer": 2,
-   "explanation": "Vague methodology is the single most common weakness in early-career reports. Methodology makes the report verifiable rather than just a claim."
+   "explanation": "Vague methodology is the single most common weakness in early-career reports. Methodology makes the report verifiable rather than just a claim.",
+   "whyWrong": [
+    "It has almost no data at all; the problem is it is far too vague.",
+    "It is already too short; cutting it further would make it even less checkable.",
+    "",
+    "Moving vague text to the appendix would not make it any clearer or checkable."
+   ]
   },
   {
    "id": "et-146",
@@ -2196,7 +3066,13 @@
     "Become more confident, since a report without limitations shows thorough work"
    ],
    "answer": 2,
-   "explanation": "Every report has limitations. A report with none stated should make a reader more suspicious, not more confident."
+   "explanation": "Every report has limitations. A report with none stated should make a reader more suspicious, not more confident.",
+   "whyWrong": [
+    "Every model has limits, so claiming none is a warning sign, not proof of perfection.",
+    "Skipping to the appendices ignores the real red flag of no limitations.",
+    "",
+    "Every report has limits, so listing none suggests the work was not careful."
+   ]
   },
   {
    "id": "et-147",
@@ -2210,7 +3086,13 @@
     "A model can be accurate yet still produce unfair outcomes"
    ],
    "answer": 3,
-   "explanation": "The section exists because accuracy does not guarantee fair outcomes, and regulators and the public expect the question answered in writing."
+   "explanation": "The section exists because accuracy does not guarantee fair outcomes, and regulators and the public expect the question answered in writing.",
+   "whyWrong": [
+    "Regulators do not ban accurate models; they want accurate models to also be fair.",
+    "Unfair outcomes matter in lending, hiring and other areas, not just medicine.",
+    "It adds to the results; it does not replace them.",
+    ""
+   ]
   },
   {
    "id": "et-148",
@@ -2224,7 +3106,13 @@
     "Remove it to keep the report positive for leadership, who prefer clear good news"
    ],
    "answer": 1,
-   "explanation": "Recommendations must be specific, with an owner and a date. Vague ones force the reader to do the thinking."
+   "explanation": "Recommendations must be specific, with an owner and a date. Vague ones force the reader to do the thinking.",
+   "whyWrong": [
+    "Moving it to the appendix hides it without making it any clearer.",
+    "",
+    "Longer and more technical does not make it actionable; it still lacks an owner and date.",
+    "Hiding a known gap to please leadership is dishonest and leaves the harm unfixed."
+   ]
   },
   {
    "id": "et-149",
@@ -2238,7 +3126,13 @@
     "It should only repeat the methodology so readers remember how the model was built"
    ],
    "answer": 1,
-   "explanation": "The conclusion answers the exact question in the purpose section, directly and without hedging, qualified if necessary."
+   "explanation": "The conclusion answers the exact question in the purpose section, directly and without hedging, qualified if necessary.",
+   "whyWrong": [
+    "A table would not help if the question is still never answered.",
+    "",
+    "Conclusions should not bring in new data; they should answer the purpose question.",
+    "Repeating the method does not answer whether the model is ready to deploy."
+   ]
   },
   {
    "id": "et-150",
@@ -2252,7 +3146,13 @@
     "Delete the appendix entirely"
    ],
    "answer": 1,
-   "explanation": "Nothing in an appendix should be required to understand the conclusions. If it is, it belongs in the main body."
+   "explanation": "Nothing in an appendix should be required to understand the conclusions. If it is, it belongs in the main body.",
+   "whyWrong": [
+    "Readers should not need the appendix to follow the main conclusion.",
+    "",
+    "References are for sources, not data tables needed to follow the conclusion.",
+    "Deleting the appendix loses the evidence instead of moving what matters into the body."
+   ]
   },
   {
    "id": "et-151",
@@ -2266,7 +3166,13 @@
     "Discussion"
    ],
    "answer": 0,
-   "explanation": "References make legal and standards claims traceable. In regulated industries, auditors often check them first."
+   "explanation": "References make legal and standards claims traceable. In regulated industries, auditors often check them first.",
+   "whyWrong": [
+    "",
+    "A glossary defines words; it does not list the laws and standards relied on.",
+    "The executive summary sums up the report; it is not the list of laws and policies.",
+    "The discussion interprets results; it is not the list of sources."
+   ]
   },
   {
    "id": "et-152",
@@ -2280,7 +3186,13 @@
     "Executive summary"
    ],
    "answer": 2,
-   "explanation": "The data description shows what data trained the system and what was done to it. It is where a careful reader checks for root causes."
+   "explanation": "The data description shows what data trained the system and what was done to it. It is where a careful reader checks for root causes.",
+   "whyWrong": [
+    "Conclusions give the final answer, not details of the training data and features.",
+    "Recommendations say what to do next, not what data trained the model.",
+    "",
+    "The executive summary is a short overview and lacks the data detail needed for root causes."
+   ]
   },
   {
    "id": "et-153",
@@ -2294,7 +3206,13 @@
     "Results should be checked only by vendors"
    ],
    "answer": 1,
-   "explanation": "The sample report tuned only on the validation set and kept the test set unseen until the end, so final results are honest."
+   "explanation": "The sample report tuned only on the validation set and kept the test set unseen until the end, so final results are honest.",
+   "whyWrong": [
+    "Tuning is normal; the problem is tuning against the test set.",
+    "",
+    "Test sets are usually smaller than training sets; size is not the problem here.",
+    "Teams should check their own results; the issue is peeking at the test set too often."
+   ]
   },
   {
    "id": "et-154",
@@ -2308,7 +3226,13 @@
     "It avoids data protection law"
    ],
    "answer": 0,
-   "explanation": "The sample report chose the tree model to prioritise explainability, which supports the right to contest high-stakes decisions."
+   "explanation": "The sample report chose the tree model to prioritise explainability, which supports the right to contest high-stakes decisions.",
+   "whyWrong": [
+    "",
+    "Trees are not always more accurate; here the network was slightly more accurate.",
+    "Every model needs testing, including tree models.",
+    "No model type avoids data protection law."
+   ]
   },
   {
    "id": "et-155",
@@ -2322,7 +3246,13 @@
     "A limited single-region pilot with a fairness re-audit"
    ],
    "answer": 3,
-   "explanation": "The sample report recommended conditional approval for a limited pilot, removing the proxy feature, testing equal opportunity and re-auditing at three months."
+   "explanation": "The sample report recommended conditional approval for a limited pilot, removing the proxy feature, testing equal opportunity and re-auditing at three months.",
+   "whyWrong": [
+    "The model is strong, so cancelling it forever throws away a fixable system.",
+    "Launching nationally with an unresolved gap spreads the harm to everyone.",
+    "Removing human review makes the unresolved gap more dangerous, not less.",
+    ""
+   ]
   },
   {
    "id": "et-156",
@@ -2336,7 +3266,13 @@
     "The claim is fair, because responsible AI practices make post-launch monitoring unnecessary"
    ],
    "answer": 0,
-   "explanation": "The notes warn against presenting responsible AI as cost-free or risk-eliminating. It brings real costs and trade-offs."
+   "explanation": "The notes warn against presenting responsible AI as cost-free or risk-eliminating. It brings real costs and trade-offs.",
+   "whyWrong": [
+    "",
+    "One test cannot guarantee a chatbot never makes mistakes.",
+    "Responsible AI takes real money and effort and does not remove all risk.",
+    "Problems can appear after launch, so monitoring is still needed."
+   ]
   },
   {
    "id": "et-157",
@@ -2350,7 +3286,13 @@
     "Innovation versus regulation"
    ],
    "answer": 0,
-   "explanation": "The notes list accuracy versus speed as a dilemma. There is no clean answer; the skill is weighing both interests and justifying a position."
+   "explanation": "The notes list accuracy versus speed as a dilemma. There is no clean answer; the skill is weighing both interests and justifying a position.",
+   "whyWrong": [
+    "",
+    "No jobs are being replaced; the trade-off is catching fraud versus making customers wait.",
+    "Nothing is being published that could be misused; the issue is delay versus accuracy.",
+    "No regulation is involved; the bank is weighing accuracy against waiting time."
+   ]
   },
   {
    "id": "et-158",
@@ -2364,7 +3306,13 @@
     "Privacy versus security; refuse all disclosure to protect the company's systems and customers"
    ],
    "answer": 1,
-   "explanation": "Meaningful transparency about purpose, data, logic and limits is possible without publishing proprietary code."
+   "explanation": "Meaningful transparency about purpose, data, logic and limits is possible without publishing proprietary code.",
+   "whyWrong": [
+    "This is not about safety and convenience, and publishing everything gives away trade secrets.",
+    "",
+    "Jobs and replacing the regulator have nothing to do with explaining the model.",
+    "Refusing all disclosure blocks the regulator; this dilemma is about secrets, not security."
+   ]
   },
   {
    "id": "et-159",
@@ -2378,7 +3326,13 @@
     "Remove watermarks before training"
    ],
    "answer": 2,
-   "explanation": "The UK court left open whether AI training infringes copyright. Licensing before training respects creators and reduces legal risk."
+   "explanation": "The UK court left open whether AI training infringes copyright. Licensing before training respects creators and reduces legal risk.",
+   "whyWrong": [
+    "Training first and asking later is what got Stability AI sued.",
+    "The court left the copyright question open, so scraping is not settled as legal.",
+    "",
+    "Removing watermarks makes things worse and does not give permission to use the work."
+   ]
   },
   {
    "id": "et-160",
@@ -2392,7 +3346,13 @@
     "Vague language and passive voice hide when and who acts"
    ],
    "answer": 3,
-   "explanation": "Words like soon and as needed are vague, and passive voice hides who is responsible. Use measurable times and name who does each step."
+   "explanation": "Words like soon and as needed are vague, and passive voice hides who is responsible. Use measurable times and name who does each step.",
+   "whyWrong": [
+    "Length is not the problem; the words soon and as needed are too vague.",
+    "The text has no numbered steps, and numbered steps would actually help.",
+    "There are no acronyms in it, and defining them would be good practice anyway.",
+    ""
+   ]
   }
  ]
 }

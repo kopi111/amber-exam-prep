@@ -1,0 +1,962 @@
+{
+ "cm-001": [
+  "Ugh and lol sound careless, and someone check it gives no facts about what broke.",
+  "It is vague and even says it might be nothing, so the team cannot tell what is wrong.",
+  "",
+  "The capital letters and exclamation marks cause alarm but give no details about the error or when it happens."
+ ],
+ "cm-002": [
+  "Nobody's mood or stress caused the mix-up; the unclear words did.",
+  "There was no loud noise or bad sound; the problem was the vague wording.",
+  "No different customs or norms were involved; the message itself could be read two ways.",
+  ""
+ ],
+ "cm-003": [
+  "The channel was a live talk, which is fine; the drilling sound is the problem.",
+  "Andre's words are not confusing; the audience simply cannot hear him over the drilling.",
+  "",
+  "No difference in customs is involved; the noise comes from the construction next door."
+ ],
+ "cm-004": [
+  "",
+  "Email is a normal way to ask for timesheets, so the channel did not cause the fear.",
+  "The note was neutral and clear; the staff's worry about job cuts changed how they read it.",
+  "Nothing was hard to hear or see; the problem was in the readers' minds."
+ ],
+ "cm-005": [
+  "Email is not even being used here; she stays silent in face to face meetings.",
+  "Nothing in the room stops her speaking; her habit of not questioning bosses does.",
+  "",
+  "Her silence comes from her workplace habits about bosses, not from confusing technical words."
+ ],
+ "cm-006": [
+  "Making it shorter would make it even colder; the problem is the hurtful one line, not its length.",
+  "More technical words would not fix it; the issue is how a painful message was delivered.",
+  "Emailing the whole company would shame him publicly and make things much worse.",
+  ""
+ ],
+ "cm-007": [
+  "",
+  "Noise is anything that gets in the way of the message; it cannot tell Kemar if she understood.",
+  "The message is what Kemar said; it cannot show him how it was understood.",
+  "The channel is just how he spoke to her; it does not show whether she understood."
+ ],
+ "cm-008": [
+  "The receiver is the person getting the update; she is choosing how to send it, not who gets it.",
+  "Feedback is the reply that comes back after the message; she has not sent anything yet.",
+  "Noise is what interferes with a message; nobody chooses noise on purpose.",
+  ""
+ ],
+ "cm-009": [
+  "Some problems and nothing major are still vague, so the manager still cannot tell what is wrong.",
+  "Not great right now gives no fact or number, so it is just as unclear as before.",
+  "Adding may possibly makes it even more unsure, not clearer.",
+  ""
+ ],
+ "cm-010": [
+  "",
+  "The ticket is not rude at all, so courtesy is not the problem.",
+  "It is one short idea, so there is nothing out of order to make it incoherent.",
+  "It is already short; the problem is that it has no specific numbers."
+ ],
+ "cm-011": [
+  "",
+  "The original sentence was not wrong; she only cut extra words.",
+  "She added no new facts or numbers; she just removed padding.",
+  "She did not add missing information; she only made it shorter."
+ ],
+ "cm-012": [
+  "",
+  "The report's order is not the problem; he used the wrong name for the number.",
+  "Nothing rude was written; the mistake is about using the wrong term.",
+  "Length is not the issue; the number was given the wrong label."
+ ],
+ "cm-013": [
+  "Being polite does not tell the helpdesk where, how, or how badly login fails.",
+  "",
+  "It is already too short; cutting more would leave even more for them to guess.",
+  "Blaming people does not help anyone fix the bug and is not part of a complete report."
+ ],
+ "cm-014": [
+  "",
+  "Dwight has the facts; the problem is the jumbled order, not missing details.",
+  "Length is not mentioned as a problem; the order of ideas is.",
+  "Nothing rude is described; the email is just out of order."
+ ],
+ "cm-015": [
+  "Calling the idea bad and never going to work is harsh and gives no reason.",
+  "This gives up instead of explaining the concern, and it sounds sulky.",
+  "",
+  "This attacks the person instead of discussing the idea, which is rude."
+ ],
+ "cm-016": [
+  "Nothing in it is factually wrong, and one short line cannot be out of order.",
+  "",
+  "It is already very short, so conciseness is not what it lacks.",
+  "Pls and asap are casual but not rude, and nothing stated is wrong; the missing details are the problem."
+ ],
+ "cm-017": [
+  "A printed memo is far too slow and formal for a quick one-line question.",
+  "",
+  "A formal report is far too heavy just to ask a branch name.",
+  "An hour-long meeting wastes everyone's time for a quick question."
+ ],
+ "cm-018": [
+  "",
+  "Spoken agreements get forgotten, and there is nothing to show later who agreed and why.",
+  "A voice note to one person leaves no shared record for the team.",
+  "An emoji does not explain the decision or who agreed and why."
+ ],
+ "cm-019": [
+  "Next week is far too late when payments are down right now.",
+  "Waiting until morning leaves the pharmacy unable to take payments all night.",
+  "",
+  "A general post may sit unread, and the problem needs this one person now."
+ ],
+ "cm-020": [
+  "",
+  "A phone call leaves the board nothing formal to read and present.",
+  "Scattered chat messages are too informal and messy for a board deliverable.",
+  "A casual voice note is not a proper formal document for a ministry board."
+ ],
+ "cm-021": [
+  "",
+  "Passing it on with no note leaves both your manager and the colleague confused about who owns it.",
+  "Saying you are too busy sounds rude and does not tell your manager when it will be done.",
+  "Staying silent leaves your manager wondering whether the request was even seen."
+ ],
+ "cm-022": [
+  "A casual style suits teammates, not a senior government official he is asking for a favour.",
+  "",
+  "Heavy jargon makes the request harder to read, not more polite or professional.",
+  "All capitals reads like shouting, which is rude, not important."
+ ],
+ "cm-023": [
+  "Extra jargon makes it harder for the client to read and does not fix any mistakes.",
+  "Sending unchecked work to a client risks errors that look careless; a quick reread is worth it.",
+  "",
+  "Copying the whole company adds noise and still leaves the typos unfixed."
+ ],
+ "cm-024": [
+  "",
+  "Talking in person is a fine channel; the problem is the technical words he chose.",
+  "Nothing here is about different customs; the HR manager simply does not know the technical terms.",
+  "Nothing stops the HR manager hearing him; she just cannot understand the terms."
+ ],
+ "cm-025": [
+  "They are talking face to face in a meeting, which is a fine channel for this.",
+  "",
+  "Nadine has the background she needs; she just is not paying attention to what he says.",
+  "No technical words confused her; she stopped listening while planning her reply."
+ ],
+ "cm-026": [
+  "Speaking faster makes it harder to follow, so even more people would miss it.",
+  "",
+  "Shouting the same message in capitals does not check whether anyone understood it.",
+  "Assuming everyone got it the first time is exactly the mistake that caused the problem."
+ ],
+ "cm-027": [
+  "The ticket is not rude; it just skips background the intern needs.",
+  "",
+  "The intern's mood or stress is not the issue; the ticket leaves out who and what the Ochi model is.",
+  "Nothing stops her reading the ticket; it simply lacks the background she needs."
+ ],
+ "cm-028": [
+  "",
+  "Deleting the weaker result hides a real problem from the people who rely on the model.",
+  "Burying it in a footnote so few will notice is hiding it, even if it is technically there.",
+  "Waiting to be asked is not transparent; people may never know to ask."
+ ],
+ "cm-029": [
+  "Adaptability is about adjusting to your audience; the problem is sharing private customer data.",
+  "Coherence is about the order of ideas; the problem is exposing private data in public.",
+  "",
+  "Conciseness is about length; the real wrong is leaking a customer's private details."
+ ],
+ "cm-030": [
+  "Refusing to answer dodges the question instead of giving an honest picture.",
+  "",
+  "This promises far more than two farms of testing can prove, so it is not honest.",
+  "Saying AI adapts to anything is an empty claim with no testing to back it up."
+ ],
+ "cm-031": [
+  "Hoping the client never notices is hiding the problem, the opposite of transparency.",
+  "",
+  "Fixing it quietly still leaves the client unaware they got a week of wrong totals.",
+  "Blaming the tool shifts responsibility and still is not open about the problem."
+ ],
+ "cm-032": [
+  "The words sounded polite, yet the teammate felt dismissed, so more than the words carried meaning.",
+  "The flat, sarcastic tone made it not clearly positive, so the teammate did not misread it.",
+  "Comments are a normal part of code review; the problem was the tone, not commenting.",
+  ""
+ ],
+ "cm-033": [
+  "How she comes across matters too; a flustered manner affects the client even when facts are right.",
+  "Seeming nervous and scattered does not usually build trust; it makes the team look shaky.",
+  "",
+  "Interrupting herself makes the cause harder to follow, not easier."
+ ],
+ "cm-034": [
+  "Body language matters too; crossed arms and no eye contact send their own message.",
+  "",
+  "Avoiding eye contact and crossed arms usually look closed off, not confident.",
+  "He is the one speaking, and his posture does not show he is listening to anyone."
+ ],
+ "cm-035": [
+  "One fixed script cannot suit an engineer, a compliance officer, and a principal all at once.",
+  "He has to brief non-technical people, so avoiding them is not an option.",
+  "Different people need different channels, so using only reports would not fit everyone.",
+  ""
+ ],
+ "cm-036": [
+  "She is not choosing how to send a message; she is asking how her talk went.",
+  "",
+  "Nothing private is being protected here; she is asking for comments on her explanation.",
+  "She has not said anything about cutting jargon; she is asking what confused people."
+ ],
+ "cm-037": [
+  "A presentation is a formal talk to an audience; here the team drew a flowchart.",
+  "",
+  "Verbal means spoken words, but a flowchart is a drawing people look at.",
+  "Non-verbal means body language and tone, not a drawn chart."
+ ],
+ "cm-038": [
+  "The course says one project needs every mode, so she cannot just leave the others to teammates.",
+  "Leaders also read reports and chats; presentations are not the only thing that matters.",
+  "Chat and email are part of professional work, especially for coordinating a project.",
+  ""
+ ],
+ "cm-039": [
+  "He is not arguing back; he is checking what she asked for.",
+  "He stays right on her topic by repeating her three changes.",
+  "",
+  "He waits until she finishes before he speaks, so he is not interrupting."
+ ],
+ "cm-040": [
+  "Sending it every hour just annoys people and does not make the request clearer.",
+  "",
+  "A blank subject tells people nothing and is easy to ignore.",
+  "Adding more people spreads the noise further and still leaves a useless subject line."
+ ],
+ "cm-041": [
+  "Limitations are weaknesses in the work; leaving out mortgages was a chosen boundary, not a weakness.",
+  "",
+  "Background explains the history behind the project, not what the report covers.",
+  "Purpose states the question the report answers, not which loans are in or out."
+ ],
+ "cm-042": [
+  "Discussion explains what results mean; this sentence describes the old process before any results.",
+  "The executive summary gives the whole report in short; this is just one piece of history.",
+  "Scope says what the report covers; this sentence explains the problem with the old rubric.",
+  ""
+ ],
+ "cm-043": [
+  "Scope lists what is covered or left out; this sentence states the question being asked.",
+  "Conclusions answer the question at the end; this sentence asks it at the start.",
+  "",
+  "Recommendations give actions to take; this sentence only says what the report will check."
+ ],
+ "cm-044": [
+  "Discussion explains what numbers mean; this sentence only states the numbers.",
+  "",
+  "Methodology explains how the work was done, not what scores came out.",
+  "The summary may repeat it, but the number first belongs where all results are reported."
+ ],
+ "cm-045": [
+  "Limitations are weaknesses in the study itself; this sentence explains what the results mean.",
+  "",
+  "Results only state numbers; saying the model is not ready is interpretation.",
+  "References list sources; this sentence is the team's own interpretation."
+ ],
+ "cm-046": [
+  "",
+  "Background explains why the project started, not weaknesses in the evaluation.",
+  "Data sources say where data came from; this sentence warns it may be out of date.",
+  "Scope is a chosen boundary; this sentence admits a weakness that could affect findings."
+ ],
+ "cm-047": [
+  "The summary covers the whole report in short; this is the direct answer to the purpose question.",
+  "Purpose asks the question; this sentence answers it.",
+  "",
+  "Discussion interprets results; this sentence gives the final verdict on the question."
+ ],
+ "cm-048": [
+  "",
+  "Appendices hold extra detail like big tables, not the actions the team should take.",
+  "Limitations are weaknesses in the work, not a task with an owner and a deadline.",
+  "Conclusions answer the main question; an action with an owner and date is a recommendation."
+ ],
+ "cm-049": [
+  "Appendices hold extra data and tables, not a list of the laws the report cites.",
+  "Data preparation describes how data was cleaned, not which laws are cited.",
+  "Background tells the story of the problem; the citation itself belongs in the source list.",
+  ""
+ ],
+ "cm-050": [
+  "The executive summary is short and would never hold a 40 row table.",
+  "",
+  "Results give the key figures; the full big table would slow readers down there.",
+  "Discussion explains meaning, not a full table of every number."
+ ],
+ "cm-051": [
+  "Methodology covers the model and training; how the data was cleaned belongs in the data section.",
+  "System overview is a plain description of what the system does, not how data was cleaned.",
+  "Limitations are weaknesses; removing names and missing records is a data preparation step.",
+  ""
+ ],
+ "cm-052": [
+  "System overview says what the tool does in plain words, not why an algorithm was picked.",
+  "Discussion interprets results; the choice of algorithm is part of how the work was done.",
+  "",
+  "Recommendations are future actions; this explains a choice already made."
+ ],
+ "cm-053": [
+  "Data sources say where data came from, not how it was split for training.",
+  "Appendices hold extra detail; how the data was split is a key step readers need in the main text.",
+  "Results give scores; the data split is part of how the work was done.",
+  ""
+ ],
+ "cm-054": [
+  "Methodology explains technical training steps, not a plain-language picture for managers.",
+  "Conclusions answer the report's question; this sentence just describes what the system does.",
+  "Bias and fairness is about unfair gaps between groups; this sentence describes how the system works.",
+  ""
+ ],
+ "cm-055": [
+  "Results would just state the 14 point gap; explaining its unfair cause belongs to fairness.",
+  "",
+  "Scope says what the report covers, not why one group is treated worse.",
+  "Data sources say where data came from, not why rural applicants are approved less."
+ ],
+ "cm-056": [
+  "The discussion explains results in detail, and she will not have time to read that far.",
+  "The introduction sets up the problem but does not give findings or a recommendation.",
+  "",
+  "Conclusions only answer the purpose question and do not cover what was done."
+ ],
+ "cm-057": [
+  "",
+  "Giving a number is exactly what results should do, so that part is fine.",
+  "References list sources, not the report's own scores.",
+  "The appendix is for big extra tables; the real problem is the opinion mixed into results."
+ ],
+ "cm-058": [
+  "",
+  "Recommendations are a separate section; the issue is that methodology gives no detail.",
+  "Methodology is needed in AI reports so others can check the work.",
+  "It has almost no detail at all, so too much detail is clearly not the problem."
+ ],
+ "cm-059": [
+  "Nothing suggests limitations are hidden elsewhere, and the report claims it works perfectly.",
+  "",
+  "Limitations are not optional; leaving them out is a warning sign.",
+  "No system works perfectly every time, so this claim should lower trust, not raise it."
+ ],
+ "cm-060": [
+  "It is a suggested action, not a number, so it does not belong in results.",
+  "",
+  "A source would not fix it; it still would not say what to do, who, or when.",
+  "It is far too vague, not too specific."
+ ],
+ "cm-061": [
+  "Listing every factor makes it longer but still does not say yes or no to the question.",
+  "It does not repeat the scope; it gives a fuzzy answer to the main question.",
+  "It has no numbers at all, so too many numbers cannot be the problem.",
+  ""
+ ],
+ "cm-062": [
+  "Deleting it removes the key reason the model is unsafe, which readers must know.",
+  "Appendices are for extra detail, but this explanation is needed to understand the conclusion.",
+  "",
+  "References list sources, not the report's own key explanation."
+ ],
+ "cm-063": [
+  "The summary gives the overall story but not the sources behind the legal claims.",
+  "A glossary explains words; it does not show where legal claims come from.",
+  "The system overview describes what the tool does, not the laws it relies on.",
+  ""
+ ],
+ "cm-064": [
+  "References have their own section; the overview should describe the system in plain words.",
+  "The executive summary is for busy readers too, so code does not belong there either.",
+  "Results and metrics belong in the results section, not in the overview.",
+  ""
+ ],
+ "cm-065": [
+  "",
+  "The summary is a short overview and will not show where the parish data went wrong.",
+  "Recommendations are fixes for later; the reviewer first needs to find the cause.",
+  "References list sources and will not reveal why one parish does poorly."
+ ],
+ "cm-066": [
+  "Fairness and limitations are separate sections, and one does not replace the other.",
+  "A model can be very accurate and still unfair, so high accuracy does not make fairness irrelevant.",
+  "Unfair outcomes can hurt people in any project, not just government ones.",
+  ""
+ ],
+ "cm-067": [
+  "Nothing suggests fake data; the gap comes from what the model learned to link with risk.",
+  "Accuracy for rural people is 85 percent, nearly the same as urban, so inaccuracy is not the cause.",
+  "Similar accuracy does not hide the big 14 point difference in approvals.",
+  ""
+ ],
+ "cm-068": [
+  "A baseline is a starting score to compare against, not a stand-in for a protected trait.",
+  "The protected characteristic is race or ethnicity; postal district is the stand-in for it.",
+  "",
+  "A hyperparameter is a training setting, not a feature that stands in for ethnicity."
+ ],
+ "cm-069": [
+  "Both were measured, since the report gives numbers for each.",
+  "",
+  "Accuracy was 89 versus 85 percent, which the report treats as close enough.",
+  "A 72 versus 58 percent approval gap is far too big to count as satisfied."
+ ],
+ "cm-070": [
+  "Overall accuracy is a different measure; equal opportunity looks at approvals for people who would repay.",
+  "Counting applicants per region does not show fairness in approvals.",
+  "Approving everyone is not a fairness measure; it is about approval rates for good payers.",
+  ""
+ ],
+ "cm-071": [
+  "Tuning happens before deployment, not after it.",
+  "The validation set is exactly where tuning should happen, so deleting it is wrong.",
+  "",
+  "Training on the test set means it can no longer give an honest final score."
+ ],
+ "cm-072": [
+  "",
+  "An audit checks an existing system against a standard; nothing has been built yet.",
+  "An incident report explains something that went wrong; nothing has happened yet.",
+  "A progress report tracks work already underway; development has not started."
+ ],
+ "cm-073": [
+  "",
+  "A research report covers what was learned from an investigation, not a weekly update.",
+  "A design report explains how something will be built, not weekly progress.",
+  "A feasibility report asks whether to build something; this project is already running."
+ ],
+ "cm-074": [
+  "A research report covers an investigation into a question, not an outage.",
+  "",
+  "A feasibility report asks whether to build something, not why it broke.",
+  "A design report explains how to build a system, not what went wrong."
+ ],
+ "cm-075": [
+  "Nothing has gone wrong yet, so there is no incident to report.",
+  "A status report tracks how the work is going, not whether the model performs as expected.",
+  "",
+  "A design report explains how it is built, not whether it passes testing."
+ ],
+ "cm-076": [
+  "A status report tracks progress on work, not whether a system meets a rule.",
+  "A design report explains how something is built, not whether it meets a fairness standard.",
+  "",
+  "A feasibility report decides whether to build something; this system already exists."
+ ],
+ "cm-077": [
+  "A status report gives updates on ongoing work, not findings from a comparison.",
+  "Nothing broke, so there is no incident to explain.",
+  "A design report explains how one system will be built, not what was learned comparing options.",
+  ""
+ ],
+ "cm-078": [
+  "An incident report explains a failure, not a model's purpose and data.",
+  "",
+  "A progress report tracks work as it happens, not a fixed summary of a model.",
+  "A feasibility report asks whether to build something, but this model already exists."
+ ],
+ "cm-079": [
+  "Opinions about the team do not belong in an incident report and do not prevent repeats.",
+  "",
+  "A literature review is far beyond what an incident report needs.",
+  "A marketing plan has nothing to do with explaining or preventing an outage."
+ ],
+ "cm-080": [
+  "The next step is what happens to stop it happening again, not what caused it.",
+  "The resolution is how the problem was fixed, which was rolling back the pipeline.",
+  "",
+  "The impact is the 93 minutes of errors, not why they happened."
+ ],
+ "cm-081": [
+  "",
+  "Reports do not replace meetings; here the report shows what she knew and recommended.",
+  "Reports never replace testing; the benefit here is having a written record.",
+  "A report has nothing to do with how fast code runs."
+ ],
+ "cm-082": [
+  "Nobody is asking for money here; the new engineer needs to learn how the system works.",
+  "Writing a report does not change how accurate a model is.",
+  "",
+  "Reports are a form of documentation, so they do not remove the need for it."
+ ],
+ "cm-083": [
+  "General words like much better are the problem; readers need real numbers.",
+  "Results are a key part of the report, so removing them makes it worse.",
+  "References list sources, not the team's own results.",
+  ""
+ ],
+ "cm-084": [
+  "This is still passive and wordy, so it does not clearly tell the reader to act.",
+  "This is vague and passive and does not even say who should reset or when.",
+  "This changes the meaning, making the deadline come after the reset.",
+  ""
+ ],
+ "cm-085": [
+  "At your discretion makes it optional and drops which error it is about.",
+  "This keeps the stiff word aforementioned and does not tell the reader what to do.",
+  "This is still formal and wordy instead of a plain direct instruction.",
+  ""
+ ],
+ "cm-086": [
+  "Squeezing all steps into one bold sentence still makes them hard to follow in order.",
+  "A table of references is for sources, not for steps to follow.",
+  "",
+  "A longer paragraph makes the steps even harder to track."
+ ],
+ "cm-087": [
+  "Switching to another acronym adds confusion and still never explains the first one.",
+  "Readers meet it in the first paragraph, so hiding the meaning in the appendix makes them hunt for it.",
+  "The term may be needed; the fix is to explain it, not ban it.",
+  ""
+ ],
+ "cm-088": [
+  "",
+  "Readers often assume different words mean different things, so it is not obvious.",
+  "Variety in names confuses people in a guide; it is not enjoyable.",
+  "Using three names does not shorten anything; it just causes confusion."
+ ],
+ "cm-089": [
+  "More adjectives would make the timing even vaguer, not clearer.",
+  "",
+  "Friendlier wording does not fix the problem that nobody knows when to act.",
+  "Moving vague phrases to the appendix still leaves them vague."
+ ],
+ "cm-090": [
+  "One wrong instruction can send readers hunting for a button that does not exist.",
+  "Readers will not know the page is wrong, so they will follow it rather than skip it.",
+  "Outdated documents can be worse than none because they actively mislead.",
+  ""
+ ],
+ "cm-091": [
+  "",
+  "The test was very useful because it found a weak spot before publishing.",
+  "More jargon would make step 5 even harder for a beginner.",
+  "Getting stuck shows the writing is unclear, not that the reader did something wrong."
+ ],
+ "cm-092": [
+  "Planning decides the readers and goals, which have not changed; the facts have.",
+  "",
+  "Publishing again without checking the new facts would spread wrong information.",
+  "Revising wording comes after the new facts are checked, so research comes first."
+ ],
+ "cm-093": [
+  "Skipping the draft means there is nothing to publish.",
+  "",
+  "Headings alone leave out the content readers actually need.",
+  "Perfecting each sentence is exactly what is slowing her down; polish comes later."
+ ],
+ "cm-094": [
+  "Publishing and maintaining come at the end, but the trouble began with not knowing the readers.",
+  "",
+  "Research checks facts; the problem is that nobody decided who the readers were.",
+  "Testing catches problems late; the missing step was deciding the audience first."
+ ],
+ "cm-095": [
+  "",
+  "Putting it at the end means readers may run step 3 before they ever see it.",
+  "Smooth reading does not matter if people miss a warning that deletes everything.",
+  "Removing it hides real danger, and readers could wipe all records."
+ ],
+ "cm-096": [
+  "There is no acronym in the sentence at all.",
+  "Nothing here is a personal opinion; it is just too many actions at once.",
+  "The sentence uses direct commands, not the passive voice.",
+  ""
+ ],
+ "cm-097": [
+  "A wrong backup time could cause real problems, so close enough is not good enough.",
+  "Readers rely on the guide for the answer; they cannot work it out.",
+  "Dropping the time hides useful information instead of checking it.",
+  ""
+ ],
+ "cm-098": [
+  "",
+  "Full data tables belong in the appendix, not the summary.",
+  "It does give a recommendation, which is exactly what makes it strong.",
+  "Listing every method is for the methodology section, not a short summary."
+ ],
+ "cm-099": [
+  "Results only state numbers; this sentence explains why the gap exists.",
+  "Methodology explains how the work was done, not why one age group lags.",
+  "Purpose states the report's question, not an explanation of results.",
+  ""
+ ],
+ "cm-100": [
+  "Removing the fairness re-audit would reduce checks, not keep humans in control.",
+  "Rolling out everywhere at once is the opposite of a careful pilot with humans in charge.",
+  "",
+  "Stopping retraining has nothing to do with a person checking decisions."
+ ],
+ "cm-101": [
+  "Looks come later; without knowing the audience he cannot know what slides to make.",
+  "A word-for-word script before knowing the audience may be aimed at the wrong people.",
+  "Piling up every number does not tell him which ones this team needs.",
+  ""
+ ],
+ "cm-102": [
+  "",
+  "The same slides would bore the chief executive with technical detail meant for engineers.",
+  "A deep dive into training suits the data scientists, not a busy chief executive.",
+  "Precision, recall, and architecture are technical details the chief executive does not need."
+ ],
+ "cm-103": [
+  "",
+  "Dropping the conclusion would leave the talk with even less of a takeaway.",
+  "Equal weight on every section means nothing stands out, so there is no clear message.",
+  "More sections would spread the message even thinner."
+ ],
+ "cm-104": [
+  "Rehearsing comes after slides exist; his problem is starting slides with no main point.",
+  "",
+  "Fonts are decoration and would not give him a main point.",
+  "Audience questions come later; the main message must come first."
+ ],
+ "cm-105": [
+  "Starting in 1950 delays the point and is likely to lose the audience.",
+  "Saying how many slides there are gives no reason to care about the topic.",
+  "A name and job title introduce her but do not say why the topic matters.",
+  ""
+ ],
+ "cm-106": [
+  "",
+  "Context has to come before the main content so the audience can follow it.",
+  "Some background is still needed, or the audience may be lost.",
+  "Lots of company history wastes time and buries the main point."
+ ],
+ "cm-107": [
+  "The hook is the attention grabber at the start, not the explanation after results.",
+  "Core content is the findings themselves; this part explains what they mean for the audience.",
+  "",
+  "Context is the background given before the results, not what the results mean."
+ ],
+ "cm-108": [
+  "Apologising for time does not tell the audience what to do next.",
+  "",
+  "Rushing through questions and saying bye still gives no clear ask.",
+  "Putting the talk down weakens it and gives no call to action."
+ ],
+ "cm-109": [
+  "Endlessly rewriting the opening is the very thing that is stuck.",
+  "A questions slide does not help her decide where the talk is going.",
+  "",
+  "Improvising the ending leaves her with no destination, making the talk harder to organise."
+ ],
+ "cm-110": [
+  "Reading slides aloud does not add accuracy; it bores people and splits their attention.",
+  "Twelve lines is a wall of text, which is too much, not too little.",
+  "",
+  "Background colour is not the problem; the amount of text and reading it aloud is."
+ ],
+ "cm-111": [
+  "Five more numbers would overwhelm a marketing team even more.",
+  "Bigger text keeps the same four technical numbers that do not matter to marketing.",
+  "",
+  "Reading numbers twice wastes time and still does not show what matters to them."
+ ],
+ "cm-112": [
+  "The blank screen test is about whether a slide adds value, not about colour.",
+  "",
+  "Spelling matters, but this test checks whether the slide adds anything to his words.",
+  "The number of slides being even or odd does not matter at all."
+ ],
+ "cm-113": [
+  "Weighted sums and activation functions are technical words a board would not follow.",
+  "Cross-entropy loss and epochs are expert terms, not everyday words.",
+  "",
+  "Multi-layer architecture and backpropagation are jargon for engineers, not the board."
+ ],
+ "cm-114": [
+  "A data scientist already knows the terms, so their approval does not show parents would follow it.",
+  "",
+  "Length does not tell you whether the words are simple enough.",
+  "Adding technical terms makes it harder for parents, not easier."
+ ],
+ "cm-115": [
+  "Four pitches of 2 minutes would use 8 minutes, more than the whole seven.",
+  "Four pitches of 3 minutes would need 12 minutes, far past the limit.",
+  "",
+  "30 seconds each would leave most of the seven minutes unused."
+ ],
+ "cm-116": [
+  "The seven minutes are strict, so asking for more time is not the answer.",
+  "The full deck is still marked, so deleting slides loses marks.",
+  "Rushing through 22 slides makes the talk hard to follow and still runs over.",
+  ""
+ ],
+ "cm-117": [
+  "Two speakers is not enough; at least four must speak.",
+  "Exact equal time is not required; the rule is at least four speakers.",
+  "",
+  "One speaker breaks the rule that at least four members must speak."
+ ],
+ "cm-118": [
+  "Non-presenters can be questioned too, so this is not true.",
+  "The developer slide is part of the deck that is marked.",
+  "",
+  "Nobody gets free marks; non-presenters must answer questions on any slide."
+ ],
+ "cm-119": [
+  "Skipping his part leaves a gap and loses marks; there is a simple fix.",
+  "Typing in chat is not presenting, and the pitch must be spoken.",
+  "Missing audio gear is not an accepted excuse, so no extension will be given.",
+  ""
+ ],
+ "cm-120": [
+  "One untimed run cannot show whether they fit the strict seven minutes.",
+  "",
+  "Rehearsal is expected, not optional, because the time limit is strict.",
+  "Every speaker has to fit the timing, so everyone must rehearse."
+ ],
+ "cm-121": [
+  "Classroom use matters to a teacher, not to a developer.",
+  "Easy downloading matters to everyday users, not to someone who cares how the app is built.",
+  "Saving lunch money is a point for students or users, not for a developer.",
+  ""
+ ],
+ "cm-122": [
+  "All ten features would overwhelm an everyday user who only needs the main benefits.",
+  "",
+  "Technical terms would confuse an everyday user, not build trust.",
+  "Model architecture is for developers; an everyday user just wants to know how it helps."
+ ],
+ "cm-123": [
+  "The guidelines say to tell the truth, so hiding weaknesses breaks the rules.",
+  "Backup slides are not presented live, so the limits would stay hidden.",
+  "",
+  "Every audience deserves to know the real limits, not only developers."
+ ],
+ "cm-124": [
+  "The workbook and draft are not presented at all; they are only for marking.",
+  "There are only four audiences, and the last minute is for the verdict and close.",
+  "",
+  "Questions come after the seven minute pitch, not inside the final minute."
+ ],
+ "cm-125": [
+  "They are not shown during questions either; they are only used for marking.",
+  "They are never presented, so they cannot come first.",
+  "",
+  "The PowerPoint is the thing presented; these documents do not replace it."
+ ],
+ "cm-126": [
+  "",
+  "The responsible AI verdict belongs in the last minute, not the first.",
+  "The audience pitches come after the opening, which first explains what the app is.",
+  "The question session happens after the pitch, not in its first minute."
+ ],
+ "cm-127": [
+  "Saving for a phone is a point for a student or everyday user, not a teacher.",
+  "Hosting costs matter to the business or developer, not to a teacher.",
+  "",
+  "Data storage and the API interest a developer, not a teacher."
+ ],
+ "cm-128": [
+  "Nothing says she lacked technical terms; she spent too long on how and too little on why.",
+  "",
+  "Eye contact is not mentioned; the problem is how she split her time.",
+  "Pausing after key points is good practice, and she did the opposite by rushing."
+ ],
+ "cm-129": [
+  "He is not explaining terms at all, let alone too slowly.",
+  "Pausing after key points is good practice and is not described here.",
+  "Following up later is good practice and has nothing to do with unexplained terms.",
+  ""
+ ],
+ "cm-130": [
+  "A presentation is given to a live audience, not just recorded with nobody there.",
+  "",
+  "A written report is a document, not a spoken delivery.",
+  "An unplanned chat is a conversation; a presentation is planned and structured."
+ ],
+ "cm-131": [
+  "",
+  "Deleting the whole slide throws away useful content over one bad sentence.",
+  "Reading faster makes the stumble worse and harder to follow.",
+  "Adding detail makes the sentence harder to say, not easier."
+ ],
+ "cm-132": [
+  "The speaker still needs to explain it; the number supports the talk, not replaces it.",
+  "A clear key number is not misleading; it sums up the main result.",
+  "It says the most important result very clearly, so it is not empty.",
+  ""
+ ],
+ "cm-133": [
+  "Spoken words can carry just as much meaning; the issue is having no time to fix them.",
+  "Reports are read; her worry is about speaking live, not about readers.",
+  "Live talks bring more tough questions, not fewer.",
+  ""
+ ],
+ "cm-134": [
+  "Nothing shows the director dislikes AI; they simply spotted a gap.",
+  "The report hid the weak point, so it was not more honest than the briefing.",
+  "",
+  "Briefings are useful precisely because they bring hidden gaps into the open."
+ ],
+ "cm-135": [
+  "",
+  "Reading many times is not the issue; reading silently does not practise speaking.",
+  "The slides may be fine; the problem is that he never spoke the talk aloud.",
+  "Silent reading only tests reading, so it is a weak rehearsal, not the best."
+ ],
+ "cm-136": [
+  "",
+  "More slides do not show her which parts confuse listeners.",
+  "Memorising word for word makes delivery stiff and does not reveal confusing parts.",
+  "Skipping rehearsal throws away the chance to find confusing parts first."
+ ],
+ "cm-137": [
+  "Talking faster makes the hard part even harder to follow.",
+  "",
+  "The conclusion is where the main point lands, so dropping it makes things worse.",
+  "Time slots are fixed, so the fix is to make his section simpler."
+ ],
+ "cm-138": [
+  "The key finding is the most important part, so skipping it defeats the talk.",
+  "Reading from the slide does not fix his speed and loses contact with the audience.",
+  "",
+  "Speeding up makes the key point even harder to catch."
+ ],
+ "cm-139": [
+  "A short planned pause is a sign of control, not being unprepared.",
+  "Silence is a tool, so filling it with words would weaken the point.",
+  "",
+  "Filler words like um make a speaker sound unsure and spoil the pause."
+ ],
+ "cm-140": [
+  "Staring at one person makes them uncomfortable and ignores everyone else.",
+  "Looking only at notes still avoids the audience.",
+  "Closing his eyes cuts him off from the audience completely.",
+  ""
+ ],
+ "cm-141": [
+  "",
+  "Talking faster would make the big result even easier to miss.",
+  "More slides do not fix a flat voice that makes the news sound routine.",
+  "Standing stiffly makes her seem even less excited, not more."
+ ],
+ "cm-142": [
+  "",
+  "Leaving it out hides a real weakness the client needs to know about.",
+  "Rushing it at the end hides the problem and looks like he is avoiding it.",
+  "Mumbling past a problem makes him look less honest and less trustworthy."
+ ],
+ "cm-143": [
+  "",
+  "Trying to fix all five at once usually means none of them improves.",
+  "Ignoring feedback wastes the chance to get better.",
+  "These are speaking habits, so practising them only in writing will not help."
+ ],
+ "cm-144": [
+  "",
+  "Questions show the panel is engaged and checking the work, not that the talk failed.",
+  "Holding questions to the end blocks the very checking a technical review is for.",
+  "The panel is testing the work, not attacking him personally."
+ ],
+ "cm-145": [
+  "",
+  "AI can absolutely be biased, so this claim is false and weak.",
+  "Bias is a fair and important question, so dodging it looks like hiding something.",
+  "Data can carry unfairness from the past, so following the data does not make a model fair."
+ ],
+ "cm-146": [
+  "",
+  "Changing the subject looks like dodging and harms trust.",
+  "Brushing off a board member's question is rude and dismissive.",
+  "A made-up figure is bluffing, and getting caught would wreck his credibility."
+ ],
+ "cm-147": [
+  "Steering away from hard questions is dodging; the point is to be ready to answer them.",
+  "",
+  "Asking the panel to avoid topics looks like hiding problems.",
+  "Turning questions into slide text is not the goal; preparing honest answers is."
+ ],
+ "cm-148": [
+  "Eye contact is not the issue; his defensive arguing is.",
+  "Following up is not mentioned; the problem is how he reacted to a fair question.",
+  "He was defensive and argued, which is the opposite of brief and polite.",
+  ""
+ ],
+ "cm-149": [
+  "",
+  "Repeating the whole talk is a waste of time and still leaves no written record.",
+  "Spoken decisions are easily forgotten, so leaving it unwritten is risky.",
+  "Waiting for someone else means nobody owns the follow-up, and details get lost."
+ ],
+ "cm-150": [
+  "More people in the room means more memories to disagree, not a written record.",
+  "More slides would not record what was agreed after the meeting.",
+  "",
+  "Speaking louder does not stop people forgetting what was said."
+ ],
+ "cm-151": [
+  "",
+  "Typing his reply means he is not listening to her, which is the problem.",
+  "Changing the topic ignores what she said instead of checking it.",
+  "Interrupting with a solution before she finishes is the opposite of active listening."
+ ],
+ "cm-152": [
+  "",
+  "Cross-entropy loss is a technical term a nurse would not follow.",
+  "Softmax and output layer are jargon meant for engineers, not a nurse.",
+  "85 percent confident does not mean guaranteed; it can still be wrong."
+ ],
+ "cm-153": [
+  "Asking louder still lets people stay silent and hide confusion.",
+  "Ending sooner gives even less chance to spot misunderstanding.",
+  "",
+  "Sending slides with no message does not check that anyone understood."
+ ],
+ "cm-154": [
+  "Knowing content in your head is not the same as saying it smoothly aloud.",
+  "",
+  "Group pitches need rehearsal even more, so everyone keeps to time.",
+  "Experts also make this mistake; the course does not recommend it for anyone."
+ ],
+ "cm-155": [
+  "Same content can land differently, because calm honesty builds trust and reading a script does not.",
+  "",
+  "Clients also judge people in meetings, not only through reports.",
+  "Reading from a script can sound rehearsed and less trustworthy than speaking calmly in her own words."
+ ],
+ "cm-156": [
+  "Refusing to answer looks like hiding the failures.",
+  "Going even faster makes her seem more anxious, not confident.",
+  "Changing the subject looks like dodging the question.",
+  ""
+ ],
+ "cm-157": [
+  "The meeting does not replace the report; both matter, but the decision happens in the room.",
+  "Leadership may read reports, but the final choice is still made in the meeting.",
+  "There is no law about recording spoken words here; that has nothing to do with it.",
+  ""
+ ],
+ "cm-158": [
+  "Being rigid like Jason makes a speaker look uncomfortable.",
+  "Constant pacing like Ashley distracts the audience from the message.",
+  "Sitting with crossed arms looks closed off and unwelcoming.",
+  ""
+ ],
+ "cm-159": [
+  "",
+  "Talking a long time is not the same as answering clearly and honestly.",
+  "Technical brilliance alone does not make someone good under pressure with a regulator.",
+  "Avoiding questions would go badly in a meeting full of unpredictable questions."
+ ],
+ "cm-160": [
+  "Her hesitation made people doubt her, so it did not show honesty here.",
+  "The project failed in the meeting, so the written report was not the only thing that counted.",
+  "",
+  "Her data was right but she still lost, so more than data mattered."
+ ]
+}
