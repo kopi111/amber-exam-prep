@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Discrete maths practice test</title>
+<meta name="claude:search" content="Five discrete maths practice tests of 50 questions each, on sets, relations, functions, counting, permutations and combinations. Pick an answer and see the working step by step, with the reason each other choice is wrong. Looks like a school exercise book with squared paper. Multiple-choice maths test, study quiz.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#10151f);--ink:light-dark(#16233f,#e9eefb);--soft:light-dark(#52607d,#a9b6d2);--grid:light-dark(#e3ecfa,#1a2334);--blue:light-dark(#1b4fb5,#8db4ff);--cover:light-dark(#1b4fb5,#17377a);--red:light-dark(#c4221a,#ff8d84);--ok:light-dark(#12703b,#79d9a0);--card:light-dark(#fff,#182031);--line:light-dark(#b9c9e6,#3a4967);--okbg:light-dark(#e3f5ea,#14301f);--nobg:light-dark(#fdeae8,#3a1a1a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background-color:var(--bg);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:24px 24px;color:var(--ink);font:16px/1.55 Lexend,Verdana,sans-serif;overflow-x:clip}
+header{background:var(--cover);color:#fff;padding:20px max(16px,calc(50% - 410px))}
+h1{font-size:clamp(24px,5vw,34px);line-height:1.1;margin:0 0 6px}header p{margin:0}
+main{max-width:852px;margin:auto;padding:18px 16px 60px}
+button{font:inherit;color:inherit;cursor:pointer;min-height:44px;border-radius:8px;border:1.5px solid var(--line);background:var(--card);padding:8px 16px}
+button:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+button:disabled{cursor:default}
+.main{background:var(--cover);border-color:var(--cover);color:#fff;font-weight:600}
+.nav{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}#topics{margin-bottom:18px}
+#tests button{font-weight:600}#tests [aria-pressed=true]{background:var(--cover);border-color:var(--cover);color:#fff}
+#topics button{font-size:14px;padding:6px 12px}#topics [aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.sheet{background:var(--card);border:1.5px solid var(--line);border-radius:10px;padding:clamp(16px,4vw,30px)}
+.num{color:var(--soft);font-size:14px;margin:0}
+h2{font-size:clamp(19px,3.6vw,24px);line-height:1.35;margin:6px 0 18px}
+h3{font-size:17px;margin:22px 0 8px}
+.opts{display:grid;gap:10px}
+.opts button{display:flex;gap:12px;align-items:center;text-align:start;width:100%;font-size:17px}
+.opts b{flex:none;width:28px}.opts i{margin-inline-start:auto;font-style:normal;font-size:14px;font-weight:600;text-align:end}
+.good{background:var(--okbg);border-color:var(--ok)}.good i,.good b{color:var(--ok)}
+.bad{background:var(--nobg);border-color:var(--red)}.bad i,.bad b{color:var(--red)}
+.hint{border:1.5px dashed var(--blue);border-radius:8px;padding:10px 14px;margin:14px 0 0}
+.verdict{font-size:22px;font-weight:700;margin:22px 0 0}
+ol,ul{margin:0;padding-inline-start:24px}li{margin:6px 0}
+svg{display:block;width:100%;max-width:440px;height:auto;margin:14px 0 0;font:600 17px Lexend,Verdana,sans-serif}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+#next{margin-inline-start:auto}
+#dots{display:grid;grid-template-columns:repeat(auto-fill,minmax(44px,1fr));gap:6px;margin-top:10px}
+#dots button{padding:0;font-size:14px}#dots [aria-current=true]{outline:3px solid var(--blue)}
+.bar{display:grid;grid-template-columns:minmax(0,1fr) 60px;gap:4px 12px;margin:12px 0}.bar div{grid-column:1/-1;height:14px;border:1.5px solid var(--line);border-radius:4px}.bar span:nth-child(2){text-align:end;font-weight:600}.bar i{display:block;height:100%;background:var(--blue)}
+.big{font-size:52px;font-weight:700;line-height:1;margin:6px 0 14px;color:var(--blue)}
+</style></head><body>
+<header><h1>Discrete maths practice tests</h1><p id="score" role="status">5 tests, 50 questions each. Pick an answer to see the working.</p></header>
+<main><nav id="tests" class="nav" aria-label="Tests"></nav><nav id="topics" class="nav" aria-label="Topics"></nav><section class="sheet" id="sheet"></section>
+<h3>All questions</h3><div id="dots"></div></main>
+<script>
+{
+const TESTS=/*DATA*/[];const TOPICS=/*TOPICS*/[];
+const $=id=>document.getElementById(id),keyOf=n=>n?`maths50-v1-t${n+1}`:'maths50-v1';
+const load=n=>{try{const s=JSON.parse(localStorage.getItem(keyOf(n)));if(s&&s.picked)return s}catch{}return {at:0,picked:{}}};
+const fromHash=()=>{const m=/^#test-(\d+)$/.exec(location.hash);return m&&TESTS[m[1]-1]?m[1]-1:0};
+let test=fromHash(),QS=TESTS[test],state=load(test);
+let only=null,hint=false,results=false;
+const save=()=>{try{localStorage.setItem(keyOf(test),JSON.stringify(state))}catch{}};
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const right=i=>state.picked[i]===QS[i].a,done=i=>state.picked[i]!==undefined;
+const list=()=>only||QS.map((_,i)=>i);
+const T=(x,y,t,c='var(--ink)',s=17)=>`<text x="${x}" y="${y}" fill="${c}" font-size="${s}" text-anchor="middle" dominant-baseline="central">${esc(t)}</text>`;
+const arrow=(a,b,c,d)=>{const g=Math.atan2(d-b,c-a),p=k=>`${c-11*Math.cos(g+k)},${d-11*Math.sin(g+k)}`;return `<line x1="${a}" y1="${b}" x2="${c}" y2="${d}" stroke="var(--red)" stroke-width="2.5"/><polygon points="${c},${d} ${p(.45)} ${p(-.45)}" fill="var(--red)"/>`};
+const FIG={
+venn(f,k){const n=f.names||['A','B'],fill=z=>f.on.includes(z)?'var(--blue)':'transparent',c='fill-opacity=".25"';
+return `<svg viewBox="0 0 440 210" role="img" aria-label="Venn diagram: only ${n[0]} ${f.left}; both ${f.mid}; only ${n[1]} ${f.right}"><defs><clipPath id="L"><circle cx="165" cy="118" r="82"/></clipPath><mask id="noR"><rect width="440" height="210" fill="#fff"/><circle cx="275" cy="118" r="82" fill="#000"/></mask><mask id="noL"><rect width="440" height="210" fill="#fff"/><circle cx="165" cy="118" r="82" fill="#000"/></mask></defs><circle cx="165" cy="118" r="82" fill="${fill('l')}" ${c} mask="url(#noR)"/><circle cx="275" cy="118" r="82" fill="${fill('r')}" ${c} mask="url(#noL)"/><circle cx="275" cy="118" r="82" fill="${fill('m')}" ${c} clip-path="url(#L)"/><g fill="none" stroke="var(--ink)" stroke-width="2"><circle cx="165" cy="118" r="82"/><circle cx="275" cy="118" r="82"/></g>${T(130,18,n[0])+T(310,18,n[1])+T(130,118,f.left)+T(220,118,f.mid)+T(310,118,f.right)}</svg>`},
+map(f){const h=Math.max(f.left.length,f.right.length)*54+10,y=(a,i)=>h/2+(i-(a.length-1)/2)*54,N=(x,a)=>a.map((t,i)=>`<circle cx="${x}" cy="${y(a,i)}" r="20" fill="var(--card)" stroke="var(--ink)" stroke-width="2"/>`+T(x,y(a,i),t)).join('');
+return `<svg viewBox="0 0 440 ${h}" role="img" aria-label="Arrow diagram">${f.links.map(([a,b])=>arrow(92,y(f.left,a),346,y(f.right,b))).join('')+N(70,f.left)+N(370,f.right)}</svg>`},
+chain(f){const x=i=>50+i*170;return `<svg viewBox="0 0 440 80" role="img" aria-label="${f.items.join(' then ')}">${f.items.map((t,i)=>(i?arrow(x(i-1)+28,46,x(i)-28,46)+T(x(i)-85,24,(f.labels||[])[i-1]||'','var(--soft)',15):'')+`<circle cx="${x(i)}" cy="46" r="25" fill="var(--card)" stroke="var(--ink)" stroke-width="2"/>`+T(x(i),46,t)).join('')}</svg>`},
+slots(f){const n=f.boxes.length,x=i=>220+(i-(n-1)/2)*108;return `<svg viewBox="0 0 440 100" role="img" aria-label="${f.boxes.map(b=>b.join(': ')).join(' times ')}">${f.boxes.map(([l,v],i)=>`<rect x="${x(i)-36}" y="6" width="72" height="58" rx="6" fill="var(--card)" stroke="var(--ink)" stroke-width="2"/>`+T(x(i),36,v,'var(--blue)',26)+T(x(i),84,l,'var(--soft)',14)+(i?T(x(i)-54,36,f.sign,'var(--red)',22):'')).join('')}</svg>`}};
+const showQ=()=>{const i=state.at,q=QS[i],d=done(i),p=state.picked[i],l=list(),n=l.indexOf(i);
+$('sheet').innerHTML=`<p class="num">${only?`Going over ${n+1} of ${l.length} · question ${i+1}`:`Test ${test+1} · question ${i+1} of ${QS.length}`} · ${esc(TOPICS[q.t])}</p><h2>${esc(q.q)}</h2><div class="opts">${q.o.map((o,k)=>`<button id="o${k}" data-k="${k}" ${d?'disabled':''} class="${d?(k===q.a?'good':k===p?'bad':''):''}"><b>${'ABCD'[k]}</b><span>${esc(o[0])}</span>${d&&k===q.a?'<i>Right answer</i>':d&&k===p?'<i>You picked this</i>':''}</button>`).join('')}</div>`+
+(d?`<p class="verdict" style="color:var(${right(i)?'--ok':'--red'})">${right(i)?'Correct':'Not this time. Here is how it works.'}</p><h3>The rule</h3><p style="margin:0">${esc(q.h)}</p>${q.f?FIG[q.f.kind](q.f):''}<h3>Step by step</h3><ol>${q.s.map(s=>`<li>${esc(s)}</li>`).join('')}</ol><h3>Why the others are wrong</h3><ul>${q.o.filter((_,k)=>k!==q.a).map(o=>`<li><b>${esc(o[0])}</b>: ${esc(o[1])}</li>`).join('')}</ul>`:hint?`<p class="hint">${esc(q.h)}</p>`:'')+
+`<div class="row"><button id="prev" ${n<=0?'disabled':''}>Back</button>${d||hint?'':'<button id="hint">Show a hint</button>'}<button id="next" class="${d?'main':''}">${n===l.length-1?'See my score':d?'Next question':'Skip'}</button></div>`};
+const showR=()=>{const r=QS.filter((_,i)=>right(i)).length,w=QS.map((_,i)=>i).filter(i=>done(i)&&!right(i)),left=QS.length-Object.keys(state.picked).length;
+$('sheet').innerHTML=`<p class="num">Test ${test+1} score</p><p class="big">${r} / ${QS.length}</p><p>${left?`${left} not answered yet. `:''}${w.length?`${w.length} to go over again.`:left?'':'Every one is right.'}</p>${TOPICS.map((t,k)=>{const a=QS.map((q,i)=>q.t===k?i:-1).filter(i=>i>=0),g=a.filter(right).length;return `<div class="bar"><span>${esc(t)}</span><span>${g} / ${a.length}</span><div><i style="width:${g/a.length*100}%"></i></div></div>`}).join('')}<div class="row">${w.length?'<button class="main" id="retry">Try the wrong ones again</button>':''}${left?'<button id="go">Go to the next unanswered</button>':''}<button id="reset">Start this test over</button>${test<TESTS.length-1?`<button data-n="${test+1}">Go to test ${test+2}</button>`:''}</div>`};
+const draw=()=>{results?showR():showQ();const r=QS.filter((_,i)=>right(i)).length,d=Object.keys(state.picked).length;
+$('score').textContent=d?`${r} right out of ${d} answered`:`${TESTS.length} tests, 50 questions each. Pick an answer to see the working.`;
+$('tests').innerHTML=TESTS.map((_,k)=>`<button id="n${k}" data-n="${k}" aria-pressed="${k===test}">Test ${k+1}</button>`).join('');
+$('topics').innerHTML=TOPICS.map((t,k)=>`<button id="t${k}" data-t="${k}" aria-pressed="${!results&&QS[state.at].t===k}">${esc(t)}</button>`).join('');
+$('dots').innerHTML=QS.map((_,i)=>`<button id="d${i}" data-i="${i}" aria-label="Question ${i+1}${done(i)?right(i)?', right':', wrong':''}" aria-current="${!results&&i===state.at}" class="${done(i)?right(i)?'good':'bad':''}">${i+1}${done(i)?right(i)?' ✓':' ✗':''}</button>`).join('')};
+const go=i=>{state.at=i;hint=false;results=false;save();draw();scrollTo(0,0)};
+let sure=false;
+const openTest=n=>{test=n;QS=TESTS[n];state=load(n);only=null;hint=results=sure=false;draw();scrollTo(0,0)};
+addEventListener('hashchange',()=>{if(fromHash()!==test)openTest(fromHash())});
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const l=list(),n=l.indexOf(state.at);
+if(b.dataset.k){state.picked[state.at]=+b.dataset.k;save();draw();$('next').focus({preventScroll:true})}
+else if(b.dataset.n){const n=+b.dataset.n;openTest(n);location.hash='test-'+(n+1)}
+else if(b.dataset.t){only=null;go(QS.findIndex(q=>q.t===+b.dataset.t))}
+else if(b.dataset.i){only=null;go(+b.dataset.i)}
+else if(b.id==='hint'){hint=true;draw()}
+else if(b.id==='prev')go(l[n-1]);
+else if(b.id==='next'){if(n<l.length-1)go(l[n+1]);else{only=null;results=true;draw();scrollTo(0,0)}}
+else if(b.id==='go'){only=null;go(QS.findIndex((_,i)=>!done(i)))}
+else if(b.id==='retry'){only=QS.map((_,i)=>i).filter(i=>done(i)&&!right(i));only.forEach(i=>delete state.picked[i]);go(only[0])}
+else if(b.id==='reset'){if(!sure){sure=true;b.textContent='Tap again to clear every answer';return}sure=false;only=null;state={at:0,picked:{}};go(0)}});
+draw();
+}
+</script></body></html>
