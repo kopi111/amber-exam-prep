@@ -9,14 +9,14 @@ import random
 import sys
 from pathlib import Path
 
-from exam_style import PER_TOPIC, make_exam_style_test
 from more_tests import make_test
 from questions import BANK
+from statistics_style import make_exam_style_test
 
 EXTRA_TESTS = 4
 EXAM_STYLE_TESTS = 10
-TOPICS = ["Sets", "Logic", "Relations", "Functions", "Counting", "Permutations and combinations"]
-LOGIC_TOPIC = 1
+TOPICS = ["Sets", "Logic", "Relations", "Functions", "Counting", "Permutations and combinations", "Averages", "Spread and charts", "Probability"]
+BASIC_TOPICS = [0, 2, 3, 4, 5]
 
 U5 = {1, 2, 3, 4, 5}
 BITS = list(it.product("01", repeat=3))
@@ -56,11 +56,11 @@ CHECKS = {
 
 
 def pack(test, mixer):
-    """This function mixes the choices of one test and returns it ready for the page. A five-topic test has no logic part."""
-    topics = [index for index in range(len(TOPICS)) if len(test) == len(TOPICS) or index != LOGIC_TOPIC]
+    """This function mixes the choices of one test and returns it ready for the page. The first tests have only the five basic topics."""
+    topics = BASIC_TOPICS if len(test) == len(BASIC_TOPICS) else range(len(TOPICS))
+    assert sum(map(len, test)) in (30, 50), [len(questions) for questions in test]
     packed = []
     for topic_index, questions in zip(topics, test, strict=True):
-        assert len(questions) == (PER_TOPIC if len(test) == len(TOPICS) else 10)
         for question in questions:
             options = [[question["right"], ""]] + [list(choice) for choice in question["wrong"]]
             assert len({text for text, _ in options}) == 4, question["q"]

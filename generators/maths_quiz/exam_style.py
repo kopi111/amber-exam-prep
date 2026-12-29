@@ -320,7 +320,6 @@ def outfit(r):
 
 
 LOGIC = [spot_proposition, negate_every, negate_some, words_to_symbols, formula_value, table_rows, table_column, count_records, promise_broken, promise_kept, both_ways, false_when, flip_brackets, contrapositive]
-PER_TOPIC = 5
 STORY_RECIPES = [[club_words, club_lists, write_as_set, outside_count], [relation_story, relation_check], [function_story, function_kind], [outfit], [order_or_not]]
 
 
@@ -335,13 +334,3 @@ def pick_questions(recipes, how_many, r, seen):
         except ValueError:
             continue
     return questions
-
-
-def make_exam_style_test(r, seen):
-    """This function makes one 30-question test in study order: sets, logic, relations, functions, counting, permutations and combinations."""
-    test = []
-    for basics, stories in zip(RECIPES, STORY_RECIPES):
-        told = pick_questions(stories, 2, r, seen)
-        test.append(pick_questions(basics, PER_TOPIC - len(told), r, seen) + told)
-    test.insert(1, pick_questions(LOGIC, PER_TOPIC, r, seen))
-    return test
