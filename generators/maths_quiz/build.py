@@ -9,10 +9,14 @@ import random
 import sys
 from pathlib import Path
 
+from exam_style import PER_TOPIC, make_exam_style_test
 from more_tests import make_test
-from questions import BANK, TOPICS
+from questions import BANK
 
 EXTRA_TESTS = 4
+EXAM_STYLE_TESTS = 10
+TOPICS = ["Sets", "Logic", "Relations", "Functions", "Counting", "Permutations and combinations"]
+LOGIC_TOPIC = 1
 
 U5 = {1, 2, 3, 4, 5}
 BITS = list(it.product("01", repeat=3))
@@ -52,10 +56,11 @@ CHECKS = {
 
 
 def pack(test, mixer):
-    """This function mixes the choices of one test and returns it ready for the page."""
+    """This function mixes the choices of one test and returns it ready for the page. A five-topic test has no logic part."""
+    topics = [index for index in range(len(TOPICS)) if len(test) == len(TOPICS) or index != LOGIC_TOPIC]
     packed = []
-    for topic_index, questions in enumerate(test):
-        assert len(questions) == 10
+    for topic_index, questions in zip(topics, test, strict=True):
+        assert len(questions) == (PER_TOPIC if len(test) == len(TOPICS) else 10)
         for question in questions:
             options = [[question["right"], ""]] + [list(choice) for choice in question["wrong"]]
             assert len({text for text, _ in options}) == 4, question["q"]
@@ -75,6 +80,8 @@ def build_tests():
     tests = [pack(first, random.Random(50))]
     for number in range(2, EXTRA_TESTS + 2):
         tests.append(pack(make_test(random.Random(number), seen), random.Random(100 + number)))
+    for number in range(EXTRA_TESTS + 2, EXTRA_TESTS + 2 + EXAM_STYLE_TESTS):
+        tests.append(pack(make_exam_style_test(random.Random(number), seen), random.Random(100 + number)))
     return tests
 
 

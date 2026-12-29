@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Discrete maths practice test</title>
-<meta name="claude:search" content="Five discrete maths practice tests of 50 questions each, on sets, relations, functions, counting, permutations and combinations. Pick an answer and see the working step by step, with the reason each other choice is wrong. Looks like a school exercise book with squared paper. Multiple-choice maths test, study quiz.">
+<meta name="claude:search" content="Fifteen discrete maths practice tests, 550 questions, on sets, logic, relations, functions, counting, permutations and combinations. Pick an answer and see the working step by step, with the reason each other choice is wrong. Looks like a school exercise book with squared paper. Multiple-choice maths test, study quiz.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;600;700&display=swap">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#10151f);--ink:light-dark(#16233f,#e9eefb);--soft:light-dark(#52607d,#a9b6d2);--grid:light-dark(#e3ecfa,#1a2334);--blue:light-dark(#1b4fb5,#8db4ff);--cover:light-dark(#1b4fb5,#17377a);--red:light-dark(#c4221a,#ff8d84);--ok:light-dark(#12703b,#79d9a0);--card:light-dark(#fff,#182031);--line:light-dark(#b9c9e6,#3a4967);--okbg:light-dark(#e3f5ea,#14301f);--nobg:light-dark(#fdeae8,#3a1a1a)}
@@ -39,7 +39,7 @@ svg{display:block;width:100%;max-width:440px;height:auto;margin:14px 0 0;font:60
 .bar{display:grid;grid-template-columns:minmax(0,1fr) 60px;gap:4px 12px;margin:12px 0}.bar div{grid-column:1/-1;height:14px;border:1.5px solid var(--line);border-radius:4px}.bar span:nth-child(2){text-align:end;font-weight:600}.bar i{display:block;height:100%;background:var(--blue)}
 .big{font-size:52px;font-weight:700;line-height:1;margin:6px 0 14px;color:var(--blue)}
 </style></head><body>
-<header><h1>Discrete maths practice tests</h1><p id="score" role="status">5 tests, 50 questions each. Pick an answer to see the working.</p></header>
+<header><h1>Discrete maths practice tests</h1><p id="score" role="status">Pick an answer to see the working.</p></header>
 <main><nav id="tests" class="nav" aria-label="Tests"></nav><nav id="topics" class="nav" aria-label="Topics"></nav><section class="sheet" id="sheet"></section>
 <h3>All questions</h3><div id="dots"></div></main>
 <script>
@@ -68,11 +68,11 @@ $('sheet').innerHTML=`<p class="num">${only?`Going over ${n+1} of ${l.length} ·
 (d?`<p class="verdict" style="color:var(${right(i)?'--ok':'--red'})">${right(i)?'Correct':'Not this time. Here is how it works.'}</p><h3>The rule</h3><p style="margin:0">${esc(q.h)}</p>${q.f?FIG[q.f.kind](q.f):''}<h3>Step by step</h3><ol>${q.s.map(s=>`<li>${esc(s)}</li>`).join('')}</ol><h3>Why the others are wrong</h3><ul>${q.o.filter((_,k)=>k!==q.a).map(o=>`<li><b>${esc(o[0])}</b>: ${esc(o[1])}</li>`).join('')}</ul>`:hint?`<p class="hint">${esc(q.h)}</p>`:'')+
 `<div class="row"><button id="prev" ${n<=0?'disabled':''}>Back</button>${d||hint?'':'<button id="hint">Show a hint</button>'}<button id="next" class="${d?'main':''}">${n===l.length-1?'See my score':d?'Next question':'Skip'}</button></div>`};
 const showR=()=>{const r=QS.filter((_,i)=>right(i)).length,w=QS.map((_,i)=>i).filter(i=>done(i)&&!right(i)),left=QS.length-Object.keys(state.picked).length;
-$('sheet').innerHTML=`<p class="num">Test ${test+1} score</p><p class="big">${r} / ${QS.length}</p><p>${left?`${left} not answered yet. `:''}${w.length?`${w.length} to go over again.`:left?'':'Every one is right.'}</p>${TOPICS.map((t,k)=>{const a=QS.map((q,i)=>q.t===k?i:-1).filter(i=>i>=0),g=a.filter(right).length;return `<div class="bar"><span>${esc(t)}</span><span>${g} / ${a.length}</span><div><i style="width:${g/a.length*100}%"></i></div></div>`}).join('')}<div class="row">${w.length?'<button class="main" id="retry">Try the wrong ones again</button>':''}${left?'<button id="go">Go to the next unanswered</button>':''}<button id="reset">Start this test over</button>${test<TESTS.length-1?`<button data-n="${test+1}">Go to test ${test+2}</button>`:''}</div>`};
+$('sheet').innerHTML=`<p class="num">Test ${test+1} score</p><p class="big">${r} / ${QS.length}</p><p>${left?`${left} not answered yet. `:''}${w.length?`${w.length} to go over again.`:left?'':'Every one is right.'}</p>${TOPICS.map((t,k)=>{const a=QS.map((q,i)=>q.t===k?i:-1).filter(i=>i>=0),g=a.filter(right).length;return !a.length?'':`<div class="bar"><span>${esc(t)}</span><span>${g} / ${a.length}</span><div><i style="width:${g/a.length*100}%"></i></div></div>`}).join('')}<div class="row">${w.length?'<button class="main" id="retry">Try the wrong ones again</button>':''}${left?'<button id="go">Go to the next unanswered</button>':''}<button id="reset">Start this test over</button>${test<TESTS.length-1?`<button data-n="${test+1}">Go to test ${test+2}</button>`:''}</div>`};
 const draw=()=>{results?showR():showQ();const r=QS.filter((_,i)=>right(i)).length,d=Object.keys(state.picked).length;
-$('score').textContent=d?`${r} right out of ${d} answered`:`${TESTS.length} tests, 50 questions each. Pick an answer to see the working.`;
+$('score').textContent=d?`${r} right out of ${d} answered`:`${TESTS.length} tests, ${TESTS.flat().length} questions. Tests 6 to 15 are exam style: 30 questions each, with logic. Pick an answer to see the working.`;
 $('tests').innerHTML=TESTS.map((_,k)=>`<button id="n${k}" data-n="${k}" aria-pressed="${k===test}">Test ${k+1}</button>`).join('');
-$('topics').innerHTML=TOPICS.map((t,k)=>`<button id="t${k}" data-t="${k}" aria-pressed="${!results&&QS[state.at].t===k}">${esc(t)}</button>`).join('');
+$('topics').innerHTML=TOPICS.map((t,k)=>!QS.some(q=>q.t===k)?'':`<button id="t${k}" data-t="${k}" aria-pressed="${!results&&QS[state.at].t===k}">${esc(t)}</button>`).join('');
 $('dots').innerHTML=QS.map((_,i)=>`<button id="d${i}" data-i="${i}" aria-label="Question ${i+1}${done(i)?right(i)?', right':', wrong':''}" aria-current="${!results&&i===state.at}" class="${done(i)?right(i)?'good':'bad':''}">${i+1}${done(i)?right(i)?' ✓':' ✗':''}</button>`).join('')};
 const go=i=>{state.at=i;hint=false;results=false;save();draw();scrollTo(0,0)};
 let sure=false;
