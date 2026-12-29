@@ -58,7 +58,7 @@ CHECKS = {
 def pack(test, mixer):
     """This function mixes the choices of one test and returns it ready for the page. The first tests have only the five basic topics."""
     topics = BASIC_TOPICS if len(test) == len(BASIC_TOPICS) else range(len(TOPICS))
-    assert sum(map(len, test)) in (30, 50), [len(questions) for questions in test]
+    assert sum(map(len, test)) in (50, 60), [len(questions) for questions in test]
     packed = []
     for topic_index, questions in zip(topics, test, strict=True):
         for question in questions:

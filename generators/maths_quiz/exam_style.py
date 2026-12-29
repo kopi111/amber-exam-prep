@@ -324,13 +324,14 @@ STORY_RECIPES = [[club_words, club_lists, write_as_set, outside_count], [relatio
 
 
 def pick_questions(recipes, how_many, r, seen):
-    """This function takes questions from different recipes, and skips a recipe that has no new question left."""
-    questions = []
-    for recipe in r.sample(recipes, len(recipes)):
-        if len(questions) == how_many:
-            break
-        try:
-            questions.append(good_question(recipe, r, seen))
-        except ValueError:
-            continue
+    """This function takes questions from the recipes in turn. A recipe with no new question left drops out; every recipe is used once before any is used again."""
+    questions, left = [], list(recipes)
+    while len(questions) < how_many and left:
+        for recipe in r.sample(left, len(left)):
+            if len(questions) == how_many:
+                break
+            try:
+                questions.append(good_question(recipe, r, seen))
+            except ValueError:
+                left.remove(recipe)
     return questions

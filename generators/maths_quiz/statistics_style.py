@@ -263,8 +263,8 @@ def join(parts, r, seen):
 
 
 def make_exam_style_test(r, seen):
-    """This function makes one 30-question test on every exam topic, in study order. Topics named in Amber's notice get more questions."""
+    """This function makes one 60-question test on every exam topic, in study order. Topics named in Amber's notice get more questions."""
     (sets, relations, functions, counting, choosing), stories = RECIPES, STORY_RECIPES
-    plan = [[(sets, 1), (stories[0], 2)], [(LOGIC, 3), (LOGIC_WORDS, 2)], [(relations, 3), (stories[1], 1)], [(functions, 3), (stories[2], 1)], [(counting, 1), (stories[3], 1)],
-            [(choosing, 3), (stories[4], 1)], [(AVERAGES, 3)], [(SPREAD, 3)], [(PROBABILITY, 2)]]
+    plan = [[(sets, 3), (stories[0], 3)], [(LOGIC, 7), (LOGIC_WORDS, 3)], [(relations, 6), (stories[1], 2)], [(functions, 6), (stories[2], 2)], [(counting, 3), (stories[3], 1)],
+            [(choosing, 6), (stories[4], 2)], [(AVERAGES, 6)], [(SPREAD, 6)], [(PROBABILITY, 4)]]
     return [join(parts, r, seen) for parts in plan]
